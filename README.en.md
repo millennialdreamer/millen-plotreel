@@ -10,17 +10,18 @@ Most story-structure tools stop at a beat sheet. The real work comes after: spli
 
 > **Language note.** The structure database, CLI output, and field names are in Chinese. Your agent runs the scripts and answers in your language. Flag names have English aliases (`--seconds`, `--type`, `--out` …); flag values and JSON keys are Chinese. English data is on the roadmap, and help is welcome.
 
-<p align="center"><img src="docs/img/pipeline.png" alt="Seven programs in one chain" width="100%"></p>
+<p align="center"><img src="docs/img/pipeline.png" alt="From an idea, a script, or footage to a verified cut" width="100%"></p>
 
 ## What it answers
 
 | Your question | What you get |
 |---|---|
-| Which structure fits this idea, and why? | Three skeletons (out of 53) driven in different ways, picked by length and type, each with reasons and when *not* to use it |
-| Where does each beat land? | A timed beat sheet; a checker verifies timing, missing beats, vague writing, "and then" joins, and setups that never pay off |
+| Which structure fits what I have? | **Fit**: give it a one-line idea, a script, or a folder of footage. It matches the best two or three skeletons, lays your content into every beat, and tells you which beats are still missing |
+| Is the beat sheet sound? | A checker verifies timing, missing beats, vague writing, "and then" joins, and setups that never pay off |
 | Did I write what I meant? | **Blind read**: a reader with no context says what they got from the visuals alone; a judge compares it with your stated intent |
 | How do I shoot and cut it? | A shot list: shot size, camera move, duration, how each shot cuts in, where music enters and stops |
 | How do I make it with AI video? | Key-image list, screen geography, clips within your model's length limit, where each clip's first frame comes from, its end pose, and its likely failure |
+| What can this footage become? | Fit assigns each shot a clip with in and out points; **roughcut** assembles them into a hard-cut edit |
 | Does the final cut match? | **Verify**: measures real cuts and silences. Missed cuts, a visible seam where clips should join, dropped ambience |
 | Why does that video work? Can I borrow it? | **Teardown**: its skeleton, beat timings, shot lengths, and hook, rescaled to your own length |
 

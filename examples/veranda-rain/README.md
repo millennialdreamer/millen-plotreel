@@ -6,8 +6,9 @@
 
 | 步骤 | 文件 | 看什么 |
 |---|---|---|
-| 1 选型 | [`1_pick.txt`](1_pick.txt) | 程序挑的三个骨架和理由。这里选了起承转合 |
-| 2 排拍、体检 | [`beats.json`](beats.json)、[`2_check.txt`](2_check.txt) | 四拍、带秒数；埋下的捕虫网和红蜻蜓在「转」里用上 |
+| 0 适配 | [`0_fit.txt`](0_fit.txt) | 只给一句想法，它展开成三种讲法（起承转合、序破急、母题变奏），每拍给了画面建议 |
+| 1 手动选型（可跳过） | [`1_pick.txt`](1_pick.txt) | 只按片长和类型看有哪些骨架合适 |
+| 2 改稿、体检 | [`beats.json`](beats.json)、[`2_check.txt`](2_check.txt) | 在起承转合那一版上改成了自己的故事（想捉蜻蜓的女孩）；埋下的捕虫网和红蜻蜓在「转」里用上 |
 | 3 盲读 | [`3_blindread.txt`](3_blindread.txt) | 不知情的读者读到的故事，五项都对得上 |
 | 3′ 一份写偏的稿 | [`beats_off.json`](beats_off.json)、[`3_blindread_off.txt`](3_blindread_off.txt) | 意图一样、画面写偏：形式体检全过，盲读抓出 4 项对不上 |
 | 4 落成制作单 | [`plan_draft.json`](plan_draft.json)、[`4_plan_draft_check.txt`](4_plan_draft_check.txt) | 程序先摆的草稿：画面还没写，检查不过 |

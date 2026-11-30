@@ -154,6 +154,36 @@ with tempfile.TemporaryDirectory() as 目:
         查(f"制作单 {k} 的程序草稿只差画面没写，没有别的不过", r.stdout.count("不过　") == 1 and "画面没写" in r.stdout, r.stdout[-400:])
     d = copy.deepcopy(稿); d["加料"] = ["A1"]; g = 目 / "料.json"; g.write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
     查("体检 加料填了不是加料的编号要拦", "不是库里的加料" in 跑("check.py", g).stdout)
+# 适配：想法、剧本走「出题 → 答卷」；素材还要剪出粗剪再对片
+with tempfile.TemporaryDirectory() as 目:
+    目 = pathlib.Path(目); 出 = 目 / "想法"
+    r = 跑("fit.py", "--想法", "小女孩等雷阵雨过去", "--秒", "60", "--类型", "无台词", "--出", 出)
+    题 = (出 / "题.txt").read_text(encoding="utf-8") if (出 / "题.txt").exists() else ""
+    查("适配 没配模型时写好题、告诉人下一步", r.returncode == 2 and "[起]" in 题 and "--答" in r.stdout, r.stdout[-200:] + r.stderr[-200:])
+    def 候(号, 拍, 贴=5): return {"骨架": 号, "贴合": 贴, "为什么": "贴", "节拍": 拍, "开头欠着": "她出不出得去", "结尾还了": "她出去了"}
+    答 = 目 / "答.json"; 答.write_text("```json\n" + json.dumps({"类型": ["无台词"], "秒": 60, "感觉": "安静", "一句话故事": "女孩等雨停", "候选": [
+        候("C1", [{"名": "起", "内容": "女孩坐在檐廊边看天", "来源": "原文里有"}, {"名": "[承] 顺着发展", "内容": "暴雨落下", "来源": "要补"}, {"名": "转＝意外", "内容": "蜻蜓飞进来", "来源": "要补"}, {"名": "合", "内容": "雨停了", "来源": "原文里有"}]),
+        候("C2", [{"名": "序", "内容": "闷热", "来源": "要补"}], 4), 候("ZZ", [])]}, ensure_ascii=False) + "\n```", encoding="utf-8")
+    r = 跑("fit.py", "--想法", "小女孩等雷阵雨过去", "--秒", "60", "--类型", "无台词", "--出", 出, "--答", 答)
+    稿 = json.loads((出 / "版A.json").read_text(encoding="utf-8")) if (出 / "版A.json").exists() else {}
+    查("适配 并答案：拍名带了说明也认、每拍画面填进稿、拍没写全和不认识的骨架跳过", r.returncode == 0 and 稿.get("骨架") == "C1" and [b["画面"] for b in 稿["节拍"]][2] == "蜻蜓飞进来" and not (出 / "版B.json").exists() and "跳过" in r.stdout, r.stdout[-300:] + r.stderr[-200:])
+    本 = 目 / "本.txt"; 本.write_text("1. 夜 外卖站\n陈野接到最后一单。\n2. 夜 宴会厅\n他被当众羞辱。\n3. 夜 门口\n三辆黑车停下。", encoding="utf-8")
+    r = 跑("fit.py", "--剧本", 本, "--出", 目 / "剧本"); 查("适配 剧本入口能出题、题里带着原文", r.returncode == 2 and "三辆黑车" in (目 / "剧本" / "题.txt").read_text(encoding="utf-8"))
+    if shutil.which("ffmpeg"):
+        素 = 目 / "素"; 素.mkdir()
+        for i, (源, 长) in enumerate([("testsrc2", 6), ("mandelbrot", 5), ("smptebars", 7), ("rgbtestsrc", 4)], 1):
+            subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi", "-t", str(长), "-i", 源 + "=s=320x240:r=24", "-f", "lavfi", "-t", str(长), "-i", "sine=frequency=330", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", str(素 / f"c{i}.mp4")], capture_output=True)
+        出 = 目 / "素出"; r = 跑("fit.py", "--素材", 素, "--出", 出)
+        查("适配 素材入口：量每条素材、抽帧、出题", r.returncode == 2 and len(list((出 / "frames").glob("*.jpg"))) >= 4 and "素材4" in (出 / "题.txt").read_text(encoding="utf-8"), r.stdout[-200:] + r.stderr[-300:])
+        答.write_text(json.dumps({"素材": [{"号": i, "看到什么": f"第{i}条里的测试图案在动", "景别": "全景"} for i in range(1, 5)], "类型": ["无台词"], "秒": 14, "感觉": "x", "一句话故事": "四段图案",
+            "候选": [候("C1", [{"名": "起", "用": [{"素材": 3, "入": 0, "出": 3}], "内容": "彩条", "来源": "素材里有"}, {"名": "承", "用": [{"素材": 1, "入": 1, "出": 5}], "内容": "图案", "来源": "素材里有"},
+                              {"名": "转", "用": [{"素材": 2, "入": 0, "出": 4}], "内容": "分形", "来源": "素材里有"}, {"名": "合", "用": [{"素材": 4, "入": 0, "出": 99}], "内容": "色块", "来源": "素材里有"}])]}, ensure_ascii=False), encoding="utf-8")
+        r = 跑("fit.py", "--素材", 素, "--出", 出, "--答", 答); 单f = 出 / "制作单A.json"
+        单 = json.loads(单f.read_text(encoding="utf-8")) if 单f.exists() else {"镜头": []}
+        查("适配 素材并答案：出带入出点的制作单，出点超出素材长度的自动收回", r.returncode == 0 and [(m["起"], m["止"]) for m in 单["镜头"]] == [(0, 3), (3, 7), (7, 11), (11, 15)] and 单["镜头"][3]["出点"] <= 4, r.stdout[-300:] + r.stderr[-300:])
+        粗 = 目 / "粗.mp4"; r = 跑("roughcut.py", 单f, "--出", 粗); 查("粗剪 照制作单把素材剪成一条片", r.returncode == 0 and 粗.exists(), r.stderr[-300:])
+        r = 跑("verify.py", 粗, 单f); 查("粗剪出来的片和制作单对得上", r.returncode == 0 and "量到 4 个镜头" in r.stdout, r.stdout[-400:])
+        r = 跑("roughcut.py", 目 / "想法" / "版A.json", "--出", 目 / "x.mp4"); 查("粗剪 拿没有素材的稿去剪要说人话", r.returncode != 0 and "Traceback" not in r.stderr)
 r = 跑("build.py"); 查("结构库每一条都合格式", r.returncode == 0, r.stdout[-300:])
 # 数据
 sys.path.insert(0, str(此)); from common import 读库; 库 = 读库(); 骨 = [s for s in 库 if s["种类"] == "骨架"]
