@@ -1,152 +1,152 @@
 {
- "编号": "N35",
- "名": "预告片三段承诺结构",
- "别名": [
-  "人物建立—冲突引入—赌注升级与结局诱饵"
+ "id": "N35",
+ "name": "Three-Part Trailer Promise Structure",
+ "aliases": [
+  "Establish character – introduce conflict – raise stakes and tease the ending"
  ],
- "种类": "骨架",
- "一句话": "建立人物、引冲突、升赌注并悬置最终答案",
- "提出者": "通行说法；商业预告剪辑传统；本次核对2020年制片教学站说明",
- "推动": [
-  "欲望",
-  "节奏情绪"
+ "kind": "skeleton",
+ "summary": "Establish the character, introduce the conflict, raise the stakes and suspend the final answer.",
+ "originator": "Common usage; the commercial trailer-editing tradition; this review checked the explanation on a 2020 filmmaking-education site",
+ "drivers": [
+  "desire",
+  "rhythm-mood"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   240
  ],
- "类型标签": [
-  "戏"
+ "type_tags": [
+  "drama"
  ],
- "适合类型": [
-  "电影预告",
-  "项目推介"
+ "suits": [
+  "film trailer",
+  "project pitch"
  ],
- "不适合": "需要完整解决故事的独立短片不宜照搬，因为第三段通常只承诺高潮。",
- "节奏走势": "越来越短",
- "首镜最长秒": 3,
- "节拍": [
+ "not_for": "Standalone short films that need a complete resolution should not copy this directly, because the third part usually only promises the climax.",
+ "rhythm_trend": "shortening",
+ "first_shot_max_seconds": 3,
+ "beats": [
   {
-   "名": "建立人物",
-   "位置": null,
-   "作用": "提供认同对象和可理解世界。",
-   "例子": {
-    "片": "《星际穿越》（Interstellar，2014）",
-    "发生了什么": "正式预告片以库珀与孩子的相处建立父亲身份。",
-    "出处网址": "https://www.cbsnews.com/news/interstellar-debuts-new-trailer/",
-    "核对": "新补"
+   "name": "Establish Character",
+   "position": null,
+   "function": "Provide an object of identification and an understandable world.",
+   "example": {
+    "film": "Interstellar (2014)",
+    "what_happens": "The official trailer builds his identity as a father through Cooper's time with his children.",
+    "source_url": "https://www.cbsnews.com/news/interstellar-debuts-new-trailer/",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
     ],
-    "运镜": "跟",
-    "进切法": "开场",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": false,
-    "音效": "主角急促脚步",
-    "AI易错": "主角跨镜换脸、背景路人或招牌乱生",
-    "AI绕法": "固定定妆图，各生5秒后裁，禁路人与文字",
-    "为什么": "0—16秒首镜3秒内显欲望，再跟行动接反应，简短旋律让观众认人。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "the lead's hurried footsteps",
+    "ai_failure": "the lead's face changes between shots; random passers-by or signs appear in the background",
+    "ai_workaround": "fix the reference image, generate each shot at 5 seconds and trim; forbid passers-by and text",
+    "why": "0–16 s: show the desire within the 3 seconds of the first shot, then follow the action with a reaction; a short melody lets the viewer recognise the character.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "引入冲突或复杂化",
-   "位置": null,
-   "作用": "让观众知道故事值得关注的主要问题。",
-   "例子": {
-    "片": "《星际穿越》（Interstellar，2014）",
-    "发生了什么": "正式预告片展示沙尘和燃烧的庄稼，揭示地球饥荒危机。",
-    "出处网址": "https://time.com/103185/interstellar-trailer/",
-    "核对": "新补"
+   "name": "Introduce Conflict or Complication",
+   "position": null,
+   "function": "Let the audience know the main question that makes the story worth following.",
+   "example": {
+    "film": "Interstellar (2014)",
+    "what_happens": "The official trailer shows dust and burning crops, revealing the famine crisis on Earth.",
+    "source_url": "https://time.com/103185/interstellar-trailer/",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "声音先入",
-    "音乐": "骤停",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      3
     ],
-    "停顿": true,
-    "音效": "门闩撞击",
-    "AI易错": "冲突双方同框串脸、推门抓握造成坏手",
-    "AI绕法": "双方各生5秒反打，推门拆成前后态",
-    "为什么": "16—36秒静半拍、撤乐，威胁声先入0.4秒接受阻末落门框，让问题明确。",
-    "依据": "奥多比《把声音先入和声音延续剪辑加入制作工具箱》"
+    "pause": true,
+    "sfx": "door bolt slamming",
+    "ai_failure": "faces of the two opposing parties blend when they share a frame; pushing a door and gripping produce bad hands",
+    "ai_workaround": "generate each side as a separate 5-second reverse shot; split the door push into before and after states",
+    "why": "16–36 s: a half-beat of silence with the music pulled; the threat sound enters 0.4 s ahead of the picture, then the cut to the obstruction ends on the door frame, so the problem is clear.",
+    "basis": "Adobe, “Add J-cuts and L-cuts to Your Production Toolbox”"
    }
   },
   {
-   "名": "提高赌注并预示结局",
-   "位置": null,
-   "作用": "展示更大阻力与高潮片段，留下答案而非完整解答。",
-   "例子": {
-    "片": "《星际穿越》（Interstellar，2014）",
-    "发生了什么": "正式预告片展示飞船进入土星环，提出拯救人类的远征，未揭成败。",
-    "出处网址": "https://www.space.com/25915-interstellar-film-trailer-video.html",
-    "核对": "新补"
+   "name": "Raise Stakes and Tease Ending",
+   "position": null,
+   "function": "Show greater resistance and climactic fragments, leaving the question open rather than a full resolution.",
+   "example": {
+    "film": "Interstellar (2014)",
+    "what_happens": "The official trailer shows the spacecraft entering Saturn's rings and poses the expedition to save humanity, without revealing success or failure.",
+    "source_url": "https://www.space.com/25915-interstellar-film-trailer-video.html",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "远景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "wide",
+     "close-up"
     ],
-    "运镜": "手持",
-    "进切法": "匹配剪辑",
-    "音乐": "推高",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "handheld",
+    "cut_in": "match-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      0.6,
      1.5
     ],
-    "停顿": false,
-    "音效": "逼近的撞击",
-    "AI易错": "随机内切、群众增生、片名题字变乱码",
-    "AI绕法": "单镜各生5秒后快剪，空城代人群、字后贴",
-    "为什么": "36—60秒门框同位切危险地，鼓点由弱转强逐密，答案出现前切黑制造悬念。",
-    "依据": "奥多比《掌握匹配剪辑以创造转场》"
+    "pause": false,
+    "sfx": "approaching impacts",
+    "ai_failure": "random cut-ins, crowds multiplying, title text turning to gibberish",
+    "ai_workaround": "generate each shot at 5 seconds, then cut fast; use an empty city instead of crowds; add text afterwards",
+    "why": "36–60 s: match-cut from the door frame, in the same position, to a dangerous place; the drumbeat goes from weak to strong and grows denser; cut to black before the answer appears to create suspense.",
+    "basis": "Adobe, “Master the Match Cut to Create Transitions”"
    }
   }
  ],
- "短片怎么压": "60秒：人物设定一句，冲突一次，升级三镜，留问题；15秒：人物与冲突合镜，升赌注后切片名。绝不能删清楚的核心冲突；配角与支线可全删。",
- "常见用错": [
-  "把全片剧情按顺序浓缩",
-  "把真正结局也交代完",
-  "只有快切没有核心问题"
+ "how_to_compress": "60 seconds: one line of character setup, one conflict, three shots of escalation, and leave the question open. 15 seconds: character and conflict in one shot, raise the stakes, then cut to the title. Never cut the clear core conflict; supporting characters and subplots can all go.",
+ "common_mistakes": [
+  "Condensing the whole plot in order",
+  "Giving away the real ending as well",
+  "Fast cuts with no core question"
  ],
- "AI视频要注意": "升级蒙太奇最易把各段人物生成为不同人。统一参考，再分别生成短动作；通过音轨加速组织，避免每镜都出现多人对抗。",
- "和谁像": "像三幕式，但第三段的职责是诱发观看、悬置答案，不是解决全片冲突；因此是预告媒介的功能变体。",
- "出处": [
+ "ai_video_notes": "The escalation montage most easily generates a different person in each segment. Use unified references and generate short actions separately; build the acceleration through the soundtrack, and avoid showing a multi-person confrontation in every shot.",
+ "related": "Like Three-Act Structure, but the third part's job is to provoke viewing and suspend the answer, not to resolve the conflict of the whole film; it is therefore a functional variant for the trailer medium.",
+ "sources": [
   {
-   "标题": "如何制作吸引观众的电影预告片（How to Make a Movie Trailer that Grabs Attention）",
-   "网址": "https://www.studiobinder.com/blog/how-to-make-a-movie-trailer/",
-   "核对过": true
+   "title": "How to Make a Movie Trailer that Grabs Attention",
+   "url": "https://www.studiobinder.com/blog/how-to-make-a-movie-trailer/",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "斯蒂芬·加勒特《第一印象的艺术：如何剪电影预告片》（原文转载）",
-   "网址": "https://lah.elearningontario.ca/CMS/public/exported_courses/ENG2D/exported/ENG2DU03/ENG2DU03/ENG2DU03A04/_teacher/filmmakermagazine.pdf"
+   "title": "Stephen Garrett, “The Art of the First Impression: How to Cut a Film Trailer” (reprint of the original)",
+   "url": "https://lah.elearningontario.ca/CMS/public/exported_courses/ENG2D/exported/ENG2DU03/ENG2DU03/ENG2DU03A04/_teacher/filmmakermagazine.pdf"
   },
   {
-   "标题": "奥多比《掌握匹配剪辑以创造转场》",
-   "网址": "https://www.adobe.com/uk/creativecloud/video/discover/match-cut.html"
+   "title": "Adobe, “Master the Match Cut to Create Transitions”",
+   "url": "https://www.adobe.com/uk/creativecloud/video/discover/match-cut.html"
   },
   {
-   "标题": "奥多比《把声音先入和声音延续剪辑加入制作工具箱》",
-   "网址": "https://www.adobe.com/uk/creativecloud/video/discover/j-cut-and-l-cut.html"
+   "title": "Adobe, “Add J-cuts and L-cuts to Your Production Toolbox”",
+   "url": "https://www.adobe.com/uk/creativecloud/video/discover/j-cut-and-l-cut.html"
   }
  ]
 }

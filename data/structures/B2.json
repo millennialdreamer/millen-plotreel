@@ -1,46 +1,46 @@
 {
- "编号": "B2",
- "名": "想要与需要（Want vs. Need）",
- "别名": [
-  "外在欲望与内在需要",
-  "目标与缺口"
+ "id": "B2",
+ "name": "Want vs. Need",
+ "aliases": [
+  "External desire and internal need",
+  "Goal and gap"
  ],
- "种类": "加料",
- "一句话": "把可追逐的外在目标与人物真正须学会的内在真相对置。",
- "提出者": "通行说法；K·M·韦兰德（K.M. Weiland，2016）系统化用于人物弧线",
- "推动": [
-  "欲望",
-  "母题"
+ "kind": "addon",
+ "summary": "Sets a chaseable external goal against the inner truth the character must learn.",
+ "originator": "Common usage; systematised for character arcs by K.M. Weiland (2016)",
+ "drivers": [
+  "desire",
+  "motif"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   72000
  ],
- "类型标签": [
-  "戏",
-  "喜剧"
+ "type_tags": [
+  "drama",
+  "comedy"
  ],
- "适合类型": [
-  "成长",
-  "爱情",
-  "家庭",
-  "励志",
-  "喜剧"
+ "suits": [
+  "coming-of-age",
+  "romance",
+  "family",
+  "inspirational",
+  "comedy"
  ],
- "不适合": "目标本就等于主题答案、没有内在矛盾的纯程序任务片；强拆会制造假深刻。",
- "短片怎么压": "60秒前半让主角追想要，中段让该追求伤及真正需要，结尾以一个选择显示两者关系。15秒只保留“拿到想要却失去需要”或相反版本；绝不能删最终取舍。",
- "常见用错": [
-  "把需要写成作者说教",
-  "想要不具体、无法拍成行动",
-  "结尾让主角同时零代价得到两者"
+ "not_for": "Purely procedural task films where the goal is itself the answer to the theme and there is no inner contradiction; forcing a split creates false depth.",
+ "how_to_compress": "At 60 seconds, let the protagonist chase the want in the first half, let that pursuit damage the real need in the middle, and end with one choice that shows how the two relate. At 15 seconds keep only “gets the want but loses the need”, or the reverse. Never cut the final trade-off.",
+ "common_mistakes": [
+  "Writing the need as authorial preaching",
+  "A want that is not specific and cannot be filmed as action",
+  "An ending where the protagonist gets both at no cost"
  ],
- "AI视频要注意": "“需要”不可见会变成旁白堆砌。令想要对应具体物件／职位／人，令需要对应一次可拍的关系动作，如归还、道歉、留下或放手。",
- "和谁像": "最像谎言与真相；区别是想要／需要是目标层面的张力，谎言／真相是人物对世界的信念层面的张力。",
- "出处": [
+ "ai_video_notes": "An invisible “need” turns into piled-up narration. Tie the want to a concrete object / position / person, and the need to one filmable relational action, such as returning, apologising, staying or letting go.",
+ "related": "Closest to Lie vs. Truth; the difference is that want/need is tension at the level of goals, while lie/truth is tension at the level of the character's beliefs about the world.",
+ "sources": [
   {
-   "标题": "Learn 5 Types of Character Arc at a Glance",
-   "网址": "https://www.helpingwritersbecomeauthors.com/learn-5-types-of-character-arc-at-a-glance/",
-   "核对过": true
+   "title": "Learn 5 Types of Character Arc at a Glance",
+   "url": "https://www.helpingwritersbecomeauthors.com/learn-5-types-of-character-arc-at-a-glance/",
+   "checked": true
   }
  ]
 }

@@ -1,221 +1,221 @@
 {
- "编号": "A7",
- "名": "弗赖塔格金字塔",
- "别名": [
-  "弗赖塔格五部结构（Freytag’s Pyramid）"
+ "id": "A7",
+ "name": "Freytag's Pyramid",
+ "aliases": [
+  "Freytag's five-part structure (Freytag's Pyramid)"
  ],
- "种类": "骨架",
- "一句话": "以冲突上升至中央高潮，再下降至灾难的五段曲线。",
- "提出者": "古斯塔夫·弗赖塔格（Gustav Freytag），1863",
- "推动": [
-  "冲突",
-  "节奏情绪"
+ "kind": "skeleton",
+ "summary": "A five-part curve in which conflict rises to a central climax, then falls to catastrophe.",
+ "originator": "Gustav Freytag, 1863",
+ "drivers": [
+  "conflict",
+  "rhythm-mood"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   120,
   9000
  ],
- "类型标签": [
-  "戏"
+ "type_tags": [
+  "drama"
  ],
- "类型已校": true,
- "适合类型": [
-  "悲剧",
-  "戏剧",
-  "犯罪",
-  "历史剧"
+ "types_reviewed": true,
+ "suits": [
+  "tragedy",
+  "drama",
+  "crime",
+  "historical drama"
  ],
- "不适合": "开放式、低冲突或结局不收束的叙事；“下降”会强迫结局在高潮后长时间清算。",
- "节奏走势": "先长后短",
- "首镜最长秒": 3,
- "节拍": [
+ "not_for": "Open-ended, low-conflict or unresolved narratives; the \"falling\" part forces a long reckoning after the climax.",
+ "rhythm_trend": "long-then-short",
+ "first_shot_max_seconds": 3,
+ "beats": [
   {
-   "名": "开端/说明（Exposition）",
-   "位置": null,
-   "作用": "交代人物、关系、背景和冲突种子。",
-   "例子": {
-    "片": "《哈姆雷特》（Hamlet, 1996）",
-    "发生了什么": "父王鬼魂向哈姆雷特揭露：克劳狄斯杀兄夺位，要求他复仇。",
-    "出处网址": "https://en.wikipedia.org/wiki/Hamlet_(1996_film)",
-    "核对": "原样保留"
+   "name": "Exposition",
+   "position": null,
+   "function": "Establish the characters, relationships, background and the seeds of conflict.",
+   "example": {
+    "film": "Hamlet (1996)",
+    "what_happens": "The ghost of Hamlet's father reveals that Claudius killed his brother and seized the throne, and demands that Hamlet avenge him.",
+    "source_url": "https://en.wikipedia.org/wiki/Hamlet_(1996_film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "远景",
-     "中景"
+   "craft": {
+    "shot_size": [
+     "wide",
+     "medium"
     ],
-    "运镜": "固定",
-    "进切法": "开场",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": false,
-    "音效": "墙钟滴答",
-    "AI易错": "背景信息塞满且人物细节变样",
-    "AI绕法": "单条生5–15秒；同定妆图；只留一个环境线索",
-    "为什么": "稳定构图建立秩序，让冲突种子在日常细节里显形。",
-    "依据": "Freytag 戏剧图：引入、上升、高潮、下降与灾难"
+    "pause": false,
+    "sfx": "wall clock ticking",
+    "ai_failure": "background crammed with information and character details changing",
+    "ai_workaround": "one clip of 5–15 s per generation; same character reference image; keep only one environmental clue",
+    "why": "A stable composition establishes order and lets the seeds of conflict show in everyday details.",
+    "basis": "Freytag's dramatic diagram: introduction, rise, climax, fall and catastrophe"
    }
   },
   {
-   "名": "上升行动（Rising Action）",
-   "位置": null,
-   "作用": "让行动和阻力逐级升高。",
-   "例子": {
-    "片": "《哈姆雷特》（Hamlet, 1996）",
-    "发生了什么": "哈姆雷特佯狂并安排戏中戏，以观察克劳狄斯对弑君情节的反应。",
-    "出处网址": "https://en.wikipedia.org/wiki/Hamlet_(1996_film)",
-    "核对": "原样保留"
+   "name": "Rising Action",
+   "position": null,
+   "function": "Raise the action and the resistance step by step.",
+   "example": {
+    "film": "Hamlet (1996)",
+    "what_happens": "Hamlet feigns madness and stages a play within the play to watch Claudius's reaction to the regicide plot.",
+    "source_url": "https://en.wikipedia.org/wiki/Hamlet_(1996_film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
     ],
-    "运镜": "跟",
-    "进切法": "声音先入",
-    "音乐": "推高",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "sound-leads",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": false,
-    "音效": "脚步加快",
-    "AI易错": "动作重复、长镜中途自切",
-    "AI绕法": "同定妆图；单条5–15秒；单动作续写",
-    "为什么": "行动和阻力交替加速，让压力逐级上升而非突然跳高。",
-    "依据": "赖兹《电影剪辑技巧》：连续动作匹配与戏剧性剪辑"
+    "pause": false,
+    "sfx": "footsteps quickening",
+    "ai_failure": "repeated actions; long take cuts itself midway",
+    "ai_workaround": "same character reference image; single clip of 5–15 s; continue a single action",
+    "why": "Action and resistance alternate and accelerate, so pressure climbs step by step instead of jumping suddenly.",
+    "basis": "Reisz, Technique of Film Editing: continuous action matching and dramatic cutting"
    }
   },
   {
-   "名": "高潮（Climax）",
-   "位置": null,
-   "作用": "让力量对撞达到不可逆的顶点。",
-   "例子": {
-    "片": "《哈姆雷特》（Hamlet, 1996）",
-    "发生了什么": "在母后寝宫，哈姆雷特误认帷幕后人为克劳狄斯，刺死波洛涅斯。",
-    "出处网址": "https://en.wikipedia.org/wiki/Hamlet_(1996_film)",
-    "核对": "原样保留"
+   "name": "Climax",
+   "position": null,
+   "function": "Bring the opposing forces to an irreversible peak.",
+   "example": {
+    "film": "Hamlet (1996)",
+    "what_happens": "In the queen's chamber, Hamlet mistakes the man behind the curtain for Claudius and stabs Polonius to death.",
+    "source_url": "https://en.wikipedia.org/wiki/Hamlet_(1996_film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "大特写"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "extreme-close-up"
     ],
-    "运镜": "推",
-    "进切法": "硬切",
-    "音乐": "骤停",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1,
      3
     ],
-    "停顿": false,
-    "音效": "玻璃碎裂",
-    "AI易错": "多人物冲突和碎片运动混乱",
-    "AI绕法": "单条5–15秒；同定妆图；拆反应空镜",
-    "为什么": "切到反应而非堆动作，把不可逆决定压在表情上。",
-    "依据": "默奇《眨眼之间》：剪辑六要素"
+    "pause": false,
+    "sfx": "glass shattering",
+    "ai_failure": "multi-character conflict and fragment motion turn chaotic",
+    "ai_workaround": "single clip of 5–15 s; same character reference image; split out reaction and empty shots",
+    "why": "Cut to the reaction rather than piling up action, so the irreversible decision rests on the face.",
+    "basis": "Murch, In the Blink of an Eye: The Rule of Six"
    }
   },
   {
-   "名": "下降行动（Falling Action）",
-   "位置": null,
-   "作用": "展示高潮后因果怎样逼近结局。",
-   "例子": {
-    "片": "《哈姆雷特》（Hamlet, 1996）",
-    "发生了什么": "哈姆雷特被送往英格兰；奥菲利娅疯癫溺亡，雷欧提斯返国复仇。",
-    "出处网址": "https://en.wikipedia.org/wiki/Hamlet_(1996_film)",
-    "核对": "原样保留"
+   "name": "Falling Action",
+   "position": null,
+   "function": "Show how cause and effect close in on the ending after the climax.",
+   "example": {
+    "film": "Hamlet (1996)",
+    "what_happens": "Hamlet is sent to England; Ophelia goes mad and drowns, and Laertes returns to take revenge.",
+    "source_url": "https://en.wikipedia.org/wiki/Hamlet_(1996_film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
     ],
-    "运镜": "拉",
-    "进切法": "叠化",
-    "音乐": "收",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "pull-out",
+    "cut_in": "dissolve",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": true,
-    "音效": "碎片滚落",
-    "AI易错": "因果物件和伤痕前后不一",
-    "AI绕法": "单条5–15秒；同定妆图；固定静止落幅",
-    "为什么": "从顶点退开，给观众看见代价如何沿因果链扩散。",
-    "依据": "Freytag 戏剧图：引入、上升、高潮、下降与灾难"
+    "pause": true,
+    "sfx": "fragments rolling down",
+    "ai_failure": "causal objects and wounds inconsistent from shot to shot",
+    "ai_workaround": "single clip of 5–15 s; same character reference image; fixed still end frame",
+    "why": "Step back from the peak so the audience sees how the cost spreads along the chain of cause and effect.",
+    "basis": "Freytag's dramatic diagram: introduction, rise, climax, fall and catastrophe"
    }
   },
   {
-   "名": "灾难/结局（Catastrophe）",
-   "位置": null,
-   "作用": "完成悲剧性清算并恢复或重置秩序。",
-   "例子": {
-    "片": "《哈姆雷特》（Hamlet, 1996）",
-    "发生了什么": "毒剑决斗引发连环死亡；福丁布拉斯抵达并接管丹麦王位。",
-    "出处网址": "https://en.wikipedia.org/wiki/Hamlet_(1996_film)",
-    "核对": "原样保留"
+   "name": "Catastrophe",
+   "position": null,
+   "function": "Complete the tragic reckoning and restore or reset order.",
+   "example": {
+    "film": "Hamlet (1996)",
+    "what_happens": "The duel with the poisoned sword sets off a chain of deaths; Fortinbras arrives and takes over the Danish throne.",
+    "source_url": "https://en.wikipedia.org/wiki/Hamlet_(1996_film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "远景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "wide",
+     "close-up"
     ],
-    "运镜": "升降",
-    "进切法": "黑场",
-    "音乐": "收",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "crane",
+    "cut_in": "black",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      6
     ],
-    "停顿": true,
-    "音效": "风声渐弱",
-    "AI易错": "灾难场面规模失控、画面文字乱",
-    "AI绕法": "单条5–15秒；同定妆图；空场替人群",
-    "为什么": "以清算后的空场或孤身收尾，让崩塌和秩序重置有重量。",
-    "依据": "Freytag 戏剧图：引入、上升、高潮、下降与灾难"
+    "pause": true,
+    "sfx": "wind fading",
+    "ai_failure": "scale of the disaster scene gets out of control; text in frame garbled",
+    "ai_workaround": "single clip of 5–15 s; same character reference image; use an empty set instead of a crowd",
+    "why": "End on an emptied space or a lone figure after the reckoning, so the collapse and the reset of order carry weight.",
+    "basis": "Freytag's dramatic diagram: introduction, rise, climax, fall and catastrophe"
    }
   }
  ],
- "短片怎么压": "60秒只取说明、上升、高潮、清算四段；15秒常只做“冲突种子—不可逆行动—后果”。绝不能删高潮后的后果镜头，否则只是事件而非金字塔。",
- "常见用错": [
-  "把“高潮”误当最后一场",
-  "把所有五幕剧都等同于弗赖塔格的悲剧曲线",
-  "上升阶段堆信息却不提升对抗"
+ "how_to_compress": "For 60 s keep only four parts: exposition, rising action, climax and reckoning; 15 s is usually just \"conflict seed – irreversible action – consequence\". Never cut the consequence shots after the climax, or it is only an event, not a pyramid.",
+ "common_mistakes": [
+  "Mistaking the \"climax\" for the last scene",
+  "Equating every five-act play with Freytag's tragic curve",
+  "Piling up information in the rising action without raising the opposition"
  ],
- "AI视频要注意": "最易在下降行动重复高潮、人物状态回弹；建立高潮后的不可逆状态表，并在每条提示中写入损失、伤势或物件状态。",
- "和谁像": "最像传统五幕式；弗赖塔格是1863年对戏剧张力作出的特定上升—顶点—下降解释，传统五幕只是一种分幕惯例。",
- "出处": [
+ "ai_video_notes": "The Falling Action is where the climax is most likely to be repeated and the character's state to bounce back; build a table of irreversible states after the climax and write the loss, injury or object state into every prompt.",
+ "related": "Closest to the traditional five-act structure; Freytag's is a specific rise–peak–fall account of dramatic tension made in 1863, while the traditional five acts are only a convention for dividing a play into acts.",
+ "sources": [
   {
-   "标题": "《戏剧技巧》（Die Technik des Dramas，1863）第1部第3章“戏剧结构”",
-   "核对过": false
+   "title": "The Technique of the Drama (Die Technik des Dramas, 1863), Part 1, Chapter 3, \"Dramatic Structure\"",
+   "checked": false
   },
   {
-   "标题": "Freytag's pyramid and five-act structure",
-   "网址": "https://scenaloom.com/guides/freytags-pyramid",
-   "核对过": true
+   "title": "Freytag's pyramid and five-act structure",
+   "url": "https://scenaloom.com/guides/freytags-pyramid",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "Freytag 戏剧图：引入、上升、高潮、下降与灾难",
-   "网址": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3FD7B0A7E2A0116C55FA33A5CB9EAB25/S1054204322000788a.pdf/div-class-title-catastrophe-of-the-catastrophe-div.pdf"
+   "title": "Freytag's dramatic diagram: introduction, rise, climax, fall and catastrophe",
+   "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3FD7B0A7E2A0116C55FA33A5CB9EAB25/S1054204322000788a.pdf/div-class-title-catastrophe-of-the-catastrophe-div.pdf"
   },
   {
-   "标题": "赖兹《电影剪辑技巧》：连续动作匹配与戏剧性剪辑",
-   "网址": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf"
+   "title": "Reisz, Technique of Film Editing: continuous action matching and dramatic cutting",
+   "url": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf"
   },
   {
-   "标题": "默奇《眨眼之间》：剪辑六要素",
-   "网址": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+   "title": "Murch, In the Blink of an Eye: The Rule of Six",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
   }
  ]
 }

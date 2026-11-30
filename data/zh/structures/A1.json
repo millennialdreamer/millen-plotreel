@@ -1,0 +1,263 @@
+{
+ "id": "A1",
+ "name": "三幕式",
+ "aliases": [
+  "赛德·菲尔德范式（Syd Field Paradigm）"
+ ],
+ "kind": "skeleton",
+ "summary": "用设定、对抗、解决三段推进一个主冲突。",
+ "originator": "赛德·菲尔德（Syd Field），1979；三分法为通行说法",
+ "drivers": [
+  "conflict",
+  "desire"
+ ],
+ "length_range_seconds": [
+  180,
+  9000
+ ],
+ "type_tags": [
+  "drama",
+  "suspense",
+  "comedy"
+ ],
+ "types_reviewed": true,
+ "common_uses": true,
+ "suits": [
+  "剧情",
+  "商业类型片",
+  "人物成长"
+ ],
+ "not_for": "刻意反情节、散点纪录或多主角群像；单一主线和两个转折会压扁其结构。",
+ "rhythm_trend": "long-then-short",
+ "first_shot_max_seconds": 3,
+ "beats": [
+  {
+   "name": "第一幕：设定（Setup）",
+   "position": [
+    0,
+    25
+   ],
+   "function": "交代人物、世界、欲望与将被打破的日常。",
+   "example": {
+    "film": "《星球大战：新希望》（Star Wars，1977）",
+    "what_happens": "卢克在塔图因帮叔叔婶婶务农，发现莉娅的求救录像。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
+    ],
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "房间底噪",
+    "ai_failure": "5-15秒；脸和空间布局漂移",
+    "ai_workaround": "锁定妆图；定妆图锁脸，分开生成环境与人物",
+    "why": "先让观众看懂人物处境，再从细节读出欲望。",
+    "basis": "Syd Field 范式图：三幕、情节点与中点"
+   }
+  },
+  {
+   "name": "情节点一（Plot Point I）",
+   "position": [
+    17,
+    25
+   ],
+   "function": "把行动转向不可回避的新方向，推出第二幕。",
+   "example": {
+    "film": "《星球大战：新希望》（Star Wars，1977）",
+    "what_happens": "帝国军杀害叔叔婶婶、焚毁农场；卢克决定随欧比旺离开。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium"
+    ],
+    "camera": "follow",
+    "cut_in": "sound-leads",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "门锁咔哒",
+    "ai_failure": "5-15秒；动作中段自切或手部变形",
+    "ai_workaround": "锁定妆图；只拍转身或门关等单动作，避开手部特写",
+    "why": "先听到打破常态的信号，再看选择落地，推动进入新局面。",
+    "basis": "沃尔特·默奇《眨眼之间》：剪辑六要素"
+   }
+  },
+  {
+   "name": "第二幕：对抗（Confrontation）",
+   "position": [
+    25,
+    75
+   ],
+   "function": "让主角追求目标并连续受阻。",
+   "example": {
+    "film": "《星球大战：新希望》（Star Wars，1977）",
+    "what_happens": "卢克、韩和丘巴卡潜入死星，设法救出被囚的莉娅。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "handheld",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "急促脚步",
+    "ai_failure": "5-15秒；长段动作被模型暗切",
+    "ai_workaround": "锁定妆图；拆成反应、受阻、再尝试三条独立短片",
+    "why": "用不稳定构图和受阻动作把持续压力变成可见节奏。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "中点（Midpoint）",
+   "position": null,
+   "function": "将中段一分为二，通常改变主动权或赌注。",
+   "example": {
+    "film": "《星球大战：新希望》（Star Wars，1977）",
+    "what_happens": "卢克说服韩和丘巴卡参与营救将被处决的莉娅。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "改了：将“得知莉娅被囚”改为说服同伴主动营救"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     1,
+     3
+    ],
+    "pause": true,
+    "sfx": "钟声一记",
+    "ai_failure": "5-15秒；匹配物体形状和位置不准",
+    "ai_workaround": "锁定妆图；以前镜静止末帧作首帧，只变光线或表情",
+    "why": "短暂停住后以视觉呼应揭示主动权已经换手。",
+    "basis": "沃尔特·默奇《眨眼之间》：剪辑六要素"
+   }
+  },
+  {
+   "name": "情节点二（Plot Point II）",
+   "position": null,
+   "function": "制造最后危机并把故事推入结局。",
+   "example": {
+    "film": "《星球大战：新希望》（Star Wars，1977）",
+    "what_happens": "帝国借追踪器找到雅文基地，死星逼近，反抗军须立刻出击。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "pull-out",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "警报骤响",
+    "ai_failure": "5-15秒；运动背景接续时速度跳变",
+    "ai_workaround": "锁定妆图；沿用原运动用视频续写，不用末帧硬接",
+    "why": "从压迫细节拉开，让最后危机的规模一次显现。",
+    "basis": "Syd Field 范式图：三幕、情节点与中点"
+   }
+  },
+  {
+   "name": "第三幕：解决（Resolution）",
+   "position": [
+    75,
+    100
+   ],
+   "function": "兑现主冲突的成败及其后果。",
+   "example": {
+    "film": "《星球大战：新希望》（Star Wars，1977）",
+    "what_happens": "卢克以原力瞄准排热口，摧毁死星。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     6
+    ],
+    "pause": true,
+    "sfx": "长呼气",
+    "ai_failure": "5-15秒；结尾表情与前镜不连续",
+    "ai_workaround": "锁定妆图；定妆图同角度拍静止落幅，留足表演空间",
+    "why": "先给结果的声音，再让画面停留于代价和余波。",
+    "basis": "经验"
+   }
+  }
+ ],
+ "how_to_compress": "60 秒保留设定—触发—对抗—解决，两个情节点可并为一次不可逆决定；15 秒只留日常/欲望、突发阻碍、选择与结果。绝不能删触发主行动的转折。",
+ "common_mistakes": [
+  "把25/50/75当死规矩而不写因果",
+  "第二幕只加事件不升级代价",
+  "把高潮误写成情节点二后又另起冲突"
+ ],
+ "ai_video_notes": "最易在第二幕连续受阻时因角色、服装和场景漂移失去因果；把每次受阻拆成5—15秒单目标镜头，并锁定角色参考与道具状态。",
+ "related": "最像八序列；三幕是大比例骨架，八序列把同一骨架细分为八个各有目标和结果的单元。",
+ "sources": [
+  {
+   "title": "《电影剧本：编剧基础》（Screenplay: The Foundations of Screenwriting）",
+   "url": "https://en.wikipedia.org/wiki/Screenplay_(book)",
+   "checked": true
+  },
+  {
+   "title": "Three-Act Structure Explained: Syd Field’s Way",
+   "url": "https://falcontext.com/structures/three-act-structure/",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "Syd Field 范式图：三幕、情节点与中点",
+   "url": "https://sydfield.com/wp-content/uploads/2016/06/paradigm.pdf"
+  },
+  {
+   "title": "沃尔特·默奇《眨眼之间》：剪辑六要素",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+  }
+ ]
+}

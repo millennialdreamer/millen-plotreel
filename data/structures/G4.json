@@ -1,190 +1,190 @@
 {
- "编号": "G4",
- "名": "漫才",
- "别名": [
-  "万才（漫才，manzai）",
-  "しゃべくり漫才",
-  "ボケ—ツッコミ"
+ "id": "G4",
+ "name": "Manzai",
+ "aliases": [
+  "Manzai (万才, 漫才)",
+  "Shabekuri manzai (しゃべくり漫才)",
+  "Boke–tsukkomi (ボケ—ツッコミ)"
  ],
- "种类": "骨架",
- "一句话": "二人以偏离常识的发言和指出偏离的回应连续造笑。",
- "提出者": "日本演艺通行形式",
- "推动": [
-  "节奏情绪",
-  "冲突"
+ "kind": "skeleton",
+ "summary": "Two performers generate continuous laughter through a statement that departs from common sense and a response that points out the departure.",
+ "originator": "Common form in Japanese performing arts",
+ "drivers": [
+  "rhythm-mood",
+  "conflict"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   30,
   900
  ],
- "类型标签": [
-  "喜剧"
+ "type_tags": [
+  "comedy"
  ],
- "适合类型": [
-  "双人对话喜剧",
-  "舞台短视频",
-  "配音喜剧"
+ "suits": [
+  "two-person dialogue comedy",
+  "stage short video",
+  "dubbed comedy"
  ],
- "不适合": "需要沉浸式写实或复杂动作调度的故事；形式要求观众迅速听懂两人的关系和语言。",
- "节奏走势": "无固定",
- "首镜最长秒": 2.5,
- "节拍": [
+ "not_for": "Stories that need immersive realism or complex staging of action; the form requires the audience to grasp the two people's relationship and language quickly.",
+ "rhythm_trend": "free",
+ "first_shot_max_seconds": 2.5,
+ "beats": [
   {
-   "名": "つかみ（抓手）",
-   "位置": null,
-   "作用": "先给小笑，解除观众戒备并标明二人关系。",
-   "例子": {
-    "片": "《玉米片》（コーンフレーク，2019年M-1漫才表演）",
-    "发生了什么": "两人上场致谢，内海说收到了贝尔标志，多少都不嫌多。",
-    "出处网址": "https://entamerush.jp/6280/",
-    "核对": "新补"
+   "name": "Tsukami (hook)",
+   "position": null,
+   "function": "Give a small laugh first, lowering the audience's guard and marking the relationship between the two.",
+   "example": {
+    "film": "Corn Flakes (コーンフレーク; M-1 manzai performance, 2019)",
+    "what_happens": "The two come on stage and bow; Uchimi says he has received Bell Marks, and you can never have too many.",
+    "source_url": "https://entamerush.jp/6280/",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
     ],
-    "运镜": "固定",
-    "进切法": "开场",
-    "音乐": "无",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "none",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.8,
      2.5
     ],
-    "停顿": false,
-    "音效": "现场轻笑",
-    "AI易错": "双人同框脸变",
-    "AI绕法": "生5秒源片裁切；两人分别拍固定单人机位",
-    "为什么": "用短反应确定谁偏离谁纠正。",
-    "依据": "《漫才をやさしく整理》：四段结构"
+    "pause": false,
+    "sfx": "light laughter from the audience",
+    "ai_failure": "Faces change when two people share a frame",
+    "ai_workaround": "Generate 5-second source clips and crop; shoot each person separately on a fixed single-person camera",
+    "why": "A short reaction settles who deviates and who corrects.",
+    "basis": "Manzai wo yasashiku seiri (漫才をやさしく整理): four-part structure"
    }
   },
   {
-   "名": "設定の提示（设定提示）",
-   "位置": null,
-   "作用": "用极短信息规定话题、地点或角色游戏。",
-   "例子": {
-    "片": "《玉米片》（コーンフレーク，2019年M-1漫才表演）",
-    "发生了什么": "驹场说母亲忘了最爱早餐的名字，内海答应帮忙猜。",
-    "出处网址": "https://entamerush.jp/6280/",
-    "核对": "新补"
+   "name": "Settei no teiji (premise)",
+   "position": null,
+   "function": "Use a very brief piece of information to set the topic, place or role-play game.",
+   "example": {
+    "film": "Corn Flakes (コーンフレーク; M-1 manzai performance, 2019)",
+    "what_happens": "Komaba says his mother has forgotten the name of her favourite breakfast, and Uchimi agrees to help guess.",
+    "source_url": "https://entamerush.jp/6280/",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景"
+   "craft": {
+    "shot_size": [
+     "medium"
     ],
-    "运镜": "固定",
-    "进切法": "声音先入",
-    "音乐": "无",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "none",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2.4,
      3.5
     ],
-    "停顿": false,
-    "音效": "开口吸气声",
-    "AI易错": "口型台词对不上",
-    "AI绕法": "生5秒源片裁切；先录台词后拍无长口型镜头",
-    "为什么": "一句话给出共同话题，马上进入表演。",
-    "依据": "《漫才をやさしく整理》：四段结构"
+    "pause": false,
+    "sfx": "inhale before speaking",
+    "ai_failure": "Lip sync does not match the lines",
+    "ai_workaround": "Generate 5-second source clips and crop; record the lines first, then shoot shots without long mouth movement",
+    "why": "One sentence gives the shared topic, and the performance begins at once.",
+    "basis": "Manzai wo yasashiku seiri (漫才をやさしく整理): four-part structure"
    }
   },
   {
-   "名": "展開（展开）",
-   "位置": null,
-   "作用": "让ボケ逐步偏离，ツッコミ替观众命名违和感。",
-   "例子": {
-    "片": "《玉米片》（コーンフレーク，2019年M-1漫才表演）",
-    "发生了什么": "驹场报出临终也想吃等矛盾线索，内海反复推翻玉米片猜测。",
-    "出处网址": "https://entamerush.jp/6280/",
-    "核对": "新补"
+   "name": "Tenkai (development)",
+   "position": null,
+   "function": "Let the boke deviate step by step while the tsukkomi names the incongruity for the audience.",
+   "example": {
+    "film": "Corn Flakes (コーンフレーク; M-1 manzai performance, 2019)",
+    "what_happens": "Komaba reels off contradictory clues such as ‘wants it even on his deathbed’, and Uchimi repeatedly rejects the cornflakes guess.",
+    "source_url": "https://entamerush.jp/6280/",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.2,
      2.3
     ],
-    "停顿": false,
-    "音效": "接话拍桌声",
-    "AI易错": "两人接话动作错位",
-    "AI绕法": "生5秒源片裁切；正反打分人生成后配音",
-    "为什么": "ボケ越离谱，ツッコミ切得越快。",
-    "依据": "《漫才をやさしく整理》：四段结构"
+    "pause": false,
+    "sfx": "table slap on the cue",
+    "ai_failure": "The two people's cue-taking actions are out of step",
+    "ai_workaround": "Generate 5-second source clips and crop; generate each person's shot-reverse-shot separately, then dub",
+    "why": "The more absurd the boke, the faster the tsukkomi cuts in.",
+    "basis": "Manzai wo yasashiku seiri (漫才をやさしく整理): four-part structure"
    }
   },
   {
-   "名": "オチ（收尾包袱）",
-   "位置": null,
-   "作用": "以总结性或最大偏离的一击结束，不再另开话题。",
-   "例子": {
-    "片": "《玉米片》（コーンフレーク，2019年M-1漫才表演）",
-    "发生了什么": "父亲猜是烤青花鱼，内海回说绝不可能，随即收场。",
-    "出处网址": "https://entamerush.jp/6280/",
-    "核对": "新补"
+   "name": "Ochi (closing punchline)",
+   "position": null,
+   "function": "End with a summarising or maximally deviant blow, without opening a new topic.",
+   "example": {
+    "film": "Corn Flakes (コーンフレーク; M-1 manzai performance, 2019)",
+    "what_happens": "The father guesses grilled mackerel; Uchimi replies that it is absolutely impossible, and the act ends.",
+    "source_url": "https://entamerush.jp/6280/",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "大特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "extreme-close-up"
     ],
-    "运镜": "推",
-    "进切法": "硬切",
-    "音乐": "骤停",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2.0,
      3.0
     ],
-    "停顿": true,
-    "音效": "最后一记拍手",
-    "AI易错": "最后口型或手势穿帮",
-    "AI绕法": "生5秒源片裁切；先定声音再补单人反应",
-    "为什么": "停半拍给最后一句落地，然后结束。",
-    "依据": "默奇《眨眼之间》：剪辑六要素"
+    "pause": true,
+    "sfx": "final clap",
+    "ai_failure": "Final mouth shape or gesture breaks",
+    "ai_workaround": "Generate 5-second source clips and crop; fix the sound first, then add single-person reactions",
+    "why": "Hold half a beat so the last line lands, then end.",
+    "basis": "Murch, In the Blink of an Eye: The Rule of Six"
    }
   }
  ],
- "短片怎么压": "60秒保留四拍，展开做2—3轮；15秒把抓手与设定合一句，做一轮ボケ—ツッコミ后立刻给オチ。绝不能删的是ツッコミ对“哪里不对”的共同确认。",
- "常见用错": [
-  "把ツッコミ写成讲道理",
-  "设定交代过久",
-  "每轮ボケ没有递进"
+ "how_to_compress": "60 seconds keeps the four beats, with 2–3 rounds of development; 15 seconds merges the tsukami and the premise into one line, runs one boke–tsukkomi round and gives the ochi at once. What must never be cut is the tsukkomi's shared confirmation of ‘what is wrong’.",
+ "common_mistakes": [
+  "Writing the tsukkomi as reasoning",
+  "Setting up the premise for too long",
+  "Each round of boke has no escalation"
  ],
- "AI视频要注意": "对口型和双人同框最脆弱。先生成稳定的单人中近景，用反打剪辑承接台词；将笑点落在音频与字幕，而不是复杂嘴部特写。",
- "和谁像": "G1；漫才会反复使用铺垫—笑点，但其核心是两人角色关系和ボケ—ツッコミ回合。",
- "出处": [
+ "ai_video_notes": "Lip sync and two-person shared frames are the most fragile. First generate a stable single-person medium close-up, and carry the dialogue through shot-reverse-shot editing; put the laughs in audio and subtitles rather than complex mouth close-ups.",
+ "related": "G1; manzai often uses setup–punchline, but its core is the two performers' role relationship and the boke–tsukkomi exchanges.",
+ "sources": [
   {
-   "标题": "漫才をやさしく整理（ボケとツッコミ・1本の組み立て）",
-   "网址": "https://puchidemy.com/apps/owarai/text/2/",
-   "核对过": true
+   "title": "A Gentle Overview of Manzai (漫才をやさしく整理): boke and tsukkomi, building one routine",
+   "url": "https://puchidemy.com/apps/owarai/text/2/",
+   "checked": true
   },
   {
-   "标题": "漫才のツッコミに関する一考察",
-   "网址": "https://www.tufs.ac.jp/ts/personal/kazama/shigen/1/Shigen1.pdf",
-   "核对过": true
+   "title": "A Study of Tsukkomi in Manzai (漫才のツッコミに関する一考察)",
+   "url": "https://www.tufs.ac.jp/ts/personal/kazama/shigen/1/Shigen1.pdf",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "《漫才をやさしく整理》：四段结构",
-   "网址": "https://puchidemy.com/apps/owarai/text/2/"
+   "title": "A Gentle Overview of Manzai (漫才をやさしく整理): four-part structure",
+   "url": "https://puchidemy.com/apps/owarai/text/2/"
   },
   {
-   "标题": "Adobe：J cut与L cut",
-   "网址": "https://helpx.adobe.com/premiere/desktop/edit-projects/trim-clips/perform-j-cuts-and-l-cuts.html"
+   "title": "Adobe: J cut and L cut",
+   "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/trim-clips/perform-j-cuts-and-l-cuts.html"
   },
   {
-   "标题": "默奇《眨眼之间》：剪辑六要素",
-   "网址": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+   "title": "Murch, In the Blink of an Eye: The Rule of Six",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
   }
  ]
 }

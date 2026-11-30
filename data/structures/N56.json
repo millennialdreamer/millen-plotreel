@@ -1,39 +1,39 @@
 {
- "编号": "N56",
- "名": "格雷马斯标准叙事图式",
- "别名": [
-  "委托、能力、实行与裁定"
+ "id": "N56",
+ "name": "Greimas's Canonical Narrative Schema",
+ "aliases": [
+  "Manipulation (mandate), competence, performance and sanction"
  ],
- "种类": "原型",
- "一句话": "按委托、能力、实行、裁定检查同一行动的逻辑",
- "提出者": "阿尔吉达斯·朱利安·格雷马斯及其学派；二十世纪六十至八十年代发展，路易·埃贝尔（Louis Hébert）2006年作系统说明",
- "推动": [
-  "欲望",
-  "冲突"
+ "kind": "archetype",
+ "summary": "Check the logic of a single action by mandate, competence, performance and sanction.",
+ "originator": "Algirdas Julien Greimas and his school; developed in the 1960s–1980s, with a systematic account by Louis Hébert in 2006",
+ "drivers": [
+  "desire",
+  "conflict"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   30,
   14400
  ],
- "适合类型": [
-  "契约任务",
-  "考试",
-  "奖惩寓言"
+ "suits": [
+  "contract missions",
+  "exams",
+  "reward-and-punishment fables"
  ],
- "不适合": "逻辑先决条件不总等于银幕出现顺序；来源还把能力与实行合称行动，不能误说只有唯一四拍版本。",
- "短片怎么压": "60秒：委托兼给赌注，能力获取一镜，执行后显示裁定；15秒：把能力并入执行，只留要求、做法、奖惩。绝不能删裁定针对哪项行动的对应关系。",
- "常见用错": [
-  "用甲任务的奖惩裁定乙任务",
-  "把动机与能力混同",
-  "强行按逻辑次序展示所有内容"
+ "not_for": "Logical prerequisites do not always equal on-screen order; the source also combines competence and performance as 'action', so do not claim there is only one four-beat version.",
+ "how_to_compress": "60 s: the mandate with its stakes, one shot of acquiring competence, then performance, then the sanction shown; 15 s: fold competence into performance and keep only demand, method, and reward or punishment. Never cut the correspondence showing which action the sanction judges.",
+ "common_mistakes": [
+  "Judging task B with the reward or punishment of task A",
+  "Confusing motivation with competence",
+  "Forcing everything to be shown in logical order"
  ],
- "AI视频要注意": "能力获取容易变成凭空换装变强。用一件可追踪工具表示能做，执行只拍一次清晰尝试，裁定用同一物件状态表达。",
- "和谁像": "像英雄之旅，但重点是行动的逻辑先决、执行及评价关系，不要求离家、导师、复归等神话历程；与行动元模型也非同一层次。",
- "出处": [
+ "ai_video_notes": "Acquiring competence easily becomes a costume change that grants power from nowhere. Use one trackable tool to signal ability, film the performance as one clear attempt, and express the sanction through the state of the same object.",
+ "related": "Like the Hero's Journey, but the focus is the logical prerequisites, performance and evaluation of an action, and it does not require the mythic journey of leaving home, mentor, return and so on; it is also not on the same level as the actantial model.",
+ "sources": [
   {
-   "标题": "格雷马斯：标准叙事图式（The Canonical Narrative Schema），路易·埃贝尔，2006",
-   "网址": "https://www.signosemio.com/pages/greimas/canonical-narrative-schema.php",
-   "核对过": true
+   "title": "Greimas: The Canonical Narrative Schema, Louis Hébert, 2006",
+   "url": "https://www.signosemio.com/pages/greimas/canonical-narrative-schema.php",
+   "checked": true
   }
  ]
 }

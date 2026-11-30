@@ -1,0 +1,62 @@
+{
+ "id": "D11",
+ "name": "散文电影",
+ "aliases": [
+  "散文式电影",
+  "抒情散文式叙事"
+ ],
+ "kind": "archetype",
+ "summary": "围绕一种内心变化，把日常行动与意象串成抒情段落。",
+ "originator": "通行说法",
+ "drivers": [
+  "rhythm-mood",
+  "motif"
+ ],
+ "length_range_seconds": [
+  15,
+  9000
+ ],
+ "type_tags": [
+  "voiceover",
+  "stream",
+  "documentary"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "抒情故事片",
+  "人物肖像",
+  "个人记忆",
+  "地方观察"
+ ],
+ "not_for": "影片承担精确解释复杂案情或操作过程的任务，观众首先需要清晰的因果与步骤。",
+ "how_to_compress": "60秒选一个生活动作贯穿，把背景交代并入主观观察，用一两处意象呼应转出新的情绪。15秒留一个人所见的两幅画面和一个声响变化。可删交代来历的旁白和风景铺陈，绝不能删观众能感到情绪发生变化的那个声画连接。",
+ "common_mistakes": [
+  "有风景和抒情旁白，却没有贯穿全段的观察者或注意对象",
+  "给每场戏同一个情绪和速度，观众感受不到起伏",
+  "把中文抒情散文风格与所有电影随笔直接画等号"
+ ],
+ "ai_video_notes": "最容易在情绪转折时把素材拼成互不相关的美景。先从稳定的观察视角出发，用同一环境声串联空间，给关键动作或物件复用同一参考，少依赖容易变形的连续人物表演。",
+ "related": "D9 是镜头如何并置的操作，D11 是全片重心落在感受和观察上的创作方向。汉斯·里希特（Hans Richter）1940年讨论的电影随笔（Filmessay）重在让观念可见，与中文抒情散文电影有交集。",
+ "sources": [
+  {
+   "title": "《中国电影艺术史》教学资料中的〈散文风格的艺术电影《小城之春》〉",
+   "url": "https://fztr.file.gkfz.net/pdf/e61724e3750c67ec266e5fc6770ea498.pdf",
+   "checked": true
+  },
+  {
+   "title": "《中国电影民族化的诗意叙事——以〈小城之春〉〈枯木逢春〉和〈春江水暖〉为例》研究介绍",
+   "url": "https://cb.qust.edu.cn/info/1090/5758.htm",
+   "checked": true
+  },
+  {
+   "title": "瑞士电影资料馆《汉斯·里希特与约1940年瑞士纪录片语境中的电影随笔》（Hans Richter und der «Filmessay» im Kontext des dokumentarischen Filmschaffens in der Schweiz um 1940）",
+   "url": "https://publications.cinematheque.ch/reperages-revue.cinematheque.ch/issues/issue-2/hans-richter-und-der-filmessay-im-kontext-des-dokumentarischen-filmschaffens-in-der-schweiz-um-1940/",
+   "checked": true
+  },
+  {
+   "title": "雅典娜法语文化中心《克里斯·马克作品解说》（クリス・マルケル・セレクション 作品解説）",
+   "url": "https://athenee.net/culturalcenter/program/mar/markers.html",
+   "checked": true
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "E4",
+ "name": "三次法则",
+ "aliases": [
+  "三遍法则",
+  "三次重复法"
+ ],
+ "kind": "addon",
+ "summary": "前两次重复让观众认出模式，第三次变奏或打破它。",
+ "originator": "通行说法",
+ "drivers": [
+  "rhythm-mood",
+  "surprise"
+ ],
+ "length_range_seconds": [
+  10,
+  10800
+ ],
+ "type_tags": [
+  "drama",
+  "comedy"
+ ],
+ "suits": [
+  "喜剧",
+  "动作升级",
+  "寓言式短片"
+ ],
+ "not_for": "当第二次重复已损害重大信息的紧迫感，或观众一眼就猜中第三下的具体变化时，硬凑三次会拖慢节奏。",
+ "how_to_compress": "60秒让前两次走同一机制，把第二次藏在升级的行动里，第三次交付变奏。15秒用同构的两个极短动作连切，第三次留给变化和反应。删每次重新做的准备，务必保住能被认出的前两次和有差异的第三次。",
+ "common_mistakes": [
+  "前两次模式不同，观众来不及建立预期",
+  "第三次只复刻前两次，力度或含义没有变化",
+  "每次从头铺垫，使重复拖慢叙事"
+ ],
+ "ai_video_notes": "最易翻车的是三次分别生成后构图和动作各不相同。固定机位、人物参考和动作起始姿势，前两次共用同类镜头，第三次只改一个可读的关键变量，由剪辑控制停顿。",
+ "related": "最像E5种与收。E4靠前两次重复建立节奏预期，E5只需前后元素存在可辨的兑现关系。",
+ "sources": [
+  {
+   "title": "《三个一组的法则：数字三如何改变你的写作》（The Rule of Three: How the Number 3 Can Transform Your Writing）",
+   "url": "https://writers.com/the-rule-of-three",
+   "checked": true
+  }
+ ]
+}

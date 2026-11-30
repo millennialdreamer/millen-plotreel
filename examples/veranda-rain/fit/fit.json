@@ -1,0 +1,67 @@
+{
+ "entry": "idea",
+ "seconds": 60,
+ "types": [
+  "no-dialogue"
+ ],
+ "feeling": "A quiet, safe warmth: the storm was big, but the porch and the grandmother made waiting feel like being held.",
+ "story_in_one_line": "A child learns that waiting out something frightening is bearable when someone you love is close by.",
+ "rank": [
+  {
+   "version": "A",
+   "skeleton": "C2",
+   "name": "Jo-ha-kyū (introduction, development, rush)",
+   "fit": 4,
+   "why": "A thunderstorm naturally builds from stillness through rising pressure to a sudden burst and release, so the rhythm is already in the idea.",
+   "matched": 1,
+   "total": 3,
+   "to_add": [
+    "Ha (development)",
+    "Kyū (rush)"
+   ],
+   "key_beat_missing": [
+    "Kyū"
+   ],
+   "unused": [],
+   "beat_sheet": "fit/version_A.json"
+  },
+  {
+   "version": "B",
+   "skeleton": "D8",
+   "name": "Motif and Variation",
+   "fit": 3,
+   "why": "The thunder can be the repeated motif whose meaning shifts from distant curiosity to fear to comfort, but the variations must all be invented.",
+   "matched": 1,
+   "total": 4,
+   "to_add": [
+    "First Variation",
+    "Second Variation",
+    "Final Recurrence"
+   ],
+   "key_beat_missing": [
+    "Final Recurrence"
+   ],
+   "unused": [],
+   "beat_sheet": "fit/version_B.json"
+  },
+  {
+   "version": "C",
+   "skeleton": "D2",
+   "name": "Circular Structure",
+   "fit": 3,
+   "why": "Opening and closing on the same porch image works, but the middle that rewrites its meaning has to be added.",
+   "matched": 1,
+   "total": 4,
+   "to_add": [
+    "Departure",
+    "Circling Back",
+    "Same Image"
+   ],
+   "key_beat_missing": [
+    "Same Image"
+   ],
+   "unused": [],
+   "beat_sheet": "fit/version_C.json"
+  }
+ ]
+}

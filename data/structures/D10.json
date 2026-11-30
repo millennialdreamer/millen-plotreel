@@ -1,52 +1,52 @@
 {
- "编号": "D10",
- "名": "分章",
- "别名": [
-  "章节式叙事",
-  "章标题分段",
-  "章节体"
+ "id": "D10",
+ "name": "Chaptering",
+ "aliases": [
+  "Chapter-based narration",
+  "Segmenting with chapter titles",
+  "Chapter form (zhangjie ti)"
  ],
- "种类": "加料",
- "一句话": "用章名标出行动、视角或时间转换，帮助观众重新定位。",
- "提出者": "通行说法",
- "推动": [
-  "节奏情绪",
-  "冲突"
+ "kind": "addon",
+ "summary": "Use chapter titles to mark shifts in action, point of view or time, helping the audience reorient.",
+ "originator": "Common attribution",
+ "drivers": [
+  "rhythm-mood",
+  "conflict"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   30,
   10800
  ],
- "类型标签": [
-  "戏",
-  "意识流"
+ "type_tags": [
+  "drama",
+  "stream"
  ],
- "类型已校": true,
- "适合类型": [
-  "群像",
-  "寓言",
-  "传记",
-  "非线性悬疑"
+ "types_reviewed": true,
+ "suits": [
+  "ensemble cast",
+  "fable",
+  "biography",
+  "non-linear mystery"
  ],
- "不适合": "全片是一场连续动作，分章又没有改变读法或交代新阶段，章卡会打断已经成立的节奏。",
- "短片怎么压": "60秒最多保留两三个段落，把章名叠在各段第一帧，合并同一目标的章节。15秒删独立章卡，若必须分章就保留两个短标签贴在变化发生处。绝不能删支撑章界的实质变化，例如视角交接或行动条件改变。",
- "常见用错": [
-  "每换一个地点就上章卡，分段和人物目标无关",
-  "章名直接复述画面，又没有反讽或提示功能",
-  "以为标上章节就自动理顺了非线性因果"
+ "not_for": "If the whole film is one continuous action and chaptering neither changes how it is read nor marks a new stage, chapter cards interrupt a rhythm that already works.",
+ "how_to_compress": "60 s: keep at most two or three segments, overlay each chapter title on the segment's first frame, and merge chapters with the same goal. 15 s: drop standalone chapter cards; if chaptering is required, keep two short labels placed where the change happens. Never cut the substantive change that supports a chapter boundary, such as a handover of point of view or a change in the conditions of action.",
+ "common_mistakes": [
+  "A chapter card at every change of location, with segments unrelated to the characters' goals",
+  "Chapter titles that simply restate the picture, with no ironic or signposting function",
+  "Assuming that labelling chapters automatically straightens out non-linear causality"
  ],
- "AI视频要注意": "最容易栽在换章后的第一镜，章与章的角色、服装和道具可能漂移。章名在后期统一加字，为每章第一镜预设能区分该章的视角或时间标记，跨章共享同一角色参考。",
- "和谁像": "D3 多线并进靠交替推进多条行动线来产生联系，D10 给已有段落标界。单线顺叙也可分章，多线并进也能没有章卡。",
- "出处": [
+ "ai_video_notes": "Most likely to fail on the first shot after a chapter change, where characters, costumes and props may drift between chapters. Add the chapter titles in post in one pass, preset for each chapter's first shot a point-of-view or time marker that distinguishes it, and share one character reference across chapters.",
+ "related": "D3 (Parallel Multi-Strand) creates connections by alternating several lines of action; D10 marks the boundaries of segments that already exist. A single-line chronological story can be chaptered, and parallel strands can work without chapter cards.",
+ "sources": [
   {
-   "标题": "宋洁《程耳电影作品的形式美学意味》〈三、非线性的叙事结构〉",
-   "网址": "https://www.chinafilmnews.cn/UploadFiles/file/20231107/202311070911036117.pdf",
-   "核对过": true
+   "title": "Song Jie, 'The Formal Aesthetics of Cheng Er's Films', section III 'Non-linear narrative structure'",
+   "url": "https://www.chinafilmnews.cn/UploadFiles/file/20231107/202311070911036117.pdf",
+   "checked": true
   },
   {
-   "标题": "丹麦教学资源中心《狗镇》（Dogville）章节标注与内容（Kapitelmærkning）",
-   "网址": "https://mitcfu.dk/api/PDF/ChapterSet/1/27bca154-508d-494d-a40d-a4a29ac5c8ef/922",
-   "核对过": true
+   "title": "Danish teaching resource centre: chapter marking and contents of Dogville (Kapitelmærkning)",
+   "url": "https://mitcfu.dk/api/PDF/ChapterSet/1/27bca154-508d-494d-a40d-a4a29ac5c8ef/922",
+   "checked": true
   }
  ]
 }

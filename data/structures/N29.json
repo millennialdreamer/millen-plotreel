@@ -1,214 +1,214 @@
 {
- "编号": "N29",
- "名": "歌舞伎舞蹈五段构成",
- "别名": [
-  "置—出端—倾诉—舞地—散收"
+ "id": "N29",
+ "name": "Kabuki Dance Five-Part Structure",
+ "aliases": [
+  "Oki–deha–kudoki–odoriji–chirashi (置—出端—倾诉—舞地—散收)"
  ],
- "种类": "骨架",
- "一句话": "背景、登场、核心抒情、舞蹈、终结依次展开",
- "提出者": "通行说法；江户时代歌舞伎舞蹈的构成传统，日本艺术文化振兴会分项说明",
- "推动": [
-  "节奏情绪",
-  "母题"
+ "kind": "skeleton",
+ "summary": "Background, entrance, core lyrical passage, dance and finale unfold in turn.",
+ "originator": "common usage; the compositional tradition of Edo-period kabuki dance, itemised section by section by the Japan Arts Council",
+ "drivers": [
+  "rhythm-mood",
+  "motif"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   60,
   7200
  ],
- "类型标签": [
-  "戏",
-  "MV"
+ "type_tags": [
+  "drama",
+  "music-video"
  ],
- "适合类型": [
-  "叙事舞蹈",
-  "音乐短片",
-  "戏曲视觉化"
+ "suits": [
+  "narrative dance",
+  "music video",
+  "visualisation of traditional theatre"
  ],
- "不适合": "不是每曲严格五段；有些段落会省略、重复或变序，不宜作为所有歌舞伎戏剧情节表。",
- "节奏走势": "无固定",
- "节拍": [
+ "not_for": "Not every piece has exactly five sections; some sections are omitted, repeated or reordered, so it should not be used as a plot table for all kabuki plays.",
+ "rhythm_trend": "free",
+ "beats": [
   {
-   "名": "置",
-   "位置": null,
-   "作用": "人物未出场，先交代背景与情境。",
-   "例子": {
-    "片": "《幻想曲》（Fantasia，1940）",
-    "发生了什么": "《时辰之舞》开始前，主持人介绍宫殿场景及昼夜更替。",
-    "出处网址": "https://www.filmsite.org/fant3.html",
-    "核对": "新补"
+   "name": "Oki (setting)",
+   "position": null,
+   "function": "The character has not yet appeared; first establish the background and situation.",
+   "example": {
+    "film": "Fantasia (1940)",
+    "what_happens": "Before \"Dance of the Hours\" begins, the host introduces the palace setting and the alternation of day and night.",
+    "source_url": "https://www.filmsite.org/fant3.html",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "远景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "wide",
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "开场",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      4,
      6
     ],
-    "停顿": false,
-    "音效": "树叶轻响",
-    "AI易错": "空景擅自生出人物、匾额出现伪文字",
-    "AI绕法": "空景单条生成8秒，禁止人影和题字",
-    "为什么": "0—8秒无人环境接花枝，唱词先讲地点季节，让人未出而情境已在。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "leaves rustling softly",
+    "ai_failure": "empty scene spawns characters on its own; plaque shows pseudo-text",
+    "ai_workaround": "generate the empty scene as a single 8 s clip; forbid human figures and inscriptions",
+    "why": "0–8 s: an empty environment cuts to a flowering branch; the sung words first state the place and season, so the situation is there before the character.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "出端",
-   "位置": null,
-   "作用": "人物登场，表现其形象特征。",
-   "例子": {
-    "片": "《幻想曲》（Fantasia，1940）",
-    "发生了什么": "《时辰之舞》白帘打开，鸵鸟主舞醒来伸展、旋转。",
-    "出处网址": "https://www.filmsite.org/fant3.html",
-    "核对": "新补"
+   "name": "Deha (entrance)",
+   "position": null,
+   "function": "The character enters and shows their characteristic image.",
+   "example": {
+    "film": "Fantasia (1940)",
+    "what_happens": "In \"Dance of the Hours\", the white curtain opens and the lead ostrich wakes, stretches and spins.",
+    "source_url": "https://www.filmsite.org/fant3.html",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "中景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
     ],
-    "运镜": "跟",
-    "进切法": "硬切",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": false,
-    "音效": "衣摆拖地",
-    "AI易错": "出场服饰变款、帽缘遮挡后换脸",
-    "AI绕法": "固定定妆图，单人侧身入场生成5秒",
-    "为什么": "8—18秒唱腔起句切人物入场，跟至回眸，三味线重音亮出性格。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "robe hem trailing on the floor",
+    "ai_failure": "costume changes at the entrance; face swaps after the hat brim occludes it",
+    "ai_workaround": "fixed character reference image, generate a 5 s single-person side-on entrance",
+    "why": "8–18 s: the vocal's opening phrase cuts to the character entering, following to a glance back; the shamisen accent reveals the character.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "倾诉（クドキ）",
-   "位置": null,
-   "作用": "对应原文片假名术语，承载核心心情或勇战表现。",
-   "例子": {
-    "片": "《幻想曲》（Fantasia，1940）",
-    "发生了什么": "《时辰之舞》夜段，河马与鳄鱼以双人舞表现爱慕。",
-    "出处网址": "https://en.wikipedia.org/wiki/List_of_Fantasia_(franchise)_characters",
-    "核对": "新补"
+   "name": "Kudoki (lament)",
+   "position": null,
+   "function": "Corresponds to the original katakana term kudoki; carries the core mood or the display of valor in battle.",
+   "example": {
+    "film": "Fantasia (1940)",
+    "what_happens": "In the night section of \"Dance of the Hours\", the hippo and the alligator express affection in a duet.",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_Fantasia_(franchise)_characters",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "推",
-    "进切法": "声音先入",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "sound-leads",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      6,
      9
     ],
-    "停顿": false,
-    "音效": "轻轻叹息",
-    "AI易错": "长段倾诉中途自切、嘴部夸张扭曲",
-    "AI绕法": "同图生成10秒只演眼神，自切废条重生",
-    "为什么": "18—36秒唱词先入0.4秒接眼神，压低伴奏，留整句让核心心情成立。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "a soft sigh",
+    "ai_failure": "long lament cuts itself midway; mouth grotesquely distorted",
+    "ai_workaround": "same image, generate 10 s acting only with the eyes; regenerate clips that cut themselves",
+    "why": "18–36 s: the lyric enters, then after 0.4 s cut to the eyes, lower the accompaniment and keep a whole line, so the core mood holds.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "舞地（踊り地）",
-   "位置": null,
-   "作用": "对应“踊り地”，转为以舞为重的部分，可暂离故事。",
-   "例子": {
-    "片": "《幻想曲》（Fantasia，1940）",
-    "发生了什么": "《时辰之舞》追逐升级为群舞，鳄鱼旋转大象，河马甩动鳄鱼。",
-    "出处网址": "https://www.filmsite.org/fant3.html",
-    "核对": "新补"
+   "name": "Odoriji (dance passage)",
+   "position": null,
+   "function": "Corresponds to \"odoriji\": the part that turns to dance as the main thing, and may leave the story for a while.",
+   "example": {
+    "film": "Fantasia (1940)",
+    "what_happens": "In \"Dance of the Hours\", the chase escalates into an ensemble dance: the alligator spins the elephant, and the hippo swings the alligator.",
+    "source_url": "https://www.filmsite.org/fant3.html",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "全景"
+   "craft": {
+    "shot_size": [
+     "full"
     ],
-    "运镜": "移",
-    "进切法": "硬切",
-    "音乐": "推高",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "track",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      4
     ],
-    "停顿": false,
-    "音效": "连续踏步",
-    "AI易错": "复杂手舞肢体扭结、群舞凭空增人",
-    "AI绕法": "仅单人全身基本步，8秒片剔除自切",
-    "为什么": "36—52秒句尾切全身横移，三味线提速按步点换镜，让舞暂离情节。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "continuous stamping steps",
+    "ai_failure": "limbs knot in complex hand dances; ensemble gains extra people from nowhere",
+    "ai_workaround": "only single-person full-body basic steps; 8 s clip with self-cuts removed",
+    "why": "36–52 s: at the end of the line cut to a full-body lateral move; as the shamisen speeds up, change shots on the steps, letting the dance leave the plot for a while.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "散收（チラシ）",
-   "位置": null,
-   "作用": "对应“チラシ”，以终结性的舞段收束。",
-   "例子": {
-    "片": "《幻想曲》（Fantasia，1940）",
-    "发生了什么": "《时辰之舞》末尾，鳄鱼放倒河马；终音响起，大门合拢崩塌。",
-    "出处网址": "https://www.filmsite.org/fant3.html",
-    "核对": "新补"
+   "name": "Chirashi (finale)",
+   "position": null,
+   "function": "Corresponds to \"chirashi\": closes with a dance passage that serves as the ending.",
+   "example": {
+    "film": "Fantasia (1940)",
+    "what_happens": "At the end of \"Dance of the Hours\", the alligator knocks the hippo down; as the final note sounds, the great doors close and collapse.",
+    "source_url": "https://www.filmsite.org/fant3.html",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "中景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
     ],
-    "运镜": "移",
-    "进切法": "不切",
-    "音乐": "收",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "track",
+    "cut_in": "no-cut",
+    "music": "out",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": false,
-    "音效": "末步落地",
-    "AI易错": "移动续段变速、环境声重置或舞者增生",
-    "AI绕法": "先拍前条再续写5秒，保移速及原声",
-    "为什么": "52—60秒先续移动舞步再回登场姿态，三味线收句后静留一秒以归题。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "last step landing",
+    "ai_failure": "speed changes in the movement continuation; ambient sound resets or extra dancers appear",
+    "ai_workaround": "shoot the previous clip first, then continue for 5 s, keeping the movement speed and the original sound",
+    "why": "52–60 s: first continue the moving dance steps, then return to the entrance pose; after the shamisen ends its phrase, hold still for one second to return to the theme.",
+    "basis": "rule of thumb"
    }
   }
  ],
- "短片怎么压": "60秒：背景与登场合并，核心情绪保留，舞地与散收合并；15秒：人物出现、核心姿态、末式三镜。绝不能删可辨认的核心情绪，背景可用一声唱词。",
- "常见用错": [
-  "把五个功能当五次情节反转",
-  "认为舞地必须推进因果",
-  "所有作品都照抄五段顺序"
+ "how_to_compress": "60 s: merge setting and entrance, keep the core emotion, and merge the dance passage and finale; 15 s: three shots: the character appears, the core pose, the final posture. Never cut the recognisable core emotion; the setting can be a single sung line.",
+ "common_mistakes": [
+  "Treating the five functions as five plot reversals",
+  "Believing the dance passage must advance causality",
+  "Copying the five-part order in every work"
  ],
- "AI视频要注意": "纯舞段最易出现肢体和服饰漂移。每段只生成一个基本姿态与短动作，用音乐和节奏剪辑完成展开；不要用单个长镜头贯穿全舞。",
- "和谁像": "像序破急，但这里把登场、核心抒情与纯舞独立分工，是具体五要素；与文乐时代物五段也不是同一分法。",
- "出处": [
+ "ai_video_notes": "Pure dance sections are the most prone to limb and costume drift. Generate only one basic pose and a short movement per section, and build the development through music and rhythmic editing; do not carry the whole dance in a single long take.",
+ "related": "Like jo-ha-kyū, but here the entrance, core lyricism and pure dance have separate roles, making five concrete elements; it is also not the same division as the five-part structure of Bunraku period plays (jidaimono).",
+ "sources": [
   {
-   "标题": "歌舞伎舞蹈：五段构成与序破急（五段構成と序破急），日本艺术文化振兴会",
-   "网址": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc11/sakuhin/kousei/index.html",
-   "核对过": true
+   "title": "Kabuki dance: five-part structure and jo-ha-kyū (五段構成と序破急), Japan Arts Council",
+   "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc11/sakuhin/kousei/index.html",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "日本艺术文化振兴会《歌舞伎舞蹈：五段构成与序破急》",
-   "网址": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc11/sakuhin/kousei/index.html"
+   "title": "Japan Arts Council, Kabuki dance: five-part structure and jo-ha-kyū",
+   "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc11/sakuhin/kousei/index.html"
   },
   {
-   "标题": "日本艺术文化振兴会《歌舞伎舞蹈：散收》",
-   "网址": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc11/sakuhin/kousei/p5.html"
+   "title": "Japan Arts Council, Kabuki dance: chirashi",
+   "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc11/sakuhin/kousei/p5.html"
   },
   {
-   "标题": "波德维尔《强化连续性：当代美国电影的视觉风格》（平均镜头长度属描述性统计）",
-   "网址": "https://cinecdoque.wordpress.com/wp-content/uploads/2015/03/bordwell-intensified-continuity.pdf"
+   "title": "Bordwell, Intensified Continuity: Visual Style in Contemporary American Film (average shot length is a descriptive statistic)",
+   "url": "https://cinecdoque.wordpress.com/wp-content/uploads/2015/03/bordwell-intensified-continuity.pdf"
   }
  ]
 }

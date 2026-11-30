@@ -1,49 +1,49 @@
 {
- "编号": "E7",
- "名": "红鲱鱼",
- "别名": [
-  "误导线索",
-  "假线索"
+ "id": "E7",
+ "name": "Red Herring",
+ "aliases": [
+  "Misleading clue",
+  "False clue"
  ],
- "种类": "加料",
- "一句话": "用可信的可见线索引出错猜，随后让证据改写判断。",
- "提出者": "通行说法",
- "推动": [
-  "意外",
-  "节奏情绪"
+ "kind": "addon",
+ "summary": "Use plausible visible clues to prompt a wrong guess, then let evidence rewrite the judgement.",
+ "originator": "Common account",
+ "drivers": [
+  "surprise",
+  "rhythm-mood"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   10800
  ],
- "类型标签": [
-  "喜剧",
-  "悬疑"
+ "type_tags": [
+  "comedy",
+  "suspense"
  ],
- "适合类型": [
-  "侦探推理",
-  "悬疑惊悚",
-  "误会喜剧"
+ "suits": [
+  "detective mystery",
+  "suspense thriller",
+  "comedy of misunderstanding"
  ],
- "不适合": "没有待解疑问，或篇幅不足以让观众看出错误推论为何成立和为何崩塌时，误导容易像随意改口。",
- "短片怎么压": "60秒只留一条误导线索，把错误推断并入主角行动，再让一项证据纠正它。15秒拍线索特写、误判行动、纠偏特写，删第二嫌疑人和口头复盘。务必保住可回看验证的纠偏证据。",
- "常见用错": [
-  "用虚假的客观镜头事后硬反转",
-  "误导线索只为骗观众，放回故事找不到成立的原因",
-  "给足假线索却把真解释全压到结尾对白里"
+ "not_for": "When there is no open question, or the length is too short for the audience to see why the wrong inference holds and why it collapses, the misdirection tends to look like an arbitrary change of story.",
+ "how_to_compress": "For 60 s, keep only one misleading clue, fold the wrong inference into the protagonist's action, then let one piece of evidence correct it. For 15 s, shoot a close-up of the clue, the misjudging action and a close-up of the correction; drop the second suspect and the verbal recap. Be sure to keep the corrective evidence that can be checked on rewatch.",
+ "common_mistakes": [
+  "Forcing a late reversal with a falsely objective shot",
+  "A misleading clue that exists only to fool the audience, with no reason for it to stand when put back into the story",
+  "Giving plenty of false clues but pushing the true explanation entirely into the closing dialogue"
  ],
- "AI视频要注意": "最易翻车的是假证据和真证据的差别被模型擦掉。线索图、票据或画面标记用同一底图后期合成，提前锁定显露的局部与构图。用单人视角拍误判，避免群戏表情替观众断案。",
- "和谁像": "最像E3契诃夫的枪。E7通过显眼线索诱导错误解释并纠偏，E3要求被强调的元素兑现其叙事功能。一条红鲱鱼可以同时有合理的次要回收。",
- "出处": [
+ "ai_video_notes": "What fails most easily is the model erasing the difference between false and true evidence. Composite clue images, receipts or on-screen marks in post over the same base image, and lock the revealed region and composition in advance. Shoot the misjudgment from a single person's viewpoint; avoid ensemble expressions that decide the case for the audience.",
+ "related": "Closest to E3 Chekhov's Gun. E7 lures a wrong interpretation through a conspicuous clue and then corrects it; E3 requires the emphasised element to deliver its narrative function. A red herring may also have a legitimate secondary payoff.",
+ "sources": [
   {
-   "标题": "《红鲱鱼》（Red herring），韦氏词典条目",
-   "网址": "https://www.merriam-webster.com/dictionary/red%20herring",
-   "核对过": true
+   "title": "Red herring, Merriam-Webster entry",
+   "url": "https://www.merriam-webster.com/dictionary/red%20herring",
+   "checked": true
   },
   {
-   "标题": "《推理与侦探小说的黄金时代》（Golden Age of Mystery and Detective Fiction）",
-   "网址": "https://www.ebsco.com/research-starters/literature-and-writing/golden-age-mystery-and-detective-fiction/",
-   "核对过": true
+   "title": "Golden Age of Mystery and Detective Fiction",
+   "url": "https://www.ebsco.com/research-starters/literature-and-writing/golden-age-mystery-and-detective-fiction/",
+   "checked": true
   }
  ]
 }

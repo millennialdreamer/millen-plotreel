@@ -1,0 +1,52 @@
+{
+ "id": "D10",
+ "name": "分章",
+ "aliases": [
+  "章节式叙事",
+  "章标题分段",
+  "章节体"
+ ],
+ "kind": "addon",
+ "summary": "用章名标出行动、视角或时间转换，帮助观众重新定位。",
+ "originator": "通行说法",
+ "drivers": [
+  "rhythm-mood",
+  "conflict"
+ ],
+ "length_range_seconds": [
+  30,
+  10800
+ ],
+ "type_tags": [
+  "drama",
+  "stream"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "群像",
+  "寓言",
+  "传记",
+  "非线性悬疑"
+ ],
+ "not_for": "全片是一场连续动作，分章又没有改变读法或交代新阶段，章卡会打断已经成立的节奏。",
+ "how_to_compress": "60秒最多保留两三个段落，把章名叠在各段第一帧，合并同一目标的章节。15秒删独立章卡，若必须分章就保留两个短标签贴在变化发生处。绝不能删支撑章界的实质变化，例如视角交接或行动条件改变。",
+ "common_mistakes": [
+  "每换一个地点就上章卡，分段和人物目标无关",
+  "章名直接复述画面，又没有反讽或提示功能",
+  "以为标上章节就自动理顺了非线性因果"
+ ],
+ "ai_video_notes": "最容易栽在换章后的第一镜，章与章的角色、服装和道具可能漂移。章名在后期统一加字，为每章第一镜预设能区分该章的视角或时间标记，跨章共享同一角色参考。",
+ "related": "D3 多线并进靠交替推进多条行动线来产生联系，D10 给已有段落标界。单线顺叙也可分章，多线并进也能没有章卡。",
+ "sources": [
+  {
+   "title": "宋洁《程耳电影作品的形式美学意味》〈三、非线性的叙事结构〉",
+   "url": "https://www.chinafilmnews.cn/UploadFiles/file/20231107/202311070911036117.pdf",
+   "checked": true
+  },
+  {
+   "title": "丹麦教学资源中心《狗镇》（Dogville）章节标注与内容（Kapitelmærkning）",
+   "url": "https://mitcfu.dk/api/PDF/ChapterSet/1/27bca154-508d-494d-a40d-a4a29ac5c8ef/922",
+   "checked": true
+  }
+ ]
+}

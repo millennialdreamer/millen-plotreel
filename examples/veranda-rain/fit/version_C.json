@@ -1,0 +1,74 @@
+{
+ "idea": "A child learns that waiting out something frightening is bearable when someone you love is close by.",
+ "seconds": 60,
+ "types": [
+  "no-dialogue"
+ ],
+ "feeling": "A quiet, safe warmth: the storm was big, but the porch and the grandmother made waiting feel like being held.",
+ "skeleton": "D2",
+ "skeleton_name": "Circular Structure",
+ "addons": [],
+ "opening_question": "Why is this little girl sitting alone on the porch as a storm comes in?",
+ "ending_answer": "The same image returns, revealing she was watched over all along, so the solitude becomes shelter.",
+ "beats": [
+  {
+   "name": "Opening Image",
+   "start": 0,
+   "end": 9,
+   "should_achieve": "Give a memorable image and situation.",
+   "reference": "Pulp Fiction (1994): In a diner booth, Pumpkin and Honey Bunny discuss a robbery; the two stand up and draw their guns.",
+   "picture": "A little girl alone on the porch of her grandmother's house, chin on knees, watching the summer storm sky.",
+   "link": "opening",
+   "setups": [],
+   "payoffs": []
+  },
+  {
+   "name": "Departure",
+   "start": 9,
+   "end": 30,
+   "should_achieve": "Things move outward, seemingly unrelated to the opening.",
+   "reference": "Pulp Fiction (1994): After the title sequence, it cuts to Vincent and Jules driving to an apartment to retrieve a briefcase.",
+   "picture": "The storm takes over: rain sheets across the yard, the garden gate bangs, a cat runs for shelter, a puddle grows; the girl seems to vanish from the frame as the weather fills it.",
+   "link": "",
+   "setups": [],
+   "payoffs": []
+  },
+  {
+   "name": "Circling Back",
+   "start": 30,
+   "end": 51,
+   "should_achieve": "Return step by step to the place or moment of the opening.",
+   "reference": "Pulp Fiction (1994): After cleaning up the blood, Jules and Vincent go to the opening diner for breakfast, and Jules says he is quitting the criminal life.",
+   "picture": "The camera returns along the porch through dripping eaves; we see the grandmother quietly watching from the doorway the whole time, then stepping out with a blanket.",
+   "link": "",
+   "setups": [],
+   "payoffs": []
+  },
+  {
+   "name": "Same Image",
+   "start": 51,
+   "end": 60,
+   "should_achieve": "The opening image reappears, and what the audience knows is now different.",
+   "reference": "Pulp Fiction (1994): The image of Pumpkin standing up, gun raised, shouting a robbery returns; this time Jules subdues him and then lets the two leave.",
+   "picture": "The same framing as the opening: the girl on the porch watching the sky, but now with her grandmother's arm around her; she was never really alone.",
+   "link": "",
+   "setups": [],
+   "payoffs": []
+  }
+ ],
+ "merged_or_dropped": [],
+ "left_for_next_episode": [],
+ "departs_from_idea": "",
+ "reference_shots": {},
+ "how_to_fill": "In \"picture\", write what the audience can really see and hear. In \"link\", use only but or therefore (rhythm-and-mood and motif structures may also use variation/faster/slower/pause). setups = what this beat plants; payoffs = what this beat uses of what was planted earlier. Anything deliberately left to pay off in the next episode goes into left_for_next_episode. A beat that is merged or dropped is written as {\"beat\": beat name, \"reason\": …}; when two beats become one, register the beat that was merged away too. Seconds may be changed, but they must stay continuous and add up to the total seconds. should_achieve, reference and how_to_fill are hints; you do not need to edit them.",
+ "notes": [
+  "This beat sheet was expanded from a one-line idea: each beat's picture is the model's suggestion, not final. Change it to what you mean. \"link\" is not filled in yet.",
+  "Beats that must not be dropped: Same Image",
+  "Common mistakes: Beginning and end reuse only the composition; the characters' choices or the audience's understanding do not change Treating a return to the same place as a return to the same event, so the narrative fit fails Forcing an unexplained time reset into the epilogue"
+ ],
+ "beats_to_add": [
+  "Departure",
+  "Circling Back",
+  "Same Image"
+ ]
+}

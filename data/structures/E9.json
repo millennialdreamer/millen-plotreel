@@ -1,45 +1,45 @@
 {
- "编号": "E9",
- "名": "价值翻转",
- "别名": [
-  "场景价值转变",
-  "价值负载变化"
+ "id": "E9",
+ "name": "Value Turn",
+ "aliases": [
+  "Scene value change",
+  "Change in value charge"
  ],
- "种类": "加料",
- "一句话": "让场内冲突把角色的一项处境从正变负或从负变正。",
- "提出者": "罗伯特·麦基（Robert McKee），1997年系统阐述",
- "推动": [
-  "冲突",
-  "节奏情绪"
+ "kind": "addon",
+ "summary": "Lets the conflict in a scene turn one aspect of a character's situation from positive to negative, or from negative to positive.",
+ "originator": "Robert McKee, who set it out systematically in 1997",
+ "drivers": [
+  "conflict",
+  "rhythm-mood"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   8,
   10800
  ],
- "类型标签": [
-  "戏",
-  "悬疑"
+ "type_tags": [
+  "drama",
+  "suspense"
  ],
- "适合类型": [
-  "剧情",
-  "爱情",
-  "惊悚",
-  "道德抉择"
+ "suits": [
+  "drama",
+  "romance",
+  "thriller",
+  "moral choice"
  ],
- "不适合": "场景只承担观察、等待或营造持续的情绪时，硬塞反向结果会冲淡此场要维持的感受。",
- "短片怎么压": "60秒让开头的动作显示原处境，把导致变化的冲突和转折合在一场。15秒做成可比较的前态、触发动作和后态，删解释及二次翻转。务必保住同一项价值的可见变化和使它改变的原因。",
- "常见用错": [
-  "把角色突然换表情当成关系或处境改变",
-  "开场在谈安全，结尾只改了好感，导致前后无法对照",
-  "突兀反转没有从场中行动生长出来"
+ "not_for": "When a scene only observes, waits or sustains a mood, forcing in an opposite outcome dilutes the feeling the scene is meant to hold.",
+ "how_to_compress": "At 60 s, let the opening action show the original situation, and put the conflict that causes the change and the turn in one scene. At 15 s, make a comparable before-state, trigger action and after-state, and drop explanation and any second reversal. Keep the visible change in the same value and the cause that changes it.",
+ "common_mistakes": [
+  "Treating a character's sudden change of expression as a change in relationship or situation",
+  "Opening on safety but ending with only a change in liking, so that before and after cannot be compared",
+  "An abrupt reversal that does not grow out of action in the scene"
  ],
- "AI视频要注意": "最易翻车的是靠一条长镜头做渐变表演，生成中途人物或位置变化掩盖戏剧转折。用同一人物参考和构图分拍前后态，另补一个因果动作特写，让观众从行动权限、距离或归属读出变化。",
- "和谁像": "最像E1的灾难。灾难让当前尝试受挫并逼出下一步，价值翻转描述同一处境的正负变化，也可以由坏转好。",
- "出处": [
+ "ai_video_notes": "The commonest failure is one long shot that carries a gradual performance, where mid-generation changes in character or position hide the dramatic turn. Shoot the before and after states separately with the same character reference and composition, and add a close-up of the causal action, so the audience reads the change from freedom to act, distance or belonging.",
+ "related": "Closest to E1 Disaster. A disaster frustrates the current attempt and forces the next step; Value Turn describes a positive or negative change in the same situation, and can also go from bad to good.",
+ "sources": [
   {
-   "标题": "《你的场景有转变吗？》（Do Your Scenes Turn?），摘自《故事》（Story: Substance, Structure, Style, and the Principles of Screenwriting）",
-   "网址": "https://mckeestory.com/do-your-scenes-turn/",
-   "核对过": true
+   "title": "Do Your Scenes Turn?, from Story: Substance, Structure, Style, and the Principles of Screenwriting",
+   "url": "https://mckeestory.com/do-your-scenes-turn/",
+   "checked": true
   }
  ]
 }

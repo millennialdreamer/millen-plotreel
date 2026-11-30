@@ -1,263 +1,263 @@
 {
- "编号": "A1",
- "名": "三幕式",
- "别名": [
-  "赛德·菲尔德范式（Syd Field Paradigm）"
+ "id": "A1",
+ "name": "Three-Act Structure",
+ "aliases": [
+  "Syd Field Paradigm"
  ],
- "种类": "骨架",
- "一句话": "用设定、对抗、解决三段推进一个主冲突。",
- "提出者": "赛德·菲尔德（Syd Field），1979；三分法为通行说法",
- "推动": [
-  "冲突",
-  "欲望"
+ "kind": "skeleton",
+ "summary": "Drives one main conflict through three stages: setup, confrontation, resolution.",
+ "originator": "Syd Field, 1979; the three-part division is the commonly accepted account",
+ "drivers": [
+  "conflict",
+  "desire"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   180,
   9000
  ],
- "类型标签": [
-  "戏",
-  "悬疑",
-  "喜剧"
+ "type_tags": [
+  "drama",
+  "suspense",
+  "comedy"
  ],
- "类型已校": true,
- "常用": true,
- "适合类型": [
-  "剧情",
-  "商业类型片",
-  "人物成长"
+ "types_reviewed": true,
+ "common_uses": true,
+ "suits": [
+  "drama",
+  "commercial genre film",
+  "character growth"
  ],
- "不适合": "刻意反情节、散点纪录或多主角群像；单一主线和两个转折会压扁其结构。",
- "节奏走势": "先长后短",
- "首镜最长秒": 3,
- "节拍": [
+ "not_for": "Deliberately anti-plot, scattered documentary or multi-protagonist ensemble work; a single through-line and two turning points would flatten their structure.",
+ "rhythm_trend": "long-then-short",
+ "first_shot_max_seconds": 3,
+ "beats": [
   {
-   "名": "第一幕：设定（Setup）",
-   "位置": [
+   "name": "Act One: Setup",
+   "position": [
     0,
     25
    ],
-   "作用": "交代人物、世界、欲望与将被打破的日常。",
-   "例子": {
-    "片": "《星球大战：新希望》（Star Wars，1977）",
-    "发生了什么": "卢克在塔图因帮叔叔婶婶务农，发现莉娅的求救录像。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "原样保留"
+   "function": "Introduce the character, the world, the desire and the everyday routine that is about to be broken.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "On Tatooine, Luke helps his aunt and uncle on the farm and finds Leia's recorded plea for help.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
     ],
-    "运镜": "推",
-    "进切法": "开场",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": false,
-    "音效": "房间底噪",
-    "AI易错": "5-15秒；脸和空间布局漂移",
-    "AI绕法": "锁定妆图；定妆图锁脸，分开生成环境与人物",
-    "为什么": "先让观众看懂人物处境，再从细节读出欲望。",
-    "依据": "Syd Field 范式图：三幕、情节点与中点"
+    "pause": false,
+    "sfx": "room tone",
+    "ai_failure": "face and spatial layout drift",
+    "ai_workaround": "Lock the character reference image to fix the face; generate the environment and the character separately",
+    "why": "Let the audience grasp the character's situation first, then read the desire from details.",
+    "basis": "Syd Field paradigm diagram: three acts, plot points and midpoint"
    }
   },
   {
-   "名": "情节点一（Plot Point I）",
-   "位置": [
+   "name": "Plot Point I",
+   "position": [
     17,
     25
    ],
-   "作用": "把行动转向不可回避的新方向，推出第二幕。",
-   "例子": {
-    "片": "《星球大战：新希望》（Star Wars，1977）",
-    "发生了什么": "帝国军杀害叔叔婶婶、焚毁农场；卢克决定随欧比旺离开。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "原样保留"
+   "function": "Turn the action toward a new direction that cannot be avoided, and push the story into Act Two.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "Imperial troops kill his aunt and uncle and burn the farm; Luke decides to leave with Obi-Wan.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "中景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium"
     ],
-    "运镜": "跟",
-    "进切法": "声音先入",
-    "音乐": "推高",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "sound-leads",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": false,
-    "音效": "门锁咔哒",
-    "AI易错": "5-15秒；动作中段自切或手部变形",
-    "AI绕法": "锁定妆图；只拍转身或门关等单动作，避开手部特写",
-    "为什么": "先听到打破常态的信号，再看选择落地，推动进入新局面。",
-    "依据": "沃尔特·默奇《眨眼之间》：剪辑六要素"
+    "pause": false,
+    "sfx": "door lock click",
+    "ai_failure": "mid-action self-cut or deformed hands",
+    "ai_workaround": "Lock the character reference image; shoot only a single action such as a turn or a door closing, avoid hand close-ups",
+    "why": "The signal that breaks the status quo is heard first, then the choice is seen landing, pushing into the new situation.",
+    "basis": "Walter Murch, In the Blink of an Eye: The Rule of Six"
    }
   },
   {
-   "名": "第二幕：对抗（Confrontation）",
-   "位置": [
+   "name": "Act Two: Confrontation",
+   "position": [
     25,
     75
    ],
-   "作用": "让主角追求目标并连续受阻。",
-   "例子": {
-    "片": "《星球大战：新希望》（Star Wars，1977）",
-    "发生了什么": "卢克、韩和丘巴卡潜入死星，设法救出被囚的莉娅。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "原样保留"
+   "function": "Have the protagonist pursue the goal and be blocked again and again.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "Luke, Han and Chewbacca infiltrate the Death Star and rescue the imprisoned Leia.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
     ],
-    "运镜": "手持",
-    "进切法": "硬切",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "handheld",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": false,
-    "音效": "急促脚步",
-    "AI易错": "5-15秒；长段动作被模型暗切",
-    "AI绕法": "锁定妆图；拆成反应、受阻、再尝试三条独立短片",
-    "为什么": "用不稳定构图和受阻动作把持续压力变成可见节奏。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "hurried footsteps",
+    "ai_failure": "long action gets a hidden cut by the model",
+    "ai_workaround": "Lock the character reference image; split into three independent short clips: reaction, obstruction, retry",
+    "why": "Unstable framing and obstructed action make sustained pressure visible as rhythm.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "中点（Midpoint）",
-   "位置": null,
-   "作用": "将中段一分为二，通常改变主动权或赌注。",
-   "例子": {
-    "片": "《星球大战：新希望》（Star Wars，1977）",
-    "发生了什么": "卢克说服韩和丘巴卡参与营救将被处决的莉娅。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "改了：将“得知莉娅被囚”改为说服同伴主动营救"
+   "name": "Midpoint",
+   "position": null,
+   "function": "Splits the middle section in two, usually changing who holds the initiative or what is at stake.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "Luke persuades Han and Chewbacca to join the rescue of Leia, who is about to be executed.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "changed: replaced “learns that Leia is imprisoned” with persuading companions to mount the rescue"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
     ],
-    "运镜": "固定",
-    "进切法": "匹配剪辑",
-    "音乐": "骤停",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      1,
      3
     ],
-    "停顿": true,
-    "音效": "钟声一记",
-    "AI易错": "5-15秒；匹配物体形状和位置不准",
-    "AI绕法": "锁定妆图；以前镜静止末帧作首帧，只变光线或表情",
-    "为什么": "短暂停住后以视觉呼应揭示主动权已经换手。",
-    "依据": "沃尔特·默奇《眨眼之间》：剪辑六要素"
+    "pause": true,
+    "sfx": "a single bell stroke",
+    "ai_failure": "matched object's shape and position are inaccurate",
+    "ai_workaround": "Lock the character reference image; use the previous shot's still last frame as the first frame, change only light or expression",
+    "why": "A brief hold, then a visual echo reveals that the initiative has changed hands.",
+    "basis": "Walter Murch, In the Blink of an Eye: The Rule of Six"
    }
   },
   {
-   "名": "情节点二（Plot Point II）",
-   "位置": null,
-   "作用": "制造最后危机并把故事推入结局。",
-   "例子": {
-    "片": "《星球大战：新希望》（Star Wars，1977）",
-    "发生了什么": "帝国借追踪器找到雅文基地，死星逼近，反抗军须立刻出击。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "原样保留"
+   "name": "Plot Point II",
+   "position": null,
+   "function": "Create the final crisis and push the story into the ending.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "The Empire uses a tracking device to find the Yavin base; the Death Star closes in and the Rebels must strike at once.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "拉",
-    "进切法": "硬切",
-    "音乐": "推高",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "pull-out",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      2,
      3
     ],
-    "停顿": false,
-    "音效": "警报骤响",
-    "AI易错": "5-15秒；运动背景接续时速度跳变",
-    "AI绕法": "锁定妆图；沿用原运动用视频续写，不用末帧硬接",
-    "为什么": "从压迫细节拉开，让最后危机的规模一次显现。",
-    "依据": "Syd Field 范式图：三幕、情节点与中点"
+    "pause": false,
+    "sfx": "alarm blares",
+    "ai_failure": "speed jumps when a moving background is continued",
+    "ai_workaround": "Lock the character reference image; continue the original motion with video extension, do not hard-join from a last frame",
+    "why": "Pull back from a pressing detail so the scale of the final crisis appears at once.",
+    "basis": "Syd Field paradigm diagram: three acts, plot points and midpoint"
    }
   },
   {
-   "名": "第三幕：解决（Resolution）",
-   "位置": [
+   "name": "Act Three: Resolution",
+   "position": [
     75,
     100
    ],
-   "作用": "兑现主冲突的成败及其后果。",
-   "例子": {
-    "片": "《星球大战：新希望》（Star Wars，1977）",
-    "发生了什么": "卢克以原力瞄准排热口，摧毁死星。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "原样保留"
+   "function": "Deliver the success or failure of the main conflict and its consequences.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "Using the Force, Luke aims at the exhaust port and destroys the Death Star.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "声音先入",
-    "音乐": "收",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      6
     ],
-    "停顿": true,
-    "音效": "长呼气",
-    "AI易错": "5-15秒；结尾表情与前镜不连续",
-    "AI绕法": "锁定妆图；定妆图同角度拍静止落幅，留足表演空间",
-    "为什么": "先给结果的声音，再让画面停留于代价和余波。",
-    "依据": "经验"
+    "pause": true,
+    "sfx": "long exhale",
+    "ai_failure": "ending expression is discontinuous with the previous shot",
+    "ai_workaround": "Lock the character reference image; shoot a still closing frame from the same angle as the reference, leaving room for performance",
+    "why": "Give the sound of the outcome first, then let the image rest on the cost and the aftermath.",
+    "basis": "rule of thumb"
    }
   }
  ],
- "短片怎么压": "60 秒保留设定—触发—对抗—解决，两个情节点可并为一次不可逆决定；15 秒只留日常/欲望、突发阻碍、选择与结果。绝不能删触发主行动的转折。",
- "常见用错": [
-  "把25/50/75当死规矩而不写因果",
-  "第二幕只加事件不升级代价",
-  "把高潮误写成情节点二后又另起冲突"
+ "how_to_compress": "At 60 s keep setup–trigger–confrontation–resolution; the two plot points can merge into one irreversible decision. At 15 s keep only everyday life/desire, a sudden obstacle, the choice and the result. Never cut the turn that triggers the main action.",
+ "common_mistakes": [
+  "Treating 25/50/75 as a hard rule without writing causality",
+  "Only adding events in Act Two without raising the cost",
+  "Writing the climax as Plot Point II and then starting a fresh conflict"
  ],
- "AI视频要注意": "最易在第二幕连续受阻时因角色、服装和场景漂移失去因果；把每次受阻拆成5—15秒单目标镜头，并锁定角色参考与道具状态。",
- "和谁像": "最像八序列；三幕是大比例骨架，八序列把同一骨架细分为八个各有目标和结果的单元。",
- "出处": [
+ "ai_video_notes": "Act Two is where continuous obstruction most easily loses causality, because characters, costumes and scenes drift; split each obstruction into a single-goal shot of 5–15 seconds and lock the character reference and prop state.",
+ "related": "Closest to the Eight-Sequence structure; Three-Act is a large-scale skeleton, while the Eight-Sequence structure subdivides the same skeleton into eight units, each with its own goal and result.",
+ "sources": [
   {
-   "标题": "《电影剧本：编剧基础》（Screenplay: The Foundations of Screenwriting）",
-   "网址": "https://en.wikipedia.org/wiki/Screenplay_(book)",
-   "核对过": true
+   "title": "Screenplay: The Foundations of Screenwriting",
+   "url": "https://en.wikipedia.org/wiki/Screenplay_(book)",
+   "checked": true
   },
   {
-   "标题": "Three-Act Structure Explained: Syd Field’s Way",
-   "网址": "https://falcontext.com/structures/three-act-structure/",
-   "核对过": true
+   "title": "Three-Act Structure Explained: Syd Field’s Way",
+   "url": "https://falcontext.com/structures/three-act-structure/",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "Syd Field 范式图：三幕、情节点与中点",
-   "网址": "https://sydfield.com/wp-content/uploads/2016/06/paradigm.pdf"
+   "title": "Syd Field paradigm diagram: three acts, plot points and midpoint",
+   "url": "https://sydfield.com/wp-content/uploads/2016/06/paradigm.pdf"
   },
   {
-   "标题": "沃尔特·默奇《眨眼之间》：剪辑六要素",
-   "网址": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+   "title": "Walter Murch, In the Blink of an Eye: The Rule of Six",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
   }
  ]
 }

@@ -1,0 +1,198 @@
+{
+ "id": "D7",
+ "name": "套层 / 戏中戏",
+ "aliases": [
+  "故事中的故事",
+  "框架叙事",
+  "嵌套叙事"
+ ],
+ "kind": "skeleton",
+ "summary": "让外层人物讲述或观看内层故事，再把影响交回外层。",
+ "originator": "通行说法",
+ "drivers": [
+  "desire",
+  "motif"
+ ],
+ "length_range_seconds": [
+  20,
+  10800
+ ],
+ "type_tags": [
+  "drama",
+  "stream"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "奇幻",
+  "悬疑",
+  "家庭剧",
+  "元叙事"
+ ],
+ "not_for": "外层人物没有任何诉求或反应，内层讲完后外层也毫无变化，框架会拖延观众进入故事。",
+ "rhythm_trend": "free",
+ "first_shot_max_seconds": 3,
+ "beats": [
+  {
+   "name": "外层：开始讲述",
+   "position": null,
+   "function": "让观众知道谁要讲、谁在听，以及听者为何愿意或不愿意进入内层。四拍按美国电影学会对《公主新娘》的梗概归并。",
+   "example": {
+    "film": "《公主新娘》（The Princess Bride，1987）",
+    "what_happens": "祖父带书探望生病的孙子；孙子起初不情愿，仍让他读。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Princess_Bride",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "none",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "翻页声",
+    "ai_failure": "讲者听者串脸，书页文字乱变",
+    "ai_workaround": "每人同一定妆图分生5秒，书页不入焦",
+    "why": "0—8秒以3、2、3秒拍讲者、听者、讲者，先立拒听关系。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "内层：故事开始",
+   "position": null,
+   "function": "确立内层的人物关系和欲望，让内层能独立吸引观众。",
+   "example": {
+    "film": "《公主新娘》（The Princess Bride，1987）",
+    "what_happens": "农场姑娘毛茛使唤韦斯利；他总答应，她渐渐明白那是爱的表达。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Princess_Bride",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
+    ],
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "内层脚步声",
+    "ai_failure": "内外层混景，同一人物换脸",
+    "ai_workaround": "内层同一定妆图生5秒，单人单动作",
+    "why": "8—28秒五镜先交代目标再追随人物，外层旁白延后半秒退场。",
+    "basis": "奥多比剪辑教程：声音先入与声音延后"
+   }
+  },
+  {
+   "name": "外层插话后续讲内层",
+   "position": null,
+   "function": "让听者的反应成为讲述现场的行动，同时改变观众对内层的期待。",
+   "example": {
+    "film": "《公主新娘》（The Princess Bride，1987）",
+    "what_happens": "重逢接吻时孙子打断，问是不是接吻书；祖父接着讲后续。",
+    "source_url": "https://diymfa.com/reading/three-act-analysis-of-the-princess-bride/",
+    "check_note": "改了：孙子打断接吻戏，并非要求跳到火沼泽"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     3
+    ],
+    "pause": false,
+    "sfx": "吸气声提前0.3秒入",
+    "ai_failure": "多人反打视线错，回内层变服装",
+    "ai_workaround": "各人同一定妆图分生5秒，分层后配音",
+    "why": "28—44秒先听者再讲者再回内层，插话后改换内层行动。",
+    "basis": "奥多比剪辑教程：声音先入与声音延后"
+   }
+  },
+  {
+   "name": "内层讲完，外层收束",
+   "position": null,
+   "function": "让观众看到内层的故事如何改变外层的关系。",
+   "example": {
+    "film": "《公主新娘》（The Princess Bride，1987）",
+    "what_happens": "听完故事，孙子请祖父明天再读；祖父答“如你所愿”。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Princess_Bride",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     4,
+     6
+    ],
+    "pause": false,
+    "sfx": "合书声",
+    "ai_failure": "拥抱交接手部变形，外层换脸",
+    "ai_workaround": "外层同一定妆图生8秒，只拍点头不交接",
+    "why": "44—60秒内层4秒、听者6秒、讲者6秒，让听者主动挽留。",
+    "basis": "美国电影学会《公主新娘》梗概（四拍为输入归并，具体拍法与秒数为经验）"
+   }
+  }
+ ],
+ "how_to_compress": "60秒把讲述缘由和入层动作合为一镜，内层只演一个会影响外层的选择。15秒保留外层触发、内层一个动作、外层一个反应。可删中途插话，绝不能删让观众认出层级转换的标记和外层回应。",
+ "common_mistakes": [
+  "内外层都开太多支线，退出内层时观众已忘了外层在等什么",
+  "用同一组视听标记拍摄两个层级，观众误认叙事层",
+  "把局部的一场戏中戏误当成全片都要反复套层的规则"
+ ],
+ "ai_video_notes": "最易栽在进出内层。外层固定同一观察机位，内层用不同视觉或声音区分；以持续讲述声、画面边界或过渡物作接口，两层分别锁定角色参考。",
+ "related": "D1 倒叙。D1 调整事件的时间顺序，D7 调整讲述层级。内层也可以演虚构故事、同时发生的戏或一场排演。",
+ "sources": [
+  {
+   "title": "《构框》（Framing），莎士比亚电影教学项目",
+   "url": "https://screenshakespeare.org/cinematography/framing/",
+   "checked": true
+  },
+  {
+   "title": "威廉·莎士比亚（William Shakespeare）《哈姆雷特》（Hamlet）第三幕第二场",
+   "checked": true
+  },
+  {
+   "title": "美国电影学会《公主新娘》（The Princess Bride）影片梗概",
+   "url": "https://catalog.afi.com/Film/57788-the-princessbride",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "美国电影学会《公主新娘》梗概（四拍为输入归并，具体拍法与秒数为经验）",
+   "url": "https://catalog.afi.com/Catalog/moviedetails/57788"
+  },
+  {
+   "title": "奥多比剪辑教程：声音先入与声音延后",
+   "url": "https://www.adobe.com/uk/creativecloud/video/discover/j-cut-and-l-cut.html"
+  },
+  {
+   "title": "默奇访谈：《眨眼之间》剪辑六要素，情绪、故事与节奏优先",
+   "url": "https://www.provideocoalition.com/aotc-murch-books/"
+  }
+ ]
+}

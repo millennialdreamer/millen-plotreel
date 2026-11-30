@@ -1,0 +1,42 @@
+{
+ "id": "N5",
+ "name": "四条贯穿线",
+ "aliases": [
+  "整体、主角、影响人物与关系四视角"
+ ],
+ "kind": "addon",
+ "summary": "同一问题同时配置整体、我、你、我们视角",
+ "originator": "梅兰妮·安妮·菲利普斯（Melanie Anne Phillips）与克里斯·亨特利（Chris Huntley）；1994年戏剧理论体系",
+ "drivers": [
+  "conflict",
+  "desire"
+ ],
+ "length_range_seconds": [
+  60,
+  14400
+ ],
+ "type_tags": [
+  "drama"
+ ],
+ "suits": [
+  "人物关系片",
+  "成长",
+  "团队故事"
+ ],
+ "not_for": "只有单一信息点的极短视频不必完整铺四线；四线不是四个等量支线。",
+ "how_to_compress": "60秒：让一次共同任务同时展示主角立场、另一立场和关系变化；15秒：压成同一决定的两种反应。绝不能删另一立场对主角的实际影响。",
+ "common_mistakes": [
+  "把影响人物等同反派",
+  "将四视角拆成四个无关故事",
+  "关系线只剩谈恋爱"
+ ],
+ "ai_video_notes": "关系变化若靠双人同框细微表演容易失败。分别拍两个单人反应，再用同一物件在双方手中转移表达关系。",
+ "related": "像想要与需要，但四线是在同一冲突上安排不同观察位置，包含整体局势和关系本身。",
+ "sources": [
+  {
+   "title": "《戏剧理论：故事新论》第二章“基础：核心概念”（Dramatica: A New Theory of Story）",
+   "url": "https://platform.dramatica.com/theory/book/chapters/02.html",
+   "checked": true
+  }
+ ]
+}

@@ -1,208 +1,208 @@
 {
- "编号": "N28",
- "名": "文乐时代物五段组织",
- "别名": [
-  "初段至五段目"
+ "id": "N28",
+ "name": "Bunraku Jidaimono Five-Part Structure",
+ "aliases": [
+  "Shodan to Godanme (初段至五段目, first to fifth part)"
  ],
- "种类": "骨架",
- "一句话": "发端、事件、葛藤、舞蹈转调、大团圆五段",
- "提出者": "通行说法；江户时代人形净琉璃、文乐的时代物传统，十七至十八世纪发展",
- "推动": [
-  "冲突",
-  "节奏情绪"
+ "kind": "skeleton",
+ "summary": "Five parts: opening, incident, kattō (emotional conflict), dance change of tone, grand finale.",
+ "originator": "Common account; the jidaimono (history play) tradition of Edo-period puppet jōruri and Bunraku, developed in the 17th–18th centuries",
+ "drivers": [
+  "conflict",
+  "rhythm-mood"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   120,
   21600
  ],
- "类型标签": [
-  "戏"
+ "type_tags": [
+  "drama"
  ],
- "适合类型": [
-  "历史人情戏",
-  "舞台影像"
+ "suits": [
+  "historical human drama",
+  "stage recording"
  ],
- "不适合": "现实主义短片若无音乐舞蹈表达需求，第四段可能显得中断；长篇作品也可能扩为十段以上。",
- "节奏走势": "中间最短",
- "节拍": [
+ "not_for": "In a realist short with no need for music and dance, the fourth part may seem an interruption; longer works may also expand to ten or more parts.",
+ "rhythm_trend": "shortest-in-middle",
+ "beats": [
   {
-   "名": "初段",
-   "位置": null,
-   "作用": "交代发端。",
-   "例子": {
-    "片": "《美女与野兽》（Beauty and the Beast，1991）",
-    "发生了什么": "序幕中，王子拒绝收留老妇，被施咒变成野兽。",
-    "出处网址": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)",
-    "核对": "新补"
+   "name": "Shodan (opening)",
+   "position": null,
+   "function": "Presents the opening.",
+   "example": {
+    "film": "Beauty and the Beast (1991)",
+    "what_happens": "In the prologue, the prince refuses shelter to an old woman and is cursed into a beast.",
+    "source_url": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "开场",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": false,
-    "音效": "木屋轻微吱响",
-    "AI易错": "信物题字乱码、后续人物面貌漂移",
-    "AI绕法": "每角固定定妆图，生5秒后裁，字后贴",
-    "为什么": "0—10秒先给破损信物再回静止主角，稀疏拨弦让发端可见。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "faint creak of a wooden hut",
+    "ai_failure": "garbled inscription on the keepsake; later character faces drift",
+    "ai_workaround": "fix a character reference image per role, generate 5 s then crop, add the text afterwards",
+    "why": "0–10 s: show the broken keepsake first, then return to the still protagonist; sparse plucked strings make the opening visible.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "二段目",
-   "位置": null,
-   "作用": "事件发生，启动戏剧冲突。",
-   "例子": {
-    "片": "《美女与野兽》（Beauty and the Beast，1991）",
-    "发生了什么": "莫里斯迷路进入城堡，被野兽囚禁；贝儿前来寻找。",
-    "出处网址": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)",
-    "核对": "新补"
+   "name": "Nidanme (incident)",
+   "position": null,
+   "function": "The incident occurs and launches the dramatic conflict.",
+   "example": {
+    "film": "Beauty and the Beast (1991)",
+    "what_happens": "Maurice gets lost and enters the castle, where the Beast imprisons him; Belle comes to look for him.",
+    "source_url": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
     ],
-    "运镜": "固定",
-    "进切法": "不切",
-    "音乐": "骤停",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "no-cut",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      2,
      3
     ],
-    "停顿": true,
-    "音效": "门板猛响",
-    "AI易错": "末帧未静止，接片跳位或角色增生",
-    "AI绕法": "先拍前条，静止真实末帧作首帧生成5秒",
-    "为什么": "10—20秒原画面静半拍再听门响看惊觉，撤乐让事件冲破日常。",
-    "依据": "经验"
+    "pause": true,
+    "sfx": "door slams",
+    "ai_failure": "last frame is not still, so the join jumps position or characters multiply",
+    "ai_workaround": "shoot the preceding clip first; use its still real last frame as the first frame and generate 5 s",
+    "why": "10–20 s: hold the original image a half-beat, then hear the door slam and see the shock; cutting the music lets the incident break through everyday life.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "三段目",
-   "位置": null,
-   "作用": "形成主要人物的大葛藤。",
-   "例子": {
-    "片": "《美女与野兽》（Beauty and the Beast，1991）",
-    "发生了什么": "贝儿代父受囚；野兽暴怒赶走她，随后救她脱离狼群。",
-    "出处网址": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)",
-    "核对": "新补"
+   "name": "Sandanme (conflict)",
+   "position": null,
+   "function": "Forms the principal characters' great emotional conflict (kattō).",
+   "example": {
+    "film": "Beauty and the Beast (1991)",
+    "what_happens": "Belle takes her father's place as prisoner; the Beast rages and drives her out, then saves her from the wolves.",
+    "source_url": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "推",
-    "进切法": "硬切",
-    "音乐": "推高",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1,
      2
     ],
-    "停顿": false,
-    "音效": "压抑的吸气",
-    "AI易错": "多人争执串脸、拉扯交接造成手指畸形",
-    "AI绕法": "双方各生5秒反打，道具只拍交接前后态",
-    "为什么": "20—38秒两难对象接面部反应快切，密弦乐把观众压进选择困境。",
-    "依据": "赖兹、米勒《电影剪辑技巧》第二版：情绪近景与剪辑时机（正文节选）"
+    "pause": false,
+    "sfx": "suppressed intake of breath",
+    "ai_failure": "faces swap in a multi-person quarrel; pulling and handing over produce deformed fingers",
+    "ai_workaround": "generate 5 s reverse shots of each side; for props, shoot only the before and after states of the handover",
+    "why": "20–38 s: quick cuts between the facial reactions of the two parties in the dilemma; dense strings press the audience into the dilemma.",
+    "basis": "Reisz and Millar, The Technique of Film Editing, 2nd ed.: emotional close-ups and cutting timing (excerpt)"
    }
   },
   {
-   "名": "四段目",
-   "位置": null,
-   "作用": "以舞蹈性场面改变气氛。",
-   "例子": {
-    "片": "《美女与野兽》（Beauty and the Beast，1991）",
-    "发生了什么": "贝儿与野兽在城堡共舞，紧张关系转为浪漫。",
-    "出处网址": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)",
-    "核对": "新补"
+   "name": "Yodanme (dance)",
+   "position": null,
+   "function": "Changes the mood with a dance-like scene.",
+   "example": {
+    "film": "Beauty and the Beast (1991)",
+    "what_happens": "Belle and the Beast dance together in the castle, and the tense relationship turns romantic.",
+    "source_url": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "全景"
+   "craft": {
+    "shot_size": [
+     "full"
     ],
-    "运镜": "拉",
-    "进切法": "声音先入",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "pull-out",
+    "cut_in": "sound-leads",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      4
     ],
-    "停顿": false,
-    "音效": "舞鞋擦地",
-    "AI易错": "群舞增人、旋转时衣袖与肢体粘连",
-    "AI绕法": "单人整身基本步生成5秒，旁人留画外",
-    "为什么": "38—50秒明亮三味线先入0.4秒接整身舞，拉开空间让悲压松动。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "dance shoes scuffing the floor",
+    "ai_failure": "group dance adds people; sleeves and limbs fuse during spins",
+    "ai_workaround": "generate a single dancer's full-body basic steps for 5 s; keep other people off-screen",
+    "why": "38–50 s: bright shamisen comes in 0.4 s early into a full-body dance, widening the space to loosen the sorrow.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "五段目",
-   "位置": null,
-   "作用": "进入大团圆式收束。",
-   "例子": {
-    "片": "《美女与野兽》（Beauty and the Beast，1991）",
-    "发生了什么": "贝儿表白解除诅咒，王子和仆人恢复人形，众人举办舞会。",
-    "出处网址": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)",
-    "核对": "新补"
+   "name": "Godanme (grand finale)",
+   "position": null,
+   "function": "Enters a grand-finale style closing.",
+   "example": {
+    "film": "Beauty and the Beast (1991)",
+    "what_happens": "Belle's confession breaks the curse; the prince and the servants return to human form, and everyone holds a ball.",
+    "source_url": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
     ],
-    "运镜": "固定",
-    "进切法": "叠化",
-    "音乐": "收",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "dissolve",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      4,
      6
     ],
-    "停顿": false,
-    "音效": "归来的脚步",
-    "AI易错": "团圆群像换脸、拥抱时身体相互穿透",
-    "AI绕法": "同定妆图各生5秒单人反应，避免拥抱",
-    "为什么": "50—60秒短叠化回共同地标再看各人释然，箫声收句确认团圆。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "footsteps of return",
+    "ai_failure": "faces change in the reunion group shot; bodies pass through each other when hugging",
+    "ai_workaround": "generate 5 s single-person reactions from the same character reference image; avoid hugging",
+    "why": "50–60 s: a short dissolve back to the shared landmark, then each person's relief; an end-blown flute closes the phrase to confirm the reunion.",
+    "basis": "rule of thumb"
    }
   }
  ],
- "短片怎么压": "60秒：前三段合成遭遇与抉择，舞蹈段化为一个表现情绪的动作，再给结局；15秒：只保留葛藤、一次仪式动作、结局。绝不能删情感葛藤；舞蹈可极短，不能伪称所有文乐均如此。",
- "常见用错": [
-  "把世话物也硬分五段",
-  "五段只换成现代五幕名字",
-  "省掉转调只剩不断加压"
+ "how_to_compress": "60 s: merge the first three parts into encounter and decision, turn the dance part into one action that expresses emotion, then give the ending; 15 s: keep only the conflict, one ritual action and the ending. Never cut the emotional conflict; the dance can be very short, but do not claim that all Bunraku works are like this.",
+ "common_mistakes": [
+  "Forcing sewamono (domestic plays) into five parts too",
+  "Replacing the five parts with modern five-act names only",
+  "Omitting the change of tone and leaving only continuous pressure"
  ],
- "AI视频要注意": "舞蹈段的中段动作最易失稳。以手、衣摆、脚步各3—5秒剪接，保持动作方向与服装；主冲突由单人近景承担。",
- "和谁像": "像五幕式，但第四段有特定舞蹈转调职责，第三段突出人情葛藤；不等同于弗赖塔格五部分。",
- "出处": [
+ "ai_video_notes": "The middle of the dance part is where motion destabilises most. Cut together 3–5 s clips each of hands, hem and footsteps, keeping motion direction and costume; the main conflict is carried by a single-person close-up.",
+ "related": "Like Five-Act Structure, but the fourth part has a specific dance change-of-tone function and the third emphasises emotional conflict; not equal to Freytag's five parts.",
+ "sources": [
   {
-   "标题": "文乐的剧目与剧的构成（文楽への誘い：演目），日本艺术文化振兴会",
-   "网址": "https://www2.ntj.jac.go.jp/unesco/bunraku/jp/play/index.html",
-   "核对过": true
+   "title": "Bunraku repertoire and dramatic structure (文楽への誘い: 演目), Japan Arts Council",
+   "url": "https://www2.ntj.jac.go.jp/unesco/bunraku/jp/play/index.html",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "日本艺术文化振兴会《文乐的演目：剧的构成》",
-   "网址": "https://www2.ntj.jac.go.jp/unesco/bunraku/jp/play/index.html"
+   "title": "Japan Arts Council, Bunraku Repertoire: Dramatic Structure",
+   "url": "https://www2.ntj.jac.go.jp/unesco/bunraku/jp/play/index.html"
   },
   {
-   "标题": "赖兹、米勒《电影剪辑技巧》第二版：情绪近景与剪辑时机（正文节选）",
-   "网址": "https://www.slideshare.net/slideshow/the-technique-of-film-editing-2nd-edition-karel-reisz-gavin-millar/279615978"
+   "title": "Reisz and Millar, The Technique of Film Editing, 2nd ed.: emotional close-ups and cutting timing (excerpt)",
+   "url": "https://www.slideshare.net/slideshow/the-technique-of-film-editing-2nd-edition-karel-reisz-gavin-millar/279615978"
   }
  ]
 }

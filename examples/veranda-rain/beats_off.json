@@ -1,68 +1,68 @@
 {
- "想法": "夏天外婆家的檐廊，雷阵雨困住了想捉蜻蜓的小女孩；蜻蜓自己飞到她身边，她不捉了",
- "秒": 60,
- "类型": [
-  "无台词"
+ "idea": "Summer, the porch of grandmother's house: a thunderstorm traps a little girl who wants to catch a dragonfly; the dragonfly comes to her by itself, and she lets it be",
+ "seconds": 60,
+ "types": [
+  "no-dialogue"
  ],
- "感觉": "安静，最后松一口气",
- "骨架": "C1",
- "骨架名": "起承转合",
- "加料": [],
- "开头欠着": "她攥着捕虫网，一只脚已经迈下檐廊去够蜻蜓，雨点砸了下来——今天还捉不捉得成",
- "结尾还了": "雨停了，她光脚跑进院子追着蜻蜓看，捕虫网留在了檐廊上——她不捉了",
- "节拍": [
+ "feeling": "quiet, with a breath of relief at the end",
+ "skeleton": "C1",
+ "skeleton_name": "Qi-cheng-zhuan-he (setup, development, turn, conclusion)",
+ "addons": [],
+ "opening_question": "She grips a butterfly net and has one foot off the porch, reaching for a dragonfly, when the rain hits: will she catch it today?",
+ "ending_answer": "The rain stops; she runs barefoot into the yard after the dragonfly, the net left on the porch: she does not catch it",
+ "beats": [
   {
-   "名": "起",
-   "起": 0,
-   "止": 8,
-   "该做到": "让观众认清人物、场景与最初局面。",
-   "参考": "《鸟！鸟！鸟！》（For the Birds，2000）：小鸟陆续落在电线上，争吵着挤占位置。",
-   "画面": "檐廊上，女孩抱着膝盖坐着看天；天色发暗，院子里的被单被风掀起来，远处有闷雷",
-   "接上一拍": "开头",
-   "种": [],
-   "收": []
+   "name": "Qi (setup)",
+   "start": 0,
+   "end": 8,
+   "should_achieve": "Lets the audience identify the characters, the setting and the initial situation.",
+   "reference": "For the Birds (2000): Small birds land on the wire one after another, squabbling over places.",
+   "picture": "On the porch the girl sits hugging her knees, looking at the sky; it is getting dark, the sheets in the yard lift in the wind, thunder rumbles far off",
+   "link": "opening",
+   "setups": [],
+   "payoffs": []
   },
   {
-   "名": "承",
-   "起": 8,
-   "止": 25,
-   "该做到": "沿原局面推进，让观众形成预期。",
-   "参考": "《鸟！鸟！鸟！》（For the Birds，2000）：小鸟先嘲笑大鸟。大鸟落上电线后，两只小鸟啄它的脚趾。",
-   "画面": "暴雨倒下来，院子白茫茫一片，外婆弯腰跑出去收被单；女孩抱着捕虫网坐在檐廊边，一道闪电，炸雷，她捂住耳朵，眼睛还盯着蜻蜓飞走的方向",
-   "接上一拍": "但是",
-   "种": [],
-   "收": []
+   "name": "Cheng (development)",
+   "start": 8,
+   "end": 25,
+   "should_achieve": "Carries the original situation forward so the audience forms an expectation.",
+   "reference": "For the Birds (2000): The small birds first mock the big bird. After it lands on the wire, two small birds peck at its toes.",
+   "picture": "Rain pours down, the yard goes white; grandmother runs out bent over to take in the sheets; the girl sits on the edge of the porch hugging the net; lightning, a crack of thunder, she covers her ears, her eyes still on where the dragonfly flew",
+   "link": "but",
+   "setups": [],
+   "payoffs": []
   },
   {
-   "名": "转",
-   "起": 25,
-   "止": 45,
-   "该做到": "用新情况改写前面的预期。",
-   "参考": "《鸟！鸟！鸟！》（For the Birds，2000）：大鸟最后一根脚趾脱离电线，电线回弹，把小鸟弹上天。",
-   "画面": "外婆端着一盘切好的西瓜从屋里出来，放在檐廊上；女孩拿起一块吃，西瓜汁滴在木地板上",
-   "接上一拍": "但是",
-   "种": [],
-   "收": []
+   "name": "Zhuan (turn)",
+   "start": 25,
+   "end": 45,
+   "should_achieve": "Rewrites the earlier expectation with a new development.",
+   "reference": "For the Birds (2000): The big bird's last toe comes off the wire; the wire snaps back and flings the small birds into the sky.",
+   "picture": "Grandmother comes out of the house with a plate of cut watermelon and sets it on the porch; the girl takes a slice, juice drips onto the wooden floor",
+   "link": "but",
+   "setups": [],
+   "payoffs": []
   },
   {
-   "名": "合",
-   "起": 45,
-   "止": 60,
-   "该做到": "兑现转折并回扣最初的人物关系。",
-   "参考": "《鸟！鸟！鸟！》（For the Birds，2000）：小鸟掉回来时羽毛全失，反被大鸟嘲笑。",
-   "画面": "雨还在下，屋檐挂着水帘；女孩和外婆并排坐着吃西瓜，院子里的踏脚石全湿了",
-   "接上一拍": "所以",
-   "种": [],
-   "收": []
+   "name": "He (conclusion)",
+   "start": 45,
+   "end": 60,
+   "should_achieve": "Pays off the turn and returns to the original relationship between the characters.",
+   "reference": "For the Birds (2000): When the small birds fall back, they have lost all their feathers and are mocked in turn by the big bird.",
+   "picture": "It is still raining, water hangs from the eaves like a curtain; the girl and grandmother sit side by side eating watermelon, the stepping stones in the yard all wet",
+   "link": "therefore",
+   "setups": [],
+   "payoffs": []
   }
  ],
- "合并或删掉": [],
- "留给下一集": [],
- "偏离原想法": "没有",
- "参考镜头": {},
- "填法": "画面写观众真能看到听到的；接上一拍只填 但是/所以（节奏情绪、母题类可填 变奏/加快/放慢/停）；种=这一拍埋下的东西，收=这一拍用上的前面埋的东西；故意留到下一集才收的，写进「留给下一集」；合并或删掉的拍写 {\"拍\": 拍名, \"理由\": …}，两拍并成一拍也要登记被并掉的那拍；秒数可以改，但要连着、加起来等于总秒。「该做到」「参考」「填法」是提示，不用改。",
- "提醒": [
-  "不能删的拍：转",
-  "常见用错：把转写成毫无铺垫的换题，导致结无法回扣。；把合写成解释台词，替代可见的结果。；误把四格的画格比例当成影视时长比例。"
+ "merged_or_dropped": [],
+ "left_for_next_episode": [],
+ "departs_from_idea": "no",
+ "reference_shots": {},
+ "how_to_fill": "Write in picture what the audience can really see and hear. For link, fill in only but/therefore (rhythm-and-mood and motif structures may also use variation/faster/slower/pause). setups = what this beat plants; payoffs = what this beat uses of what was planted earlier. Anything deliberately left to pay off in the next episode goes into left_for_next_episode. A beat that is merged or dropped is written as {\"beat\": beat name, \"reason\": …}; when two beats become one, register the beat that was merged away too. Seconds may be changed, but they must stay continuous and add up to the total seconds. should_achieve, reference and how_to_fill are hints; you do not need to edit them.",
+ "notes": [
+  "Beats that must not be dropped: Zhuan (turn)",
+  "Common mistakes: Writing Zhuan as a change of subject with no preparation, so that He cannot call back to anything. Writing He as explanatory dialogue in place of a visible result. Mistaking the panel ratio of four-panel manga for the running-time ratio of film."
  ]
 }

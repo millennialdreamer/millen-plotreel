@@ -1,46 +1,46 @@
 {
- "编号": "F3",
- "名": "但是／因此",
- "别名": [
+ "id": "F3",
+ "name": "But/Therefore",
+ "aliases": [
   "But／Therefore",
-  "因果接续检查"
+  "Causal-link check"
  ],
- "种类": "加料",
- "一句话": "把相邻情节接成“受阻”或“导致”的因果链",
- "提出者": "特雷·帕克（Trey Parker）与马特·斯通（Matt Stone），至少在2010年代公开讲述；因果原则本身更早",
- "推动": [
-  "冲突"
+ "kind": "addon",
+ "summary": "Join adjacent plot points into a causal chain of \"blocked\" or \"leads to\".",
+ "originator": "Trey Parker and Matt Stone, publicly described since at least the 2010s; the causal principle itself is older",
+ "drivers": [
+  "conflict"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   7200
  ],
- "类型标签": [
-  "戏",
-  "喜剧",
-  "短剧"
+ "type_tags": [
+  "drama",
+  "comedy",
+  "short-drama"
  ],
- "适合类型": [
-  "喜剧",
-  "短剧",
-  "动作",
-  "剧情短片",
-  "长片大纲"
+ "suits": [
+  "comedy",
+  "short drama",
+  "action",
+  "narrative short",
+  "feature outline"
  ],
- "不适合": "纯粹并置、散文式观察或没有事件链的片段；硬加因果会破坏所需的开放感。",
- "短片怎么压": "60秒：只留两到三个事件，逐个问“因此发生什么／但是遇到什么阻碍”。15秒：一个目标、一个“但是”、一个“因此”即可；绝不能删事件间可见的因果。它是连接手法，没有固定片头片尾拍。",
- "常见用错": [
-  "把“但是”当成每句台词必须说出口的词",
-  "用“因此”连接实际上无关的巧合",
-  "只有障碍没有角色应对，故事停在被动受难"
+ "not_for": "Pure juxtaposition, prose-style observation, or segments with no chain of events; forcing causality would destroy the openness they need.",
+ "how_to_compress": "60 seconds: keep only two or three events, and for each ask \"therefore, what happens / but, what obstacle is met\". 15 seconds: one goal, one \"but\" and one \"therefore\" are enough; never cut the visible causality between events. It is a linking device and has no fixed opening or closing shot.",
+ "common_mistakes": [
+  "Treating \"but\" as a word every line of dialogue must say aloud",
+  "Using \"therefore\" to link coincidences that are in fact unrelated",
+  "Obstacles with no character response, so the story stalls in passive suffering"
  ],
- "AI视频要注意": "最容易在两拍交界处失去因果：人物或关键物忽然换样，让结果像随机发生。把前一镜的动作末帧与下一镜的结果首帧对齐，关键物用同一参考图，复杂动作拆成特写和反应镜头。",
- "和谁像": "像F7并且—但是—因此；F3用于检查任意相邻事件的因果，F7是把整段话压成背景、冲突、结果的三段模板。",
- "出处": [
+ "ai_video_notes": "Causality is most easily lost at the join between two beats: a character or key object suddenly changes appearance, so the result looks random. Align the last frame of the previous shot's action with the first frame of the next shot's result, use the same reference image for key objects, and split complex actions into close-ups and reaction shots.",
+ "related": "Like F7 (And, But, Therefore); F3 is used to check the causality of any adjacent events, while F7 is a three-part template that compresses a whole passage into background, conflict and result.",
+ "sources": [
   {
-   "标题": "特雷·帕克与马特·斯通在纽约大学谈写作（Writing Advice from Matt Stone & Trey Parker @ NYU）",
-   "网址": "https://www.youtube.com/watch?v=vGUNqq3jVLg",
-   "核对过": true
+   "title": "Writing Advice from Matt Stone & Trey Parker @ NYU",
+   "url": "https://www.youtube.com/watch?v=vGUNqq3jVLg",
+   "checked": true
   }
  ]
 }

@@ -1,42 +1,42 @@
 {
- "编号": "N14",
- "名": "修行—大会检验循环",
- "别名": [
-  "少年漫画训练与赛制篇章"
+ "id": "N14",
+ "name": "Training and Tournament Test Cycle",
+ "aliases": [
+  "Shōnen manga training and tournament arcs"
  ],
- "种类": "原型",
- "一句话": "以大会检验修行成果，再暴露下一轮差距",
- "提出者": "通行说法；以鸟山明（原名鳥山明）《龙珠》1984年起的连载为代表，不能归为一人发明",
- "推动": [
-  "欲望",
-  "冲突"
+ "kind": "archetype",
+ "summary": "A tournament tests the results of training, then exposes the gap for the next round.",
+ "originator": "Common account; represented by Akira Toriyama (鳥山明)'s Dragon Ball, serialised from 1984, and cannot be credited to one person",
+ "drivers": [
+  "desire",
+  "conflict"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   60,
   172800
  ],
- "类型标签": [
-  "戏"
+ "type_tags": [
+  "drama"
  ],
- "适合类型": [
-  "少年冒险",
-  "体育",
-  "竞技成长"
+ "suits": [
+  "shōnen adventure",
+  "sports",
+  "competitive growth"
  ],
- "不适合": "没有可检验能力或清晰赛制时，训练和比赛容易只是重复动作。",
- "短片怎么压": "60秒：旧失败、一个训练办法、决赛一次应用、仍有强者；15秒：训练与赛场做一个动作匹配剪辑。绝不能删训练成果在检验中的因果兑现；可删预赛和群像。",
- "常见用错": [
-  "训练只剪肌肉镜头",
-  "赛制随意改",
-  "每次靠临时新能力赢"
+ "not_for": "Without a testable ability or clear rules, training and matches easily become repeated motion.",
+ "how_to_compress": "60 s: the old failure, one training method, one application in the final, and a stronger opponent still standing; 15 s: match training and the arena in one action match cut. Never cut the causal payoff of the training results in the test; preliminaries and ensemble can go.",
+ "common_mistakes": [
+  "Cutting only muscle shots for training",
+  "Changing the tournament rules at will",
+  "Winning every time through a new ability invented on the spot"
  ],
- "AI视频要注意": "大会多人对打最易崩。训练拍单人动作，比赛用出招、对手反应、比分三个镜头；分数后期排字，保留同一招式轮廓。",
- "和谁像": "像起点升级流，但大会以明确对阵与胜负集中检验能力；升级流不必有公开赛制，胜利也不必等于等级提升。",
- "出处": [
+ "ai_video_notes": "Multi-person fights in a tournament collapse most easily. Shoot training as single-person action; for matches use three shots: the move, the opponent's reaction, the score; add the scores as post-production type, and keep the same move silhouette.",
+ "related": "Like the start-from-the-bottom level-up flow, but the tournament concentrates the test of ability in defined match-ups and results; a level-up flow need not have a public tournament, and a win need not equal a rank-up.",
+ "sources": [
   {
-   "标题": "用42格重走《龙珠》的故事，第一部分（『DRAGON BALL』の物語を42コマで辿る ～其之一～）",
-   "网址": "https://dragon-ball-official.com/news/01_3850.html",
-   "核对过": true
+   "title": "Retracing the Story of Dragon Ball in 42 Panels, Part 1 (『DRAGON BALL』の物語を42コマで辿る ～其之一～)",
+   "url": "https://dragon-ball-official.com/news/01_3850.html",
+   "checked": true
   }
  ]
 }

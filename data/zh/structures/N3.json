@@ -1,0 +1,216 @@
+{
+ "id": "N3",
+ "name": "故事网格五诫",
+ "aliases": [
+  "五条叙事诫律"
+ ],
+ "kind": "skeleton",
+ "summary": "触发、复杂化、两难、行动、后果递进",
+ "originator": "肖恩·科因（Shawn Coyne）；2015年《故事网格》（The Story Grid），后由团队细化",
+ "drivers": [
+  "conflict",
+  "desire"
+ ],
+ "length_range_seconds": [
+  15,
+  10800
+ ],
+ "type_tags": [
+  "drama",
+  "suspense"
+ ],
+ "suits": [
+  "人物抉择",
+  "悬疑",
+  "商业剧情"
+ ],
+ "not_for": "只展示知识或气氛、没有选择后果的片子不宜硬设两难。",
+ "rhythm_trend": "long-then-short",
+ "first_shot_max_seconds": 2,
+ "beats": [
+  {
+   "name": "激励事件",
+   "position": null,
+   "function": "打破平衡，产生目标。",
+   "example": {
+    "film": "《黑客帝国》（The Matrix，1999）",
+    "what_happens": "崔妮蒂告诉尼奥，墨菲斯能回答他关于矩阵的疑问。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Matrix",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "whip",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "玻璃碎响",
+    "ai_failure": "事件物件形变或文字乱码",
+    "ai_workaround": "单一触发物入画，关键字后期加；用定妆图",
+    "why": "开场即打破平衡，让目标在一眼内成立。",
+    "basis": "Story Grid：The Five Commandments of Storytelling"
+   }
+  },
+  {
+   "name": "带转折点的渐进复杂化",
+   "position": null,
+   "function": "让旧办法失效，迫使观众重新判断。",
+   "example": {
+    "film": "《黑客帝国》（The Matrix，1999）",
+    "what_happens": "尼奥吞下红药，醒来发现自己一直躺在机器培养舱里。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Matrix",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "follow",
+    "cut_in": "match-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "鞋底急停",
+    "ai_failure": "障碍被模型抹掉，动作中途跳切",
+    "ai_workaround": "同定妆图；运动段视频续写保速和环境声",
+    "why": "逐步增加代价，使旧策略失效并推动观众改判。",
+    "basis": "Story Grid：The Five Commandments of Storytelling"
+   }
+  },
+  {
+   "name": "危机",
+   "position": null,
+   "function": "提出两种无法兼得、且各有代价的选项。",
+   "example": {
+    "film": "《黑客帝国》（The Matrix，1999）",
+    "what_happens": "墨菲斯被捕，尼奥必须在逃亡与回去救人之间选择。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Matrix",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "no-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": true,
+    "sfx": "钟表滴答",
+    "ai_failure": "两种选项同框时手部与眼神错乱",
+    "ai_workaround": "分别拍两选项反应，剪辑用视线匹配",
+    "why": "给观众时间衡量两难，让选择真正有重量。",
+    "basis": "Story Grid：The Five Commandments of Storytelling"
+   }
+  },
+  {
+   "name": "高潮",
+   "position": null,
+   "function": "以行动回答危机问题。",
+   "example": {
+    "film": "《黑客帝国》（The Matrix，1999）",
+    "what_happens": "尼奥和崔妮蒂闯入政府大楼，救出墨菲斯并击败史密斯。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Matrix",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     1,
+     3
+    ],
+    "pause": false,
+    "sfx": "重物落地",
+    "ai_failure": "复杂动作中段自切，肢体变形",
+    "ai_workaround": "同定妆图；运动段视频续写保速和环境声",
+    "why": "让行动直接回答危机，释放积累的压力。",
+    "basis": "Story Grid：The Five Commandments of Storytelling"
+   }
+  },
+  {
+   "name": "结局",
+   "position": null,
+   "function": "让选择产生与赌注对应的后果。",
+   "example": {
+    "film": "《黑客帝国》（The Matrix，1999）",
+    "what_happens": "尼奥复活，掌握矩阵代码，并宣告要给人类展示新世界。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Matrix",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "wide",
+     "close-up"
+    ],
+    "camera": "pull-out",
+    "cut_in": "sound-leads",
+    "music": "out",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     2,
+     5
+    ],
+    "pause": true,
+    "sfx": "环境声渐静",
+    "ai_failure": "静态末帧人物仍漂移",
+    "ai_workaround": "仅取前条真实末帧；静止落幅续接",
+    "why": "展示选择的代价与新平衡，给情绪一个落点。",
+    "basis": "Walter Murch《In the Blink of an Eye》Rule of Six节选"
+   }
+  }
+ ],
+ "how_to_compress": "60秒：一次尝试失败同时承担复杂化和转折；15秒：触发与两难同镜，行动后立刻给后果。绝不能删真正有代价的选择。",
+ "common_mistakes": [
+  "把危机写成最大爆炸",
+  "选择没有代价",
+  "后果与两难无关"
+ ],
+ "ai_video_notes": "危机最容易沦为无法生成的内心戏。用两个可见选项外化抉择，分镜拍选择与结果。",
+ "related": "像目标—冲突—灾难／反应—两难—决定，但五诫要求行动回答两难并交代后果，不是两组三拍交替。",
+ "sources": [
+  {
+   "title": "讲故事的五条诫律（The Five Commandments of Storytelling）",
+   "url": "https://storygrid.com/articles/five-commandments-of-storytelling",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "Story Grid：The Five Commandments of Storytelling",
+   "url": "https://storygrid.com/articles/five-commandments-of-storytelling"
+  },
+  {
+   "title": "Walter Murch《In the Blink of an Eye》Rule of Six节选",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+  },
+  {
+   "title": "David Bordwell：Precise Tools in Film Studies",
+   "url": "https://cinemetrics.uchicago.edu/article/5dcb488e-0f5c-4a5c-824b-a052518861ba"
+  }
+ ]
+}

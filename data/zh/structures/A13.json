@@ -1,0 +1,45 @@
+{
+ "id": "A13",
+ "name": "LOCK",
+ "aliases": [
+  "LOCK系统（LOCK System）",
+  "主角—目标—对抗—震撼结局"
+ ],
+ "kind": "addon",
+ "summary": "先锁定可追随的主角、目标、对抗和有力结尾。",
+ "originator": "詹姆斯·斯科特·贝尔（James Scott Bell，2004）",
+ "drivers": [
+  "desire",
+  "conflict"
+ ],
+ "length_range_seconds": [
+  15,
+  36000
+ ],
+ "type_tags": [
+  "drama",
+  "suspense"
+ ],
+ "suits": [
+  "惊悚",
+  "悬疑",
+  "商业小说改编",
+  "动作"
+ ],
+ "not_for": "群像、无单一主视角或结尾刻意开放且不追求冲击的作品；四项会过度简化其多中心经验。",
+ "how_to_compress": "60秒在前5秒让主角与目标同框，中段以一项强对抗逼选，末尾给结果性一击。15秒让目标和对抗在同一画面出现，最后必须落在可感知的结果上；绝不能删目标。",
+ "common_mistakes": [
+  "把O误写成抽象愿望而非可行动的目标",
+  "把C只写成坏人、没有相反议程",
+  "把K理解为反转噱头而非情感与主要问题的结算"
+ ],
+ "ai_video_notes": "L与O在首条5—15秒镜头中若不可见，后续镜头再漂亮也难懂。首镜用同一演员对准明确物件／人／出口，避免多人群像。",
+ "related": "最像三幕式的“设定—对抗—解决”；区别是LOCK是四个必备要素的检查表，不规定时长与转折位置。",
+ "sources": [
+  {
+   "title": "《畅销小说写作：LOCK系统是小说的基础》（How to Write Best-Selling Fiction: The LOCK System: A Foundation for Your Novel），第4讲",
+   "url": "https://storage.googleapis.com/wzukusers/user-30213217/documents/5e35589c78292gxtNihh/2533_How_to_Write_Bestselling_Fiction.pdf",
+   "checked": true
+  }
+ ]
+}

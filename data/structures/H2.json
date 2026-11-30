@@ -1,47 +1,47 @@
 {
- "编号": "H2",
- "名": "七种基本情节",
- "别名": [
-  "七大母题",
-  "The Seven Basic Plots"
+ "id": "H2",
+ "name": "The Seven Basic Plots",
+ "aliases": [
+  "The Seven Great Motifs",
+  "Booker's seven plots"
  ],
- "种类": "原型",
- "一句话": "以七种反复出现的主角命运模式给故事定方向。",
- "提出者": "克里斯托弗·布克（Christopher Booker，2004）",
- "推动": [
-  "母题",
-  "欲望"
+ "kind": "archetype",
+ "summary": "Sets a story's direction through seven recurring patterns of the protagonist's fate.",
+ "originator": "Christopher Booker, 2004",
+ "drivers": [
+  "motif",
+  "desire"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   60,
   10800
  ],
- "类型标签": [
-  "戏"
+ "type_tags": [
+  "drama"
  ],
- "适合类型": [
-  "神话改编",
-  "商业类型片",
-  "成长故事"
+ "suits": [
+  "myth adaptation",
+  "commercial genre film",
+  "coming-of-age story"
  ],
- "不适合": "需要精细场景节拍时；该理论是宏观分类且带荣格式解释，不是时长配方。",
- "短片怎么压": "60秒选一个模式的“危机—结局”关系；15秒选一张最能显示模式的命运翻面。绝不能删的是主角从危机到结局的价值变化。",
- "常见用错": [
-  "把七类当互斥且穷尽一切的科学事实",
-  "把“喜剧”误解成只有搞笑",
-  "用类别代替人物选择"
+ "not_for": "When fine scene-level beats are needed; the theory is a macro-level classification with Jungian interpretation, not a duration recipe.",
+ "how_to_compress": "At 60 s pick the “crisis–outcome” relationship of one pattern; at 15 s pick the one reversal of fate that best displays the pattern. What must never be cut is the protagonist's change of value from crisis to outcome.",
+ "common_mistakes": [
+  "Treating the seven types as mutually exclusive and exhaustive scientific fact",
+  "Misreading “comedy” as merely being funny",
+  "Using the category in place of the character's choices"
  ],
- "AI视频要注意": "不要用旁白解释宏大原型；以一个物理目标和一个结果镜头让模式可视化。",
- "和谁像": "H4；H2只给七种高度概括的命运形状，H4给二十种更具体的冲突/行动方向。",
- "出处": [
+ "ai_video_notes": "Do not use voice-over to explain grand archetypes; make the pattern visible with one physical goal and one result shot.",
+ "related": "H4; H2 gives only seven highly generalised shapes of fate, H4 gives twenty more concrete directions of conflict/action.",
+ "sources": [
   {
-   "标题": "《七种基本情节：我们为何讲故事》（The Seven Basic Plots: Why We Tell Stories）总论与各情节章",
-   "核对过": false
+   "title": "The Seven Basic Plots: Why We Tell Stories, introduction and the chapter on each plot",
+   "checked": false
   },
   {
-   "标题": "Booker's Seven Basic Plots",
-   "网址": "https://www.changingminds.org/disciplines/storytelling/plots/booker_plots/booker_plots.htm",
-   "核对过": true
+   "title": "Booker's Seven Basic Plots",
+   "url": "https://www.changingminds.org/disciplines/storytelling/plots/booker_plots/booker_plots.htm",
+   "checked": true
   }
  ]
 }

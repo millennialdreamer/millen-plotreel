@@ -1,191 +1,191 @@
 {
- "编号": "D3",
- "名": "多线并进",
- "别名": [
-  "多线叙事",
-  "并行叙事",
-  "交叉叙事"
+ "id": "D3",
+ "name": "Multi-Strand Narrative",
+ "aliases": [
+  "Multiple plotlines",
+  "Parallel narrative",
+  "Intercut narrative"
  ],
- "种类": "骨架",
- "一句话": "交替推进多条行动线，让它们彼此解释、对照或汇合。",
- "提出者": "通行说法",
- "推动": [
-  "冲突",
-  "意外"
+ "kind": "skeleton",
+ "summary": "Advance several lines of action in alternation, so that they explain, contrast or converge on each other.",
+ "originator": "Common usage",
+ "drivers": [
+  "conflict",
+  "surprise"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   30,
   10800
  ],
- "类型标签": [
-  "戏",
-  "悬疑"
+ "type_tags": [
+  "drama",
+  "suspense"
  ],
- "类型已校": true,
- "适合类型": [
-  "群像",
-  "战争",
-  "灾难",
-  "犯罪",
-  "多主角社会剧"
+ "types_reviewed": true,
+ "suits": [
+  "ensemble",
+  "war",
+  "disaster",
+  "crime",
+  "multi-protagonist social drama"
  ],
- "不适合": "各条线只有相似主题，切换后既无悬念接力也无对照或因果关系，增加的认知成本难以回收。",
- "节奏走势": "越来越短",
- "首镜最长秒": 3,
- "节拍": [
+ "not_for": "When the strands share only a similar theme and, once switched, offer neither a suspense relay nor contrast or a causal link, the added cognitive cost cannot be recovered.",
+ "rhythm_trend": "shortening",
+ "first_shot_max_seconds": 3,
+ "beats": [
   {
-   "名": "交代各线的时间与起点",
-   "位置": null,
-   "作用": "让观众分辨各线的地点、当前目标和时间尺度。接下来的节拍按波德维尔对影片交叉剪辑的分析排列。",
-   "例子": {
-    "片": "《敦刻尔克》（Dunkirk，2017）",
-    "发生了什么": "影片依次用字幕标出防波堤线一周、海上线一天、空中线一小时。",
-    "出处网址": "https://www.davidbordwell.net/blog/2017/08/09/dunkirk-part-2-the-art-film-as-event-movie/",
-    "核对": "原样保留"
+   "name": "Establish Each Strand's Time and Starting Point",
+   "position": null,
+   "function": "Let the audience tell each strand's location, current goal and time scale. The beats that follow are arranged according to Bordwell's analysis of the film's cross-cutting.",
+   "example": {
+    "film": "Dunkirk (2017)",
+    "what_happens": "The film uses titles in turn to mark the mole strand as one week, the sea strand as one day and the air strand as one hour.",
+    "source_url": "https://www.davidbordwell.net/blog/2017/08/09/dunkirk-part-2-the-art-film-as-event-movie/",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "中景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
     ],
-    "运镜": "固定",
-    "进切法": "开场",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": false,
-    "音效": "车站报时",
-    "AI易错": "多人同框面孔混乱",
-    "AI绕法": "定妆图锁脸，分地点单条5-15秒",
-    "为什么": "先立清晰空间和时间标签，后续切线时观众不迷路。",
-    "依据": "The Way Hollywood Tells It"
+    "pause": false,
+    "sfx": "station time announcement",
+    "ai_failure": "faces get confused when several people share the frame",
+    "ai_workaround": "Lock faces with a character reference image; generate by location, one 5-15 s clip each",
+    "why": "Set clear space and time labels first, so viewers do not get lost when cutting between strands.",
+    "basis": "The Way Hollywood Tells It"
    }
   },
   {
-   "名": "交叉剪辑制造平行",
-   "位置": null,
-   "作用": "把各线的紧迫感接起来，暂缓揭晓每条线的结果。",
-   "例子": {
-    "片": "《敦刻尔克》（Dunkirk，2017）",
-    "发生了什么": "托米等人被困在进水的渔船里，镜头交切柯林斯困在迫降飞机的座舱里。",
-    "出处网址": "https://www.davidbordwell.net/blog/2017/08/09/dunkirk-part-2-the-art-film-as-event-movie/",
-    "核对": "改了：删去人物英文名并压缩表述"
+   "name": "Cross-Cutting Builds Parallels",
+   "position": null,
+   "function": "Link the urgency of the strands together while deferring the reveal of each strand's outcome.",
+   "example": {
+    "film": "Dunkirk (2017)",
+    "what_happens": "Tommy and others are trapped in a flooding fishing boat; the film intercuts with Collins trapped in the cockpit of a ditched plane.",
+    "source_url": "https://www.davidbordwell.net/blog/2017/08/09/dunkirk-part-2-the-art-film-as-event-movie/",
+    "check_note": "changed: removed the characters' English names and shortened the wording"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "跟",
-    "进切法": "硬切",
-    "音乐": "推高",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": false,
-    "音效": "急促脚步",
-    "AI易错": "切线后动作接续不连贯",
-    "AI绕法": "单人分线生成，各条5-15秒",
-    "为什么": "在各线目标动作间来回切，累积共同期限的压力。",
-    "依据": "The Way Hollywood Tells It"
+    "pause": false,
+    "sfx": "hurried footsteps",
+    "ai_failure": "action continuity breaks after switching strands",
+    "ai_workaround": "Generate each strand with a single person, 5-15 s each",
+    "why": "Cut back and forth between the strands' goal actions to build the pressure of a shared deadline.",
+    "basis": "The Way Hollywood Tells It"
    }
   },
   {
-   "名": "汇流",
-   "位置": null,
-   "作用": "让观众看清原先分开的行动怎样在同一事件互相影响。",
-   "例子": {
-    "片": "《敦刻尔克》（Dunkirk，2017）",
-    "发生了什么": "法里尔击落德军轰炸机，道森驾船避开坠机，托米被从水中拖上船。",
-    "出处网址": "https://www.davidbordwell.net/blog/2017/08/09/dunkirk-part-2-the-art-film-as-event-movie/",
-    "核对": "改了：删去人物英文名并压缩救援动作"
+   "name": "Convergence",
+   "position": null,
+   "function": "Let the audience see how actions that were separate affect each other within one event.",
+   "example": {
+    "film": "Dunkirk (2017)",
+    "what_happens": "Farrier shoots down a German bomber, Dawson steers his boat clear of the crashing plane, and Tommy is hauled from the water onto the boat.",
+    "source_url": "https://www.davidbordwell.net/blog/2017/08/09/dunkirk-part-2-the-art-film-as-event-movie/",
+    "check_note": "changed: removed the characters' English names and shortened the rescue action"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
     ],
-    "运镜": "推",
-    "进切法": "匹配剪辑",
-    "音乐": "骤停",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "match-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      3
     ],
-    "停顿": false,
-    "音效": "刹车尖响",
-    "AI易错": "多人同框关系和肢体错乱",
-    "AI绕法": "拆成单人镜头，各条5-15秒",
-    "为什么": "先切空间线索再交代碰撞结果，让汇合显得突然却可读。",
-    "依据": "The Way Hollywood Tells It"
+    "pause": false,
+    "sfx": "screeching brakes",
+    "ai_failure": "relationships and limbs get confused when several people share the frame",
+    "ai_workaround": "Split into single-person shots, 5-15 s each",
+    "why": "Cut spatial clues first, then reveal the result of the collision, so the convergence feels sudden yet legible.",
+    "basis": "The Way Hollywood Tells It"
    }
   },
   {
-   "名": "尾声",
-   "位置": null,
-   "作用": "让观众分别看到汇流后各条行动线的代价与归宿。",
-   "例子": {
-    "片": "《敦刻尔克》（Dunkirk，2017）",
-    "发生了什么": "托米在火车上读报上的丘吉尔演说，影片交切法里尔落地后烧飞机的画面。",
-    "出处网址": "https://www.davidbordwell.net/blog/2017/08/09/dunkirk-part-2-the-art-film-as-event-movie/",
-    "核对": "改了：明确演说刊在报纸上并压缩表述"
+   "name": "Epilogue",
+   "position": null,
+   "function": "Let the audience see, strand by strand, the cost and destination of each line of action after the Convergence.",
+   "example": {
+    "film": "Dunkirk (2017)",
+    "what_happens": "Tommy reads Churchill's speech in a newspaper on the train, and the film intercuts with Farrier burning his plane after landing.",
+    "source_url": "https://www.davidbordwell.net/blog/2017/08/09/dunkirk-part-2-the-art-film-as-event-movie/",
+    "check_note": "changed: made clear the speech is printed in a newspaper and shortened the wording"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "声音先入",
-    "音乐": "收",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": true,
-    "音效": "远处警笛",
-    "AI易错": "多条结局人物身份混淆",
-    "AI绕法": "各线独立生成，单条5-15秒",
-    "为什么": "切回各线的具体代价，给紧张交叉剪辑留下情绪余波。",
-    "依据": "David Bordwell: Precise Tools in Film Studies - Cinemetrics"
+    "pause": true,
+    "sfx": "distant siren",
+    "ai_failure": "identities of characters in the several endings get mixed up",
+    "ai_workaround": "Generate each strand independently, 5-15 s per clip",
+    "why": "Cut back to each strand's concrete cost, leaving an emotional aftermath after the tense cross-cutting.",
+    "basis": "David Bordwell: Precise Tools in Film Studies - Cinemetrics"
    }
   }
  ],
- "短片怎么压": "60秒只保留两条线，开局各给一个目标，交切一轮后兑现交点或对照。15秒每线只留一个动作，把交点和尾声合成一个结果镜头。可以删独立收尾，绝不能删两线之间看得见的关系。",
- "常见用错": [
-  "按镜头数量平均分线，打断正有进展的一条线",
-  "默认交叉剪辑里的行动都发生在同一时刻",
-  "把地理交会当作汇流，人物行动实际互不影响"
+ "how_to_compress": "For 60 s, keep only two strands, give each one goal at the opening, intercut for one round, then pay off the intersection or the contrast. For 15 s, keep one action per strand and merge the Convergence and the Epilogue into a single result shot. The standalone Epilogue can be cut; the visible relationship between the two strands must never be cut.",
+ "common_mistakes": [
+  "Dividing the strands equally by shot count, interrupting a strand that is making progress",
+  "Assuming by default that the actions in cross-cutting all happen at the same moment",
+  "Treating a geographic meeting as Convergence when the characters' actions do not actually affect each other"
  ],
- "AI视频要注意": "最容易栽在汇流：多人同框易换脸，各线空间关系也易错。每条线固定角色参考与视觉标记，分别生成单人镜头，在交点用同一线索或反应镜头连接。",
- "和谁像": "D4 罗生门式。D3 交替推进不同的行动进程，D4 让不同讲述者回到同一件事，比较版本之间的矛盾。",
- "出处": [
+ "ai_video_notes": "Convergence is where it most often fails: several people in one frame easily swap faces, and the spatial relations between strands easily go wrong. Fix a character reference and a visual marker for each strand, generate single-person shots separately, and join them at the intersection with the same clue or a reaction shot.",
+ "related": "D4 Rashomon-style. D3 alternates different courses of action; D4 has different narrators return to the same event and compares the contradictions between versions.",
+ "sources": [
   {
-   "标题": "大卫·波德维尔（David Bordwell）《〈敦刻尔克〉第二部分：作为事件大片的艺术电影》（Dunkirk Part 2: The Art Film as Event Movie）",
-   "网址": "https://www.davidbordwell.net/blog/2017/08/09/dunkirk-part-2-the-art-film-as-event-movie/",
-   "核对过": true
+   "title": "David Bordwell, “Dunkirk Part 2: The Art Film as Event Movie”",
+   "url": "https://www.davidbordwell.net/blog/2017/08/09/dunkirk-part-2-the-art-film-as-event-movie/",
+   "checked": true
   },
   {
-   "标题": "《看，光影中的时光流转》",
-   "网址": "https://www.chinawriter.com.cn/n1/2019/0404/c419388-31012975.html",
-   "核对过": true
+   "title": "Look, Time Flowing Through Light and Shadow (《看, 光影中的时光流转》)",
+   "url": "https://www.chinawriter.com.cn/n1/2019/0404/c419388-31012975.html",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "The Way Hollywood Tells It",
-   "网址": "https://imagesociale.fr/wp-content/uploads/Bordwell-_TheWayHollywoodTellsIt.pdf"
+   "title": "The Way Hollywood Tells It",
+   "url": "https://imagesociale.fr/wp-content/uploads/Bordwell-_TheWayHollywoodTellsIt.pdf"
   },
   {
-   "标题": "David Bordwell: Precise Tools in Film Studies - Cinemetrics",
-   "网址": "https://cinemetrics.uchicago.edu/article/5dcb488e-0f5c-4a5c-824b-a052518861ba"
+   "title": "David Bordwell: Precise Tools in Film Studies - Cinemetrics",
+   "url": "https://cinemetrics.uchicago.edu/article/5dcb488e-0f5c-4a5c-824b-a052518861ba"
   }
  ]
 }

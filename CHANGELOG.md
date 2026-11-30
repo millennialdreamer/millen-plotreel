@@ -1,6 +1,17 @@
 # 更新记录
 
-## 未发布
+## Unreleased
+
+**English first.** English is now the main language; Chinese stays complete.
+- Programs print English by default; `--lang zh`, `PLOTREEL_LANG=zh` or `"language": "zh"` in `local/local.json` switches messages, questions for sub-agents and written files to Chinese. Field names, fixed values and flags are accepted in either language, so files written in one language work in the other.
+- Inside the code everything is English: identifiers, field names (`scripts/terms.json`), fixed values as codes (`no-dialogue`, `hard-cut`, `bed` …). Every printed sentence lives in `scripts/messages.json` in both languages.
+- The structure library exists in English (`data/structures/`) and Chinese (`data/zh/structures/`); `build.py` checks that the two agree and writes `docs/STRUCTURES.md` and `docs/STRUCTURES.zh.md`. English risk list `data/risks.json`; English list of words no camera can film.
+- Documents: English `SKILL.md`, `README.md`, `CONTRIBUTING.md`; Chinese in `zh/` and `README.zh.md`. A new worked example run in English (`examples/veranda-rain`, with the sub-agents' answers and a second blind-read round); the Chinese run moved to `examples/zh/veranda-rain`.
+- In Chinese mode the output is unchanged: 702 runs compared word for word against the previous version, no difference.
+- Self-test rewritten in English, 102 checks, including a Chinese section and cross-language input; CI also smoke-tests Chinese mode.
+- Fixed on the way: in check, a beat name such as "Qi" did not match "Qi (setup)"; fit now matches "[Cheng]" to "Cheng (development)"; "single shot / multi-shot" is a fixed value instead of free text.
+
+## 未发布（中文）
 
 **改名**：技能名、仓库名改为 `millen-plotreel`。环境变量前缀 `PLOTREEL_` 不变。
 

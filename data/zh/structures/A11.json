@@ -1,0 +1,228 @@
+{
+ "id": "A11",
+ "name": "连续危机",
+ "aliases": [
+  "危机递进",
+  "连续加压"
+ ],
+ "kind": "skeleton",
+ "summary": "让每次应对引出更迫近、代价更高的新危机。",
+ "originator": "通行说法",
+ "drivers": [
+  "conflict",
+  "rhythm-mood"
+ ],
+ "length_range_seconds": [
+  15,
+  900
+ ],
+ "type_tags": [
+  "suspense",
+  "drama"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "惊悚",
+  "灾难",
+  "动作",
+  "短剧",
+  "逃亡"
+ ],
+ "not_for": "需要停顿、回味或日常质感的故事；持续加码会造成疲劳并压扁人物。",
+ "rhythm_trend": "shortening",
+ "first_shot_max_seconds": 2,
+ "beats": [
+  {
+   "name": "开门就是危机",
+   "position": [
+    0,
+    15
+   ],
+   "function": "不铺垫，第一个画面就是麻烦",
+   "example": {
+    "film": "《魔术师和兔子》（Presto，2008）",
+    "what_happens": "饿兔在笼里拼命伸爪，够不到笼外的胡萝卜。",
+    "source_url": "https://en.wikipedia.org/wiki/Presto_(film)#Plot",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "handheld",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "玻璃碎裂声",
+    "ai_failure": "危机动作糊成一团",
+    "ai_workaround": "单人单动作，生成5秒后截最清楚一秒",
+    "why": "先让危险占满画面，观众立刻追问人物能否脱身。",
+    "basis": "TikTok SMB Creative Playbook：The Hook"
+   }
+  },
+  {
+   "name": "危机二",
+   "position": [
+    15,
+    40
+   ],
+   "function": "应付第一个麻烦的办法引来更大的麻烦，顺手交代背景",
+   "example": {
+    "film": "《魔术师和兔子》（Presto，2008）",
+    "what_happens": "魔术师没喂兔子就登台，兔子借魔法帽让鼠夹夹住他的手指。",
+    "source_url": "https://en.wikipedia.org/wiki/Presto_(film)#Plot",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
+    ],
+    "camera": "follow",
+    "cut_in": "sound-leads",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "警报骤响",
+    "ai_failure": "动作接续时位置跳变",
+    "ai_workaround": "从上一条运动中续写，固定人物定妆图",
+    "why": "先听到新威胁再看见后果，让应对看似有效却立刻失控。",
+    "basis": "In the Blink of an Eye：The Rule of Six"
+   }
+  },
+  {
+   "name": "危机三",
+   "position": [
+    40,
+    70
+   ],
+   "function": "代价再升一级，退路没了",
+   "example": {
+    "film": "《魔术师和兔子》（Presto，2008）",
+    "what_happens": "魔术师追兔子到后台，脚被绳索缠住，猛地被吊到舞台上方。",
+    "source_url": "https://en.wikipedia.org/wiki/Presto_(film)#Plot",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "extreme-close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "match-cut",
+    "music": "lift",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "门锁咔哒",
+    "ai_failure": "手和门锁形状变异",
+    "ai_workaround": "上一条静止落幅对准锁孔，后条沿用真实末帧",
+    "why": "以同一视线落点揭示退路封死，把空间压力变成切身压力。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "高潮",
+   "position": [
+    70,
+    92
+   ],
+   "function": "最大的一次，必须当场解决",
+   "example": {
+    "film": "《魔术师和兔子》（Presto，2008）",
+    "what_happens": "魔术师与钢琴一同坠落，兔子用魔法帽救下魔术师。",
+    "source_url": "https://en.wikipedia.org/wiki/Presto_(film)#Plot",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "whip",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "重物撞击声",
+    "ai_failure": "复杂对抗动作肢体错乱",
+    "ai_workaround": "拆成单人反应、物件结果两个独立5秒镜头",
+    "why": "在最大威胁出现时断乐，动作声让解决方式更有冲击。",
+    "basis": "In the Blink of an Eye：The Rule of Six"
+   }
+  },
+  {
+   "name": "很短的收尾",
+   "position": [
+    92,
+    100
+   ],
+   "function": "只给一个画面交代结果",
+   "example": {
+    "film": "《魔术师和兔子》（Presto，2008）",
+    "what_happens": "镜头切到新海报，兔子和魔术师一起署名。",
+    "source_url": "https://en.wikipedia.org/wiki/Presto_(film)#Plot",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "警报停止",
+    "ai_failure": "结果信息被模型改写",
+    "ai_workaround": "只拍一个静物结果，字卡后期叠加",
+    "why": "用一个明确结果关掉悬念，不再追加解释。",
+    "basis": "经验"
+   }
+  }
+ ],
+ "beats_source": "人工归纳，位置是经验值",
+ "how_to_compress": "60秒只做“危机—临时解法—更大危机—选择”；15秒让临时解法本身成为反转。绝不能删前一轮解法为何反而生出后一轮危机的因果。",
+ "common_mistakes": [
+  "把音量、剪辑变快误当升级",
+  "上一危机没有被解决就另起一件事",
+  "只加敌人数目，不加代价或选择难度"
+ ],
+ "ai_video_notes": "连续危机最易因每轮新增角色和场景而失控。保持同一场景、同一目标，用单一可见变量逐级升级。",
+ "related": "最像七点法的两个压力点；区别是它没有固定全片节拍，只规定相邻危机的因果与加码。",
+ "craft_sources": [
+  {
+   "title": "TikTok SMB Creative Playbook：The Hook",
+   "url": "https://ads.tiktok.com/business/library/SMB_Creative_Playbook_External.pdf"
+  },
+  {
+   "title": "In the Blink of an Eye：The Rule of Six",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+  },
+  {
+   "title": "David Bordwell《The Way Hollywood Tells It》：Picking Up the Pace",
+   "url": "https://imagesociale.fr/wp-content/uploads/Bordwell-_TheWayHollywoodTellsIt.pdf"
+  }
+ ]
+}

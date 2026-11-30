@@ -1,0 +1,43 @@
+{
+ "id": "H7",
+ "name": "六种情绪曲线",
+ "aliases": [
+  "六种基本故事情绪弧",
+  "The emotional arcs of stories are dominated by six basic shapes"
+ ],
+ "kind": "addon",
+ "summary": "用文本情绪随时间升降的六种统计形状校准体验。",
+ "originator": "安德鲁·J·里根等（Andrew J. Reagan et al.，2016）",
+ "drivers": [
+  "rhythm-mood"
+ ],
+ "length_range_seconds": [
+  30,
+  10800
+ ],
+ "type_tags": [
+  "drama"
+ ],
+ "suits": [
+  "剧情片",
+  "动画",
+  "预告片",
+  "长短叙事"
+ ],
+ "not_for": "将情感词频曲线误当人物弧光、因果结构或创作铁律；该研究是文本语料统计。",
+ "how_to_compress": "60秒任选一条曲线的转折点做两到三段情绪；15秒只做一次升或落，或“跌—起”。绝不能删的是方向改变的那个情绪拐点。",
+ "common_mistakes": [
+  "把六形状归给冯内古特本人",
+  "把正负情绪当好坏剧情",
+  "只用配乐强拉曲线而无事件支撑"
+ ],
+ "ai_video_notes": "每条5—15秒先设定单一情绪和可见事件，后期以音乐、色温、镜头速度连接；不要让一条生成承担完整三段情绪转折。",
+ "related": "H2；H7量的是叙事文本的情绪走势，H2分类的是故事母题/命运模式。",
+ "sources": [
+  {
+   "title": "The emotional arcs of stories are dominated by six basic shapes",
+   "url": "https://link.springer.com/article/10.1140/epjds/s13688-016-0093-1",
+   "checked": true
+  }
+ ]
+}

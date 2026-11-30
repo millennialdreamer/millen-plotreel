@@ -1,274 +1,274 @@
 {
- "编号": "F10",
- "名": "皮克斯故事句",
- "别名": [
-  "故事脊柱",
+ "id": "F10",
+ "name": "Pixar Story Spine",
+ "aliases": [
+  "Story backbone",
   "Story Spine",
-  "Once Upon a Time结构"
+  "Once Upon a Time structure"
  ],
- "种类": "骨架",
- "一句话": "按“从前、每天、直到有一天、因此、直到最后、从此”写出因果故事链。",
- "提出者": "艾玛·科茨（Emma Coats），2011年前后分享；常见版本七句，归属皮克斯的说法不宜当作官方规则",
- "推动": [
-  "冲突",
-  "母题"
+ "kind": "skeleton",
+ "summary": "Write a causal chain of story using “Once upon a time, every day, until one day, because of that, until finally, ever since then”.",
+ "originator": "Emma Coats, shared around 2011; the common version has seven sentences, and the attribution to Pixar should not be treated as an official rule",
+ "drivers": [
+  "conflict",
+  "motif"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   600
  ],
- "类型标签": [
-  "戏"
+ "type_tags": [
+  "drama"
  ],
- "适合类型": [
-  "寓言",
-  "角色成长短片",
-  "故事梗概"
+ "suits": [
+  "fable",
+  "character-growth short",
+  "story synopsis"
  ],
- "不适合": "纯氛围、无因果变化的影像；强行补齐因果会让诗性表达变机械。",
- "节奏走势": "先长后短",
- "首镜最长秒": 4,
- "节拍": [
+ "not_for": "Purely atmospheric footage with no causal change; forcing in causality makes poetic expression mechanical.",
+ "rhythm_trend": "long-then-short",
+ "first_shot_max_seconds": 4,
+ "beats": [
   {
-   "名": "从前……",
-   "位置": null,
-   "作用": "交代故事世界与主角。",
-   "例子": {
-    "片": "《机器人总动员》（WALL-E，2008）",
-    "发生了什么": "人类撤离后，垃圾遍地的地球上只剩清扫机器人瓦力还在运转。",
-    "出处网址": "https://zh.wikipedia.org/wiki/%E7%93%A6%E5%8A%9B_(%E9%9B%BB%E5%BD%B1)",
-    "核对": "新补"
+   "name": "Once upon a time…",
+   "position": null,
+   "function": "Present the story world and the protagonist.",
+   "example": {
+    "film": "WALL-E (2008)",
+    "what_happens": "After humans have evacuated, only the cleanup robot WALL-E is still running on an Earth strewn with garbage.",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%93%A6%E5%8A%9B_(%E9%9B%BB%E5%BD%B1)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "中景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
     ],
-    "运镜": "移",
-    "进切法": "开场",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "track",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      4,
      7
     ],
-    "停顿": false,
-    "音效": "远处钟声",
-    "AI易错": "场景细节漂移",
-    "AI绕法": "同定妆图，单人入画生成5–15秒",
-    "为什么": "先交代人物所处的世界，观众才看得懂后续改变。",
-    "依据": "The Story Spine: Pixar's 4th Rule of Storytelling"
+    "pause": false,
+    "sfx": "distant bell",
+    "ai_failure": "scene details drift",
+    "ai_workaround": "same look reference, one character entering frame, generate 5–15 seconds",
+    "why": "Present the world the character lives in first, so the audience can read the changes that follow.",
+    "basis": "The Story Spine: Pixar's 4th Rule of Storytelling"
    }
   },
   {
-   "名": "每天……",
-   "位置": null,
-   "作用": "建立日常状态。",
-   "例子": {
-    "片": "《机器人总动员》（WALL-E，2008）",
-    "发生了什么": "瓦力把垃圾压成方块，还从废物里挑出有趣的小物件收藏。",
-    "出处网址": "https://en.wikipedia.org/wiki/WALL-E",
-    "核对": "新补"
+   "name": "Every day…",
+   "position": null,
+   "function": "Establish the daily routine.",
+   "example": {
+    "film": "WALL-E (2008)",
+    "what_happens": "WALL-E compacts garbage into cubes and picks interesting little objects out of the waste to collect.",
+    "source_url": "https://en.wikipedia.org/wiki/WALL-E",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "匹配剪辑",
-    "音乐": "铺",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "bed",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": false,
-    "音效": "重复脚步声",
-    "AI易错": "重复动作每次都不一样",
-    "AI绕法": "同定妆图固定构图拍5–15秒，剪成循环",
-    "为什么": "重复的日常建立基线，也让后来的破格更显眼。",
-    "依据": "The Story Spine: Pixar's 4th Rule of Storytelling"
+    "pause": false,
+    "sfx": "repeated footsteps",
+    "ai_failure": "a repeated action comes out different each time",
+    "ai_workaround": "same look reference, fixed composition, shoot 5–15 seconds and cut into a loop",
+    "why": "A repeated routine sets a baseline and makes the later break from it stand out.",
+    "basis": "The Story Spine: Pixar's 4th Rule of Storytelling"
    }
   },
   {
-   "名": "直到有一天……",
-   "位置": null,
-   "作用": "打破日常并启动故事。",
-   "例子": {
-    "片": "《机器人总动员》（WALL-E，2008）",
-    "发生了什么": "一艘飞船送来探测机器人伊芙，她开始在地球上搜寻生命。",
-    "出处网址": "https://en.wikipedia.org/wiki/WALL-E",
-    "核对": "新补"
+   "name": "Until one day…",
+   "position": null,
+   "function": "Break the routine and set the story in motion.",
+   "example": {
+    "film": "WALL-E (2008)",
+    "what_happens": "A spaceship delivers the probe robot EVE, and she begins searching Earth for life.",
+    "source_url": "https://en.wikipedia.org/wiki/WALL-E",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
     ],
-    "运镜": "甩",
-    "进切法": "硬切",
-    "音乐": "骤停",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "whip",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      1,
      3
     ],
-    "停顿": false,
-    "音效": "物件坠地声",
-    "AI易错": "突发动作形态错乱",
-    "AI绕法": "生成5–15秒单一突发物，避开手部交接",
-    "为什么": "突然打断熟悉节奏，明确故事从此开始转向。",
-    "依据": "IN THE BLINK OF AN EYE — THE RULE OF SIX"
+    "pause": false,
+    "sfx": "object falling to the ground",
+    "ai_failure": "sudden action comes out malformed",
+    "ai_workaround": "generate 5–15 seconds of a single sudden object, avoid hand handovers",
+    "why": "Abruptly breaking the familiar rhythm makes clear the story turns from here.",
+    "basis": "In the Blink of an Eye: The Rule of Six"
    }
   },
   {
-   "名": "因此……",
-   "位置": null,
-   "作用": "呈现由事件导致的后续行动或变化。",
-   "例子": null,
-   "制作": {
-    "景别": [
-     "远景",
-     "全景"
+   "name": "Because of that…",
+   "position": null,
+   "function": "Show the action or change that follows from the event.",
+   "example": null,
+   "craft": {
+    "shot_size": [
+     "wide",
+     "full"
     ],
-    "运镜": "拉",
-    "进切法": "叠化",
-    "音乐": "收",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "pull-out",
+    "cut_in": "dissolve",
+    "music": "out",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      4,
      7
     ],
-    "停顿": true,
-    "音效": "晨间鸟鸣",
-    "AI易错": "新状态与前景关系跳变",
-    "AI绕法": "同定妆图拍5–15秒静止落幅，末帧续接",
-    "为什么": "给改变后的生活留出呼吸，让结局显出意义。",
-    "依据": "经验"
+    "pause": true,
+    "sfx": "morning birdsong",
+    "ai_failure": "the new state and the foreground relationships jump",
+    "ai_workaround": "same look reference, shoot a 5–15 second still landing and continue from its last frame",
+    "why": "Leave room to breathe for the changed life, so the ending shows its meaning.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "因此……（第2次）",
-   "位置": null,
-   "作用": "继续推进因果链。",
-   "例子": {
-    "片": "《机器人总动员》（WALL-E，2008）",
-    "发生了什么": "飞船来接走伊芙，瓦力抓住船体，跟她飞往公理号。",
-    "出处网址": "https://zh.wikipedia.org/wiki/%E7%93%A6%E5%8A%9B_(%E9%9B%BB%E5%BD%B1)",
-    "核对": "新补"
+   "name": "Because of that… (2nd)",
+   "position": null,
+   "function": "Keep the causal chain moving.",
+   "example": {
+    "film": "WALL-E (2008)",
+    "what_happens": "A ship comes to take EVE away, and WALL-E clings to its hull and flies with her to the Axiom.",
+    "source_url": "https://zh.wikipedia.org/wiki/%E7%93%A6%E5%8A%9B_(%E9%9B%BB%E5%BD%B1)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "推",
-    "进切法": "硬切",
-    "音乐": "推高",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": false,
-    "音效": "门锁咔哒声",
-    "AI易错": "目标物位置和手指变形",
-    "AI绕法": "拍物件特写，不拍手接触，切动作前后",
-    "为什么": "再加一道后果，让观众感到选择正在收紧。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "door lock clicking",
+    "ai_failure": "target object position and fingers deform",
+    "ai_workaround": "film close-ups of the object, not hands touching it, and cut before and after the action",
+    "why": "Add another consequence, so the audience feels the choices tightening.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "直到最后……",
-   "位置": null,
-   "作用": "收束主要冲突。",
-   "例子": {
-    "片": "《机器人总动员》（WALL-E，2008）",
-    "发生了什么": "船长关掉自动舵，伊芙将幼苗放进探测仪，公理号跃迁回地球。",
-    "出处网址": "https://en.wikipedia.org/wiki/WALL-E",
-    "核对": "新补"
+   "name": "Until finally…",
+   "position": null,
+   "function": "Resolve the main conflict.",
+   "example": {
+    "film": "WALL-E (2008)",
+    "what_happens": "The captain switches off the autopilot, EVE puts the seedling into the scanner, and the Axiom jumps back to Earth.",
+    "source_url": "https://en.wikipedia.org/wiki/WALL-E",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
     ],
-    "运镜": "升降",
-    "进切法": "匹配剪辑",
-    "音乐": "推高",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "crane",
+    "cut_in": "match-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      3,
      6
     ],
-    "停顿": false,
-    "音效": "门轴停响",
-    "AI易错": "多人同框和冲突动作失真",
-    "AI绕法": "同定妆图分拍5–15秒，关键选择单人完成",
-    "为什么": "把冲突压到一个可见的决定上，完成主要收束。",
-    "依据": "IN THE BLINK OF AN EYE — THE RULE OF SIX"
+    "pause": false,
+    "sfx": "door hinge falls silent",
+    "ai_failure": "several people in frame and conflict actions distort",
+    "ai_workaround": "same look reference, shoot in separate 5–15 second clips, the key choice made by a single character",
+    "why": "Press the conflict down to one visible decision, completing the main resolution.",
+    "basis": "In the Blink of an Eye: The Rule of Six"
    }
   },
   {
-   "名": "从此以后……",
-   "位置": null,
-   "作用": "呈现结局后的新状态。",
-   "例子": {
-    "片": "《机器人总动员》（WALL-E，2008）",
-    "发生了什么": "人类和机器人一起重建地球，瓦力和伊芙看着幼苗长成的树。",
-    "出处网址": "https://en.wikipedia.org/wiki/WALL-E",
-    "核对": "新补"
+   "name": "Ever since then…",
+   "position": null,
+   "function": "Show the new state after the ending.",
+   "example": {
+    "film": "WALL-E (2008)",
+    "what_happens": "Humans and robots rebuild Earth together, and WALL-E and EVE watch the tree grown from the seedling.",
+    "source_url": "https://en.wikipedia.org/wiki/WALL-E",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "远景",
-     "全景"
+   "craft": {
+    "shot_size": [
+     "wide",
+     "full"
     ],
-    "运镜": "拉",
-    "进切法": "叠化",
-    "音乐": "收",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "pull-out",
+    "cut_in": "dissolve",
+    "music": "out",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      4,
      7
     ],
-    "停顿": true,
-    "音效": "晨间鸟鸣",
-    "AI易错": "新状态与前景关系跳变",
-    "AI绕法": "同定妆图拍5–15秒静止落幅，末帧续接",
-    "为什么": "给改变后的生活留出呼吸，让结局显出意义。",
-    "依据": "The Story Spine: Pixar's 4th Rule of Storytelling"
+    "pause": true,
+    "sfx": "morning birdsong",
+    "ai_failure": "the new state and the foreground relationships jump",
+    "ai_workaround": "same look reference, shoot a 5–15 second still landing and continue from its last frame",
+    "why": "Leave room to breathe for the changed life, so the ending shows its meaning.",
+    "basis": "The Story Spine: Pixar's 4th Rule of Storytelling"
    }
   }
  ],
- "短片怎么压": "60秒把日常压成一个镜头、触发事件与因果行动各留一拍；15秒可删去独立的日常铺陈，但必须保留触发、因果变化和收束。",
- "常见用错": [
-  "把每句写成互不相干的事件",
-  "因果词只做连接词而没有因果关系",
-  "把模板误认成皮克斯所有影片的硬规则"
+ "how_to_compress": "At 60 seconds, squeeze the routine into one shot and keep one beat each for the trigger event and the causal actions; at 15 seconds the separate routine set-up can go, but the trigger, the causal change and the resolution must stay.",
+ "common_mistakes": [
+  "Writing each sentence as an unrelated event",
+  "Using the causal words only as connectors, with no causal relationship",
+  "Mistaking the template for a hard rule of every Pixar film"
  ],
- "AI视频要注意": "中段因果链跨镜容易断裂；每个短镜头只表达一个可见行动，并固定角色外观、道具状态，旁白明确因果。",
- "和谁像": "像三幕式，但它是填空式因果梗概工具，不规定幕长或固定转折点。",
- "出处": [
+ "ai_video_notes": "The causal chain in the middle easily breaks across shots; let each short shot express only one visible action, fix character appearance and prop state, and make the causality explicit in the voice-over.",
+ "related": "Similar to Three-Act Structure, but it is a fill-in-the-blank causal synopsis tool that does not prescribe act length or fixed turning points.",
+ "sources": [
   {
-   "标题": "Pixar 'Once Upon a Time' Story Spine",
-   "网址": "https://www.storyplanner.com/story/plan/pixar-once-upon-a-time-story-spine-for-screenplays",
-   "核对过": true
+   "title": "Pixar 'Once Upon a Time' Story Spine",
+   "url": "https://www.storyplanner.com/story/plan/pixar-once-upon-a-time-story-spine-for-screenplays",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "The Story Spine: Pixar's 4th Rule of Storytelling",
-   "网址": "https://www.aerogrammestudio.com/2013/03/22/the-story-spine-pixars-4th-rule-of-storytelling/"
+   "title": "The Story Spine: Pixar's 4th Rule of Storytelling",
+   "url": "https://www.aerogrammestudio.com/2013/03/22/the-story-spine-pixars-4th-rule-of-storytelling/"
   },
   {
-   "标题": "IN THE BLINK OF AN EYE — THE RULE OF SIX",
-   "网址": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+   "title": "In the Blink of an Eye: The Rule of Six",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
   },
   {
-   "标题": "Technique of Film Editing, Reissue of 2nd Edition",
-   "网址": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf"
+   "title": "Technique of Film Editing, Reissue of 2nd Edition",
+   "url": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf"
   }
  ]
 }

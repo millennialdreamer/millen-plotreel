@@ -1,0 +1,39 @@
+{
+ "id": "N55",
+ "name": "格雷马斯行动元模型",
+ "aliases": [
+  "欲求、助阻与传递三轴"
+ ],
+ "kind": "addon",
+ "summary": "围绕目标配置主体、客体、助阻者与授受关系",
+ "originator": "阿尔吉达斯·朱利安·格雷马斯（Algirdas Julien Greimas）；1966年《结构语义学》（Sémantique structurale）",
+ "drivers": [
+  "desire",
+  "conflict"
+ ],
+ "length_range_seconds": [
+  15,
+  14400
+ ],
+ "suits": [
+  "任务故事",
+  "寓言",
+  "制度冲突"
+ ],
+ "not_for": "把六个行动元当六个人会制造冗余；同一人可兼任多元，抽象制度也可承担功能。",
+ "how_to_compress": "60秒：保留追求者、目标、一个帮助因素和一个阻力，授受关系合入目标来源；15秒：只拍目标被谁阻碍及为何必须取得。绝不能删主体与客体的欲求关系。",
+ "common_mistakes": [
+  "行动元等同人物性格",
+  "每个元都配一名角色",
+  "把助手永远等同好人"
+ ],
+ "ai_video_notes": "六个人同框没有必要。让帮助或阻碍化成道具、门禁或规则，以一个主角完成动作，授予者用画外信息表达。",
+ "related": "像普罗普三十一功能，但行动元描述角色在行动中的关系，不是故事事件的固定先后链。",
+ "sources": [
+  {
+   "title": "格雷马斯：行动元模型（The Actantial Model），符号学应用理论网站",
+   "url": "https://www.signosemio.com/pages/greimas/actantial-model.php",
+   "checked": true
+  }
+ ]
+}

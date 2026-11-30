@@ -1,119 +1,119 @@
 {
- "编号": "N12",
- "名": "侦查—起诉双段程序剧",
- "别名": [
-  "《法律与秩序》式办案接力"
+ "id": "N12",
+ "name": "Investigation-Prosecution Two-Part Procedural",
+ "aliases": [
+  "Law & Order-style case relay"
  ],
- "种类": "骨架",
- "一句话": "前段查出嫌犯，后段检验能否依法定罪",
- "提出者": "迪克·沃尔夫（Dick Wolf）；1990年《法律与秩序》形成标志性格式；不是所有程序剧的统一公式",
- "推动": [
-  "冲突",
-  "欲望"
+ "kind": "skeleton",
+ "summary": "The first part finds the suspect; the second tests whether a conviction can stand in law.",
+ "originator": "Dick Wolf; the 1990 Law & Order formed the signature format; not a unified formula for all procedurals",
+ "drivers": [
+  "conflict",
+  "desire"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   120,
   5400
  ],
- "适合类型": [
-  "刑侦",
-  "法庭",
-  "制度冲突"
+ "suits": [
+  "criminal investigation",
+  "courtroom",
+  "institutional conflict"
  ],
- "不适合": "谜题只需抓到凶手就结束时，后半法庭段会重复高潮。",
- "节奏走势": "中间最短",
- "首镜最长秒": 3,
- "节拍": [
+ "not_for": "When the puzzle ends once the killer is caught, the courtroom half repeats the climax.",
+ "rhythm_trend": "shortest-in-middle",
+ "first_shot_max_seconds": 3,
+ "beats": [
   {
-   "名": "侦查与逮捕",
-   "位置": null,
-   "作用": "由犯罪线索推进到嫌犯；让观众形成事实判断。 出处的半小时指播出格式，含广告，未据此推算净片长百分比。",
-   "例子": {
-    "片": "《一级恐惧》（Primal Fear，1996）",
-    "发生了什么": "大主教被杀，血迹斑斑的辅祭亚伦逃离现场时被抓并起诉。",
-    "出处网址": "https://en.wikipedia.org/wiki/Primal_Fear_(film)",
-    "核对": "新补"
+   "name": "Investigation and Arrest",
+   "position": null,
+   "function": "Move from crime clues to a suspect, letting the audience form a judgement of the facts. The half-hour in the source refers to the broadcast format, including commercials; no percentage of net running time has been derived from it.",
+   "example": {
+    "film": "Primal Fear (1996)",
+    "what_happens": "The archbishop is murdered; Aaron, a blood-stained altar boy, is caught fleeing the scene and prosecuted.",
+    "source_url": "https://en.wikipedia.org/wiki/Primal_Fear_(film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "大远景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "extreme-wide",
+     "close-up"
     ],
-    "运镜": "跟",
-    "进切法": "开场",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      5
     ],
-    "停顿": false,
-    "音效": "警笛由远及近",
-    "AI易错": "现场多人、人群与证据文字错位",
-    "AI绕法": "只拍一名侦查员与单件线索；证据标签后期做",
-    "为什么": "先给案件现场，再沿线索收窄到嫌犯判断。",
-    "依据": "Law & Order叙事格式：侦查转入起诉"
+    "pause": false,
+    "sfx": "siren approaching from afar",
+    "ai_failure": "Multiple people at the scene, crowds and evidence text misaligned",
+    "ai_workaround": "Shoot only one investigator and a single piece of evidence; add the evidence labels in post",
+    "why": "Give the crime scene first, then narrow along the clues to the judgement on the suspect.",
+    "basis": "Law & Order narrative format: from investigation to prosecution"
    }
   },
   {
-   "名": "起诉",
-   "位置": null,
-   "作用": "将事实判断置于证据规则、辩护与庭审中，重新检验能否定罪。 出处的半小时指播出格式，含广告，未据此推算净片长百分比。",
-   "例子": {
-    "片": "《一级恐惧》（Primal Fear，1996）",
-    "发生了什么": "庭审中律师追查录像与权贵动机，并让亚伦出庭作证。",
-    "出处网址": "https://en.wikipedia.org/wiki/Primal_Fear_(film)",
-    "核对": "新补"
+   "name": "Prosecution",
+   "position": null,
+   "function": "Put the factual judgement through the rules of evidence, the defence and the trial, to test again whether a conviction can stand. The half-hour in the source refers to the broadcast format, including commercials; no percentage of net running time has been derived from it.",
+   "example": {
+    "film": "Primal Fear (1996)",
+    "what_happens": "At trial the lawyer pursues the video recording and the powerful men's motives, and has Aaron testify.",
+    "source_url": "https://en.wikipedia.org/wiki/Primal_Fear_(film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "声音先入",
-    "音乐": "推高",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      6
     ],
-    "停顿": true,
-    "音效": "法槌一响",
-    "AI易错": "多人庭审口型不同步、文件文字乱码",
-    "AI绕法": "拆成单人反应与空镜，台词后配；文字后期排版",
-    "为什么": "用辩护与证据检验改变观众对事实的确定感。",
-    "依据": "Karel Reisz、Gavin Millar《The Technique of Film Editing》"
+    "pause": true,
+    "sfx": "A gavel strike",
+    "ai_failure": "Lip-sync off in multi-person trial scenes, document text garbled",
+    "ai_workaround": "Split into single-person reaction shots and empty shots, dub the dialogue afterwards; typeset text in post",
+    "why": "Testing with defence and evidence changes the audience's certainty about the facts.",
+    "basis": "Karel Reisz and Gavin Millar, The Technique of Film Editing"
    }
   }
  ],
- "短片怎么压": "60秒：异常现场、证物锁人、证据被质疑、司法结果各一镜；15秒：合并侦查为证物特写，只留事实与合法性的冲突。绝不能删后段对前段结论的检验；不必保留法庭群戏。",
- "常见用错": [
-  "把所有警匪片都套入双段",
-  "查明真相后直接宣判",
-  "法庭只重复前半信息"
+ "how_to_compress": "For 60 s: one shot each for the anomalous scene, the exhibit that locks onto the person, the evidence being challenged and the judicial outcome. For 15 s: merge the investigation into an exhibit close-up and keep only the conflict between the facts and their legality. Never cut the second part's testing of the first part's conclusion; the courtroom ensemble need not be kept.",
+ "common_mistakes": [
+  "Forcing every cop-and-crime film into two parts",
+  "Passing sentence right after the truth is found",
+  "A courtroom that only repeats the first half's information"
  ],
- "AI视频要注意": "多人同框、连续口型风险最高。各方角色和关键证据分别拍，后期用字幕交代结果，避免生成完整的多人对峙场面。",
- "和谁像": "像双主角或多线，但这里是同一案件在不同机构间接棒，不是两条平行冒险；出处仅给两段，未给统一细节拍。",
- "出处": [
+ "ai_video_notes": "Multiple people in one frame and continuous lip movement are the highest risks. Shoot each party and the key evidence separately, state the outcome with subtitles in post, and avoid generating a full multi-person confrontation scene.",
+ "related": "Resembles dual protagonists or multi-strand structure, but here one case is handed between institutions rather than two parallel adventures; the source gives only the two parts, not a uniform set of detail beats.",
+ "sources": [
   {
-   "标题": "法律与秩序（Law & Order）：节目格式",
-   "网址": "https://en.wikipedia.org/wiki/Law_%26_Order",
-   "核对过": true
+   "title": "Law & Order: series format",
+   "url": "https://en.wikipedia.org/wiki/Law_%26_Order",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "Law & Order叙事格式：侦查转入起诉",
-   "网址": "https://en.wikipedia.org/wiki/Law_%26_Order"
+   "title": "Law & Order narrative format: from investigation to prosecution",
+   "url": "https://en.wikipedia.org/wiki/Law_%26_Order"
   },
   {
-   "标题": "Karel Reisz、Gavin Millar《The Technique of Film Editing》",
-   "网址": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf"
+   "title": "Karel Reisz and Gavin Millar, The Technique of Film Editing",
+   "url": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf"
   },
   {
-   "标题": "Ohio State：Sound and Editing（J-cut／L-cut）",
-   "网址": "https://ohiostate.pressbooks.pub/introfilm/chapter/sound-editing/"
+   "title": "Ohio State: Sound and Editing (J-cut / L-cut)",
+   "url": "https://ohiostate.pressbooks.pub/introfilm/chapter/sound-editing/"
   }
  ]
 }

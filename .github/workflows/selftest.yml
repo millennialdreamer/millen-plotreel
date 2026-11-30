@@ -35,10 +35,15 @@ jobs:
       - name: Install ffmpeg (Windows)
         if: runner.os == 'Windows'
         run: choco install ffmpeg -y --no-progress
-      - name: Check the data and rebuild docs/STRUCTURES.md
+      - name: Check both libraries and rebuild docs/STRUCTURES.md and docs/STRUCTURES.zh.md
         run: python scripts/build.py
-      - name: Self-test
+      - name: Self-test (English, plus a Chinese section)
         run: python scripts/selftest.py
+      - name: Smoke test in Chinese mode
+        run: |
+          python scripts/pick.py --seconds 60 --type no-dialogue --lang zh
+          python scripts/check.py examples/zh/veranda-rain/beats.json --lang zh
+          python scripts/plan.py examples/veranda-rain/plan.json --check --aigc --lang zh
       - name: The checks leave the working tree clean (generated docs up to date)
         shell: bash
         run: test -z "$(git status --porcelain)" || (git status --porcelain && git diff --stat && exit 1)

@@ -1,0 +1,42 @@
+{
+ "id": "N45",
+ "name": "时间洞穴式分支",
+ "aliases": [
+  "不汇流的选择树"
+ ],
+ "kind": "archetype",
+ "summary": "每次选择继续分岔，路线很少重合并产生多终点",
+ "originator": "萨姆·卡博·阿什韦尔；2015年分类，所指模式早见于选择冒险读物",
+ "drivers": [
+  "desire",
+  "surprise"
+ ],
+ "length_range_seconds": [
+  15,
+  7200
+ ],
+ "type_tags": [
+  "drama"
+ ],
+ "suits": [
+  "短互动冒险",
+  "荒诞选择",
+  "重玩型体验"
+ ],
+ "not_for": "篇幅很长而预算有限时，路线指数增长会造成大量观众看不到的素材。",
+ "how_to_compress": "60秒：最多两层选择、四个结局；15秒：一层选择、两个短结果。绝不能删真实分歧；应删层数，别靠假汇流掩盖。单线短片只能演示其中一条路线。",
+ "common_mistakes": [
+  "没有算完整树就开写",
+  "宣称每路独特却偷换成同一结局",
+  "分支不是由选择产生"
+ ],
+ "ai_video_notes": "每个分支都重新生成同一角色成本很高。共享分岔前素材，各结局只改一个动作；不要为每条路线另建人物外观。",
+ "related": "名字像时间循环，但时间洞穴是空间般展开的选择树，通常不重复同一天，也不要求回到早先节点。",
+ "sources": [
+  {
+   "title": "选择类游戏的标准模式（Standard Patterns in Choice-Based Games），萨姆·卡博·阿什韦尔，2015年1月26日",
+   "url": "https://heterogenoustasks.wordpress.com/2015/01/26/standard-patterns-in-choice-based-games/",
+   "checked": true
+  }
+ ]
+}

@@ -1,219 +1,219 @@
 {
- "编号": "D6",
- "名": "时间循环",
- "别名": [
-  "重复日",
-  "时间重置叙事"
+ "id": "D6",
+ "name": "Time Loop",
+ "aliases": [
+  "Repeating day",
+  "Time-reset narrative"
  ],
- "种类": "骨架",
- "一句话": "让故事时间反复重置，用跨轮保留的信息推动新行动。",
- "提出者": "通行说法。丹尼·鲁宾（Danny Rubin）与哈罗德·雷米斯（Harold Ramis）创作了1993年的电影范例《土拨鼠之日》（Groundhog Day）。",
- "推动": [
-  "意外",
-  "欲望"
+ "kind": "skeleton",
+ "summary": "Reset story time again and again, and use information carried across rounds to drive new action.",
+ "originator": "Common usage. Danny Rubin and Harold Ramis created the 1993 film example Groundhog Day.",
+ "drivers": [
+  "surprise",
+  "desire"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   10800
  ],
- "类型标签": [
-  "戏",
-  "喜剧"
+ "type_tags": [
+  "drama",
+  "comedy"
  ],
- "类型已校": true,
- "适合类型": [
-  "奇幻喜剧",
-  "惊悚",
-  "爱情",
-  "成长故事"
+ "types_reviewed": true,
+ "suits": [
+  "fantasy comedy",
+  "thriller",
+  "romance",
+  "coming-of-age story"
  ],
- "不适合": "重置不改变人物选择、知识或观众对局面的理解，几轮之后便没有推进。",
- "限制冲突": [
-  "AIGC"
+ "not_for": "When resets change neither the character's choices, nor knowledge, nor the audience's understanding of the situation, the story stops moving after a few rounds.",
+ "conflicts_with": [
+  "ai-video"
  ],
- "节奏走势": "中间最短",
- "首镜最长秒": 3,
- "节拍": [
+ "rhythm_trend": "shortest-in-middle",
+ "first_shot_max_seconds": 3,
+ "beats": [
   {
-   "名": "第一天：确立可辨认的日常",
-   "位置": null,
-   "作用": "建立观众能用来识别重置的时间和感官标记。五拍按美国电影学会对上映版的梗概分组。",
-   "例子": {
-    "片": "《土拨鼠之日》（Groundhog Day，1993）",
-    "发生了什么": "菲尔在民宿早晨六点被电台歌曲唤醒，随后去报道土拨鼠日活动。",
-    "出处网址": "https://catalog.afi.com/Catalog/moviedetails/59539?mobile-app=true&theme=false",
-    "核对": "改了：写明住宿地点是民宿并压缩表述"
+   "name": "Day One: Establishing a Recognisable Routine",
+   "position": null,
+   "function": "Establish the time and sensory markers the audience can use to recognise a reset. The five beats are grouped according to the American Film Institute's synopsis of the release version.",
+   "example": {
+    "film": "Groundhog Day (1993)",
+    "what_happens": "At six in the morning Phil is woken at the bed-and-breakfast by a song on the radio, then goes to cover the Groundhog Day event.",
+    "source_url": "https://catalog.afi.com/Catalog/moviedetails/59539?mobile-app=true&theme=false",
+    "check_note": "changed: states that the lodging is a bed-and-breakfast and condenses the wording"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "中景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
     ],
-    "运镜": "固定",
-    "进切法": "开场",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      6
     ],
-    "停顿": false,
-    "音效": "收音机报时",
-    "AI易错": "背景标记或人物位置漂移",
-    "AI绕法": "定妆图锁脸，固定机位5-15秒",
-    "为什么": "先立时间提示音和日常构图，之后才有可比较的重复。",
-    "依据": "AFI|Catalog"
+    "pause": false,
+    "sfx": "radio time announcement",
+    "ai_failure": "background markers or character positions drift",
+    "ai_workaround": "Use the look reference image to lock the face; fixed camera position, 5-15 seconds",
+    "why": "Establish the time-cue sound and the routine composition first, so that later repetition has something to be compared against.",
+    "basis": "AFI|Catalog"
    }
   },
   {
-   "名": "重复的一天：识别并验证重置",
-   "位置": null,
-   "作用": "让观众确定故事时间回到了同一个起点。",
-   "例子": {
-    "片": "《土拨鼠之日》（Groundhog Day，1993）",
-    "发生了什么": "菲尔再次在六点听见同样的节目。他折断铅笔留在床边，再醒来时铅笔完好。",
-    "出处网址": "https://catalog.afi.com/Catalog/moviedetails/59539?mobile-app=true&theme=false",
-    "核对": "原样保留"
+   "name": "Repeated Day: Recognising and Verifying the Reset",
+   "position": null,
+   "function": "Let the audience be sure that story time has returned to the same starting point.",
+   "example": {
+    "film": "Groundhog Day (1993)",
+    "what_happens": "Phil again hears the same programme at six. He snaps a pencil and leaves it by the bed; when he wakes again the pencil is whole.",
+    "source_url": "https://catalog.afi.com/Catalog/moviedetails/59539?mobile-app=true&theme=false",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "中景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium"
     ],
-    "运镜": "固定",
-    "进切法": "匹配剪辑",
-    "音乐": "骤停",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": false,
-    "音效": "闹钟响起",
-    "AI易错": "道具复位和构图难精确",
-    "AI绕法": "静止落幅取真末帧，单条5-15秒",
-    "为什么": "准确重演触发点，让观众亲自确认时间重置。",
-    "依据": "AFI|Catalog"
+    "pause": false,
+    "sfx": "alarm clock rings",
+    "ai_failure": "prop reset and framing are hard to make exact",
+    "ai_workaround": "End on a still hold and take the true last frame; single clip 5-15 seconds",
+    "why": "Replay the trigger exactly, so the audience confirms the time reset for themselves.",
+    "basis": "AFI|Catalog"
    }
   },
   {
-   "名": "利用循环并遭遇挫败",
-   "位置": null,
-   "作用": "用不同选择暴露主角旧有目标或策略的局限。",
-   "例子": {
-    "片": "《土拨鼠之日》（Groundhog Day，1993）",
-    "发生了什么": "菲尔摸清丽塔的喜好，照着安排约会，仍被她扇耳光，接连碰壁。",
-    "出处网址": "https://catalog.afi.com/Catalog/moviedetails/59539?mobile-app=true&theme=false",
-    "核对": "改了：用丽塔扇耳光的动作写出约会受挫"
+   "name": "Exploiting the Loop and Meeting Setbacks",
+   "position": null,
+   "function": "Use different choices to expose the limits of the protagonist's old goals or strategies.",
+   "example": {
+    "film": "Groundhog Day (1993)",
+    "what_happens": "Phil learns Rita's preferences and arranges a date accordingly, yet she still slaps him; he hits one wall after another.",
+    "source_url": "https://catalog.afi.com/Catalog/moviedetails/59539?mobile-app=true&theme=false",
+    "check_note": "changed: the setback in dating is written through Rita slapping him"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "跟",
-    "进切法": "跳切",
-    "音乐": "推高",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "jump-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1,
      3
     ],
-    "停顿": false,
-    "音效": "纸笔划过",
-    "AI易错": "多轮动作差异细节漂移",
-    "AI绕法": "动作拆短组接，各条5-15秒",
-    "为什么": "缩短镜头并反复试错，压出策略失效的喜剧和焦躁。",
-    "依据": "AFI|Catalog"
+    "pause": false,
+    "sfx": "pen scratching on paper",
+    "ai_failure": "details of actions that differ across rounds drift",
+    "ai_workaround": "Break actions into short pieces and assemble them; each clip 5-15 seconds",
+    "why": "Shorten the shots and keep trying and failing, to press out the comedy and frustration of strategies that stop working.",
+    "basis": "AFI|Catalog"
    }
   },
   {
-   "名": "改变过这一天的方式",
-   "位置": null,
-   "作用": "用跨轮累积的经验和不同选择展示人物改变。",
-   "例子": {
-    "片": "《土拨鼠之日》（Groundhog Day，1993）",
-    "发生了什么": "菲尔学弹琴、在镇上帮人，丽塔在节庆派对发现他正在带领乐队演奏。",
-    "出处网址": "https://catalog.afi.com/Catalog/moviedetails/59539?mobile-app=true&theme=false",
-    "核对": "原样保留"
+   "name": "Changing How the Day Is Lived",
+   "position": null,
+   "function": "Show the character changing through experience accumulated across rounds and different choices.",
+   "example": {
+    "film": "Groundhog Day (1993)",
+    "what_happens": "Phil learns the piano and helps people around town; at the festival party Rita finds him leading the band in performance.",
+    "source_url": "https://catalog.afi.com/Catalog/moviedetails/59539?mobile-app=true&theme=false",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
     ],
-    "运镜": "移",
-    "进切法": "声音先入",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "track",
+    "cut_in": "sound-leads",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": false,
-    "音效": "孩子笑声",
-    "AI易错": "多人互动与手部动作易错",
-    "AI绕法": "拆成单人镜头，各条5-15秒",
-    "为什么": "从抢先利用规律转向关注他人，镜头重新获得呼吸。",
-    "依据": "AFI|Catalog"
+    "pause": false,
+    "sfx": "children laughing",
+    "ai_failure": "multi-person interaction and hand movements go wrong easily",
+    "ai_workaround": "Split into single-person shots; each clip 5-15 seconds",
+    "why": "Moving from exploiting the pattern in advance to paying attention to others gives the shots room to breathe again.",
+    "basis": "AFI|Catalog"
    }
   },
   {
-   "名": "新的一天",
-   "位置": null,
-   "作用": "让观众从同一触发点看见规则已发生变化。",
-   "例子": {
-    "片": "《土拨鼠之日》（Groundhog Day，1993）",
-    "发生了什么": "早晨六点，丽塔躺在菲尔身旁，伸手关掉收音机。菲尔望向窗外，街景已变。",
-    "出处网址": "https://catalog.afi.com/Catalog/moviedetails/59539?mobile-app=true&theme=false",
-    "核对": "改了：丽塔躺在菲尔身旁，菲尔从室内望向窗外"
+   "name": "A New Day",
+   "position": null,
+   "function": "Let the audience see, from the same trigger point, that the rules have changed.",
+   "example": {
+    "film": "Groundhog Day (1993)",
+    "what_happens": "At six in the morning Rita lies beside Phil and reaches out to turn off the radio. Phil looks out the window; the street scene has changed.",
+    "source_url": "https://catalog.afi.com/Catalog/moviedetails/59539?mobile-app=true&theme=false",
+    "check_note": "changed: Rita lies beside Phil, and Phil looks out the window from indoors"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
     ],
-    "运镜": "固定",
-    "进切法": "匹配剪辑",
-    "音乐": "收",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "out",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      4,
      7
     ],
-    "停顿": true,
-    "音效": "清晨鸟鸣",
-    "AI易错": "循环提示和结尾细节对不上",
-    "AI绕法": "静止末帧接，单条5-15秒",
-    "为什么": "重现同一触发点却改变反应，让新的一天一眼可辨。",
-    "依据": "AFI|Catalog"
+    "pause": true,
+    "sfx": "morning birdsong",
+    "ai_failure": "the loop cue and the ending details do not match",
+    "ai_workaround": "Join on a still last frame; single clip 5-15 seconds",
+    "why": "Reproduce the same trigger but change the reaction, so the new day is recognisable at a glance.",
+    "basis": "AFI|Catalog"
    }
   }
  ],
- "短片怎么压": "60秒把日常和首次重置并成同一机位的两遍，把试错压成两三个剪影，保留一次新选择和突破的证据。15秒只给触发点、同一触发点重演、一次改变及其结果。可删机制解释和多轮挫败，绝不能删让观众认出重置的重复标记。",
- "常见用错": [
-  "每一轮都完整重演，删掉轮次也不影响故事",
-  "随剧情方便更改谁保留记忆、什么东西会复原",
-  "把循环结束硬讲成某条规则，片中却没有情节支持"
+ "how_to_compress": "60 seconds: merge the routine and the first reset into two passes from the same camera position, compress the trial and error into two or three silhouettes, and keep one new choice and the evidence of the breakthrough. 15 seconds: give only the trigger, the same trigger replayed, one change and its result. The explanation of the mechanism and the multiple rounds of setbacks can be cut; never cut the repeated marker that lets the audience recognise the reset.",
+ "common_mistakes": [
+  "Replaying every round in full, so that removing a round would not affect the story",
+  "Changing who keeps their memory and what gets restored whenever the plot needs it",
+  "Forcing the end of the loop to be explained by some rule that the film's plot does not support"
  ],
- "AI视频要注意": "重置拍最容易失去同一性。重复触发镜头沿用同一素材和声音，另生成每轮唯一改变的动作；先列清复原状态与保留信息，再做参考。",
- "和谁像": "D2 环形只让讲述回返，D6 让角色实际经历重置。D8 的形式复现也可跨场出现，只有D6要求故事时间本身回到原点。",
- "出处": [
+ "ai_video_notes": "Resets lose sameness most easily. For the repeated trigger shot, reuse the same footage and sound, and generate separately the one action that changes each round; first list what is restored and what information is retained, then make the references.",
+ "related": "D2 Ring structure only brings the telling back around, whereas D6 has the characters actually live through the reset. D8's formal recurrence can also appear across scenes; only D6 requires story time itself to return to the origin.",
+ "sources": [
   {
-   "标题": "美国电影学会《土拨鼠之日》（Groundhog Day）影片梗概",
-   "网址": "https://catalog.afi.com/Film/59539-GROUNDHOG-DAY?cxt=ymal",
-   "核对过": true
+   "title": "American Film Institute synopsis of Groundhog Day",
+   "url": "https://catalog.afi.com/Film/59539-GROUNDHOG-DAY?cxt=ymal",
+   "checked": true
   },
   {
-   "标题": "《丹尼·鲁宾谈〈土拨鼠之日〉》（Danny Rubin – Groundhog Day）访谈",
-   "网址": "https://www.fifteenminuteswith.com/2018/04/22/danny-rubin-groundhog-day/",
-   "核对过": true
+   "title": "Danny Rubin – Groundhog Day (interview)",
+   "url": "https://www.fifteenminuteswith.com/2018/04/22/danny-rubin-groundhog-day/",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "AFI|Catalog",
-   "网址": "https://catalog.afi.com/Film/59539-GROUNDHOG-DAY?cxt=ymal"
+   "title": "AFI|Catalog",
+   "url": "https://catalog.afi.com/Film/59539-GROUNDHOG-DAY?cxt=ymal"
   }
  ]
 }

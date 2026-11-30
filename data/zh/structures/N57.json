@@ -1,0 +1,44 @@
+{
+ "id": "N57",
+ "name": "热奈特时距与频率配置",
+ "aliases": [
+  "省略、概述、场景、停顿与反复讲述"
+ ],
+ "kind": "addon",
+ "summary": "通过伸缩时距和讲述次数控制同一事件的分量",
+ "originator": "热拉尔·热奈特（Gérard Genette）；1972年《叙事话语》（Discours du récit）",
+ "drivers": [
+  "rhythm-mood",
+  "motif"
+ ],
+ "length_range_seconds": [
+  15,
+  14400
+ ],
+ "suits": [
+  "记忆叙事",
+  "时间压缩",
+  "日常对照"
+ ],
+ "not_for": "如果仅改变事件出现顺序，应归时序重排；本项不把普通倒叙另算新增。",
+ "how_to_compress": "60秒：多年用概述或省略，关键选择以场景展开；15秒：保留一个关键场景，重复日常压成一次概括。绝不能删决定意义的时长差别或次数差别。",
+ "common_mistakes": [
+  "把故事时间与播放时间混为一谈",
+  "重复镜头却没有新信息",
+  "把所有短镜头都叫省略"
+ ],
+ "ai_video_notes": "模型不会可靠维护日历和重复次数。先记录事件发生几次、展示几次；画面复用同一镜头，日期与次数后期添加。",
+ "related": "像倒着讲，但时距管叙述快慢，频率管一次／多次事件如何被讲述；它们与先后顺序是独立维度。",
+ "sources": [
+  {
+   "title": "时间（Time），《叙事学活手册》，2014修订",
+   "url": "https://www-archiv.fdm.uni-hamburg.de/lhn/node/106.html",
+   "checked": true
+  },
+  {
+   "title": "热奈特叙事学（Narratology），露西·吉耶梅特（Lucie Guillemette）与辛西娅·莱韦克（Cynthia Lévesque），2016",
+   "url": "https://www.signosemio.com/pages/genette/narratology.php",
+   "checked": true
+  }
+ ]
+}

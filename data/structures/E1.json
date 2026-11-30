@@ -1,251 +1,251 @@
 {
- "编号": "E1",
- "名": "目标—冲突—灾难／反应—两难—决定",
- "别名": [
-  "场景与续场",
-  "行动场与反应场"
+ "id": "E1",
+ "name": "Scene and Sequel (Goal–Conflict–Disaster, Reaction–Dilemma–Decision)",
+ "aliases": [
+  "Scene and sequel",
+  "Action scene and reaction scene"
  ],
- "种类": "骨架",
- "一句话": "人物追求目标受挫，消化后果并作出下一步决定。",
- "提出者": "德怀特·V·斯温（Dwight V. Swain），1965年系统化",
- "推动": [
-  "冲突",
-  "欲望"
+ "kind": "skeleton",
+ "summary": "A character pursues a goal and is thwarted, absorbs the consequences and makes the next decision.",
+ "originator": "Dwight V. Swain, systematised in 1965",
+ "drivers": [
+  "conflict",
+  "desire"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   10800
  ],
- "类型标签": [
-  "戏",
-  "悬疑"
+ "type_tags": [
+  "drama",
+  "suspense"
  ],
- "适合类型": [
-  "动作冒险",
-  "悬疑",
-  "人物抉择短片"
+ "suits": [
+  "action-adventure",
+  "suspense",
+  "character-decision short film"
  ],
- "不适合": "纯氛围或观察式短片若刻意弱化人物意图，强排目标与结果会改变作品的观看方式。",
- "节奏走势": "中间最短",
- "首镜最长秒": 3,
- "节拍": [
+ "not_for": "In a pure-mood or observational short that deliberately plays down the character's intent, forcing goals and outcomes onto it changes how the work is watched.",
+ "rhythm_trend": "shortest-in-middle",
+ "first_shot_max_seconds": 3,
+ "beats": [
   {
-   "名": "目标",
-   "位置": null,
-   "作用": "让观众知道此刻要争取的具体结果。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "拖网捕到多莉和石斑鱼群，尼莫与马林要救出她们。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "改了：明确这是拖网捕获多莉与鱼群后的救援目标"
+   "name": "Goal",
+   "position": null,
+   "function": "Let the audience know the specific result the character is fighting for right now.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "A trawl net catches Dory and a school of groupers; Nemo and Marlin want to get them out.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "changed: made clear that this is the rescue goal after the trawl net catches Dory and the school"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "开场",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      3
     ],
-    "停顿": false,
-    "音效": "目标物件提示声",
-    "AI易错": "依赖生成文字交代目标，观众读不清",
-    "AI绕法": "同定妆图各生5秒，目标用实物字幕后贴",
-    "为什么": "0—9秒人物、目标物、行动各3秒，把想要的结果变成能拍的动作。",
-    "依据": "斯温《畅销作家写作技巧》第四章：场景与续场六拍（具体拍法与秒数为经验）"
+    "pause": false,
+    "sfx": "cue sound of the target object",
+    "ai_failure": "Relies on generated text to state the goal; viewers cannot read it",
+    "ai_workaround": "Generate 5 seconds each from the same costume-reference image; show the goal with a real object and add captions afterwards",
+    "why": "0–9 s: character, target object and action, 3 seconds each; turns the wanted result into a shootable action.",
+    "basis": "Swain, Techniques of the Selling Writer, Chapter 4: the six beats of scene and sequel (specific shots and seconds are experience)"
    }
   },
   {
-   "名": "冲突",
-   "位置": null,
-   "作用": "让观众看到眼前的阻力如何阻断这次行动。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "不断上升的拖网困住多莉和鱼群，马林父子难以靠近。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "改了：压缩并校正为拖网捕获鱼群的阻碍"
+   "name": "Conflict",
+   "position": null,
+   "function": "Let the audience see how the opposition in front of the character blocks this action.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "The trawl net, steadily rising, traps Dory and the school; Marlin and Nemo cannot get near.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "changed: condensed and corrected to the obstacle of the trawl net catching the school"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
     ],
-    "运镜": "跟",
-    "进切法": "硬切",
-    "音乐": "推高",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.5,
      3
     ],
-    "停顿": false,
-    "音效": "逼近的脚步声",
-    "AI易错": "多人围堵串脸，双方动作先后颠倒",
-    "AI绕法": "各人同一定妆图分生5秒，单人反打",
-    "为什么": "9—24秒尝试与阻挡成对剪，单镜由3秒缩至1.5秒，让阻力升级。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "approaching footsteps",
+    "ai_failure": "Several people crowding the frame swap faces, and the order of the two sides' actions is reversed",
+    "ai_workaround": "Generate each person separately for 5 seconds from the same costume-reference image; use single-person reverse shots",
+    "why": "9–24 s: attempt and block are cut in pairs, with single shots shortened from 3 seconds to 1.5 seconds so the opposition escalates.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "灾难",
-   "位置": null,
-   "作用": "让原有办法失效，迫使观众重新判断下一步。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "鱼群和多莉被拖网带走，马林父子眼看她脱离掌控。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "改了：原文称拖网捕获多莉与鱼群，未证实她被卷到深处"
+   "name": "Disaster",
+   "position": null,
+   "function": "Make the old method fail, forcing the audience to reassess the next step.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "The school and Dory are carried off by the trawl net; Marlin and Nemo watch her slip out of their control.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "changed: the source says the trawl net caught Dory and the school; it does not confirm she was swept to the deep"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "骤停",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1,
      2
     ],
-    "停顿": false,
-    "音效": "锁舌落下声",
-    "AI易错": "碰撞交接失真，只拍震惊看不见失败",
-    "AI绕法": "同定妆图各生5秒，先拍失败物再拍脸",
-    "为什么": "24—30秒先给不可挽回的结果再切人物，末镜停住，让旧办法失效。",
-    "依据": "斯温《畅销作家写作技巧》第四章：场景与续场六拍（具体拍法与秒数为经验）"
+    "pause": false,
+    "sfx": "latch bolt dropping",
+    "ai_failure": "The collision handoff is distorted; it shows only shock and the failure cannot be seen",
+    "ai_workaround": "Generate 5 seconds each from the same costume-reference image; shoot the failed object first, then the face",
+    "why": "24–30 s: give the irreversible result first, then cut to the character; hold on the last shot so the old method visibly fails.",
+    "basis": "Swain, Techniques of the Selling Writer, Chapter 4: the six beats of scene and sequel (specific shots and seconds are experience)"
    }
   },
   {
-   "名": "反应",
-   "位置": null,
-   "作用": "让观众感到挫败的分量，并看清它对角色意味着什么。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "多莉被困网中，马林急切呼喊；尼莫准备游入网里。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "改了：删去梗概未确认的呼救细节"
+   "name": "Reaction",
+   "position": null,
+   "function": "Let the audience feel the weight of the setback and see what it means for the character.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "Dory is trapped in the net and Marlin calls out urgently; Nemo prepares to swim into the net.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "changed: removed the cry-for-help detail that the synopsis does not confirm"
    },
-   "制作": {
-    "景别": [
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium-close"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "无",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "none",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      4,
      6
     ],
-    "停顿": true,
-    "音效": "压住的呼吸声",
-    "AI易错": "新机位脸型变化，模型自动演成哭喊",
-    "AI绕法": "同定妆图生8秒，只演呼吸，弃自切版",
-    "为什么": "30—40秒先承受打击再低头，各5秒，保留沉默让失败有重量。",
-    "依据": "默奇访谈：《眨眼之间》剪辑六要素，情绪、故事与节奏优先"
+    "pause": true,
+    "sfx": "suppressed breathing",
+    "ai_failure": "A new angle changes the face, and the model plays it as crying out by itself",
+    "ai_workaround": "Generate 8 seconds from the same costume-reference image, play only breathing, discard the self-cut version",
+    "why": "30–40 s: take the blow first, then lower the head, 5 seconds each; keep the silence so the failure has weight.",
+    "basis": "Murch interview: the six editing criteria of In the Blink of an Eye, with emotion, story and rhythm first"
    }
   },
   {
-   "名": "两难",
-   "位置": null,
-   "作用": "让观众看见每个可选做法都要承担的代价。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "尼莫提议入网引鱼群下游；马林担心失去儿子，仍须决定放手。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "原样保留"
+   "name": "Dilemma",
+   "position": null,
+   "function": "Let the audience see the cost that every available option carries.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "Nemo proposes swimming into the net to lead the school downward; Marlin fears losing his son but must still decide to let go.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
     ],
-    "运镜": "固定",
-    "进切法": "声音先入",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      4
     ],
-    "停顿": false,
-    "音效": "代价声提前0.3秒入",
-    "AI易错": "两项代价塞同框，手指选择动作变形",
-    "AI绕法": "同定妆图分生5秒，代价物分镜后配声",
-    "为什么": "40—52秒两项代价再回人物，共三镜各4秒，让选择的损失可见。",
-    "依据": "斯温《畅销作家写作技巧》第四章：场景与续场六拍（具体拍法与秒数为经验）"
+    "pause": false,
+    "sfx": "cost sound enters 0.3 seconds early",
+    "ai_failure": "Two costs crammed into one frame, and the finger-picking gesture is distorted",
+    "ai_workaround": "Generate 5 seconds each from the same costume-reference image; shoot the cost objects as separate shots and add the sound afterwards",
+    "why": "40–52 s: two costs, then back to the character; three shots of 4 seconds each, so the loss behind each choice is visible.",
+    "basis": "Swain, Techniques of the Selling Writer, Chapter 4: the six beats of scene and sequel (specific shots and seconds are experience)"
    }
   },
   {
-   "名": "决定",
-   "位置": null,
-   "作用": "让观众看清角色愿意承担哪项代价，并期待决定带来的行动。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "马林让尼莫入网引鱼群下游，鱼群挣脱拖网救出多莉。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "原样保留"
+   "name": "Decision",
+   "position": null,
+   "function": "Let the audience see which cost the character is willing to bear, and anticipate the action the decision brings.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "Marlin lets Nemo swim into the net to lead the school downward; the school breaks free of the trawl net and Dory is rescued.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "中景"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "medium"
     ],
-    "运镜": "跟",
-    "进切法": "硬切",
-    "音乐": "推高",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": false,
-    "音效": "迈出的第一步声",
-    "AI易错": "点头后无行动，连续走动中段自动切镜",
-    "AI绕法": "同定妆图各生8秒，单一走向，弃自切版",
-    "为什么": "52—60秒眼神定住3秒后行动5秒，用第一步兑现愿担的代价。",
-    "依据": "斯温《畅销作家写作技巧》第四章：场景与续场六拍（具体拍法与秒数为经验）"
+    "pause": false,
+    "sfx": "sound of the first step taken",
+    "ai_failure": "A nod with no action following; the model cuts by itself midway through continuous walking",
+    "ai_workaround": "Generate 8 seconds each from the same costume-reference image, with a single direction of travel; discard the self-cut version",
+    "why": "52–60 s: the eyes fix for 3 seconds, then 5 seconds of action; the first step pays off the cost the character is willing to bear.",
+    "basis": "Swain, Techniques of the Selling Writer, Chapter 4: the six beats of scene and sequel (specific shots and seconds are experience)"
    }
   }
  ],
- "短片怎么压": "60秒保留一个循环，把目标塞进第一次尝试，灾难后用一个反应镜头接两难，决定直接拍成行动。15秒用三个短段容纳目标与冲突、灾难与反应、两难与决定。删第二轮尝试和口头复盘，务必保住受挫及由此作出的决定。",
- "常见用错": [
-  "人物有愿望却始终没有当下可执行的目标",
-  "灾难靠无关巧合硬塞进来",
-  "反应场只发泄情绪，决定没改变接下来的行动"
+ "how_to_compress": "60 seconds: keep one cycle, fold the Goal into the first attempt, follow the Disaster with a single Reaction shot into the Dilemma, and shoot the Decision directly as action. 15 seconds: use three short segments to hold Goal and Conflict, Disaster and Reaction, Dilemma and Decision. Cut the second round of attempts and verbal recaps; be sure to keep the setback and the decision made because of it.",
+ "common_mistakes": [
+  "The character has a wish but never an immediately actionable goal",
+  "The disaster is forced in by an unrelated coincidence",
+  "The reaction scene only vents emotion, and the decision does not change the next action"
  ],
- "AI视频要注意": "最易丢的是灾难到决定的因果。用同一角色参考生成尝试、受挫反应和选择结果，每条只拍一个动作；多人冲突拆成反应、阻碍特写和画外声。",
- "和谁像": "最像E9价值翻转。E1把受挫和决定接成新的行动目标，E9检查的是一场戏让哪项处境变了。",
- "出处": [
+ "ai_video_notes": "What is most easily lost is the causal link from Disaster to Decision. Generate the attempt, the setback reaction and the result of the choice from the same character reference, one action per clip; split a multi-person conflict into reactions, close-ups of the obstacle and off-screen sound.",
+ "related": "Closest to E9 Value Reversal. E1 links the setback and the decision into a new action goal; E9 checks which situation a scene has changed.",
+ "sources": [
   {
-   "标题": "《畅销书写作技巧》（Techniques of the Selling Writer）第4章《冲突及其构建》（Conflict and How to Build It），场景与续场两节",
-   "核对过": true
+   "title": "Techniques of the Selling Writer, Chapter 4 \"Conflict and How to Build It\", the sections on scene and sequel",
+   "checked": true
   },
   {
-   "标题": "《海底总动员》剧本（Finding Nemo，2003），例子核对",
-   "网址": "https://assets.scriptslug.com/live/pdf/scripts/finding-nemo-2003.pdf",
-   "核对过": true
+   "title": "Finding Nemo (2003) script, used to check the examples",
+   "url": "https://assets.scriptslug.com/live/pdf/scripts/finding-nemo-2003.pdf",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "斯温《畅销作家写作技巧》第四章：场景与续场六拍（具体拍法与秒数为经验）",
-   "网址": "https://pdfcoffee.com/techniques-of-the-selling-writerpdf-pdf-free.html"
+   "title": "Swain, Techniques of the Selling Writer, Chapter 4: the six beats of scene and sequel (specific shots and seconds are experience)",
+   "url": "https://pdfcoffee.com/techniques-of-the-selling-writerpdf-pdf-free.html"
   },
   {
-   "标题": "默奇访谈：《眨眼之间》剪辑六要素，情绪、故事与节奏优先",
-   "网址": "https://www.provideocoalition.com/aotc-murch-books/"
+   "title": "Murch interview: the six editing criteria of In the Blink of an Eye, with emotion, story and rhythm first",
+   "url": "https://www.provideocoalition.com/aotc-murch-books/"
   },
   {
-   "标题": "奥多比剪辑教程：声音先入与声音延后",
-   "网址": "https://www.adobe.com/uk/creativecloud/video/discover/j-cut-and-l-cut.html"
+   "title": "Adobe editing tutorial: sound leading and sound trailing",
+   "url": "https://www.adobe.com/uk/creativecloud/video/discover/j-cut-and-l-cut.html"
   }
  ]
 }

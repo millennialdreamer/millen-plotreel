@@ -1,170 +1,170 @@
 {
- "想法": "夏天外婆家的檐廊，雷阵雨困住了想捉蜻蜓的小女孩；蜻蜓自己飞到她身边，她不捉了",
- "秒": 60,
- "骨架": "C1",
- "骨架名": "起承转合",
- "类型": [
-  "无台词"
+ "idea": "Summer, the porch of grandmother's house: a thunderstorm traps a little girl who wants to catch a dragonfly; the dragonfly comes to her by itself, and she lets it be",
+ "seconds": 60,
+ "skeleton": "C1",
+ "skeleton_name": "Qi-cheng-zhuan-he (setup, development, turn, conclusion)",
+ "types": [
+  "no-dialogue"
  ],
- "节奏走势": "无固定",
- "首镜最长秒": 4,
- "照了参考片": false,
- "首镜理由": "",
- "节奏理由": "转这一拍故意放慢，让人跟着她屏住气",
- "镜头": [
+ "rhythm_trend": "free",
+ "first_shot_max_seconds": 4,
+ "follows_reference": false,
+ "first_shot_reason": "",
+ "rhythm_reason": "The Zhuan beat is slowed on purpose, so the audience holds its breath with her",
+ "shots": [
   {
-   "镜号": 1,
-   "拍": "起",
-   "起": 0,
-   "止": 3,
-   "景别": "特写",
-   "运镜": "固定",
-   "进切法": "开场",
-   "画面": "一只小手攥着捕虫网的竹竿，网兜在风里一晃一晃；后面虚掉的是院子",
-   "音效": "蝉鸣，风吹网兜",
-   "长镜理由": ""
+   "shot_no": 1,
+   "beat": "Qi (setup)",
+   "start": 0,
+   "end": 3,
+   "shot_size": "close-up",
+   "camera": "static",
+   "cut_in": "opening",
+   "picture": "A small hand grips the bamboo pole of a butterfly net; the net sways in the wind; the yard behind is out of focus",
+   "sfx": "cicadas, wind in the net",
+   "long_shot_reason": ""
   },
   {
-   "镜号": 2,
-   "拍": "起",
-   "起": 3,
-   "止": 8,
-   "景别": "全景",
-   "运镜": "固定",
-   "进切法": "硬切",
-   "画面": "檐廊侧面：女孩一只脚迈下檐廊，伸网去够草丛上停着的红蜻蜓；一滴雨砸在网兜上，蜻蜓飞走，她抬头，把脚缩回来",
-   "音效": "蝉鸣一下停了，第一滴雨砸在网上",
-   "长镜理由": ""
+   "shot_no": 2,
+   "beat": "Qi (setup)",
+   "start": 3,
+   "end": 8,
+   "shot_size": "full",
+   "camera": "static",
+   "cut_in": "hard-cut",
+   "picture": "Side view of the porch: the girl steps one foot off the porch and reaches the net toward a red dragonfly on the grass; a raindrop smacks the net, the dragonfly flies off, she looks up and pulls her foot back",
+   "sfx": "the cicadas stop at once; the first raindrop hits the net",
+   "long_shot_reason": ""
   },
   {
-   "镜号": 3,
-   "拍": "承",
-   "起": 8,
-   "止": 14,
-   "景别": "远景",
-   "运镜": "固定",
-   "进切法": "硬切",
-   "画面": "从屋里往外看：暴雨倒下来，院子白茫茫一片，外婆弯腰跑过去收被单",
-   "音效": "暴雨砸瓦，木屐踩水",
-   "长镜理由": ""
+   "shot_no": 3,
+   "beat": "Cheng (development)",
+   "start": 8,
+   "end": 14,
+   "shot_size": "wide",
+   "camera": "static",
+   "cut_in": "hard-cut",
+   "picture": "Looking out from inside the house: rain pours down, the yard goes white, grandmother runs across bent over to take in the sheets",
+   "sfx": "rain hammering the roof tiles, wooden sandals in water",
+   "long_shot_reason": ""
   },
   {
-   "镜号": 4,
-   "拍": "承",
-   "起": 14,
-   "止": 20,
-   "景别": "中景",
-   "运镜": "固定",
-   "进切法": "硬切",
-   "画面": "女孩抱着捕虫网坐在檐廊边，雨帘就在她脚尖前面；她盯着蜻蜓飞走的方向",
-   "音效": "雨声，檐水滴进石槽",
-   "长镜理由": ""
+   "shot_no": 4,
+   "beat": "Cheng (development)",
+   "start": 14,
+   "end": 20,
+   "shot_size": "medium",
+   "camera": "static",
+   "cut_in": "hard-cut",
+   "picture": "The girl sits on the edge of the porch hugging the net, a curtain of rain just past her toes; she stares where the dragonfly flew",
+   "sfx": "rain, water from the eaves dripping into a stone trough",
+   "long_shot_reason": ""
   },
   {
-   "镜号": 5,
-   "拍": "承",
-   "起": 20,
-   "止": 25,
-   "景别": "近景",
-   "运镜": "固定",
-   "进切法": "硬切",
-   "画面": "一道闪电照白她的脸，她捂住耳朵缩起肩，眼睛还朝着草丛",
-   "音效": "炸雷",
-   "长镜理由": ""
+   "shot_no": 5,
+   "beat": "Cheng (development)",
+   "start": 20,
+   "end": 25,
+   "shot_size": "medium-close",
+   "camera": "static",
+   "cut_in": "hard-cut",
+   "picture": "Lightning turns her face white; she covers her ears and hunches her shoulders, her eyes still on the grass",
+   "sfx": "a crack of thunder",
+   "long_shot_reason": ""
   },
   {
-   "镜号": 6,
-   "拍": "转",
-   "起": 25,
-   "止": 31,
-   "景别": "中景",
-   "运镜": "固定",
-   "进切法": "硬切",
-   "画面": "还是檐廊边：那只红蜻蜓淋得歪歪斜斜飞进檐下，落在她怀里的竹竿上",
-   "音效": "雨声压低，翅膀扑簌",
-   "长镜理由": ""
+   "shot_no": 6,
+   "beat": "Zhuan (turn)",
+   "start": 25,
+   "end": 31,
+   "shot_size": "medium",
+   "camera": "static",
+   "cut_in": "hard-cut",
+   "picture": "Still the edge of the porch: the red dragonfly, soaked and lurching, flies in under the eaves and lands on the bamboo pole in her lap",
+   "sfx": "the rain drops lower, a flutter of wings",
+   "long_shot_reason": ""
   },
   {
-   "镜号": 7,
-   "拍": "转",
-   "起": 31,
-   "止": 39,
-   "景别": "大特写",
-   "运镜": "固定",
-   "进切法": "硬切",
-   "画面": "蜻蜓在竹竿上抖翅膀，水珠一粒粒甩掉；后面虚着的女孩屏住气凑近",
-   "音效": "只剩雨的底噪和她的呼吸",
-   "长镜理由": ""
+   "shot_no": 7,
+   "beat": "Zhuan (turn)",
+   "start": 31,
+   "end": 39,
+   "shot_size": "extreme-close-up",
+   "camera": "static",
+   "cut_in": "hard-cut",
+   "picture": "The dragonfly shakes its wings on the pole, flicking off drops of water one by one; behind it, out of focus, the girl leans in holding her breath",
+   "sfx": "only the low hiss of rain and her breathing",
+   "long_shot_reason": ""
   },
   {
-   "镜号": 8,
-   "拍": "转",
-   "起": 39,
-   "止": 45,
-   "景别": "近景",
-   "运镜": "固定",
-   "进切法": "硬切",
-   "画面": "她握着竹竿把网兜慢慢抬到蜻蜓上方，停住；网兜轻轻挪开，被她放到身后",
-   "音效": "雨渐渐小了",
-   "长镜理由": ""
+   "shot_no": 8,
+   "beat": "Zhuan (turn)",
+   "start": 39,
+   "end": 45,
+   "shot_size": "medium-close",
+   "camera": "static",
+   "cut_in": "hard-cut",
+   "picture": "Holding the pole, she slowly raises the net above the dragonfly and stops; she gently moves the net away and puts it behind her",
+   "sfx": "the rain eases",
+   "long_shot_reason": ""
   },
   {
-   "镜号": 9,
-   "拍": "合",
-   "起": 45,
-   "止": 52,
-   "景别": "全景",
-   "运镜": "固定",
-   "进切法": "叠化",
-   "画面": "雨停了，斜光照进院子，水洼发亮；蜻蜓从竹竿上飞起，越过檐廊飞向院子",
-   "音效": "檐水滴答，蝉又叫起来",
-   "长镜理由": ""
+   "shot_no": 9,
+   "beat": "He (conclusion)",
+   "start": 45,
+   "end": 52,
+   "shot_size": "full",
+   "camera": "static",
+   "cut_in": "dissolve",
+   "picture": "The rain has stopped; low sun slants into the yard, puddles shine; the dragonfly lifts off the pole and flies over the porch into the yard",
+   "sfx": "drips from the eaves, the cicadas start again",
+   "long_shot_reason": ""
   },
   {
-   "镜号": 10,
-   "拍": "合",
-   "起": 52,
-   "止": 60,
-   "景别": "全景",
-   "运镜": "拉",
-   "进切法": "硬切",
-   "画面": "女孩光脚踩进水洼追着蜻蜓看；镜头慢慢后拉，捕虫网靠在檐廊柱子上没拿，外婆把一盘西瓜放在它旁边",
-   "音效": "踩水声，远处的蝉",
-   "长镜理由": ""
+   "shot_no": 10,
+   "beat": "He (conclusion)",
+   "start": 52,
+   "end": 60,
+   "shot_size": "full",
+   "camera": "pull-out",
+   "cut_in": "hard-cut",
+   "picture": "The girl steps barefoot into a puddle, following the dragonfly with her eyes; the camera slowly pulls back: the net leans against a porch post, untouched, and grandmother sets a plate of watermelon beside it",
+   "sfx": "splashing, distant cicadas",
+   "long_shot_reason": ""
   }
  ],
- "声音": [
+ "sound": [
   {
-   "秒": 0,
-   "拍": "起",
-   "音乐": "无",
-   "先停半拍": false
+   "seconds": 0,
+   "beat": "Qi (setup)",
+   "music": "none",
+   "stop_half_beat_early": false
   },
   {
-   "秒": 25,
-   "拍": "转",
-   "音乐": "进",
-   "先停半拍": true
+   "seconds": 25,
+   "beat": "Zhuan (turn)",
+   "music": "in",
+   "stop_half_beat_early": true
   },
   {
-   "秒": 45,
-   "拍": "合",
-   "音乐": "铺",
-   "先停半拍": false
+   "seconds": 45,
+   "beat": "He (conclusion)",
+   "music": "bed",
+   "stop_half_beat_early": false
   },
   {
-   "秒": 57,
-   "拍": "合",
-   "音乐": "收",
-   "先停半拍": false
+   "seconds": 57,
+   "beat": "He (conclusion)",
+   "music": "out",
+   "stop_half_beat_early": false
   }
  ],
- "填法": "景别、运镜、切法、秒数、音乐进出是照这个骨架每一拍的通行做法先摆的，只是起点：不合这个故事的全部改掉。每个镜头自己写「画面」（一个镜头一件事）和「音效」（这条片里真有的声音）。「声音」每条的秒数可以挪到真正该进、该停的那一刻。景别只能用：大远景、远景、全景、中景、近景、特写、大特写；运镜：固定、推、拉、摇、移、跟、升降、环绕、手持、甩；进切法：开场、硬切、匹配剪辑、叠化、跳切、不切、声音先入、黑场、甩切；音乐：无、进、铺、推高、骤停、收。单镜超过 8 秒写「长镜理由」；第一个镜头超过上限写「首镜理由」；镜头长度不照「节奏走势」走写「节奏理由」。 AIGC：「主图」列出要出的图；「方位」写死左右和光从哪来（哪边是什么、不能反）。镜头改完跑 --重分条，再把每条的「落幅」（这条结束时画面停成什么样，下一条靠它接）、「易错」「绕法」写成这条片自己的。首帧类别只能用：新出主图、从主图派生、从上一条真帧派生、上一条末帧、视频续写。",
- "主图": [
+ "how_to_fill": "Shot sizes, camera moves, cuts, lengths and music cues were laid out from this skeleton's usual practice for each beat. They are only a starting point: change everything that does not fit this story. For every shot write its own \"picture\" (one thing per shot) and \"sfx\" (sounds that are really in this film). The seconds of each \"sound\" entry can be moved to the exact moment the music should come in or stop. shot_size can only be: extreme-wide, wide, full, medium, medium-close, close-up, extreme-close-up; camera: static, push-in, pull-out, pan, track, follow, crane, orbit, handheld, whip; cut_in: opening, hard-cut, match-cut, dissolve, jump-cut, no-cut, sound-leads, black, whip-cut; music: none, in, bed, lift, stop, out. A shot longer than 8 seconds needs a \"long_shot_reason\"; a first shot over the limit needs a \"first_shot_reason\"; shot lengths that do not follow the \"rhythm_trend\" need a \"rhythm_reason\". AI video: list the images to make in \"key_images\"; fix left and right and where the light comes from in \"geography\" (what is on which side; never flip it). After editing the shots run --resplit, then write each clip's \"end_frame\" (what the picture settles on when the clip ends; the next clip joins from it), \"likely_failure\" and \"workaround\" for this film. first_frame can only be: new-key-image, from-key-image, from-previous-real-frame, previous-last-frame, video-extend.",
+ "key_images": [
   {
-   "名": "檐廊全景",
-   "是什么": "檐廊侧面全景：女孩、檐廊、院子、草丛、天光都以它为准",
-   "用在哪几条": [
+   "name": "porch wide shot",
+   "what": "Side wide shot of the porch: the girl, the porch, the yard, the grass and the light all follow it",
+   "used_in_clips": [
     1,
     2,
     3,
@@ -174,9 +174,9 @@
    ]
   },
   {
-   "名": "红蜻蜓",
-   "是什么": "红蜻蜓停在竹竿上的近照：颜色、翅膀、大小以它为准",
-   "用在哪几条": [
+   "name": "red dragonfly",
+   "what": "Close shot of the red dragonfly on the bamboo pole: its colour, wings and size follow it",
+   "used_in_clips": [
     1,
     4,
     5,
@@ -184,123 +184,123 @@
    ]
   }
  ],
- "方位": "檐廊在画面右边，院子在左边；女孩面朝左坐；草丛在院子左下角；光从左上（院子那边）来",
- "条限": [
+ "geography": "The porch is on the right of frame, the yard on the left; the girl sits facing left; the grass is at the bottom left of the yard; the light comes from the upper left (the yard side)",
+ "clip_limit": [
   5,
   15
  ],
- "AI分条": [
+ "ai_clips": [
   {
-   "条号": 1,
-   "拍摄顺序": 1,
-   "起": 0,
-   "止": 8,
-   "秒": 8,
-   "镜号": [
+   "clip_no": 1,
+   "shooting_order": 1,
+   "start": 0,
+   "end": 8,
+   "seconds": 8,
+   "shot_no": [
     1,
     2
    ],
-   "拍法": "分镜",
-   "首帧类别": "从主图派生",
-   "接法": "新起首帧",
-   "首帧来源": "先出「檐廊全景」主图；这条开头的手部特写从主图派生",
-   "落幅": "女孩缩回檐廊，两脚并在檐廊边，抬头看天",
-   "易错": "捕虫网前后大小不一；蜻蜓太小，会被画成别的虫",
-   "绕法": "捕虫网和红蜻蜓各给一张参考图；蜻蜓飞走只拍它离开草叶的那一下",
-   "库里这一拍的通行提醒": "易错：环境元素无端变化；绕法：静态构图，限定单一地点与时段（例子，换成你这条片里的东西）"
+   "method": "multi-shot",
+   "first_frame": "from-key-image",
+   "join": "new-first-frame",
+   "first_frame_source": "Make the \"porch wide shot\" key image first; this clip's opening close-up of the hand is derived from it",
+   "end_frame": "The girl back on the porch, both feet together at its edge, looking up at the sky",
+   "likely_failure": "The net changes size between shots; the dragonfly is so small it gets drawn as another insect",
+   "workaround": "Give the net and the red dragonfly a reference image each; for the dragonfly flying off, show only the moment it leaves the blade of grass",
+   "library_beat_notes": "Likely failure: environmental elements change for no reason; workaround: static composition; limit to a single location and time of day (examples; replace them with things from your own film)"
   },
   {
-   "条号": 2,
-   "拍摄顺序": 2,
-   "起": 8,
-   "止": 20,
-   "秒": 12,
-   "镜号": [
+   "clip_no": 2,
+   "shooting_order": 2,
+   "start": 8,
+   "end": 20,
+   "seconds": 12,
+   "shot_no": [
     3,
     4
    ],
-   "拍法": "分镜",
-   "首帧类别": "从上一条真帧派生",
-   "接法": "新起首帧",
-   "首帧来源": "等第 1 条拍出来，从它的全景真帧派生屋里往外看的画面（院子、被单、光都照它的）",
-   "落幅": "女孩抱着网坐定，盯着画面左下角的草丛",
-   "易错": "外婆跑过时脸会变；被单数量前后不一",
-   "绕法": "外婆只给背影和侧影；被单写死两条",
-   "库里这一拍的通行提醒": "易错：移动衔接速度断裂；绕法：移动镜头用视频续写，保持速度和环境声（例子，换成你这条片里的东西）"
+   "method": "multi-shot",
+   "first_frame": "from-previous-real-frame",
+   "join": "new-first-frame",
+   "first_frame_source": "Once clip 1 is shot, derive the view from inside the house from its wide real frame (yard, sheets and light all follow it)",
+   "end_frame": "The girl settled with the net in her arms, staring at the grass at the bottom left of frame",
+   "likely_failure": "Grandmother's face changes as she runs past; the number of sheets changes",
+   "workaround": "Show grandmother only from behind and in profile; fix the sheets at two",
+   "library_beat_notes": "Likely failure: speed breaks at movement joins; workaround: for moving shots use video extension, keeping speed and ambient sound (examples; replace them with things from your own film)"
   },
   {
-   "条号": 3,
-   "拍摄顺序": 3,
-   "起": 20,
-   "止": 25,
-   "秒": 5,
-   "镜号": [
+   "clip_no": 3,
+   "shooting_order": 3,
+   "start": 20,
+   "end": 25,
+   "seconds": 5,
+   "shot_no": [
     5
    ],
-   "拍法": "一镜",
-   "首帧类别": "从上一条真帧派生",
-   "接法": "新起首帧",
-   "首帧来源": "从第 2 条女孩坐定的真帧裁近",
-   "落幅": "她捂着耳朵，眼睛朝左",
-   "易错": "闪电把整张脸照成另一个人",
-   "绕法": "闪光只亮一下，前后各留一秒正常光",
-   "库里这一拍的通行提醒": "易错：移动衔接速度断裂；绕法：移动镜头用视频续写，保持速度和环境声（例子，换成你这条片里的东西）"
+   "method": "single-shot",
+   "first_frame": "from-previous-real-frame",
+   "join": "new-first-frame",
+   "first_frame_source": "Crop in from the real frame of clip 2 where the girl has settled",
+   "end_frame": "She covers her ears, eyes to the left",
+   "likely_failure": "The lightning turns her whole face into someone else",
+   "workaround": "One flash only, with a second of normal light before and after",
+   "library_beat_notes": "Likely failure: speed breaks at movement joins; workaround: for moving shots use video extension, keeping speed and ambient sound (examples; replace them with things from your own film)"
   },
   {
-   "条号": 4,
-   "拍摄顺序": 4,
-   "起": 25,
-   "止": 39,
-   "秒": 14,
-   "镜号": [
+   "clip_no": 4,
+   "shooting_order": 4,
+   "start": 25,
+   "end": 39,
+   "seconds": 14,
+   "shot_no": [
     6,
     7
    ],
-   "拍法": "分镜",
-   "首帧类别": "从上一条真帧派生",
-   "接法": "新起首帧",
-   "首帧来源": "和第 2 条同一个机位：从它的中景真帧派生",
-   "落幅": "蜻蜓在竹竿上停稳，翅膀平展，女孩虚在后面",
-   "易错": "蜻蜓落下时多出一只，或落到别处；大特写里翅膀数不对",
-   "绕法": "蜻蜓只拍从画左飞进、落定两步；大特写那一镜对着「红蜻蜓」主图",
-   "库里这一拍的通行提醒": "易错：裂纹与碎片形态失真；绕法：不生成裂变过程，只生成裂后静物（例子，换成你这条片里的东西）"
+   "method": "multi-shot",
+   "first_frame": "from-previous-real-frame",
+   "join": "new-first-frame",
+   "first_frame_source": "Same camera position as clip 2: derive from its medium real frame",
+   "end_frame": "The dragonfly settled on the pole, wings flat, the girl out of focus behind it",
+   "likely_failure": "An extra dragonfly appears as it lands, or it lands somewhere else; the wrong number of wings in the extreme close-up",
+   "workaround": "Show the dragonfly only flying in from the left and settling, two steps; the extreme close-up follows the \"red dragonfly\" key image",
+   "library_beat_notes": "Likely failure: crack and fragment shapes are distorted; workaround: do not generate the cracking process; generate only the still object after it has cracked (examples; replace them with things from your own film)"
   },
   {
-   "条号": 5,
-   "拍摄顺序": 5,
-   "起": 39,
-   "止": 45,
-   "秒": 6,
-   "镜号": [
+   "clip_no": 5,
+   "shooting_order": 5,
+   "start": 39,
+   "end": 45,
+   "seconds": 6,
+   "shot_no": [
     8
    ],
-   "拍法": "一镜",
-   "首帧类别": "从上一条真帧派生",
-   "接法": "新起首帧",
-   "首帧来源": "从第 4 条的落幅派生（蜻蜓的位置照它的）",
-   "落幅": "手放回膝盖，蜻蜓还在竹竿上",
-   "易错": "手指数目不对；手抬起的方向乱",
-   "绕法": "手只做抬起、停住、放下三步，不碰任何东西",
-   "库里这一拍的通行提醒": "易错：裂纹与碎片形态失真；绕法：不生成裂变过程，只生成裂后静物（例子，换成你这条片里的东西）"
+   "method": "single-shot",
+   "first_frame": "from-previous-real-frame",
+   "join": "new-first-frame",
+   "first_frame_source": "Derived from clip 4's end frame (the dragonfly's position follows it)",
+   "end_frame": "Her hand back on her knee, the dragonfly still on the pole",
+   "likely_failure": "The wrong number of fingers; the hand rises in the wrong direction",
+   "workaround": "The hand only rises, stops and comes down, three steps, touching nothing",
+   "library_beat_notes": "Likely failure: crack and fragment shapes are distorted; workaround: do not generate the cracking process; generate only the still object after it has cracked (examples; replace them with things from your own film)"
   },
   {
-   "条号": 6,
-   "拍摄顺序": 6,
-   "起": 45,
-   "止": 60,
-   "秒": 15,
-   "镜号": [
+   "clip_no": 6,
+   "shooting_order": 6,
+   "start": 45,
+   "end": 60,
+   "seconds": 15,
+   "shot_no": [
     9,
     10
    ],
-   "拍法": "分镜",
-   "首帧类别": "从主图派生",
-   "接法": "新起首帧",
-   "首帧来源": "雨停了，光变了：从「檐廊全景」主图派生一张雨后的（水洼、斜光），不从暴雨里的真帧派生",
-   "落幅": "镜头拉远停住：空檐廊、柱边的捕虫网、一盘西瓜，女孩在院子里的背影",
-   "易错": "后拉时檐廊的结构变样；西瓜盘凭空出现",
-   "绕法": "外婆端着盘子从屋里走出来放下；后拉的幅度小一点",
-   "库里这一拍的通行提醒": "易错：回扣物件位置对不上；绕法：复用起拍构图与定妆图，单独生成静止落幅（例子，换成你这条片里的东西）"
+   "method": "multi-shot",
+   "first_frame": "from-key-image",
+   "join": "new-first-frame",
+   "first_frame_source": "The rain has stopped and the light has changed: derive an after-rain version (puddles, low sun) from the \"porch wide shot\" key image, not from a real frame of the downpour",
+   "end_frame": "The pull-back stops: the empty porch, the net by the post, a plate of watermelon, the girl seen from behind in the yard",
+   "likely_failure": "The porch changes shape during the pull-back; the plate of watermelon appears out of nowhere",
+   "workaround": "Grandmother walks out of the house carrying the plate and puts it down; keep the pull-back small",
+   "library_beat_notes": "Likely failure: position of the called-back object does not match; workaround: reuse the Qi composition and character reference image; generate the still final frame separately (examples; replace them with things from your own film)"
   }
  ]
 }

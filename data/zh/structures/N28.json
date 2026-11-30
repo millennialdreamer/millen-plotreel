@@ -1,0 +1,208 @@
+{
+ "id": "N28",
+ "name": "文乐时代物五段组织",
+ "aliases": [
+  "初段至五段目"
+ ],
+ "kind": "skeleton",
+ "summary": "发端、事件、葛藤、舞蹈转调、大团圆五段",
+ "originator": "通行说法；江户时代人形净琉璃、文乐的时代物传统，十七至十八世纪发展",
+ "drivers": [
+  "conflict",
+  "rhythm-mood"
+ ],
+ "length_range_seconds": [
+  120,
+  21600
+ ],
+ "type_tags": [
+  "drama"
+ ],
+ "suits": [
+  "历史人情戏",
+  "舞台影像"
+ ],
+ "not_for": "现实主义短片若无音乐舞蹈表达需求，第四段可能显得中断；长篇作品也可能扩为十段以上。",
+ "rhythm_trend": "shortest-in-middle",
+ "beats": [
+  {
+   "name": "初段",
+   "position": null,
+   "function": "交代发端。",
+   "example": {
+    "film": "《美女与野兽》（Beauty and the Beast，1991）",
+    "what_happens": "序幕中，王子拒绝收留老妇，被施咒变成野兽。",
+    "source_url": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "木屋轻微吱响",
+    "ai_failure": "信物题字乱码、后续人物面貌漂移",
+    "ai_workaround": "每角固定定妆图，生5秒后裁，字后贴",
+    "why": "0—10秒先给破损信物再回静止主角，稀疏拨弦让发端可见。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "二段目",
+   "position": null,
+   "function": "事件发生，启动戏剧冲突。",
+   "example": {
+    "film": "《美女与野兽》（Beauty and the Beast，1991）",
+    "what_happens": "莫里斯迷路进入城堡，被野兽囚禁；贝儿前来寻找。",
+    "source_url": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "no-cut",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": true,
+    "sfx": "门板猛响",
+    "ai_failure": "末帧未静止，接片跳位或角色增生",
+    "ai_workaround": "先拍前条，静止真实末帧作首帧生成5秒",
+    "why": "10—20秒原画面静半拍再听门响看惊觉，撤乐让事件冲破日常。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "三段目",
+   "position": null,
+   "function": "形成主要人物的大葛藤。",
+   "example": {
+    "film": "《美女与野兽》（Beauty and the Beast，1991）",
+    "what_happens": "贝儿代父受囚；野兽暴怒赶走她，随后救她脱离狼群。",
+    "source_url": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "压抑的吸气",
+    "ai_failure": "多人争执串脸、拉扯交接造成手指畸形",
+    "ai_workaround": "双方各生5秒反打，道具只拍交接前后态",
+    "why": "20—38秒两难对象接面部反应快切，密弦乐把观众压进选择困境。",
+    "basis": "赖兹、米勒《电影剪辑技巧》第二版：情绪近景与剪辑时机（正文节选）"
+   }
+  },
+  {
+   "name": "四段目",
+   "position": null,
+   "function": "以舞蹈性场面改变气氛。",
+   "example": {
+    "film": "《美女与野兽》（Beauty and the Beast，1991）",
+    "what_happens": "贝儿与野兽在城堡共舞，紧张关系转为浪漫。",
+    "source_url": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "pull-out",
+    "cut_in": "sound-leads",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     4
+    ],
+    "pause": false,
+    "sfx": "舞鞋擦地",
+    "ai_failure": "群舞增人、旋转时衣袖与肢体粘连",
+    "ai_workaround": "单人整身基本步生成5秒，旁人留画外",
+    "why": "38—50秒明亮三味线先入0.4秒接整身舞，拉开空间让悲压松动。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "五段目",
+   "position": null,
+   "function": "进入大团圆式收束。",
+   "example": {
+    "film": "《美女与野兽》（Beauty and the Beast，1991）",
+    "what_happens": "贝儿表白解除诅咒，王子和仆人恢复人形，众人举办舞会。",
+    "source_url": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "dissolve",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     4,
+     6
+    ],
+    "pause": false,
+    "sfx": "归来的脚步",
+    "ai_failure": "团圆群像换脸、拥抱时身体相互穿透",
+    "ai_workaround": "同定妆图各生5秒单人反应，避免拥抱",
+    "why": "50—60秒短叠化回共同地标再看各人释然，箫声收句确认团圆。",
+    "basis": "经验"
+   }
+  }
+ ],
+ "how_to_compress": "60秒：前三段合成遭遇与抉择，舞蹈段化为一个表现情绪的动作，再给结局；15秒：只保留葛藤、一次仪式动作、结局。绝不能删情感葛藤；舞蹈可极短，不能伪称所有文乐均如此。",
+ "common_mistakes": [
+  "把世话物也硬分五段",
+  "五段只换成现代五幕名字",
+  "省掉转调只剩不断加压"
+ ],
+ "ai_video_notes": "舞蹈段的中段动作最易失稳。以手、衣摆、脚步各3—5秒剪接，保持动作方向与服装；主冲突由单人近景承担。",
+ "related": "像五幕式，但第四段有特定舞蹈转调职责，第三段突出人情葛藤；不等同于弗赖塔格五部分。",
+ "sources": [
+  {
+   "title": "文乐的剧目与剧的构成（文楽への誘い：演目），日本艺术文化振兴会",
+   "url": "https://www2.ntj.jac.go.jp/unesco/bunraku/jp/play/index.html",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "日本艺术文化振兴会《文乐的演目：剧的构成》",
+   "url": "https://www2.ntj.jac.go.jp/unesco/bunraku/jp/play/index.html"
+  },
+  {
+   "title": "赖兹、米勒《电影剪辑技巧》第二版：情绪近景与剪辑时机（正文节选）",
+   "url": "https://www.slideshare.net/slideshow/the-technique-of-film-editing-2nd-edition-karel-reisz-gavin-millar/279615978"
+  }
+ ]
+}

@@ -1,47 +1,47 @@
 {
- "编号": "N13",
- "名": "电视动画前后半场分段",
- "别名": [
-  "前半场／后半场",
-  "广告眼分隔的双段"
+ "id": "N13",
+ "name": "TV Anime Two-Part Split (Zenpan/Kōhan)",
+ "aliases": [
+  "First half / second half",
+  "Two parts divided by the ad eyecatch"
  ],
- "种类": "加料",
- "一句话": "用广告眼切开两段，前段留事后段接续",
- "提出者": "通行说法；日本电视动画的播出与制作惯例",
- "推动": [
-  "节奏情绪"
+ "kind": "addon",
+ "summary": "Split the episode in two at the ad eyecatch; the first part leaves something for the second part to pick up.",
+ "originator": "Common usage; broadcast and production convention of Japanese TV anime",
+ "drivers": [
+  "rhythm-mood"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   60,
   1800
  ],
- "类型标签": [
-  "戏",
-  "广告"
+ "type_tags": [
+  "drama",
+  "ad"
  ],
- "适合类型": [
-  "电视动画",
-  "单元冒险"
+ "suits": [
+  "TV anime",
+  "episodic adventure"
  ],
- "不适合": "不能把播出包装当完整剧情结构；两段时长及有无前引子、后附段因节目而异。 同样，韩剧十六集规格与动画三话说法不能仅凭集数推导出通用节拍；本次未将其另列为可靠固定骨架。",
- "短片怎么压": "60秒：用一个视觉分隔点转入后果，不必放片头片尾；15秒：删除全部节目包装，只保留前因后果。绝不能删跨分隔点的行动关联。",
- "常见用错": [
-  "以为前后场必须等长",
-  "把三话切当普遍编剧定律",
-  "强行凑片头片尾填时长"
+ "not_for": "Do not treat broadcast packaging as a complete plot structure; the length of the two parts and whether there is a pre-title teaser or a tag section differ by programme. Likewise, the sixteen-episode format of Korean dramas and the anime “three-episode” claim cannot yield a universal beat pattern from episode count alone; this edition has not listed them as a reliable fixed skeleton.",
+ "how_to_compress": "60 seconds: use one visual dividing point to move into the consequence, with no need for opening or closing titles; 15 seconds: delete all programme packaging and keep only cause and consequence. Never cut the action link across the dividing point.",
+ "common_mistakes": [
+  "Assuming the two halves must be equal in length",
+  "Treating the three-episode cut as a universal screenwriting law",
+  "Forcing in opening or ending titles to fill the running time"
  ],
- "AI视频要注意": "后半场重新生成时容易改变服饰、站位。分隔前后都保留同一场景参考和道具状态，用同一音轨跨接。",
- "和谁像": "像分章，但它首先是广告与制作分段；日语资料中的三话分组是评论者对部分作品的分析，不等于第三话必须反转。",
- "出处": [
+ "ai_video_notes": "Regenerating the second half easily changes costumes and positions. Keep the same scene reference and prop state before and after the divide, and bridge it with the same audio track.",
+ "related": "Like chaptering, but it is first of all an ad and production split; the three-episode grouping in Japanese sources is some critics' analysis of certain works, and does not mean the third episode must have a reversal.",
+ "sources": [
   {
-   "标题": "动画制作备忘：“分段”（パート）",
-   "网址": "https://w.atwiki.jp/aniken/pages/521.html",
-   "核对过": true
+   "title": "Anime production note: “Part” (パート)",
+   "url": "https://w.atwiki.jp/aniken/pages/521.html",
+   "checked": true
   },
   {
-   "标题": "第19话“神回”法则？对动画剧本构成的作品分析（第19話“神回”の法則が誕生!?）",
-   "网址": "https://lp.p.pia.jp/article/news/172966/index.html",
-   "核对过": true
+   "title": "Is the Episode 19 “God Episode” Rule Born? Analysis of Works on Anime Script Construction (第19話“神回”の法則が誕生!?)",
+   "url": "https://lp.p.pia.jp/article/news/172966/index.html",
+   "checked": true
   }
  ]
 }

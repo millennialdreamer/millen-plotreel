@@ -1,0 +1,42 @@
+{
+ "id": "N44",
+ "name": "分支—瓶颈",
+ "aliases": [
+  "分岔后汇流并保存状态"
+ ],
+ "kind": "archetype",
+ "summary": "让路线周期汇流，同时保存早先选择的后果",
+ "originator": "萨姆·卡博·阿什韦尔（Sam Kabo Ashwell）；2015年整理命名既有选择叙事模式",
+ "drivers": [
+  "desire",
+  "conflict"
+ ],
+ "length_range_seconds": [
+  30,
+  14400
+ ],
+ "type_tags": [
+  "drama"
+ ],
+ "suits": [
+  "互动电影",
+  "选择小说",
+  "叙事游戏"
+ ],
+ "not_for": "所有选择汇流后完全失效时，应承认只是受限线性路径，不能承诺持续改变。",
+ "how_to_compress": "60秒：一次选择、两段不同经历、同一汇流事件但状态不同；15秒：两个选择各给一个差异结果，省略第二轮分支。绝不能删状态差异；单线播放版只演其中一路。",
+ "common_mistakes": [
+  "汇流就清空全部选择",
+  "分支只换一句台词",
+  "不追踪条件造成逻辑冲突"
+ ],
+ "ai_video_notes": "分支汇流时服饰、伤势和持物最易错。为每条状态单独列参考图，公共镜头避开会变的部位，差异用可控特写补出。",
+ "related": "像多线并进，但同一次观看只经历选择的一条路线；分支会重合且历史选择仍改变后果。",
+ "sources": [
+  {
+   "title": "选择类游戏的标准模式（Standard Patterns in Choice-Based Games），萨姆·卡博·阿什韦尔，2015年1月26日",
+   "url": "https://heterogenoustasks.wordpress.com/2015/01/26/standard-patterns-in-choice-based-games/",
+   "checked": true
+  }
+ ]
+}

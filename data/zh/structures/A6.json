@@ -1,0 +1,317 @@
+{
+ "id": "A6",
+ "name": "八序列",
+ "aliases": [
+  "八段式（Eight-Sequence Structure）",
+  "序列方法（Sequence Approach）"
+ ],
+ "kind": "skeleton",
+ "summary": "把长片拆成八个各有张力和小结局的戏剧单元。",
+ "originator": "弗兰克·丹尼尔（Frank Daniel），通行说法；保罗·古利诺（Paul Joseph Gulino）2004年著书系统化",
+ "drivers": [
+  "rhythm-mood",
+  "conflict"
+ ],
+ "length_range_seconds": [
+  1200,
+  9000
+ ],
+ "type_tags": [
+  "drama",
+  "short-drama"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "长片",
+  "类型片",
+  "悬疑",
+  "犯罪"
+ ],
+ "not_for": "15秒广告或不靠因果推进的诗电影；每段都需要独立目标和结果，篇幅太短会碎裂。",
+ "rhythm_trend": "shortest-in-middle",
+ "first_shot_max_seconds": 3,
+ "beats": [
+  {
+   "name": "序列一",
+   "position": null,
+   "function": "建立主角、常态和将要爆发的问题。",
+   "example": {
+    "film": "《星球大战》（Star Wars, 1977）",
+    "what_happens": "莉娅把死星图纸交给R2；卢克买下机器人并看见求救影像。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "改了：补正为死星图纸，并明确卢克看见求救影像"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "闹钟骤响",
+    "ai_failure": "人物脸型和室内陈设漂移",
+    "ai_workaround": "单条生5–15秒；同定妆图；单人推镜",
+    "why": "先用主角受困的可见细节抓人，再交代日常秩序。",
+    "basis": "八序列结构：每个序列作为带张力与解决的戏剧单元"
+   }
+  },
+  {
+   "name": "序列二",
+   "position": null,
+   "function": "把人物推入第一幕末的不可逆承诺。",
+   "example": {
+    "film": "《星球大战》（Star Wars, 1977）",
+    "what_happens": "帝国军杀害卢克的叔叔婶婶、焚毁农场；他决定随欧比旺离开。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "手机震动",
+    "ai_failure": "屏幕文字乱码、手指畸变",
+    "ai_workaround": "单条生5–15秒；同定妆图；屏幕后期加字",
+    "why": "先听见打断常态的信号，再看主角意识到无法回避。",
+    "basis": "默奇《眨眼之间》：剪辑六要素"
+   }
+  },
+  {
+   "name": "序列三",
+   "position": null,
+   "function": "展开新世界的第一轮追求与阻力。",
+   "example": {
+    "film": "《星球大战》（Star Wars, 1977）",
+    "what_happens": "卢克一行在莫斯艾斯利雇韩和丘巴卡，乘千年隼逃离塔图因。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "改了：补正为逃离塔图因，而非笼统的帝国追击"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
+    ],
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "脚步踩水",
+    "ai_failure": "行进方向与步态跳变",
+    "ai_workaround": "单条生5–15秒；同定妆图；单人单向行走",
+    "why": "空间突然打开，把进入新世界的行动感交给观众。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "序列四",
+   "position": null,
+   "function": "以中点前后的阶段性高潮改变目标或局势。",
+   "example": {
+    "film": "《星球大战》（Star Wars, 1977）",
+    "what_happens": "众人抵达后发现奥德朗已被死星摧毁，千年隼随即被牵引光束捕获。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "改了：调正奥德朗毁灭与被捕获的先后"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "whip",
+    "cut_in": "whip-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     3
+    ],
+    "pause": false,
+    "sfx": "金属撞击",
+    "ai_failure": "冲击动作变形、镜头中段自切",
+    "ai_workaround": "单条5–15秒；同定妆图；撞后定住再接",
+    "why": "在阶段性胜利或真相点骤停，给目标翻面留出冲击。",
+    "basis": "八序列结构：每个序列作为带张力与解决的戏剧单元"
+   }
+  },
+  {
+   "name": "序列五",
+   "position": null,
+   "function": "让中点后的新目标带来更复杂的行动。",
+   "example": {
+    "film": "《星球大战》（Star Wars, 1977）",
+    "what_happens": "卢克、韩和丘巴卡潜入死星拘留区，救出将被处决的莉娅。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "track",
+    "cut_in": "match-cut",
+    "music": "bed",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "衣料摩擦",
+    "ai_failure": "移动方向和人物位置不连续",
+    "ai_workaround": "单条生5–15秒；同定妆图；静止落幅接末帧",
+    "why": "沿同一视觉方向转入新策略，让目标变化清晰可读。",
+    "basis": "默奇《眨眼之间》：剪辑六要素"
+   }
+  },
+  {
+   "name": "序列六",
+   "position": null,
+   "function": "加剧反作用力，把成功推向失败或代价。",
+   "example": {
+    "film": "《星球大战》（Star Wars, 1977）",
+    "what_happens": "欧比旺为让众人逃离而死于维达剑下；帝国用追踪器锁定雅文四号。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "extreme-close-up"
+    ],
+    "camera": "handheld",
+    "cut_in": "jump-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     1,
+     3
+    ],
+    "pause": false,
+    "sfx": "急促喘息",
+    "ai_failure": "手持抖动失控、表情漂移",
+    "ai_workaround": "单条生5–15秒；同定妆图；视频续写保运动声",
+    "why": "压缩失败链条，让代价连续涌来并把观众推向低点。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "序列七",
+   "position": null,
+   "function": "发动最后方案并聚集高潮压力。",
+   "example": {
+    "film": "《星球大战》（Star Wars, 1977）",
+    "what_happens": "反抗军根据图纸发现排热口弱点，战机编队攻击逼近雅文的死星。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "改了：补足图纸发现弱点与最后方案的发动"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "medium"
+    ],
+    "camera": "push-in",
+    "cut_in": "sound-leads",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": true,
+    "sfx": "门锁咔哒",
+    "ai_failure": "双人同框和交接物体不稳",
+    "ai_workaround": "单条5–15秒；同定妆图；单人备道具",
+    "why": "短暂停顿后让新方案落地，把高潮压力集中到主角身上。",
+    "basis": "八序列结构：每个序列作为带张力与解决的戏剧单元"
+   }
+  },
+  {
+   "name": "序列八",
+   "position": null,
+   "function": "完成高潮、收束后果和新秩序。",
+   "example": {
+    "film": "《星球大战》（Star Wars, 1977）",
+    "what_happens": "韩回援，卢克以原力命中排热口摧毁死星；莉娅授予二人勋章。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
+    ],
+    "camera": "pull-out",
+    "cut_in": "match-cut",
+    "music": "out",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     3,
+     6
+    ],
+    "pause": true,
+    "sfx": "远处鸟鸣",
+    "ai_failure": "新旧空间细节错位",
+    "ai_workaround": "单条5–15秒；同定妆图；推后定住接",
+    "why": "用开场呼应的构图收束后果，让新秩序一眼成立。",
+    "basis": "默奇《眨眼之间》：剪辑六要素"
+   }
+  }
+ ],
+ "how_to_compress": "60秒将八段压成四个双序列：问题/承诺、尝试/反转、代价/方案、高潮/余波；15秒不宜保留八段，改为单个序列的目标—阻碍—结果。绝不能删每一段的“结果改变下一段目标”。",
+ "common_mistakes": [
+  "把八序列当八等长场景",
+  "每段没有自己的目标和临时结局",
+  "误以为它独立于三幕而忘记2—4—2的宏观分布"
+ ],
+ "ai_video_notes": "每序列都换地点会让成本和连续性失控；每两序列复用一个主场景和可追踪关键物，再用字幕或声音桥转场。",
+ "related": "最像三幕式；其常见分布是2—4—2，差别是它要求每个序列像小电影一样有局部张力与结局。",
+ "sources": [
+  {
+   "title": "《电影编剧：序列方法》（Screenwriting: The Sequence Approach）",
+   "url": "https://www.bloomsbury.com/us/screenwriting-9798765104644/",
+   "checked": true
+  },
+  {
+   "title": "Sequence (filmmaking)",
+   "url": "https://en.wikipedia.org/wiki/Sequence_(filmmaking)",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "八序列结构：每个序列作为带张力与解决的戏剧单元",
+   "url": "https://www.studiobinder.com/blog/8-sequence-structure/"
+  },
+  {
+   "title": "默奇《眨眼之间》：剪辑六要素",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+  },
+  {
+   "title": "TikTok 短视频最佳实践：开头几秒抓注意力",
+   "url": "https://ads.tiktok.com/business/en-AU/blog/tiktok-short-video-best-practice"
+  }
+ ]
+}

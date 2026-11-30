@@ -1,38 +1,42 @@
-# 参与
+# Contributing
 
-最有用的三种贡献：**纠正一条**、**补一个真片例子**、**加一个结构**。
+The three most useful contributions: **correct an entry**, **add a real film example**, **add a structure**. Chinese version: [zh/CONTRIBUTING.zh.md](zh/CONTRIBUTING.zh.md).
 
-## 纠正或补充
+## Every entry exists twice
 
-每个结构是 `data/structures/<编号>.json` 一个文件。直接改，然后：
+Each structure is one file in English, `data/structures/<id>.json`, and one in Chinese, `data/zh/structures/<id>.json`. Both use the same English field names and the same codes for fixed values (`kind`, `drivers`, `type_tags`, `shot_size`, `cut_in`, `music` …; the full list is `scripts/terms.json`). Only the text differs. Change the English file first, then the Chinese one; if you cannot write Chinese, say so in the pull request and someone will do it. `build.py` checks that the two agree: same ids, same fields, same number of beats and list items, identical codes, numbers and URLs.
 
 ```bash
-python3 scripts/build.py      # 检查格式，重新生成 docs/STRUCTURES.md
-python3 scripts/selftest.py   # 确认没改坏
+python3 scripts/build.py      # checks both libraries and their parity; regenerates docs/STRUCTURES.md and docs/STRUCTURES.zh.md
+python3 scripts/selftest.py   # makes sure nothing broke
 ```
 
-- 改节拍名、顺序、位置：请在 PR 里给出处（原书章节或原作者的文章）。
-- 真片例子：写清这一拍在那部片里具体是哪场戏，附一个能查到剧情的网址（`出处网址`）。拿不准就不要写，空着比编的好。
-- 「通行做法」（`制作` 那一格）是经验，不是定论。你有不同的做法欢迎改，写上 `依据`。
+## Correcting or adding
 
-## 加一个结构
+- Changing beat names, order or positions: cite a source in the pull request (a chapter of the original book or the author's own article).
+- Film examples: say exactly which scene of that film this beat is, with a URL where the plot can be checked (`source_url`). If you are not sure, leave it out: empty is better than invented.
+- The usual practice (`craft`) is a rule of thumb, not a ruling. If you work differently, change it and fill in `basis`.
 
-1. 先确认它不是库里某一条换了个名字（搜 `docs/STRUCTURES.md`）。
-2. 复制一条种类相同的文件当模板，编号用 `N` 加下一个数字。
-3. `build.py` 会拦的：缺 `编号`（要和文件名一样）、`名`、`一句话`，`种类` 不是骨架 / 加料 / 原型，`推动` 不在词表里；骨架缺 `适合片长秒` 或少于两拍 `节拍`、拍名空或重复；出处的 `网址` 不是 http(s) 链接（书名章节写进 `标题`）。
-   审 PR 时还要的：`出处`（没有就说明是通行说法）；骨架的 `类型标签`，每拍的 `作用`。
-4. 词表（推动、类型、景别、运镜、切法、音乐、节奏走势）在 `scripts/common.py` 开头，AI 分条的接法在 `scripts/build.py` 开头，只能用里面的词。
-5. 用自己的话写，不要大段照搬原书。
+## Adding a structure
 
-## 改程序
+1. Check that it is not an entry already in the library under another name (search `docs/STRUCTURES.md`).
+2. Copy an entry of the same kind as a template; number it `N` plus the next free number.
+3. `build.py` rejects: a missing `id` (must equal the file name), `name` or `summary`; a `kind` other than skeleton / addon / archetype; `drivers` outside the vocabulary; a skeleton without `length_range_seconds` or with fewer than two `beats`, or with empty or duplicate beat names; a source `url` that is not an http(s) link (put book chapters in `title`).
+   Reviewers also want: `sources` (or a note that it is common usage); a skeleton's `type_tags`; each beat's `function`.
+4. Fixed values come from the vocabularies in `scripts/terms.json` (`values`); use only those codes.
+5. Write in your own words; do not copy long passages from the book.
 
-- 零依赖是硬规矩：只用 Python 标准库，量视频只用 ffmpeg。
-- 每个新检查都要在 `scripts/selftest.py` 里有一条「拦得住」的测试。
-- 报错和提示用大白话，告诉人下一步怎么办。
-- 任何「不过」都要留一个写理由就能越过去的口子：这个工具是提醒，不是把片子做成一个样。
+## Changing the programs
 
-## 不收的
+- Zero dependencies is a hard rule: Python standard library only, video through ffmpeg and ffprobe only.
+- Every sentence a program prints goes in `scripts/messages.json`, in English and Chinese, with the same `{placeholders}`; code uses `t("<program>.<id>")`. No Chinese text or full-width punctuation in the code.
+- Inside the programs, field names and fixed values are English (`scripts/terms.json`). Read files with `read_json`/`read_answer` (they accept either language) and write them with `dump_json` (it writes the user's language).
+- Every new check needs a test in `scripts/selftest.py` showing that it catches the problem.
+- Messages use plain words and tell the user what to do next.
+- Every check that can fail must leave a way past it with a written reason. The tool reminds; it does not force every film into one shape.
 
-- 只在某一家平台、某一个模型上才成立的规矩（放你自己的 `local/` 里）。
-- 逐镜复刻某条具体视频的数据。
-- 没有出处、又不是通行说法的「独家公式」。
+## Not accepted
+
+- Rules that only hold on one platform or one model (keep those in your own `local/`).
+- Data for copying a specific video shot by shot.
+- "Secret formulas" with no source that are not common practice either.

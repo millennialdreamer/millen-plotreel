@@ -1,0 +1,199 @@
+{
+ "id": "D4",
+ "name": "罗生门式",
+ "aliases": [
+  "互斥证词式",
+  "同一事件的多视角叙事"
+ ],
+ "kind": "skeleton",
+ "summary": "让不同讲述者重述同一事件，借矛盾动摇观众判断。",
+ "originator": "黑泽明（黒澤明）与桥本忍（橋本忍），1950年以《罗生门》（羅生門）确立这一称谓的电影范例。",
+ "drivers": [
+  "surprise",
+  "conflict"
+ ],
+ "length_range_seconds": [
+  25,
+  9000
+ ],
+ "type_tags": [
+  "suspense",
+  "drama"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "悬疑",
+  "法庭剧",
+  "伦理剧",
+  "记忆题材"
+ ],
+ "not_for": "几位讲述者对关键行动完全一致，也没有可辨认的利益或盲点，重演只会消耗片长。",
+ "rhythm_trend": "free",
+ "first_shot_max_seconds": 3,
+ "beats": [
+  {
+   "name": "城门下提出疑案",
+   "position": null,
+   "function": "先确定需要解释的是哪件事。后续按影片节目资料和评论所述的证词顺序推进。",
+   "example": {
+    "film": "《罗生门》（羅生門，1950）",
+    "what_happens": "大雨中，下人跑进罗生门，樵夫和行脚僧向他讲起林中武士之死。",
+    "source_url": "https://thesuccessfulscreenwriter.com/wp-content/uploads/Rashomon-Continuity-Script.pdf",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "wide",
+     "medium"
+    ],
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     6
+    ],
+    "pause": false,
+    "sfx": "暴雨砸瓦",
+    "ai_failure": "雨幕和古装纹理闪变",
+    "ai_workaround": "少人固定机位，单条5-15秒",
+    "why": "先用风雨和疑案建立共同现场，给证词提供稳定参照。",
+    "basis": "Rashomon (1950) | BFI"
+   }
+  },
+  {
+   "name": "三名当事人的矛盾证词",
+   "position": null,
+   "function": "让观众在相互抵触的解释中不断修改判断，并注意讲述者怎样维护自己的形象。",
+   "example": {
+    "film": "《罗生门》（羅生門，1950）",
+    "what_happens": "多襄丸称决斗杀人，妻子称昏倒后醒见丈夫胸口插刀，武士借巫女称自尽。",
+    "source_url": "https://en.wikipedia.org/wiki/Rashomon",
+    "check_note": "改了：妻子说自己曾昏倒，醒来才发现丈夫胸口插刀"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "handheld",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     7
+    ],
+    "pause": false,
+    "sfx": "林间风声",
+    "ai_failure": "证词人物和森林动作难稳定",
+    "ai_workaround": "证词分开生成，单条5-15秒",
+    "why": "每次硬切改写同一动作的视角，逼观众重估讲述者。",
+    "basis": "Rashomon · The Fifth Desk"
+   }
+  },
+  {
+   "name": "樵夫给出第四种说法",
+   "position": null,
+   "function": "再动摇一次已形成的判断，并把可信度的问题转向看似中立的证人。",
+   "example": {
+    "film": "《罗生门》（羅生門，1950）",
+    "what_happens": "樵夫在城门下承认目睹决斗，画面里多襄丸与武士打得狼狈不堪。",
+    "source_url": "https://en.wikipedia.org/wiki/Rashomon",
+    "check_note": "改了：压缩表述并写明画面里的决斗双方"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "pull-out",
+    "cut_in": "sound-leads",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     4,
+     7
+    ],
+    "pause": true,
+    "sfx": "雨滴落地",
+    "ai_failure": "双人打斗容易肢体融合",
+    "ai_workaround": "单人反应特写，单条5-15秒",
+    "why": "声音先入后慢慢揭示证人，延长怀疑而非立即定案。",
+    "basis": "Rashomon · The Fifth Desk"
+   }
+  },
+  {
+   "name": "尾声：弃婴",
+   "position": null,
+   "function": "在现场行动中收束影片对人的判断，让结尾有落点。",
+   "example": {
+    "film": "《罗生门》（羅生門，1950）",
+    "what_happens": "城门下发现弃婴，樵夫主动提出把孩子带回家抚养。",
+    "source_url": "https://en.wikipedia.org/wiki/Rashomon",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     4,
+     8
+    ],
+    "pause": false,
+    "sfx": "婴儿啼哭",
+    "ai_failure": "抱婴手部与多人交接失真",
+    "ai_workaround": "襁褓特写，避交接，单条5-15秒",
+    "why": "从争辩转成可见的照料行动，让伦理判断落在选择上。",
+    "basis": "Rashomon (1950) | BFI"
+   }
+  }
+ ],
+ "how_to_compress": "60秒把开场疑案并入第一份证词，共留两三个版本，把第四证词功能并入最后一版。15秒缩成同一动作的两个互斥版本，再给一帧能动摇判断的线索。可删审问过程和独立尾声，绝不能删可比较的矛盾点。",
+ "common_mistakes": [
+  "换机位或滤镜却保留完全相同的关键行动",
+  "不同版本共用全知叙述，观众分不清是谁在讲",
+  "让终局证词凭空压倒其他版本，先前积累的证据没有作用"
+ ],
+ "ai_video_notes": "最容易在第二个版本失去可比性。先做同一场景、关键物和人物位置的参考画面，各版只改一个关键动作或归属；叙述与事件分开拍。",
+ "related": "D6 时间循环。同一段画面在D4代表几种说法，在D6代表多个真实发生的轮次。",
+ "sources": [
+  {
+   "title": "日本国立电影资料馆《罗生门》（羅生門）修复版节目页",
+   "url": "https://www.nfaj.go.jp/program/academy202212-16/",
+   "checked": true
+  },
+  {
+   "title": "角川《罗生门：数码完整版》（羅生門 デジタル完全版）",
+   "url": "https://www.kadokawa.co.jp/product/video1022/",
+   "checked": true
+  },
+  {
+   "title": "标准收藏《罗生门》（Rashomon）",
+   "url": "https://www.criterion.com/current/posts/920",
+   "checked": true
+  },
+  {
+   "title": "英国电影协会《罗生门》放映说明（Rashomon - BFI Southbank Programme Notes）",
+   "url": "https://bfidatadigipres.github.io/re-releases/2023/01/06/rashomon/",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "Rashomon (1950) | BFI",
+   "url": "https://www.bfi.org.uk/film/878cd0fa-33da-547a-b128-84cec508f7da/rashomon"
+  },
+  {
+   "title": "Rashomon · The Fifth Desk",
+   "url": "https://www.thefifthdesk.org/work/rashomon/"
+  }
+ ]
+}

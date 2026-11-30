@@ -1,0 +1,279 @@
+{
+ "id": "F8",
+ "name": "品牌七步",
+ "aliases": [
+  "StoryBrand 七要素",
+  "SB7"
+ ],
+ "kind": "skeleton",
+ "summary": "依次呈现角色、问题、向导、计划、行动号召，并展示成功与失败两种后果。",
+ "originator": "唐纳德·米勒（Donald Miller），2017年前后；《Building a StoryBrand》",
+ "drivers": [
+  "desire",
+  "conflict"
+ ],
+ "length_range_seconds": [
+  15,
+  180
+ ],
+ "type_tags": [
+  "ad"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "品牌短片",
+  "产品广告",
+  "服务介绍"
+ ],
+ "not_for": "人物关系复杂、没有明确行动转化目标的剧情片；品牌模板容易压扁人物弧光。",
+ "rhythm_trend": "free",
+ "first_shot_max_seconds": 3,
+ "beats": [
+  {
+   "name": "角色",
+   "position": null,
+   "function": "让观众认出故事主角及其想要的东西。",
+   "example": {
+    "film": "《黑客帝国》（The Matrix，1999）",
+    "what_happens": "程序员兼黑客尼奥追查“矩阵”究竟是什么。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Matrix",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "钥匙轻响",
+    "ai_failure": "脸部漂移，目标物品变形",
+    "ai_workaround": "单条5秒；全片同定妆图锁脸；目标物单拍",
+    "why": "先认出主角和目标，观众才知道接下来该关心什么。",
+    "basis": "THE STORYBRAND FRAMEWORK"
+   }
+  },
+  {
+   "name": "问题",
+   "position": null,
+   "function": "具体化主角面临的障碍。",
+   "example": {
+    "film": "《黑客帝国》（The Matrix，1999）",
+    "what_happens": "特工追捕尼奥，并在审讯中把追踪器植入他体内。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Matrix",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "pull-out",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "物件磕碰",
+    "ai_failure": "物件比例跳变，画面文字乱码",
+    "ai_workaround": "单条5秒静拍；同定妆图；文字后期合成",
+    "why": "从目标匹配切到障碍证据，把抽象问题压成眼前阻挡。",
+    "basis": "IN THE BLINK OF AN EYE — THE RULE OF SIX"
+   }
+  },
+  {
+   "name": "遇见向导",
+   "position": null,
+   "function": "品牌以理解问题且有能力的向导身份出现。",
+   "example": {
+    "film": "《黑客帝国》（The Matrix，1999）",
+    "what_happens": "崔妮蒂带尼奥见莫菲斯；莫菲斯相信他是“救世主”。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Matrix",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "medium"
+    ],
+    "camera": "track",
+    "cut_in": "sound-leads",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "脚步靠近",
+    "ai_failure": "双人同框肢体粘连",
+    "ai_workaround": "单条5秒；分拍两人单人镜头；同定妆图锁脸",
+    "why": "先听见再看到向导，用单人反应镜头避免关系信息挤在一帧。",
+    "basis": "THE STORYBRAND FRAMEWORK"
+   }
+  },
+  {
+   "name": "得到计划",
+   "position": null,
+   "function": "给出可执行的解决步骤。",
+   "example": {
+    "film": "《黑客帝国》（The Matrix，1999）",
+    "what_happens": "莫菲斯给出红蓝药选择：红药揭开矩阵真相，蓝药回归原生活。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Matrix",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "笔尖划纸",
+    "ai_failure": "步骤文字错乱，手写动作变形",
+    "ai_workaround": "单条5秒静拍；步骤卡文字后期叠加",
+    "why": "用编号卡片逐条呈现步骤，观众能看懂也能复述。",
+    "basis": "THE STORYBRAND FRAMEWORK"
+   }
+  },
+  {
+   "name": "行动号召",
+   "position": null,
+   "function": "明确要求主角采取行动。",
+   "example": {
+    "film": "《黑客帝国》（The Matrix，1999）",
+    "what_happens": "尼奥选择吞下红药，从培养舱醒来并加入莫菲斯一行。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Matrix",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "确认提示音",
+    "ai_failure": "按钮乱码，手指点击错位",
+    "ai_workaround": "单条5秒静拍；界面与行动文字后期合成",
+    "why": "明确一个可执行动作，静镜给观众读清并照做的时间。",
+    "basis": "THE STORYBRAND FRAMEWORK"
+   }
+  },
+  {
+   "name": "成功",
+   "position": null,
+   "function": "展示问题解决后的理想结果。",
+   "example": {
+    "film": "《黑客帝国》（The Matrix，1999）",
+    "what_happens": "复活后的尼奥看懂代码，轻易摧毁史密斯并逃离矩阵。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Matrix",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
+    ],
+    "camera": "pull-out",
+    "cut_in": "dissolve",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "松气轻笑",
+    "ai_failure": "前后空间不连贯，表情过度",
+    "ai_workaround": "单条5秒静拍；同定妆图；取真实末帧接续",
+    "why": "从动作后状态拉开看到完整结果，让成功有可感知的画面。",
+    "basis": "THE STORYBRAND FRAMEWORK"
+   }
+  },
+  {
+   "name": "失败",
+   "position": null,
+   "function": "展示不采取行动可能恶化的后果。",
+   "example": {
+    "film": "《黑客帝国》（The Matrix，1999）",
+    "what_happens": "史密斯在地铁后杀死尼奥，直观呈现对抗失败的代价。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Matrix",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "extreme-close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": true,
+    "sfx": "滴答声",
+    "ai_failure": "灾难后果夸张，物件形态突变",
+    "ai_workaround": "单条5秒；同定妆图；障碍与后果物件分拍",
+    "why": "用短促反例提醒代价，和成功画面形成清楚对照。",
+    "basis": "THE STORYBRAND FRAMEWORK"
+   }
+  }
+ ],
+ "how_to_compress": "60秒保留问题、向导/计划、行动号召和成功结果；15秒用一句问题、一镜解决方案、一句行动号召压缩，行动号召不可删。",
+ "common_mistakes": [
+  "把品牌写成英雄、客户反而成配角",
+  "把问题说得空泛",
+  "只喊购买却没有计划或可信结果"
+ ],
+ "ai_video_notes": "人物一致性弱时避免依靠连续表演传递七步；用产品、问题物件和结果的独立短镜头，并用字幕或旁白衔接。",
+ "related": "像英雄旅程，但此结构服务于品牌信息，客户是主角、品牌是向导，且以行动转化为目标。",
+ "sources": [
+  {
+   "title": "StoryBrand Framework — Seven Key Elements",
+   "url": "https://story-brand-downloads.s3.us-west-1.amazonaws.com/StoryBrand_Messaging_Framework.pdf",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "THE STORYBRAND FRAMEWORK",
+   "url": "https://story-brand-downloads.s3.us-west-1.amazonaws.com/StoryBrand_Messaging_Framework.pdf"
+  },
+  {
+   "title": "Video Advertising Guide for Small Businesses | TikTok for Business",
+   "url": "https://ads.tiktok.com/business/en/guides/video-advertising-guide?redirected=1"
+  },
+  {
+   "title": "IN THE BLINK OF AN EYE — THE RULE OF SIX",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+  }
+ ]
+}

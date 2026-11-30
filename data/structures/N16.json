@@ -1,42 +1,42 @@
 {
- "编号": "N16",
- "名": "换地图重置",
- "别名": [
-  "空间阶梯重开"
+ "id": "N16",
+ "name": "Map-Change Reset",
+ "aliases": [
+  "Spatial-ladder restart"
  ],
- "种类": "加料",
- "一句话": "阶段完成后换空间重排实力、规则与关系",
- "提出者": "通行说法；中文网文的超长连载手法，二十一世纪以来常见",
- "推动": [
-  "欲望",
-  "意外"
+ "kind": "addon",
+ "summary": "After a stage is completed, change the space and rearrange power, rules and relationships.",
+ "originator": "Common usage; an ultra-long-serial technique of Chinese web fiction, common since the 21st century",
+ "drivers": [
+  "desire",
+  "surprise"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   60,
   172800
  ],
- "类型标签": [
-  "戏"
+ "type_tags": [
+  "drama"
  ],
- "适合类型": [
-  "玄幻",
-  "冒险连载",
-  "职业成长"
+ "suits": [
+  "xuanhuan (Chinese fantasy)",
+  "serialized adventure",
+  "career growth"
  ],
- "不适合": "新空间没有改变约束、只换地名时属于注水，不宜靠地图维持新鲜感。",
- "短片怎么压": "60秒：旧地成为强者、进入新地失效、发现新门槛；15秒：同一能力在两个地点效果相反。绝不能删新规则对旧优势的改写；可删旅行过程。",
- "常见用错": [
-  "换名不换规则",
-  "清空旧人物和情感债",
-  "每次把主角实力无理由归零"
+ "not_for": "When the new space changes no constraints and only the place name changes, it is padding; do not rely on the map to keep things fresh.",
+ "how_to_compress": "60 s: strong in the old place, the ability fails on entering the new place, a new threshold is discovered; 15 s: the same ability has opposite effects in two places. The new rules' rewriting of the old advantage must never be cut; the travel can be cut.",
+ "common_mistakes": [
+  "Changing the names but not the rules",
+  "Wiping out the old characters and emotional debts",
+  "Zeroing the protagonist's power every time without reason"
  ],
- "AI视频要注意": "换地图最易连人物也换样。固定主角参考，新环境先单独生成建立镜头，再拍同服饰角色面对一个新限制。",
- "和谁像": "像串珠或分章，但关键是能力秩序和关系网络重置；章节改变本身不构成换地图。",
- "出处": [
+ "ai_video_notes": "A map change most easily changes the character's look too. Fix the protagonist reference; generate the new environment's establishing shot separately first, then shoot the same-costume character facing one new restriction.",
+ "related": "Like a string-of-beads or chaptered structure, but the key is that the order of abilities and the network of relationships are reset; a change of chapters alone is not a map change.",
+ "sources": [
   {
-   "标题": "时空拓展、功能转换与媒介变革：中国网络小说的“长度”问题研究，房伟",
-   "网址": "https://www.chinawriter.com.cn/n1/2022/0921/c404027-32531050.html",
-   "核对过": true
+   "title": "Expansion of space-time, functional transformation and media change: a study of the 'length' problem in Chinese web fiction, Fang Wei",
+   "url": "https://www.chinawriter.com.cn/n1/2022/0921/c404027-32531050.html",
+   "checked": true
   }
  ]
 }

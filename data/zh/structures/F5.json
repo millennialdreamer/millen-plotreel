@@ -1,0 +1,166 @@
+{
+ "id": "F5",
+ "name": "问题—激化—解决",
+ "aliases": [
+  "PAS",
+  "问题—搅动—方案（Problem–Agitation–Solution）"
+ ],
+ "kind": "skeleton",
+ "summary": "先让痛点被承认，再加重后果，最后给方案",
+ "originator": "丹·肯尼迪（Dan S. Kennedy）在《终极销售信》（The Ultimate Sales Letter，1990）中明确使用并推广；未证实由他首创",
+ "drivers": [
+  "desire",
+  "rhythm-mood"
+ ],
+ "length_range_seconds": [
+  15,
+  180
+ ],
+ "type_tags": [
+  "voiceover",
+  "ad"
+ ],
+ "types_reviewed": true,
+ "common_uses": true,
+ "suits": [
+  "问题解决型广告",
+  "公益倡议",
+  "服务介绍",
+  "知识短视频"
+ ],
+ "not_for": "观众不认同问题或需要先证明事实的题材；过度激化会显得恐吓或夸大。",
+ "must_keep": [
+  "解决"
+ ],
+ "rhythm_trend": "short-then-long",
+ "first_shot_max_seconds": 3,
+ "beats": [
+  {
+   "name": "问题",
+   "position": null,
+   "function": "指出受众已经感到或可被证实的具体麻烦，使其认同。",
+   "example": {
+    "film": "《鹬》（Piper，2016）",
+    "what_happens": "幼鸟第一次觅食被海浪打湿，从此害怕水，不肯离巢。",
+    "source_url": "https://en.wikipedia.org/wiki/Piper_(film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "水滴落地",
+    "ai_failure": "水滴形态飘变，画面文字乱码",
+    "ai_workaround": "单条5秒；同定妆图拍漏水皱眉；字幕后加",
+    "why": "先把可见痛点拍具体，观众一眼能对照自己的处境。",
+    "basis": "Getting Into the A-Pile with Dan Kennedy"
+   }
+  },
+  {
+   "name": "激化",
+   "position": null,
+   "function": "展示问题继续存在的现实后果，让解决它变得迫切。",
+   "example": {
+    "film": "《鹬》（Piper，2016）",
+    "what_happens": "饥饿迫使它重返海边，又被大浪淹没而惊慌。",
+    "source_url": "https://en.wikipedia.org/wiki/Piper_(film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
+    ],
+    "camera": "pull-out",
+    "cut_in": "match-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "闹钟急响",
+    "ai_failure": "物件增殖、空间比例跳变",
+    "ai_workaround": "单条5秒续写；同定妆图；单人看水渍扩大",
+    "why": "从问题细节拉到受损空间，后果可见，紧迫感上升。",
+    "basis": "Getting Into the A-Pile with Dan Kennedy"
+   }
+  },
+  {
+   "name": "解决",
+   "position": null,
+   "function": "拿出与前述痛点直接对应的可验证方案。",
+   "example": {
+    "film": "《鹬》（Piper，2016）",
+    "what_happens": "寄居蟹示范钻沙睁眼；它学会在水下找贝，喂饱全群。",
+    "source_url": "https://en.wikipedia.org/wiki/Piper_(film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
+    ],
+    "camera": "track",
+    "cut_in": "sound-leads",
+    "music": "out",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "阀门拧紧",
+    "ai_failure": "手部工具错位，修复过程跳步",
+    "ai_workaround": "单条5秒；同定妆图；手部另拍，结果实录",
+    "why": "先听工具声引入方案，再把操作和前后验证给完整时间。",
+    "basis": "Getting Into the A-Pile with Dan Kennedy"
+   }
+  }
+ ],
+ "how_to_compress": "60秒：问题用一个场景建立，激化只举一项后果，方案给可见演示。15秒：问题与激化可压成一句话或一镜，解决必须具体出现；绝不能删解决，否则不是完整的PAS。",
+ "common_mistakes": [
+  "观众还没承认问题就开始放大恐惧",
+  "激化堆抽象形容词，没有可验证后果",
+  "解决方案与前面提出的问题不对应"
+ ],
+ "ai_video_notes": "最容易在解决拍变成空口承诺：模型难稳定呈现同一主体的前后效果。用同角度特写和可核验素材展示变化，字幕只标事实，避免依赖脸部连续变化。",
+ "related": "像F6注意—兴趣—欲望—行动；PAS从已知问题出发并以方案收束，AIDA从吸引注意出发并要求明确行动。",
+ "sources": [
+  {
+   "title": "《终极销售信》（The Ultimate Sales Letter），公式一“问题—激化—解决”",
+   "url": "https://studfile.net/preview/8976311/page:7/",
+   "checked": true
+  },
+  {
+   "title": "丹·肯尼迪访谈：如何让信件进入优先阅读堆（Getting Into the A-Pile with Dan Kennedy）",
+   "url": "https://www.marketingspeak.com/getting-into-the-a-pile-dan-kennedy/",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "Getting Into the A-Pile with Dan Kennedy",
+   "url": "https://www.marketingspeak.com/getting-into-the-a-pile-dan-kennedy/?el=ojblog"
+  },
+  {
+   "title": "Video Advertising Guide for Small Businesses | TikTok for Business",
+   "url": "https://ads.tiktok.com/business/en/guides/video-advertising-guide?redirected=1"
+  },
+  {
+   "title": "David Bordwell: Precise Tools in Film Studies - Cinemetrics",
+   "url": "https://cinemetrics.uchicago.edu/article/5dcb488e-0f5c-4a5c-824b-a052518861ba"
+  }
+ ]
+}

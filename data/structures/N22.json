@@ -1,41 +1,41 @@
 {
- "编号": "N22",
- "名": "中场休息断点与回场缓冲",
- "别名": [
-  "宝莱坞中场点"
+ "id": "N22",
+ "name": "Interval Break and Post-Interval Buffer",
+ "aliases": [
+  "Bollywood interval point"
  ],
- "种类": "加料",
- "一句话": "中场重大断点后安排缓冲场再恢复推进",
- "提出者": "通行说法；印度商业电影的放映与写作传统；安朱姆·拉贾巴利（Anjum Rajabali）2016年工作坊笔记明确提及回场缓冲",
- "推动": [
-  "节奏情绪",
-  "意外"
+ "kind": "addon",
+ "summary": "After a major break at the interval, schedules a buffer scene before narrative drive resumes.",
+ "originator": "Common usage; the screening and writing tradition of Indian commercial cinema; Anjum Rajabali's 2016 workshop notes explicitly mention the buffer on returning from the interval",
+ "drivers": [
+  "rhythm-mood",
+  "surprise"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   120,
   14400
  ],
- "类型标签": [
-  "戏"
+ "type_tags": [
+  "drama"
  ],
- "适合类型": [
-  "印度商业长片",
-  "有计划中场的舞台影像"
+ "suits": [
+  "Indian commercial features",
+  "filmed stage productions with a planned interval"
  ],
- "不适合": "无实际休息的短片不宜机械停顿；不是所有印度电影都在精确50%处休息。",
- "短片怎么压": "60秒：把休息压成视觉段落切换，用一镜重新定位，再推进；15秒：删实体休息与回顾，只留断点后的新局面。绝不能删跨断点的核心疑问。",
- "常见用错": [
-  "把中场当全片结局",
-  "复演大量前情",
-  "硬认中场必在片长一半"
+ "not_for": "Shorts with no actual interval should not pause mechanically; not every Indian film breaks at exactly 50%.",
+ "how_to_compress": "60 s: compress the interval into a visual change of section, reorient with one shot, then push forward. 15 s: drop the physical break and the recap, keeping only the new situation after the break point. Never cut the core question that crosses the break.",
+ "common_mistakes": [
+  "Treating the interval as the film's ending",
+  "Replaying large amounts of earlier story",
+  "Insisting the interval must fall at the film's halfway mark"
  ],
- "AI视频要注意": "中场前的大揭晓常需多角色对峙。用一个证物或人物身份特写完成，回场先拍稳定空景和单人状态，避免重生成整组演员。",
- "和谁像": "像三幕中点，但放映休息本身改变观众接收状态，因此需要回场缓冲；缓冲场是本项区别于普通反转的关键。",
- "出处": [
+ "ai_video_notes": "The big reveal before the interval often needs a multi-character confrontation. Do it with a close-up of one piece of evidence or one character's identity; after the return, first shoot a stable empty establishing shot and a single-person state, to avoid regenerating the whole cast.",
+ "related": "Similar to the Three-Act midpoint, but the screening interval itself changes the audience's reception state, so a post-interval buffer is needed; the buffer scene is what sets this entry apart from an ordinary reversal.",
+ "sources": [
   {
-   "标题": "安朱姆·拉贾巴利编剧工作坊笔记，第二部分（Notes from Anjum Rajabali’s Screenwriting Workshop – Part II）",
-   "网址": "https://moifightclub.com/2016/05/08/notes-from-anjum-rajabalis-screenwriting-workshop-part-ii/",
-   "核对过": true
+   "title": "Notes from Anjum Rajabali’s Screenwriting Workshop – Part II",
+   "url": "https://moifightclub.com/2016/05/08/notes-from-anjum-rajabalis-screenwriting-workshop-part-ii/",
+   "checked": true
   }
  ]
 }

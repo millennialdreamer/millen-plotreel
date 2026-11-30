@@ -1,0 +1,180 @@
+{
+ "id": "N33",
+ "name": "野兽先生分钟段留存编排",
+ "aliases": [
+  "兑现标题—快速进展—再吸引—后半收束"
+ ],
+ "kind": "skeleton",
+ "summary": "先兑现点击承诺，再以进展和新变量重获注意",
+ "originator": "吉米·唐纳森（Jimmy Donaldson，艺名MrBeast）；2024年广泛流传的团队手册副本，原始编写年代与副本完整性未获官方认证",
+ "drivers": [
+  "desire",
+  "rhythm-mood"
+ ],
+ "length_range_seconds": [
+  60,
+  3600
+ ],
+ "type_tags": [
+  "stream"
+ ],
+ "suits": [
+  "挑战",
+  "淘汰竞赛",
+  "实验娱乐"
+ ],
+ "not_for": "手册对应特定频道和长视频，分钟段不是全平台比例定律；本项出处版本可信度仍有限。 出处以分钟给窗口、没有固定总片长，因此未换算统一百分比。",
+ "rhythm_trend": "shortest-in-middle",
+ "first_shot_max_seconds": 3,
+ "beats": [
+  {
+   "name": "第一分钟",
+   "position": null,
+   "function": "使内容符合标题缩略图承诺，前置可见吸引力。",
+   "example": {
+    "film": "《现实版鱿鱼游戏：奖金45.6万美元》（$456,000 Squid Game in Real Life!，2021）",
+    "what_happens": "开头亮出456名选手和45.6万美元奖金，立刻开玩红绿灯。",
+    "source_url": "https://www.youtubetranscript.dev/charts/top-mrbeast-videos/0e3GPea1Tyg/456000-squid-game-in-real-life",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "挑战装置启动",
+    "ai_failure": "奖金额和计时字乱码、多人反应串脸",
+    "ai_workaround": "同定妆图生5秒后裁，字后贴、角色分拍",
+    "why": "0—6秒先亮标题承诺的实物与人脸反应，强拍落在证据上以兑现点击。",
+    "basis": "《如何在野兽先生制作团队成功》第一章分钟段说明（公开流传手册）"
+   }
+  },
+  {
+   "name": "第一至第三分钟",
+   "position": null,
+   "function": "从宣传转入执行，以快速进展增加投入；约第三分钟安排再吸引。",
+   "example": {
+    "film": "《现实版鱿鱼游戏：奖金45.6万美元》（$456,000 Squid Game in Real Life!，2021）",
+    "what_happens": "1—3分钟，选手不断淘汰，首批过线者出现，倒计时加压。",
+    "source_url": "https://www.youtubetranscript.dev/charts/top-mrbeast-videos/0e3GPea1Tyg/456000-squid-game-in-real-life",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
+    ],
+    "camera": "follow",
+    "cut_in": "jump-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     1.8
+    ],
+    "pause": false,
+    "sfx": "工具落下",
+    "ai_failure": "跨阶段道具漂移、直接生成进度字幕乱码",
+    "ai_workaround": "各完成态生成5秒，固定道具，字幕后贴",
+    "why": "6—18秒跳切三个完成态，轻鼓不断拍，末抛新限制以进展换投入。",
+    "basis": "《如何在野兽先生制作团队成功》第一章分钟段说明（公开流传手册）"
+   }
+  },
+  {
+   "name": "第三至第六分钟",
+   "position": null,
+   "function": "集中清晰、精彩的进展，约第六分钟再引入重要刺激。",
+   "example": {
+    "film": "《现实版鱿鱼游戏：奖金45.6万美元》（$456,000 Squid Game in Real Life!，2021）",
+    "what_happens": "约3分半转入抠糖饼；临近6分钟，有人偷偷投放打火机。",
+    "source_url": "https://www.youtubetranscript.dev/charts/top-mrbeast-videos/0e3GPea1Tyg/456000-squid-game-in-real-life",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     0.8,
+     1.5
+    ],
+    "pause": false,
+    "sfx": "新障碍落锁",
+    "ai_failure": "障碍与人物挤在同框、快剪指令诱发自切",
+    "ai_workaround": "障碍与反应各生5秒，后期快剪并铺声场",
+    "why": "18—36秒障碍全貌接应对反应，每镜只报一件事，鼓点加密后再揭大变量。",
+    "basis": "《如何在野兽先生制作团队成功》第一章分钟段说明（公开流传手册）"
+   }
+  },
+  {
+   "name": "后半段",
+   "position": null,
+   "function": "利用已建立的投入展开后果并完成结果；不提前向观众暗示内容已结束。",
+   "example": {
+    "film": "《现实版鱿鱼游戏：奖金45.6万美元》（$456,000 Squid Game in Real Life!，2021）",
+    "what_happens": "玻璃桥继续淘汰选手，末轮抢椅子决出079号赢得大奖。",
+    "source_url": "https://www.youtubetranscript.dev/charts/top-mrbeast-videos/0e3GPea1Tyg/456000-squid-game-in-real-life",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "handheld",
+    "cut_in": "sound-leads",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "结果装置落定",
+    "ai_failure": "领奖交接坏手、结尾人群庆祝不断换脸",
+    "ai_workaround": "同图单人生成5秒，奖品静物另拍5秒",
+    "why": "36—60秒后果声先入0.4秒接代价与结果，鼓点撑至兑现即切尾以免泄劲。",
+    "basis": "《如何在野兽先生制作团队成功》第一章分钟段说明（公开流传手册）"
+   }
+  }
+ ],
+ "how_to_compress": "60秒：直接展示任务，两次规则或难度变化后给结果；15秒：只保留承诺、一次看得见的进展、结果。绝不能删点击承诺的兑现；原分钟段全部放弃。",
+ "common_mistakes": [
+  "把快切当故事进展",
+  "只砸规模不改变任务",
+  "在结局前先长篇总结"
+ ],
+ "ai_video_notes": "升级阶段易堆人群和巨物，导致尺度崩坏。每次只改一个变量，以单人反应、尺度参照和局部景别体现升级；数值后期添加。",
+ "related": "像升级—翻转，但此处是来源明确的分钟段留存管理，包含兑现点击承诺和定点再吸引；不是必须不断反转。",
+ "sources": [
+  {
+   "title": "如何在野兽先生制作团队取得成功（How to Succeed in MrBeast Production），公开流传的内部手册副本，第7—8页；未取得官方版本认证",
+   "url": "https://cdn.alexanderjarvis.com/2024/09/How-To-Succeed-At-MrBeast-Production.pdf",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "《如何在野兽先生制作团队成功》第一章分钟段说明（公开流传手册）",
+   "url": "https://cdn1.tenchat.ru/static/vbc-gostinder/2024-09-18/1388388c-1e8a-41e0-81f9-66bbc6287b66.pdf"
+  },
+  {
+   "title": "抖音国际版《效果广告创意最佳实践》（前三秒与前六秒建议适用于广告）",
+   "url": "https://ads.tiktok.com/resources/help/article/creative-best-practices"
+  }
+ ]
+}

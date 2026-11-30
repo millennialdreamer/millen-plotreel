@@ -1,0 +1,152 @@
+{
+ "id": "N27",
+ "name": "复式梦幻能",
+ "aliases": [
+  "前场—间狂言—后场"
+ ],
+ "kind": "skeleton",
+ "summary": "以化身相遇引出亡魂本体的过去重演",
+ "originator": "观阿弥（原名観阿弥）、世阿弥（原名世阿弥）等形成发展；十四至十五世纪；并非所有能均为复式",
+ "drivers": [
+  "motif",
+  "desire"
+ ],
+ "length_range_seconds": [
+  60,
+  10800
+ ],
+ "type_tags": [
+  "stream"
+ ],
+ "suits": [
+  "幽灵记忆",
+  "悼亡",
+  "诗性传记"
+ ],
+ "not_for": "现在人物需要持续外部冒险时，旅人作为倾听者的设计可能让其失去主动性。",
+ "rhythm_trend": "lengthening",
+ "beats": [
+  {
+   "name": "前场",
+   "position": null,
+   "function": "旅人与人形化身相遇，故事逐渐指向讲述者自身。",
+   "example": {
+    "film": "《雨月物语》（Ugetsu，1953）",
+    "what_happens": "陶工源十郎给贵妇若狭送陶器，在宅邸与她相遇并被吸引。",
+    "source_url": "https://en.wikipedia.org/wiki/Ugetsu",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "风过枯枝",
+    "ai_failure": "两人同框串脸、对视方向互相矛盾",
+    "ai_workaround": "每角固定定妆图，各生5秒后剪成正反打",
+    "why": "0—22秒旅人反应接化身自述，稀疏笛声让目光与旧事渐指本人。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "中入及间狂言",
+   "position": null,
+   "function": "化身离场，地方人物补述来历并连接后场；间狂言不是每曲必有。",
+   "example": {
+    "film": "《雨月物语》（Ugetsu，1953）",
+    "what_happens": "若狭的侍女讲出她们是灭族后的幽灵，连接宅邸与旧事。",
+    "source_url": "https://en.wikipedia.org/wiki/Ugetsu",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     4,
+     6
+    ],
+    "pause": true,
+    "sfx": "离去脚步渐远",
+    "ai_failure": "离场者重新出现、补述者与化身混脸",
+    "ai_workaround": "乡人单拍6秒，旁白后配，信物另拍5秒",
+    "why": "22—34秒静半拍，乡人先声0.4秒接补述末落信物，使离场仍有因果。",
+    "basis": "奥多比《把声音先入和声音延续剪辑加入制作工具箱》"
+   }
+  },
+  {
+   "name": "后场",
+   "position": null,
+   "function": "神灵或亡魂以本体再现，以舞和叙述重演执念。",
+   "example": {
+    "film": "《雨月物语》（Ugetsu，1953）",
+    "what_happens": "僧侣揭穿若狭已死并施符；她显出亡魂本相，仍执着挽留源十郎。",
+    "source_url": "https://en.wikipedia.org/wiki/Ugetsu",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
+    ],
+    "camera": "push-in",
+    "cut_in": "match-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     6,
+     10
+    ],
+    "pause": false,
+    "sfx": "衣袖破风",
+    "ai_failure": "换装变脸、长舞中途自切成另一机位",
+    "ai_workaround": "同定妆图定本体首帧，10秒自切重生",
+    "why": "34—60秒信物同位切本体舞姿，鼓点托回演、舞毕收声，让执念落地。",
+    "basis": "经验"
+   }
+  }
+ ],
+ "how_to_compress": "60秒：前场一句隐含自述，中入用空景，后场做一次过去动作的重演；15秒：化身与本体两镜加同一动作。绝不能删两次出现之间的身份认识变化。",
+ "common_mistakes": [
+  "把所有能都说成梦幻能",
+  "把间狂言当独立插科打诨",
+  "只拍鬼出现而没有执念"
+ ],
+ "ai_video_notes": "化身与本体换装易换脸。为同一角色建立两套造型参考，以固定标记连接，使用硬切与声音延续，避免镜头内直接变形。",
+ "related": "像倒叙／套层，但两次显现及由他者故事变为自身记忆是具体机制，不等于序破急的普遍速度安排。",
+ "sources": [
+  {
+   "title": "梦幻能的上演流程（舞台の流れ），日本艺术文化振兴会",
+   "url": "https://www2.ntj.jac.go.jp/unesco/noh/jp/stage/flow1.html",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "日本艺术文化振兴会《舞台的流程：能的进程》",
+   "url": "https://www2.ntj.jac.go.jp/unesco/noh/jp/stage/flow1.html"
+  },
+  {
+   "title": "沃尔特·默奇《剪辑的六项标准》（《眨眼之间》方法的本人说明）",
+   "url": "https://www.webofstories.com/play/walter.murch/293"
+  },
+  {
+   "title": "奥多比《把声音先入和声音延续剪辑加入制作工具箱》",
+   "url": "https://www.adobe.com/uk/creativecloud/video/discover/j-cut-and-l-cut.html"
+  }
+ ]
+}

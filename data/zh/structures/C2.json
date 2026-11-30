@@ -1,0 +1,187 @@
+{
+ "id": "C2",
+ "name": "序破急",
+ "aliases": [
+  "三段序破急",
+  "序破急五段式"
+ ],
+ "kind": "skeleton",
+ "summary": "由舒缓铺陈、展开变化，推向紧促收束。",
+ "originator": "日本能乐家世阿弥（世阿弥，约1363—约1443）；术语早于他，《风姿花传》约1400年论演出次第，《三道》1423年细化单曲五段",
+ "drivers": [
+  "rhythm-mood"
+ ],
+ "length_range_seconds": [
+  10,
+  600
+ ],
+ "type_tags": [
+  "no-dialogue",
+  "stream",
+  "music-video"
+ ],
+ "types_reviewed": true,
+ "common_uses": true,
+ "suits": [
+  "能乐改编",
+  "动作短片",
+  "成长短片",
+  "表演与音乐驱动的影像"
+ ],
+ "not_for": "需要始终同速、刻意保持平板时间感的作品；逐级加速会破坏其审美目标。",
+ "must_keep": [
+  "急"
+ ],
+ "rhythm_trend": "shortening",
+ "first_shot_max_seconds": 5,
+ "beats": [
+  {
+   "name": "序",
+   "position": [
+    0,
+    38
+   ],
+   "function": "平稳引入世界、人物与观看节奏。",
+   "example": {
+    "film": "《鹬》（Piper，2016）",
+    "what_happens": "母鸟带幼鸟到海边，示范在退浪后的沙滩觅食。",
+    "source_url": "https://savethecat.com/beat-sheets/piper-beat-sheet",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "extreme-wide",
+     "full"
+    ],
+    "camera": "crane",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     4,
+     5
+    ],
+    "pause": true,
+    "sfx": "风吹树叶",
+    "ai_failure": "升降时背景漂移",
+    "ai_workaround": "生成5秒稳定缓升，人物不做复杂动作",
+    "why": "缓慢揭开空间并让环境声先落稳，观众进入观看节拍。",
+    "basis": "Jo Ha Kyū and Fu Bi Xing｜The Haiku Foundation"
+   }
+  },
+  {
+   "name": "破",
+   "position": [
+    38,
+    80
+   ],
+   "function": "展开变化并逐步提高身体与情绪的压力。",
+   "example": {
+    "film": "《鹬》（Piper，2016）",
+    "what_happens": "幼鸟被浪打湿后害怕海水，饥饿迫使它重返岸边，遇见掘沙的寄居蟹。",
+    "source_url": "https://en.wikipedia.org/wiki/Piper_(film)#Plot",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "急促呼吸",
+    "ai_failure": "推进运动导致接缝变速",
+    "ai_workaround": "镜头移动用视频续写；静止落幅才传末帧",
+    "why": "把外部变化压到人物身体上，动作和呼吸逐步加密。",
+    "basis": "In the Blink of an Eye：The Rule of Six"
+   }
+  },
+  {
+   "name": "急",
+   "position": [
+    80,
+    100
+   ],
+   "function": "把积累的变化迅速兑现为行动与结束。",
+   "example": {
+    "film": "《鹬》（Piper，2016）",
+    "what_happens": "幼鸟学寄居蟹钻入沙中，睁眼看见浪下贝类，随后主动觅食。",
+    "source_url": "https://en.wikipedia.org/wiki/Piper_(film)#Plot",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "extreme-close-up"
+    ],
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "脚步急刹",
+    "ai_failure": "快动作中模型擅自切镜",
+    "ai_workaround": "生成5至8秒单一动作，续写后剪掉中段断切",
+    "why": "短镜头集中兑现累积压力，骤停后让结尾动作成为句点。",
+    "basis": "Jo Ha Kyū and Fu Bi Xing｜The Haiku Foundation"
+   }
+  }
+ ],
+ "position_source": "经验值",
+ "how_to_compress": "60秒保留一次平静示范、一次挫折和探索、一次快速成功；15秒以环境和角色同镜头完成序，以一次失败完成破，随即快切成功完成急。急不可删；《三道》的一、三、一是段数，不能直接换算时长百分比。",
+ "common_mistakes": [
+  "把破误解成必须出现反转，而忽略它是展开与变奏。",
+  "全片从头就快，导致急失去速度差。",
+  "把《风姿花传》的全天演出编排直接当成固定的单片时长公式。"
+ ],
+ "ai_video_notes": "最容易在破的渐变和急的连贯动作中出现角色漂移。把破拆成数个5—15秒独立动作，急用近景、动作切点和音效加速；先固定主角外形与场景方位。",
+ "related": "与起承转合都有前中后推进；序破急的关键是节奏逐级变化，起承转合的关键是转后合回。",
+ "sources": [
+  {
+   "title": "世阿弥《风姿花传》（風姿花伝）第三〈问答条条〉第二问",
+   "url": "https://jipak.or.jp/contents/wp-content/uploads/2022/02/05982a238c6143259ffa988b9815c6b9-1.pdf",
+   "checked": true
+  },
+  {
+   "title": "世阿弥《三道》（三道）序一段、破三段、急一段释义",
+   "url": "https://kotobank.jp/word/三道-514382",
+   "checked": true
+  },
+  {
+   "title": "〈序破急概念的变迁〉日文学术研究",
+   "url": "https://ajih.jp/backnumber/pdf/47_02_02.pdf",
+   "checked": true
+  },
+  {
+   "title": "皮克斯《鹬》（Piper，2016）作品简介",
+   "url": "https://www.pixar.com/piper",
+   "checked": true
+  },
+  {
+   "title": "《鹬》剧情梗概",
+   "url": "https://en.wikipedia.org/wiki/Piper_(film)",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "Jo Ha Kyū and Fu Bi Xing｜The Haiku Foundation",
+   "url": "https://thehaikufoundation.org/juxta/juxta-2-1/jo-ha-kyu-and-fu-bi-xing/"
+  },
+  {
+   "title": "In the Blink of an Eye：The Rule of Six",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+  }
+ ]
+}

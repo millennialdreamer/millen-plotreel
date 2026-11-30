@@ -1,0 +1,153 @@
+{
+ "id": "N60",
+ "name": "布雷蒙叙事可能性基本序列",
+ "aliases": [
+  "可能—实现或不实现—成败"
+ ],
+ "kind": "skeleton",
+ "summary": "把事件写为可能被打开、是否实施及成败分岔",
+ "originator": "克洛德·布雷蒙（Claude Bremond）；1966年《叙事可能性的逻辑》",
+ "drivers": [
+  "desire",
+  "surprise"
+ ],
+ "length_range_seconds": [
+  15,
+  14400
+ ],
+ "type_tags": [
+  "drama"
+ ],
+ "suits": [
+  "选择故事",
+  "冒险",
+  "寓言"
+ ],
+ "not_for": "分析的是行动逻辑，可在不实施处终止；不能误读成每个故事必有相同的英雄成功链。",
+ "rhythm_trend": "long-then-short",
+ "first_shot_max_seconds": 2,
+ "beats": [
+  {
+   "name": "可能性的开启",
+   "position": null,
+   "function": "出现可做的行为或可预期的事件。",
+   "example": {
+    "film": "《回到未来》（Back to the Future，1985）",
+    "what_happens": "马蒂拿出钟楼雷击传单，博士发现可借闪电为时间车供能。",
+    "source_url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "门轴轻响",
+    "ai_failure": "门与人物相对位置漂移",
+    "ai_workaround": "固定单人单门，生成8秒剪稳定段",
+    "why": "让行动可能先变得具体可见，观众随即开始预判结果。",
+    "basis": "STORY MAKES HISTORY, THEORY MAKES STORY: DEVELOPING RÜSEN'S HISTORIK IN LOGICAL AND SEMIOTIC DIRECTIONS"
+   }
+  },
+  {
+   "name": "实现或不实现",
+   "position": null,
+   "function": "决定可能是否转化成行动；未实现可以直接关闭该过程。",
+   "example": {
+    "film": "《回到未来》（Back to the Future，1985）",
+    "what_happens": "马蒂赴约会合博士，并将时间车返程时间调早十分钟。",
+    "source_url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": true,
+    "sfx": "门闩卡住声",
+    "ai_failure": "门把手动作和前镜对不上",
+    "ai_workaround": "前镜静止落幅，对齐门把手位置续拍",
+    "why": "以相同形状和位置接切，清楚显示机会正被执行或放弃。",
+    "basis": "Editing and finishing · CINE-101 Lesson 11 · HSM University"
+   }
+  },
+  {
+   "name": "成功或失败",
+   "position": null,
+   "function": "行动若展开，判断预期结果是否达到。",
+   "example": {
+    "film": "《回到未来》（Back to the Future，1985）",
+    "what_happens": "闪电击中，时间车把马蒂送回1985年，返程成功。",
+    "source_url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "full"
+    ],
+    "camera": "pull-out",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     1,
+     3
+    ],
+    "pause": false,
+    "sfx": "门开后风声",
+    "ai_failure": "运动接续速度断裂或场景突变",
+    "ai_workaround": "沿同方向视频续写，生成8秒后截结果",
+    "why": "迅速揭示行动后果，让结果成为这一小段的落点。",
+    "basis": "Quicker, Faster, Darker: Changes in Hollywood Film over 75 Years"
+   }
+  }
+ ],
+ "how_to_compress": "60秒：一项可能、一项是否行动的选择、一个成败结果；15秒：让动作启动和结果紧邻。绝不能删可能与结果的逻辑联系；不实施的路线可以不拍。",
+ "common_mistakes": [
+  "把三阶段写成必然成功",
+  "忘记不行动也是分岔",
+  "把叙事逻辑图当唯一播放顺序"
+ ],
+ "ai_video_notes": "分岔点容易用对白解释过多。用一个接近选择又撤回的动作外化犹豫；结果单独生成，避免同一镜头同时演互斥路线。",
+ "related": "像普罗普功能链，但布雷蒙强调每个过程的可能分岔，反对把所有故事限定为单一路径；也不是三幕的同义重命名。",
+ "sources": [
+  {
+   "title": "叙事可能性的逻辑（La logique des possibles narratifs），克洛德·布雷蒙，《传播》第8期，1966，第60—76页",
+   "url": "https://www.persee.fr/doc/comm_0588-8018_1966_num_8_1_1115",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "STORY MAKES HISTORY, THEORY MAKES STORY: DEVELOPING RÜSEN'S HISTORIK IN LOGICAL AND SEMIOTIC DIRECTIONS",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/hith.12047"
+  },
+  {
+   "title": "Quicker, Faster, Darker: Changes in Hollywood Film over 75 Years",
+   "url": "https://journals.sagepub.com/doi/10.1068/i0441aap"
+  },
+  {
+   "title": "Editing and finishing · CINE-101 Lesson 11 · HSM University",
+   "url": "https://www.hsmuniversity.org/us/course/cine-101-moving-image-production-i/lesson-11-editing-and-finishing"
+  }
+ ]
+}

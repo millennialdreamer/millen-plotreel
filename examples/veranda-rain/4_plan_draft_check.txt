@@ -1,50 +1,50 @@
-C1 起承转合 · 60 秒 · 16 个镜头
+C1 Qi-cheng-zhuan-he (setup, development, turn, conclusion) · 60 s · 16 shots
 
-主图：＝全片的人、地方、光都以哪张图为准（先出最全的那张，别的从它派生）（用在第  条）
-方位：没写
+Key images:  = The picture that every person, place and light in the film follows (make the most complete one first and derive the others from it) (used in clips )
+Geography: not written
 
-   1｜0–4 秒｜起｜开场｜全景·固定｜
-   2｜4–8 秒｜起｜硬切｜中景·固定｜
-   3｜8–13 秒｜承｜匹配剪辑｜中景·移｜
-   4｜13–17 秒｜承｜硬切｜近景·固定｜
-   5｜17–21 秒｜承｜硬切｜中景·固定｜
-   6｜21–25 秒｜承｜硬切｜近景·固定｜
-   7｜25–29 秒｜转｜硬切｜特写·甩｜
-   8｜29–33 秒｜转｜硬切｜近景·固定｜
-   9｜33–36 秒｜转｜硬切｜特写·固定｜
-  10｜36–39 秒｜转｜硬切｜近景·固定｜
-  11｜39–42 秒｜转｜硬切｜特写·固定｜
-  12｜42–45 秒｜转｜硬切｜近景·固定｜
-  13｜45–49 秒｜合｜叠化｜近景·拉｜
-  14｜49–53 秒｜合｜硬切｜全景·固定｜
-  15｜53–57 秒｜合｜硬切｜近景·固定｜
-  16｜57–60 秒｜合｜硬切｜全景·固定｜
+   1 | 0–4 s | Qi (setup) | opening | full · static | 
+   2 | 4–8 s | Qi (setup) | hard-cut | medium · static | 
+   3 | 8–13 s | Cheng (development) | match-cut | medium · track | 
+   4 | 13–17 s | Cheng (development) | hard-cut | medium-close · static | 
+   5 | 17–21 s | Cheng (development) | hard-cut | medium · static | 
+   6 | 21–25 s | Cheng (development) | hard-cut | medium-close · static | 
+   7 | 25–29 s | Zhuan (turn) | hard-cut | close-up · whip | 
+   8 | 29–33 s | Zhuan (turn) | hard-cut | medium-close · static | 
+   9 | 33–36 s | Zhuan (turn) | hard-cut | close-up · static | 
+  10 | 36–39 s | Zhuan (turn) | hard-cut | medium-close · static | 
+  11 | 39–42 s | Zhuan (turn) | hard-cut | close-up · static | 
+  12 | 42–45 s | Zhuan (turn) | hard-cut | medium-close · static | 
+  13 | 45–49 s | He (conclusion) | dissolve | medium-close · pull-out | 
+  14 | 49–53 s | He (conclusion) | hard-cut | full · static | 
+  15 | 53–57 s | He (conclusion) | hard-cut | medium-close · static | 
+  16 | 57–60 s | He (conclusion) | hard-cut | full · static | 
 
-  ♪ 0 秒 音乐铺
-  ♪ 8 秒 音乐铺
-  ♪ 25 秒 音乐骤停
-  ♪ 45 秒 音乐收（先停半拍）
+  ♪ 0 s music bed
+  ♪ 8 s music bed
+  ♪ 25 s music stop
+  ♪ 45 s music out (stop half a beat early)
 
-  条1｜0–8 秒｜分镜 镜[1, 2]｜首帧：新出主图，全片第一条。它要是特写、局部，就先出最全的那张主图，这条从主图派生｜落幅：
-  条2｜8–21 秒｜分镜 镜[3, 4, 5]｜首帧：从上一条真帧派生，剪了一刀进来的新画面。同一个地方：等第 1 条拍出来，从它的真帧派生（人、地方、光照它的）；真换了地方或时间：改成「新出主图」或「从主图派生」｜落幅：
-  条3｜21–25 秒｜一镜 镜[6]｜首帧：从上一条真帧派生，剪了一刀进来的新画面。同一个地方：等第 2 条拍出来，从它的真帧派生（人、地方、光照它的）；真换了地方或时间：改成「新出主图」或「从主图派生」｜落幅：
-  条4｜25–39 秒｜分镜 镜[7, 8, 9, 10]｜首帧：从上一条真帧派生，剪了一刀进来的新画面。同一个地方：等第 3 条拍出来，从它的真帧派生（人、地方、光照它的）；真换了地方或时间：改成「新出主图」或「从主图派生」｜落幅：
-  条5｜39–45 秒｜分镜 镜[11, 12]｜首帧：从上一条真帧派生，剪了一刀进来的新画面。同一个地方：等第 4 条拍出来，从它的真帧派生（人、地方、光照它的）；真换了地方或时间：改成「新出主图」或「从主图派生」｜落幅：
-  条6｜45–60 秒｜分镜 镜[13, 14, 15, 16]｜首帧：从上一条真帧派生，剪了一刀进来的新画面。同一个地方：等第 5 条拍出来，从它的真帧派生（人、地方、光照它的）；真换了地方或时间：改成「新出主图」或「从主图派生」｜落幅：
+  clip 1 | 0–8 s | multi-shot, shots [1, 2] | first frame: new-key-image, First clip of the film. If it is a close-up or a detail, make the most complete key image first and derive this clip from it | end frame: 
+  clip 2 | 8–21 s | multi-shot, shots [3, 4, 5] | first frame: from-previous-real-frame, A new picture after a cut. Same place: once clip 1 is shot, derive from its real frames (people, place and light follow it); if the place or time really changes, change this to "new-key-image" or "from-key-image" | end frame: 
+  clip 3 | 21–25 s | single-shot, shots [6] | first frame: from-previous-real-frame, A new picture after a cut. Same place: once clip 2 is shot, derive from its real frames (people, place and light follow it); if the place or time really changes, change this to "new-key-image" or "from-key-image" | end frame: 
+  clip 4 | 25–39 s | multi-shot, shots [7, 8, 9, 10] | first frame: from-previous-real-frame, A new picture after a cut. Same place: once clip 3 is shot, derive from its real frames (people, place and light follow it); if the place or time really changes, change this to "new-key-image" or "from-key-image" | end frame: 
+  clip 5 | 39–45 s | multi-shot, shots [11, 12] | first frame: from-previous-real-frame, A new picture after a cut. Same place: once clip 4 is shot, derive from its real frames (people, place and light follow it); if the place or time really changes, change this to "new-key-image" or "from-key-image" | end frame: 
+  clip 6 | 45–60 s | multi-shot, shots [13, 14, 15, 16] | first frame: from-previous-real-frame, A new picture after a cut. Same place: once clip 5 is shot, derive from its real frames (people, place and light follow it); if the place or time really changes, change this to "new-key-image" or "from-key-image" | end frame: 
 
-  过　镜头秒数连着、加起来等于总长
-  过　景别、运镜、切法、音乐用的都是词表里的
-  过　第一个镜头不超过 4 秒，或写了首镜理由
-  过　超过 8 秒的镜头都写了长镜理由
-  过　镜头长度的走势对得上这个骨架，或写了节奏理由
-  过　音乐先进才能停
-  不过　每个镜头都写了看得见的画面：第 1 镜画面没写；第 2 镜画面没写；第 3 镜画面没写；第 4 镜画面没写；第 5 镜画面没写；第 6 镜画面没写；第 7 镜画面没写；第 8 镜画面没写……
-  不过　每个镜头都写了音效（生成时声音没写满，模型会自己补背景音乐）：第 1、2、3、4、5、6、7、8、9、10 镜没写
-  不过　AI 分条：每条不超过上限、分镜合规、接法和切法对得上、顺着拍、每条有落幅：第 1 条没写落幅；第 2 条没写落幅；第 3 条没写落幅；第 4 条没写落幅；第 5 条没写落幅；第 6 条没写落幅
-  不过　列了主图、写死了方位：没列主图；没写方位（哪边是什么、光从哪来，左右一反后面全对不上）
+  PASS  Shot times are continuous and add up to the total length
+  PASS  Shot sizes, camera moves, cuts and music all come from the word lists
+  PASS  The first shot is no longer than 4 seconds, or has a first_shot_reason
+  PASS  Every shot over 8 seconds has a long_shot_reason
+  PASS  Shot lengths follow this skeleton's rhythm trend, or a rhythm_reason is written
+  PASS  Music comes in before it stops
+  FAIL  Every shot has a picture that can be seen: shot 1 has no picture written; shot 2 has no picture written; shot 3 has no picture written; shot 4 has no picture written; shot 5 has no picture written; shot 6 has no picture written; shot 7 has no picture written; shot 8 has no picture written …
+  FAIL  Every shot has its sound effects written (if the sound is not fully written, the model adds background music on its own): shots 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 have none
+  FAIL  AI clips: none over the limit, multi-shot clips within the rules, joins match the cuts, shot in order, every clip has an end frame: clip 1 has no end_frame; clip 2 has no end_frame; clip 3 has no end_frame; clip 4 has no end_frame; clip 5 has no end_frame; clip 6 has no end_frame
+  FAIL  Key images listed and screen geography fixed: no key images listed; no geography written (what is on which side, where the light comes from; once left and right flip, nothing after matches)
 
-提醒（不拦，自己看）：
-  · 第 3 条只有 4 秒：最短生成 5 秒，要多拍一点再剪掉，或并进相邻的条
-  · 共 6 条生成片、主图 0 张；从主图派生首帧的 1 条，从上一条真帧派生的 5 条。条数是成本的大头：先试拍最没把握的那一条，看过再拍其余
+Notes (not blocking; look for yourself):
+  · Clip 3 is only 4 seconds; the shortest generation is 5 seconds: generate a little more and trim it, or merge it into a neighbouring clip
+  · 6 clips to generate and 0 key images in all; 1 clips take their first frame from a key image, 5 derive it from the real frames of the clip before. The number of clips is most of the cost: first try the clip you are least sure of, look at it, then shoot the rest
 
-有 4 项不过，改完重跑（程序只查得了排得合不合规矩；好不好看还要人看）
+4 item(s) failed; fix them and run again (the program can only check that the plan follows the rules; whether it looks good takes a person)

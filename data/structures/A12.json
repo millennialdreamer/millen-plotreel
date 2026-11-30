@@ -1,188 +1,188 @@
 {
- "编号": "A12",
- "名": "通俗四段（Four-Part Story Structure）",
- "别名": [
-  "四部故事结构",
-  "15分钟电影法（The 15 Minute Movie Method）四段"
+ "id": "A12",
+ "name": "Four-Part Story Structure",
+ "aliases": [
+  "Four-act story structure",
+  "The 15 Minute Movie Method four-part structure"
  ],
- "种类": "骨架",
- "一句话": "把故事拆成四段，并让中点前后分别向好、向坏升级。",
- "提出者": "通行说法；15分钟电影法作者约瑟夫·巴思（Joseph Barth，2014年前后）",
- "推动": [
-  "冲突",
-  "节奏情绪"
+ "kind": "skeleton",
+ "summary": "Splits the story into four parts, with the stakes rising for the better before the midpoint and for the worse after it.",
+ "originator": "Common usage; The 15 Minute Movie Method author Joseph Barth (around 2014)",
+ "drivers": [
+  "conflict",
+  "rhythm-mood"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   300,
   3600
  ],
- "类型标签": [
-  "戏",
-  "悬疑"
+ "type_tags": [
+  "drama",
+  "suspense"
  ],
- "类型已校": true,
- "适合类型": [
-  "商业剧情",
-  "喜剧",
-  "冒险",
-  "家庭片"
+ "types_reviewed": true,
+ "suits": [
+  "commercial drama",
+  "comedy",
+  "adventure",
+  "family film"
  ],
- "不适合": "非线性拼贴、悬置结局或故意不让目标清晰的作品；四段的正负走势会失去支点。",
- "节奏走势": "中间最短",
- "首镜最长秒": 4,
- "节拍": [
+ "not_for": "Non-linear collage, works with a suspended ending, or works that deliberately keep the goal unclear; the positive/negative trend of the four parts loses its pivot.",
+ "rhythm_trend": "shortest-in-middle",
+ "first_shot_max_seconds": 4,
+ "beats": [
   {
-   "名": "第一段：建立（Act I）",
-   "位置": null,
-   "作用": "建立人物、世界与待解决的问题。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "大堡礁边缘，尼莫顶着父亲马林的劝阻游向快艇，被潜水员抓走。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo#Plot",
-    "核对": "新补"
+   "name": "Setup (Act I)",
+   "position": null,
+   "function": "Establish the character, the world and the problem to be solved.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "At the edge of the Great Barrier Reef, Nemo ignores his father Marlin's warning, swims toward a boat and is taken by a diver.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo#Plot",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "中景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
     ],
-    "运镜": "推",
-    "进切法": "开场",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      4
     ],
-    "停顿": false,
-    "音效": "房间底噪",
-    "AI易错": "人物与场景比例不稳",
-    "AI绕法": "先定场，再用同一张定妆图切中景",
-    "为什么": "先给空间和人物目标，首个问题在镜头内显出来。",
-    "依据": "Four-Part Story Structure - The 15 Minute Movie Method"
+    "pause": false,
+    "sfx": "room tone",
+    "ai_failure": "Character and scene scale are unstable",
+    "ai_workaround": "Establish the scene first, then cut to a medium shot using the same costume-reference image",
+    "why": "Give the space and the character's goal first; the first problem shows within the shot.",
+    "basis": "Four-Part Story Structure - The 15 Minute Movie Method"
    }
   },
   {
-   "名": "第二段前半：正向上升（Act IIa）",
-   "位置": null,
-   "作用": "让行动带来希望和阶段性收益。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "多莉借鮟鱇鱼的光读出潜水面罩上的悉尼地址，马林有了方向。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo#Plot",
-    "核对": "新补"
+   "name": "Rising Positive (Act IIa)",
+   "position": null,
+   "function": "Let action bring hope and interim gains.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "By the light of an anglerfish, Dory reads the Sydney address on the diver's mask, and Marlin now has a direction.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo#Plot",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
     ],
-    "运镜": "跟",
-    "进切法": "硬切",
-    "音乐": "推高",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      2,
      3
     ],
-    "停顿": false,
-    "音效": "脚步加快",
-    "AI易错": "动作方向前后不一",
-    "AI绕法": "前镜静止落幅再起步；运动中则用视频续写",
-    "为什么": "跟随人物完成一项小目标，让阶段性收益看得见。",
-    "依据": "Four-Part Story Structure - The 15 Minute Movie Method"
+    "pause": false,
+    "sfx": "footsteps quicken",
+    "ai_failure": "Action direction is inconsistent between shots",
+    "ai_workaround": "End the previous shot on a still frame before the next starts moving; use video extend when the motion is already under way",
+    "why": "Follow the character completing a small goal so the interim gain is visible.",
+    "basis": "Four-Part Story Structure - The 15 Minute Movie Method"
    }
   },
   {
-   "名": "第三段后半：负向上升（Act IIb）",
-   "位置": null,
-   "作用": "让压力继续上升但局势转坏。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "马林终于赶到牙医诊所，看见尼莫装死，误以为儿子已死。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo#Plot",
-    "核对": "新补"
+   "name": "Rising Negative (Act IIb)",
+   "position": null,
+   "function": "Let the pressure keep rising while the situation turns bad.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "Marlin finally reaches the dentist's office, sees Nemo playing dead and believes his son is dead.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo#Plot",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "手持",
-    "进切法": "跳切",
-    "音乐": "骤停",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "handheld",
+    "cut_in": "jump-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1,
      2
     ],
-    "停顿": false,
-    "音效": "手机震动",
-    "AI易错": "屏幕文字变形且难读",
-    "AI绕法": "屏幕留白，信息用后期字幕呈现",
-    "为什么": "缩短镜头并骤停音乐，让坏消息打断顺利感。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "phone vibrating",
+    "ai_failure": "On-screen text warps and is hard to read",
+    "ai_workaround": "Leave the screen blank; add the information as post-production captions",
+    "why": "Shorter shots and an abrupt stop in the music let the bad news break the sense of smooth progress.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "第四段：结局（Act III）",
-   "位置": null,
-   "作用": "以最终行动回答问题并给出结果。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "父子重逢后，马林让尼莫带鱼群向下游，救出网中的多莉。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo#Plot",
-    "核对": "新补"
+   "name": "Resolution (Act III)",
+   "position": null,
+   "function": "Answer the question with a final action and give the outcome.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "After father and son reunite, Marlin has Nemo lead the school of fish downward, rescuing Dory from the net.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo#Plot",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
     ],
-    "运镜": "拉",
-    "进切法": "声音先入",
-    "音乐": "收",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "pull-out",
+    "cut_in": "sound-leads",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": true,
-    "音效": "门扉合拢",
-    "AI易错": "结局动作连续性不稳",
-    "AI绕法": "拆成决策特写与结果全景，单条5秒起",
-    "为什么": "给最终行动完整空间，再留一口气看清代价与答案。",
-    "依据": "In the Blink of an Eye：The Rule of Six"
+    "pause": true,
+    "sfx": "door swinging shut",
+    "ai_failure": "Continuity of the ending action is unstable",
+    "ai_workaround": "Split into a close-up of the decision and a wide shot of the result, each a single clip of 5 seconds or more",
+    "why": "Give the final action full room, then leave a breath to see the cost and the answer.",
+    "basis": "In the Blink of an Eye: The Rule of Six"
    }
   }
  ],
- "短片怎么压": "60秒：第一段交代问题，第二段给一次有效尝试，第三段反噬，第四段用最终选择收束。15秒：建立和正向尝试合一、反噬和结局合一；绝不能删“向好转向向坏”的中点分界。",
- "常见用错": [
-  "把中间两段都写成同向受挫",
-  "把四段误当固定页数而忽略转折",
-  "结尾只解释而没有行动结果"
+ "how_to_compress": "60 seconds: Act I states the problem, Act IIa gives one successful attempt, Act IIb backfires, Act III closes with the final choice. 15 seconds: merge the setup with the positive attempt, and the backfire with the resolution; never cut the midpoint divide where the story turns from good to bad.",
+ "common_mistakes": [
+  "Writing both middle parts as the same direction of setbacks",
+  "Treating the four parts as fixed page counts and ignoring the turns",
+  "An ending that only explains and has no action or result"
  ],
- "AI视频要注意": "正负向升级若没有清晰视觉状态差，会变成重复蒙太奇。固定一个目标：先接近或获得，后失去、受损或失效。",
- "和谁像": "最像三幕式；区别是把传统第二幕明确切成“正向上升”和“负向上升”两段。",
- "出处": [
+ "ai_video_notes": "If the positive and negative escalation have no clear visual difference in state, they become a repetitive montage. Fix one goal: first approach or gain it, then lose, damage or disable it.",
+ "related": "Closest to Three-Act Structure; the difference is that the traditional Act II is explicitly cut into two parts, a \"positive rise\" and a \"negative rise\".",
+ "sources": [
   {
-   "标题": "Four-Part Story Structure - The 15 Minute Movie Method",
-   "网址": "https://15minutemoviemethod.com/four-part-story-structure/",
-   "核对过": true
+   "title": "Four-Part Story Structure - The 15 Minute Movie Method",
+   "url": "https://15minutemoviemethod.com/four-part-story-structure/",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "Four-Part Story Structure - The 15 Minute Movie Method",
-   "网址": "https://15minutemoviemethod.com/four-part-story-structure/"
+   "title": "Four-Part Story Structure - The 15 Minute Movie Method",
+   "url": "https://15minutemoviemethod.com/four-part-story-structure/"
   },
   {
-   "标题": "In the Blink of an Eye：The Rule of Six",
-   "网址": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+   "title": "In the Blink of an Eye: The Rule of Six",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
   },
   {
-   "标题": "David Bordwell《The Way Hollywood Tells It》：Picking Up the Pace",
-   "网址": "https://imagesociale.fr/wp-content/uploads/Bordwell-_TheWayHollywoodTellsIt.pdf"
+   "title": "David Bordwell, The Way Hollywood Tells It: Picking Up the Pace",
+   "url": "https://imagesociale.fr/wp-content/uploads/Bordwell-_TheWayHollywoodTellsIt.pdf"
   }
  ]
 }

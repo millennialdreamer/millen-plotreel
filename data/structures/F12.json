@@ -1,46 +1,46 @@
 {
- "编号": "F12",
- "名": "MV结构",
- "别名": [
-  "音乐录像结构",
-  "音乐视频结构"
+ "id": "F12",
+ "name": "Music Video Structure",
+ "aliases": [
+  "Music clip structure",
+  "Music-video structure"
  ],
- "种类": "原型",
- "一句话": "按歌曲段落、节奏和情绪安排表演、叙事或意象镜头。",
- "提出者": "通行说法；音乐录影带没有单一固定结构",
- "推动": [
-  "节奏情绪",
-  "母题"
+ "kind": "archetype",
+ "summary": "Arrange performance, narrative or imagery shots according to the song's sections, rhythm and mood.",
+ "originator": "Common usage; music videos have no single fixed structure",
+ "drivers": [
+  "rhythm-mood",
+  "motif"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   30,
   300
  ],
- "类型标签": [
-  "MV",
-  "意识流"
+ "type_tags": [
+  "music-video",
+  "stream"
  ],
- "类型已校": true,
- "适合类型": [
-  "歌曲宣传片",
-  "舞蹈表演",
-  "意象短片",
-  "微叙事"
+ "types_reviewed": true,
+ "suits": [
+  "song promo",
+  "dance performance",
+  "imagery short",
+  "micro-narrative"
  ],
- "不适合": "必须交代完整因果或复杂对白的故事；音乐段落限制可能挤压情节信息。",
- "短片怎么压": "60秒选择主歌或副歌的一段建立视觉母题，再用副歌高点收束；15秒抓一个音乐重拍和一个视觉记忆点即可。",
- "常见用错": [
-  "每句歌词都直译成画面",
-  "只做漂亮镜头却没有视觉变化",
-  "剪辑不理会歌曲段落和能量起伏"
+ "not_for": "Stories that must explain complete causality or carry complex dialogue; the limits of the musical sections can squeeze out plot information.",
+ "how_to_compress": "60 seconds: pick one verse or chorus section to establish a visual motif, then close on the chorus peak; 15 seconds: capture one musical downbeat and one visual memory point.",
+ "common_mistakes": [
+  "Translating every lyric line literally into an image",
+  "Making only beautiful shots with no visual change",
+  "Cutting without regard for the song's sections and rises and falls in energy"
  ],
- "AI视频要注意": "按乐句分成5–15秒独立片段，角色动作以单人表演和重复姿势为主；用节拍剪辑掩盖镜头间一致性差。",
- "和谁像": "像蒙太奇或情绪短片，区别在于音乐段落和声学节奏是主要组织依据，未必需要完整剧情。",
- "出处": [
+ "ai_video_notes": "Split by musical phrase into independent 5–15-second clips, with character action limited to solo performance and repeated poses; use cutting on the beat to mask poor consistency between shots.",
+ "related": "Resembles a montage or mood short; the difference is that musical sections and acoustic rhythm are the main organising basis, and a complete plot is not necessarily needed.",
+ "sources": [
   {
-   "标题": "Music video",
-   "网址": "https://en.wikipedia.org/wiki/Music_video",
-   "核对过": false
+   "title": "Music video",
+   "url": "https://en.wikipedia.org/wiki/Music_video",
+   "checked": false
   }
  ]
 }

@@ -1,0 +1,42 @@
+{
+ "id": "N40",
+ "name": "调查纪录片证据链",
+ "aliases": [
+  "提出可查问题并逐步修正解释"
+ ],
+ "kind": "addon",
+ "summary": "以证词矛盾和可验证材料逐步检验解释",
+ "originator": "通行说法；新闻调查与纪录电影传统；埃罗尔·莫里斯（Errol Morris）1988年《细细的蓝线》（The Thin Blue Line）及其访谈是重要实践例",
+ "drivers": [
+  "desire",
+  "surprise"
+ ],
+ "length_range_seconds": [
+  60,
+  14400
+ ],
+ "type_tags": [
+  "documentary"
+ ],
+ "suits": [
+  "调查纪录",
+  "历史查证",
+  "司法议题"
+ ],
+ "not_for": "只有立场宣告、没有可追索问题与材料时，不宜包装成证据调查。",
+ "how_to_compress": "60秒：一个可查问题、一组互相冲突材料、一项可核结论；15秒：一项主张与一项反证，并指明尚未证明什么。绝不能删证据与推断的区别；可删调查者旅程。",
+ "common_mistakes": [
+  "悬念优先于证据",
+  "把重现场面当事实录像",
+  "片尾宣布超出材料的确定结论"
+ ],
+ "ai_video_notes": "证词重现容易让生成画面被当成新证据。原始录音与文件保留可追溯性，重现明确标识，事实与假设用不同视觉层处理。",
+ "related": "像罗生门式，但证词冲突在这里需要证据权衡，不能把互相矛盾的说法都当同等真实；也没有普遍固定节拍表。",
+ "sources": [
+  {
+   "title": "埃罗尔·莫里斯访谈（Errol Morris Interview），《电影感官》，2001",
+   "url": "https://www.sensesofcinema.com/2001/feature-articles/morris/",
+   "checked": true
+  }
+ ]
+}

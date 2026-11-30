@@ -1,0 +1,43 @@
+{
+ "id": "N61",
+ "name": "麦基故事三角",
+ "aliases": [
+  "大情节、小情节与反情节"
+ ],
+ "kind": "archetype",
+ "summary": "先选因果与闭合程度，再在大、小、反情节间定位",
+ "originator": "罗伯特·麦基（Robert McKee）；1997年《故事》第二章“结构图谱”",
+ "drivers": [
+  "conflict",
+  "rhythm-mood"
+ ],
+ "length_range_seconds": [
+  15,
+  21600
+ ],
+ "type_tags": [
+  "drama",
+  "stream"
+ ],
+ "suits": [
+  "商业情节片",
+  "极简人物片",
+  "反结构实验"
+ ],
+ "not_for": "三角是连续谱，不能据此断言所有作品只能装进三个互斥盒子。",
+ "how_to_compress": "60秒：大情节留完整行动因果，小情节集中一个内在变化，反情节建立后打破一条可辨规则；15秒：只选一个角度。绝不能删所选设计与观看承诺的一致性。",
+ "common_mistakes": [
+  "把小情节当没情节",
+  "把反情节当逻辑错误免责牌",
+  "混同三种设计与人物三种变化弧"
+ ],
+ "ai_video_notes": "反情节最易让模型的随机错误冒充艺术破格。先锁定稳定视觉规则，再有意识只破一项；大情节则优先检查动作因果连续。",
+ "related": "像三种弧线（B1），但本项分类的是因果、时间、现实一致性、结局与主角配置，不是人物正向、负向或平直变化。",
+ "sources": [
+  {
+   "title": "《故事：材质、结构、风格与银幕剧作的原理》（Story: Substance, Structure, Style, and the Principles of Screenwriting），第二章“结构图谱”，1997",
+   "url": "https://static1.squarespace.com/static/5af1145d697a987d247c2773/t/5f134b8555e4ba6ef215f38a/1595100062763/Story-%2BStyle,%2BStructure,%2BSubstance,%2Band%2Bthe%2BPrinciples%2Bof%2BScreenwriting%2Bby%2BRobert%2BMcKee.pdf",
+   "checked": true
+  }
+ ]
+}

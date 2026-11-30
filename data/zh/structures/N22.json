@@ -1,0 +1,41 @@
+{
+ "id": "N22",
+ "name": "中场休息断点与回场缓冲",
+ "aliases": [
+  "宝莱坞中场点"
+ ],
+ "kind": "addon",
+ "summary": "中场重大断点后安排缓冲场再恢复推进",
+ "originator": "通行说法；印度商业电影的放映与写作传统；安朱姆·拉贾巴利（Anjum Rajabali）2016年工作坊笔记明确提及回场缓冲",
+ "drivers": [
+  "rhythm-mood",
+  "surprise"
+ ],
+ "length_range_seconds": [
+  120,
+  14400
+ ],
+ "type_tags": [
+  "drama"
+ ],
+ "suits": [
+  "印度商业长片",
+  "有计划中场的舞台影像"
+ ],
+ "not_for": "无实际休息的短片不宜机械停顿；不是所有印度电影都在精确50%处休息。",
+ "how_to_compress": "60秒：把休息压成视觉段落切换，用一镜重新定位，再推进；15秒：删实体休息与回顾，只留断点后的新局面。绝不能删跨断点的核心疑问。",
+ "common_mistakes": [
+  "把中场当全片结局",
+  "复演大量前情",
+  "硬认中场必在片长一半"
+ ],
+ "ai_video_notes": "中场前的大揭晓常需多角色对峙。用一个证物或人物身份特写完成，回场先拍稳定空景和单人状态，避免重生成整组演员。",
+ "related": "像三幕中点，但放映休息本身改变观众接收状态，因此需要回场缓冲；缓冲场是本项区别于普通反转的关键。",
+ "sources": [
+  {
+   "title": "安朱姆·拉贾巴利编剧工作坊笔记，第二部分（Notes from Anjum Rajabali’s Screenwriting Workshop – Part II）",
+   "url": "https://moifightclub.com/2016/05/08/notes-from-anjum-rajabalis-screenwriting-workshop-part-ii/",
+   "checked": true
+  }
+ ]
+}

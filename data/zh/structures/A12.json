@@ -1,0 +1,188 @@
+{
+ "id": "A12",
+ "name": "通俗四段（Four-Part Story Structure）",
+ "aliases": [
+  "四部故事结构",
+  "15分钟电影法（The 15 Minute Movie Method）四段"
+ ],
+ "kind": "skeleton",
+ "summary": "把故事拆成四段，并让中点前后分别向好、向坏升级。",
+ "originator": "通行说法；15分钟电影法作者约瑟夫·巴思（Joseph Barth，2014年前后）",
+ "drivers": [
+  "conflict",
+  "rhythm-mood"
+ ],
+ "length_range_seconds": [
+  300,
+  3600
+ ],
+ "type_tags": [
+  "drama",
+  "suspense"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "商业剧情",
+  "喜剧",
+  "冒险",
+  "家庭片"
+ ],
+ "not_for": "非线性拼贴、悬置结局或故意不让目标清晰的作品；四段的正负走势会失去支点。",
+ "rhythm_trend": "shortest-in-middle",
+ "first_shot_max_seconds": 4,
+ "beats": [
+  {
+   "name": "第一段：建立（Act I）",
+   "position": null,
+   "function": "建立人物、世界与待解决的问题。",
+   "example": {
+    "film": "《海底总动员》（Finding Nemo，2003）",
+    "what_happens": "大堡礁边缘，尼莫顶着父亲马林的劝阻游向快艇，被潜水员抓走。",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo#Plot",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
+    ],
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     4
+    ],
+    "pause": false,
+    "sfx": "房间底噪",
+    "ai_failure": "人物与场景比例不稳",
+    "ai_workaround": "先定场，再用同一张定妆图切中景",
+    "why": "先给空间和人物目标，首个问题在镜头内显出来。",
+    "basis": "Four-Part Story Structure - The 15 Minute Movie Method"
+   }
+  },
+  {
+   "name": "第二段前半：正向上升（Act IIa）",
+   "position": null,
+   "function": "让行动带来希望和阶段性收益。",
+   "example": {
+    "film": "《海底总动员》（Finding Nemo，2003）",
+    "what_happens": "多莉借鮟鱇鱼的光读出潜水面罩上的悉尼地址，马林有了方向。",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo#Plot",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "脚步加快",
+    "ai_failure": "动作方向前后不一",
+    "ai_workaround": "前镜静止落幅再起步；运动中则用视频续写",
+    "why": "跟随人物完成一项小目标，让阶段性收益看得见。",
+    "basis": "Four-Part Story Structure - The 15 Minute Movie Method"
+   }
+  },
+  {
+   "name": "第三段后半：负向上升（Act IIb）",
+   "position": null,
+   "function": "让压力继续上升但局势转坏。",
+   "example": {
+    "film": "《海底总动员》（Finding Nemo，2003）",
+    "what_happens": "马林终于赶到牙医诊所，看见尼莫装死，误以为儿子已死。",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo#Plot",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "handheld",
+    "cut_in": "jump-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "手机震动",
+    "ai_failure": "屏幕文字变形且难读",
+    "ai_workaround": "屏幕留白，信息用后期字幕呈现",
+    "why": "缩短镜头并骤停音乐，让坏消息打断顺利感。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "第四段：结局（Act III）",
+   "position": null,
+   "function": "以最终行动回答问题并给出结果。",
+   "example": {
+    "film": "《海底总动员》（Finding Nemo，2003）",
+    "what_happens": "父子重逢后，马林让尼莫带鱼群向下游，救出网中的多莉。",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo#Plot",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
+    ],
+    "camera": "pull-out",
+    "cut_in": "sound-leads",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": true,
+    "sfx": "门扉合拢",
+    "ai_failure": "结局动作连续性不稳",
+    "ai_workaround": "拆成决策特写与结果全景，单条5秒起",
+    "why": "给最终行动完整空间，再留一口气看清代价与答案。",
+    "basis": "In the Blink of an Eye：The Rule of Six"
+   }
+  }
+ ],
+ "how_to_compress": "60秒：第一段交代问题，第二段给一次有效尝试，第三段反噬，第四段用最终选择收束。15秒：建立和正向尝试合一、反噬和结局合一；绝不能删“向好转向向坏”的中点分界。",
+ "common_mistakes": [
+  "把中间两段都写成同向受挫",
+  "把四段误当固定页数而忽略转折",
+  "结尾只解释而没有行动结果"
+ ],
+ "ai_video_notes": "正负向升级若没有清晰视觉状态差，会变成重复蒙太奇。固定一个目标：先接近或获得，后失去、受损或失效。",
+ "related": "最像三幕式；区别是把传统第二幕明确切成“正向上升”和“负向上升”两段。",
+ "sources": [
+  {
+   "title": "Four-Part Story Structure - The 15 Minute Movie Method",
+   "url": "https://15minutemoviemethod.com/four-part-story-structure/",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "Four-Part Story Structure - The 15 Minute Movie Method",
+   "url": "https://15minutemoviemethod.com/four-part-story-structure/"
+  },
+  {
+   "title": "In the Blink of an Eye：The Rule of Six",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+  },
+  {
+   "title": "David Bordwell《The Way Hollywood Tells It》：Picking Up the Pace",
+   "url": "https://imagesociale.fr/wp-content/uploads/Bordwell-_TheWayHollywoodTellsIt.pdf"
+  }
+ ]
+}

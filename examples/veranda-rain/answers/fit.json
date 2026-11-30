@@ -1,0 +1,31 @@
+{"types": ["no-dialogue"],
+ "seconds": 60,
+ "feeling": "A quiet, safe warmth: the storm was big, but the porch and the grandmother made waiting feel like being held.",
+ "story_in_one_line": "A child learns that waiting out something frightening is bearable when someone you love is close by.",
+ "candidates": [
+  {"skeleton": "C2", "fit": 4, "why": "A thunderstorm naturally builds from stillness through rising pressure to a sudden burst and release, so the rhythm is already in the idea.",
+   "beats": [
+    {"name": "Jo (introduction)", "content": "Hot, still summer afternoon at the grandmother's old house; cicadas, a little girl sitting on the porch boards swinging her bare feet, the sky darkening at the edge of the hills.", "origin": "in-source"},
+    {"name": "Ha (development)", "content": "Wind lifts the wind chime and laundry, first heavy drops spot the dusty yard, distant thunder rolls closer; the girl pulls her knees up and edges toward the wall, glancing back at the house.", "origin": "to-add"},
+    {"name": "Kyū (rush)", "content": "A crack of thunder and the downpour hits all at once; the girl flinches, the grandmother's hand appears with a blanket and a slice of watermelon, she sits beside her, and the girl leans in as rain roars off the eaves; cut to black on the sound of rain.", "origin": "to-add"}],
+   "opening_question": "Will the storm that is gathering over this quiet summer afternoon frighten the girl waiting alone on the porch?",
+   "ending_answer": "The storm breaks at full force, but she is no longer alone; sheltered against her grandmother, the noise becomes something to watch rather than fear.",
+   "unused_source_text": []},
+  {"skeleton": "D8", "fit": 3, "why": "The thunder can be the repeated motif whose meaning shifts from distant curiosity to fear to comfort, but the variations must all be invented.",
+   "beats": [
+    {"name": "Establish the Motif", "content": "On the sunny porch the girl hears a faint far-off rumble and looks up at the sky; it is just a sound.", "origin": "in-source"},
+    {"name": "First Variation", "content": "Rain arrives and the thunder returns louder; she counts on her fingers between flash and boom, half game, half nerves.", "origin": "to-add"},
+    {"name": "Second Variation", "content": "A huge crack shakes the windows and the lights in the house flicker off; she covers her ears and freezes, alone on the porch.", "origin": "to-add"},
+    {"name": "Final Recurrence", "content": "Grandmother sits down beside her with a blanket; the next rumble comes as faint as the first, and the girl looks up at the sky again, now calm in her grandmother's lap.", "origin": "to-add"}],
+   "opening_question": "What is that distant rumble, and what will it mean for the girl on the porch?",
+   "ending_answer": "The same rumble returns at the end, but now it is heard from inside safety; the sound has not changed, she has.",
+   "unused_source_text": []},
+  {"skeleton": "D2", "fit": 3, "why": "Opening and closing on the same porch image works, but the middle that rewrites its meaning has to be added.",
+   "beats": [
+    {"name": "Opening Image", "content": "A little girl alone on the porch of her grandmother's house, chin on knees, watching the summer storm sky.", "origin": "in-source"},
+    {"name": "Departure", "content": "The storm takes over: rain sheets across the yard, the garden gate bangs, a cat runs for shelter, a puddle grows; the girl seems to vanish from the frame as the weather fills it.", "origin": "to-add"},
+    {"name": "Circling Back", "content": "The camera returns along the porch through dripping eaves; we see the grandmother quietly watching from the doorway the whole time, then stepping out with a blanket.", "origin": "to-add"},
+    {"name": "Same Image", "content": "The same framing as the opening: the girl on the porch watching the sky, but now with her grandmother's arm around her; she was never really alone.", "origin": "to-add"}],
+   "opening_question": "Why is this little girl sitting alone on the porch as a storm comes in?",
+   "ending_answer": "The same image returns, revealing she was watched over all along, so the solitude becomes shelter.",
+   "unused_source_text": []}]}

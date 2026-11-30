@@ -1,0 +1,212 @@
+{
+ "id": "D9",
+ "name": "联想蒙太奇 / 拼贴",
+ "aliases": [
+  "意象并置",
+  "视听拼贴"
+ ],
+ "kind": "skeleton",
+ "summary": "在转折处并置异质画面或声音，让观众读出联想。",
+ "originator": "通行说法。谢尔盖·爱森斯坦（Сергей Эйзенштейн）于1929年论述智性蒙太奇，这一支系以镜头冲突产生观念。",
+ "drivers": [
+  "motif",
+  "rhythm-mood"
+ ],
+ "length_range_seconds": [
+  15,
+  600
+ ],
+ "type_tags": [
+  "stream",
+  "no-dialogue",
+  "music-video"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "实验短片",
+  "纪录片",
+  "社会寓言",
+  "心理段落"
+ ],
+ "not_for": "观众必须精确掌握空间、时间或动作因果时，容易把意象之间的联想读成真实的连续动作。",
+ "conflicts_with": [
+  "realistic"
+ ],
+ "rhythm_trend": "shortest-in-middle",
+ "beats": [
+  {
+   "name": "起形",
+   "position": [
+    0,
+    20
+   ],
+   "function": "给一个形状、颜色或动作清楚的画面",
+   "example": {
+    "film": "《教父》（The Godfather，1972）",
+    "what_happens": "洗礼仪式开始，迈克尔站在教堂为侄子受洗。",
+    "source_url": "https://catalog.afi.com/Catalog/MovieDetails/54023",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     4
+    ],
+    "pause": false,
+    "sfx": "圆窗外风声",
+    "ai_failure": "首形轮廓不清，字幕抢走形状注意",
+    "ai_workaround": "每条生5秒拍单一圆形，字幕后期贴",
+    "why": "0—12秒三镜各4秒，先拍圆窗再拍圆影，让圆形和声拍被记住。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "接形",
+   "position": [
+    20,
+    50
+   ],
+   "function": "切到另一个形状或动作相似、内容不同的画面，让观众自己去连",
+   "example": {
+    "film": "《教父》（The Godfather，1972）",
+    "what_happens": "教堂仪式切到杀手准备枪械，圣礼与暴力并置。",
+    "source_url": "https://catalog.afi.com/Catalog/MovieDetails/54023",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "pan",
+    "cut_in": "match-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "滚筒转动声",
+    "ai_failure": "相似图形尺寸错位，滚筒直接变成圆窗",
+    "ai_workaround": "两场各生5秒，对齐圆心和尺寸后硬接",
+    "why": "12—24秒四镜各3秒，圆窗接滚筒同位圆形，摇镜才揭示不同内容。",
+    "basis": "奥多比剪辑教程：以形状、动作或构图建立匹配剪辑"
+   }
+  },
+  {
+   "name": "越接越远",
+   "position": [
+    50,
+    80
+   ],
+   "function": "相似点越来越小，内容跳得越来越远，情绪往上走",
+   "example": {
+    "film": "《教父》（The Godfather，1972）",
+    "what_happens": "神父问答与多地暗杀交替，迈克尔的清洗行动不断扩大。",
+    "source_url": "https://catalog.afi.com/Catalog/MovieDetails/54023",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "extreme-close-up",
+     "wide"
+    ],
+    "camera": "track",
+    "cut_in": "match-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     0.5,
+     1.5
+    ],
+    "pause": false,
+    "sfx": "机械脉冲声",
+    "ai_failure": "人群畸变、招牌乱码，运动方向乱跳",
+    "ai_workaround": "各生5秒只拍单物，统一右移，文字后贴",
+    "why": "24—48秒按1.5、1、0.5秒递剪，每次只留一处相似，拉远联想。",
+    "basis": "赖兹、米勒《电影剪辑技巧》第一章：并置产生新意（非固定四拍，秒数为经验）"
+   }
+  },
+  {
+   "name": "落回",
+   "position": [
+    80,
+    100
+   ],
+   "function": "落到一个能收住情绪的画面，最好和起形对得上",
+   "example": {
+    "film": "《教父》（The Godfather，1972）",
+    "what_happens": "洗礼结束后，迈克尔否认罪行，手下称他为教父。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Godfather",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     5,
+     7
+    ],
+    "pause": true,
+    "sfx": "圆窗外风声回归",
+    "ai_failure": "回到起形时窗形与人物面孔变样",
+    "ai_workaround": "原圆窗图加同定妆图生8秒，验无自切",
+    "why": "48—60秒先圆窗全景再窗边人物，各6秒，熟悉形状收住陌生联想。",
+    "basis": "经验"
+   }
+  }
+ ],
+ "beats_source": "人工归纳，位置是经验值",
+ "how_to_compress": "60秒把若干素材群压成两三组有明确联想的配对，在人物或论述转折处落下。15秒留一个具体动作、一个对照片段，声音可跨切。可删第三组意象和解释性旁白，绝不能删使两个素材发生关系的并置。",
+ "common_mistakes": [
+  "只因画面好看就拼在一起，观众找不到关系",
+  "每次都用同样的转场形式，以为形式本身就会产生观念",
+  "用了悬念式交切却没有澄清镜头之间是类比还是同时发生"
+ ],
+ "ai_video_notes": "最容易栽在拼接处的关联线索被改掉。先决定匹配的形状、颜色、动作或声音，各生成短素材，后期对齐切点和音轨；关系交给剪辑建立。",
+ "related": "D8 用同一辨识元素在不同语境中复现。D9 常把两个不同元素放在相邻位置，用并置产生意义。D9涵盖的拼贴可以混合多种素材，智性蒙太奇是其中可借鉴的一种方法。",
+ "sources": [
+  {
+   "title": "《电影形式》（Film Form: Essays in Film Theory）〈蒙太奇的方法〉（Methods of Montage）第5节〈智性蒙太奇〉",
+   "checked": true
+  },
+  {
+   "title": "纽约现代艺术博物馆《蒙太奇》（Montage）术语条目",
+   "url": "https://www.moma.org/collection/terms/montage",
+   "checked": true
+  },
+  {
+   "title": "《智性蒙太奇：谢尔盖·爱森斯坦》（Intellectual Montage – Sergei Eisenstein）",
+   "url": "https://artsandculture.google.com/asset/intellectual-montage-sergei-eisenstein/wAGk6kv-zD0C0A?hl=en",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "赖兹、米勒《电影剪辑技巧》第一章：并置产生新意（非固定四拍，秒数为经验）",
+   "url": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz,_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf"
+  },
+  {
+   "title": "奥多比剪辑教程：以形状、动作或构图建立匹配剪辑",
+   "url": "https://www.adobe.com/creativecloud/video/post-production/cuts-in-film.html"
+  },
+  {
+   "title": "波德维尔《强化连续性》：平均镜头长度与段落差异（历史统计，非短片秒数处方）",
+   "url": "https://www.scribd.com/document/237086107/Bord-Well"
+  }
+ ]
+}

@@ -1,43 +1,43 @@
 {
- "编号": "N58",
- "名": "聚焦限制与转换",
- "别名": [
-  "零聚焦、内聚焦、外聚焦"
+ "id": "N58",
+ "name": "Focalization Constraint and Shift",
+ "aliases": [
+  "Zero, internal and external focalization"
  ],
- "种类": "加料",
- "一句话": "逐场限制观众能知道什么，再有规则地转换权限",
- "提出者": "热拉尔·热奈特；1972年叙事学分类，后续研究修订",
- "推动": [
-  "意外",
-  "欲望"
+ "kind": "addon",
+ "summary": "Limit, scene by scene, what the audience can know, then shift that access by rule.",
+ "originator": "Gérard Genette; the narratological classification of 1972, revised by later research",
+ "drivers": [
+  "surprise",
+  "desire"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   14400
  ],
- "类型标签": [
-  "戏",
-  "悬疑"
+ "type_tags": [
+  "drama",
+  "suspense"
  ],
- "适合类型": [
-  "悬疑",
-  "主观经验",
-  "旁观人物片"
+ "suits": [
+  "suspense",
+  "subjective experience",
+  "bystander-character film"
  ],
- "不适合": "没有稳定知情规则却随意隐瞒必要动作，会使观众觉得作弊。",
- "短片怎么压": "60秒：主要跟一个人的知情范围，关键时刻只转一次聚焦；15秒：只表现看得见的行为，在最后给一个额外信息。绝不能删知情限制的一致性；多次转换可删。",
- "常见用错": [
-  "将第一人称直接等同内聚焦",
-  "混淆谁说与谁感知",
-  "为反转临时突破知情范围"
+ "not_for": "Hiding necessary action arbitrarily, without stable rules about who knows what, makes the audience feel cheated.",
+ "how_to_compress": "60 s: mainly follow one person's range of knowledge, shifting focalization only once at the key moment; 15 s: show only visible behaviour, and give one extra piece of information at the end. The consistency of the knowledge restriction must never be cut; multiple shifts can be cut.",
+ "common_mistakes": [
+  "Equating first person directly with internal focalization",
+  "Confusing who speaks with who perceives",
+  "Breaking the range of knowledge ad hoc for a twist"
  ],
- "AI视频要注意": "主观镜头最易看见本不该在场的人或物。每镜提示只列当前角色可接触的信息，单独拍被看对象，后期建立视线关系。",
- "和谁像": "像罗生门式，但不要求同一事件出现矛盾版本；它规定信息权限，可以全片只有一个叙述者与一条时间线。",
- "出处": [
+ "ai_video_notes": "Subjective shots most easily show people or objects that should not be present. For each shot, list in the prompt only the information the current character can access, shoot the object being seen separately, and build the sightline relation in post.",
+ "related": "Like the Rashomon-style structure, but it does not require contradictory versions of the same event; it prescribes information access, and the whole film may have a single narrator and one timeline.",
+ "sources": [
   {
-   "标题": "热奈特叙事学（Narratology），露西·吉耶梅特（Lucie Guillemette）与辛西娅·莱韦克（Cynthia Lévesque），2016",
-   "网址": "https://www.signosemio.com/pages/genette/narratology.php",
-   "核对过": true
+   "title": "Genette's Narratology, Lucie Guillemette and Cynthia Lévesque, 2016",
+   "url": "https://www.signosemio.com/pages/genette/narratology.php",
+   "checked": true
   }
  ]
 }

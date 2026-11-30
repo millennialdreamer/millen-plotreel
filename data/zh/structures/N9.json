@@ -1,0 +1,41 @@
+{
+ "id": "N9",
+ "name": "接力式连续故事",
+ "aliases": [
+  "故事走进画面式"
+ ],
+ "kind": "archetype",
+ "summary": "以人物交接让独立故事依次接续并最终连起",
+ "originator": "琳达·阿伦森；2010年分类中“连续故事”的“故事走进画面”子型",
+ "drivers": [
+  "motif",
+  "surprise"
+ ],
+ "length_range_seconds": [
+  120,
+  14400
+ ],
+ "type_tags": [
+  "drama"
+ ],
+ "suits": [
+  "城市群像",
+  "社会横截面"
+ ],
+ "not_for": "依赖单一英雄长时成长的片子不宜频繁更换故事承担者。",
+ "how_to_compress": "60秒：只让两个人在一次交接中接力；15秒：一件物品从甲到乙，乙的处境改变观众对甲的判断。绝不能删交接关系，可删总括框架。",
+ "common_mistakes": [
+  "只把短片任意拼接",
+  "交接没有意义变化",
+  "离开前一角色时未完成其局部故事"
+ ],
+ "ai_video_notes": "接力点的多人接触易错。拍物件落在桌上，再切另一人拿起的独立镜头，以声音接桥。",
+ "related": "像四大奇书式串珠，但主角和独立故事发生交接，而非同一英雄连续历险；同一事件的多个版本见罗生门式（D4），这里不算。",
+ "sources": [
+  {
+   "title": "哪一种平行叙事结构适合我的故事？（Which Type of Parallel Narrative Structure Suits My Story?）",
+   "url": "https://www.lindaaronson.com/articles/which-type-of-parallel-narrative-structure-suits-my-story",
+   "checked": true
+  }
+ ]
+}

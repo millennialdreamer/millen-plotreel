@@ -1,53 +1,53 @@
 {
- "编号": "C7",
- "名": "味论",
- "别名": [
-  "味学说",
-  "审美味（Rasa）",
-  "八味说"
+ "id": "C7",
+ "name": "Rasa Theory",
+ "aliases": [
+  "Rasa doctrine",
+  "Aesthetic flavour (Rasa)",
+  "Eight-rasa theory"
  ],
- "种类": "原型",
- "一句话": "先选观众要尝到的主味，再用诱因、表情和过渡情绪叠到情节上。",
- "提出者": "印度婆罗多牟尼（Bharata Muni）；《舞论》成书年代有争议，通常置于公元前数世纪至公元初数世纪",
- "推动": [
-  "节奏情绪"
+ "kind": "archetype",
+ "summary": "First choose the dominant flavour the audience should taste, then layer triggers, expressions and transitory emotions onto the plot.",
+ "originator": "Bharata Muni (India); the dating of the Nāṭyaśāstra is disputed, usually placed between a few centuries BCE and the first few centuries CE",
+ "drivers": [
+  "rhythm-mood"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   5,
   7200
  ],
- "类型标签": [
-  "戏",
-  "喜剧",
-  "悬疑"
+ "type_tags": [
+  "drama",
+  "comedy",
+  "suspense"
  ],
- "适合类型": [
-  "爱情",
-  "喜剧",
-  "悲剧",
-  "英雄片",
-  "惊悚",
-  "奇观片"
+ "suits": [
+  "romance",
+  "comedy",
+  "tragedy",
+  "hero film",
+  "thriller",
+  "spectacle film"
  ],
- "不适合": "创作者尚未确定观众应感受什么的项目；味论只指定审美目标，不会替代事件因果。",
- "短片怎么压": "60秒选一种主味，给可见诱因、角色反应和一次情绪变化；15秒只保留一项诱因和一个明确反应。可删次要味，不能删观众能辨认的诱因。《舞论》第六章列艳、笑、悲、怒、勇、怖、厌、奇八味，寂静味常见于后世扩展。",
- "常见用错": [
-  "把八味当八个按顺序出现的节拍。",
-  "只给角色表情，不给观众理解情绪的诱因。",
-  "用配乐宣称主味，画面和行动却指向相反感受。"
+ "not_for": "Projects where the creators have not yet decided what the audience should feel; Rasa Theory only sets an aesthetic target and does not replace causal events.",
+ "how_to_compress": "60 seconds: pick one dominant rasa and give a visible trigger, the character's reaction and one change of emotion; 15 seconds: keep only one trigger and one clear reaction. Secondary rasas can go; the trigger the audience can recognise cannot. Chapter 6 of the Nāṭyaśāstra lists eight rasas (romantic, comic, pathetic, furious, heroic, fearful, odious, marvellous); the tranquil rasa commonly appears in later extensions.",
+ "common_mistakes": [
+  "Treating the eight rasas as eight beats that appear in order.",
+  "Giving the character's expression but no trigger from which the audience can understand the emotion.",
+  "Using the score to announce the dominant rasa while the picture and action point to the opposite feeling."
  ],
- "AI视频要注意": "最容易在角色表情和手势上失真，导致所选味不成立。先固定一个清楚的外部诱因，再用近景、声音、道具和剪辑表达反应；避免依赖多角色复杂表演。",
- "和谁像": "与间与物哀都面向观众感受；味论提供可选择的审美情绪类别，间与物哀偏向留白中的感受方式。",
- "出处": [
+ "ai_video_notes": "Most prone to distortion in character expressions and gestures, so the chosen rasa fails to land. Fix one clear external trigger first, then express the reaction through close-ups, sound, props and editing; avoid relying on complex multi-character performance.",
+ "related": "Like Ma (interval) and Mono no aware (the pathos of things), it is aimed at the audience's feeling; Rasa Theory offers selectable categories of aesthetic emotion, while Ma and Mono no aware lean toward ways of feeling within negative space.",
+ "sources": [
   {
-   "标题": "婆罗多《舞论》（Nāṭyaśāstra）第六章梵文原文",
-   "网址": "https://www.sanskritsahitya.org/natyashastram/6",
-   "核对过": true
+   "title": "Bharata's Nāṭyaśāstra, Chapter 6, Sanskrit original",
+   "url": "https://www.sanskritsahitya.org/natyashastram/6",
+   "checked": true
   },
   {
-   "标题": "《舞论》第六章味、情与表演释义",
-   "网址": "https://pustakalaya-org.github.io/vol09_sangita_natya/chapter03_rasa_abhinaya.html",
-   "核对过": true
+   "title": "Nāṭyaśāstra Chapter 6: commentary on rasa, bhāva and performance",
+   "url": "https://pustakalaya-org.github.io/vol09_sangita_natya/chapter03_rasa_abhinaya.html",
+   "checked": true
   }
  ]
 }

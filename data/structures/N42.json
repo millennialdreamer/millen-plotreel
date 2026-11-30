@@ -1,44 +1,44 @@
 {
- "编号": "N42",
- "名": "环境中的嵌入式叙事",
- "别名": [
-  "空间遗痕叙事"
+ "id": "N42",
+ "name": "Embedded Narrative in the Environment",
+ "aliases": [
+  "Spatial-traces storytelling"
  ],
- "种类": "加料",
- "一句话": "把既往事件藏进空间遗痕，让观众重建因果",
- "提出者": "亨利·詹金斯（Henry Jenkins）；2004年《游戏设计作为叙事建筑》系统区分相关空间叙事方式，实践先于理论",
- "推动": [
-  "欲望",
-  "母题"
+ "kind": "addon",
+ "summary": "Hide past events in traces left in the space, so the audience reconstructs cause and effect.",
+ "originator": "Henry Jenkins; his 2004 essay 'Game Design as Narrative Architecture' systematically distinguished related ways of spatial storytelling; practice came before theory",
+ "drivers": [
+  "desire",
+  "motif"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   14400
  ],
- "类型标签": [
-  "戏",
-  "无台词",
-  "悬疑"
+ "type_tags": [
+  "drama",
+  "no-dialogue",
+  "suspense"
  ],
- "适合类型": [
-  "探索游戏",
-  "悬疑空间",
-  "无对白短片"
+ "suits": [
+  "exploration games",
+  "mystery spaces",
+  "no-dialogue shorts"
  ],
- "不适合": "关键线索不可见或无法辨别因果时，不应期待观众凭气氛推断出精确事件。",
- "短片怎么压": "60秒：三个有关系的空间痕迹构成一项假说，再给一项验证；15秒：同一物件的破坏痕迹与使用方式两镜。绝不能删可据以推断事件的空间关系；背景装饰可删。",
- "常见用错": [
-  "把环境美术等同叙事",
-  "每个角落都放说明文本",
-  "线索互不支持只能靠旁白揭晓"
+ "not_for": "When key clues are invisible or cause and effect cannot be discerned, do not expect the audience to infer exact events from atmosphere.",
+ "how_to_compress": "60 s: three related traces in the space form a hypothesis, then one verification; 15 s: two shots of the same object, its signs of damage and its way of use. Never cut the spatial relationships from which events can be inferred; background decoration can go.",
+ "common_mistakes": [
+  "Equating environment art with narrative",
+  "Putting explanatory text in every corner",
+  "Clues that do not support each other and can only be revealed through voiceover"
  ],
- "AI视频要注意": "环境线索连续性最易被模型重排。先锁定一张空间总图，分别生成局部特写，重要证物用同一素材合成，别让模型每镜重新设计房间。",
- "和谁像": "像契诃夫的枪或种与收，但目标是让观众从现存空间重建未直接拍出的事件；线索不必服务未来行动。",
- "出处": [
+ "ai_video_notes": "Continuity of environmental clues is what models rearrange most easily. Lock one master image of the space first, generate close-ups of details separately, composite important evidence from the same asset, and do not let the model redesign the room every shot.",
+ "related": "Like Chekhov's gun or setup and payoff, but the aim is for the audience to reconstruct, from the existing space, events that are not shown directly; the clues need not serve future action.",
+ "sources": [
   {
-   "标题": "游戏设计作为叙事建筑（Game Design as Narrative Architecture），亨利·詹金斯，麻省理工学院托管全文",
-   "网址": "https://web.mit.edu/~21fms/People/henry3/games&narrative.html",
-   "核对过": true
+   "title": "Game Design as Narrative Architecture, Henry Jenkins, full text hosted by MIT",
+   "url": "https://web.mit.edu/~21fms/People/henry3/games&narrative.html",
+   "checked": true
   }
  ]
 }

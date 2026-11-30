@@ -1,0 +1,43 @@
+{
+ "id": "N48",
+ "name": "库里肖夫式语境换义",
+ "aliases": [
+  "中性面孔与上下文并置"
+ ],
+ "kind": "addon",
+ "summary": "复用同一表情，让前后情境改变观众的情绪归因",
+ "originator": "列夫·库里肖夫（Lev Kuleshov）；二十世纪一十至二十年代的实验传统；原片遗失、精确实验细节有争议",
+ "drivers": [
+  "surprise",
+  "rhythm-mood"
+ ],
+ "length_range_seconds": [
+  5,
+  180
+ ],
+ "type_tags": [
+  "comedy",
+  "suspense"
+ ],
+ "suits": [
+  "心理悬疑",
+  "表情喜剧",
+  "情绪对照"
+ ],
+ "not_for": "不能把某个固定实验版本当已完整保存的原始证据；效果强弱取决于语境和观看者。",
+ "how_to_compress": "60秒：相同脸分别接两种情境，最后暴露表情未变；15秒：面孔、语境、同一面孔即可。绝不能删可确认相同的表情；第二组情境可删。",
+ "common_mistakes": [
+  "两次生成不同表情却声称只改语境",
+  "把效应夸大为必然规律",
+  "用原实验传说冒充可核实片例"
+ ],
+ "ai_video_notes": "最忌重新生成第二张脸。直接复用同一表情镜头，情境单独生成，用后期剪辑完成归因变化。",
+ "related": "像联想蒙太奇，但具体控制变量是相同面孔与变化的上下文，研究重点是观众如何归因情绪。",
+ "sources": [
+  {
+   "title": "库里肖夫效应真的存在吗？（Does the Kuleshov Effect Really Exist?），2016年复现实验及历史局限说明",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27056181/",
+   "checked": true
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "id": "G2",
+ "name": "升级—翻转",
+ "aliases": [
+  "加码—反转",
+  "escalation—reversal"
+ ],
+ "kind": "skeleton",
+ "summary": "重复同一冲突并抬高赌注，最后改变其意义。",
+ "originator": "通行说法",
+ "drivers": [
+  "conflict",
+  "surprise"
+ ],
+ "length_range_seconds": [
+  10,
+  180
+ ],
+ "type_tags": [
+  "comedy"
+ ],
+ "types_reviewed": true,
+ "common_uses": true,
+ "suits": [
+  "情景喜剧",
+  "短剧",
+  "动作喜剧",
+  "反转短片"
+ ],
+ "not_for": "没有可重复核心规则的素材；只堆更大事件会变成噪声。",
+ "must_keep": [
+  "翻转"
+ ],
+ "rhythm_trend": "shortest-in-middle",
+ "first_shot_max_seconds": 2.5,
+ "beats": [
+  {
+   "name": "小事",
+   "position": [
+    0,
+    15
+   ],
+   "function": "一件很小的不对劲",
+   "example": {
+    "film": "《魔术师普雷斯托》（Presto，2008）",
+    "what_happens": "笼里的兔子够不着胡萝卜，饥饿地等魔术师。",
+    "source_url": "https://en.wikipedia.org/wiki/Presto_(film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "none",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2.0,
+     2.5
+    ],
+    "pause": false,
+    "sfx": "细微异响",
+    "ai_failure": "微小异常看不清",
+    "ai_workaround": "生5秒源片裁切；单物件居中放大差异",
+    "why": "先让眼睛抓到可辨的异常。",
+    "basis": "TikTok for Business：前三秒抓住观众"
+   }
+  },
+  {
+   "name": "加一级",
+   "position": [
+    15,
+    40
+   ],
+   "function": "处理的办法让事情更大",
+   "example": {
+    "film": "《魔术师普雷斯托》（Presto，2008）",
+    "what_happens": "魔术师急着上台不给食物，兔子借魔术帽让他夹到捕鼠夹。",
+    "source_url": "https://en.wikipedia.org/wiki/Presto_(film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "push-in",
+    "cut_in": "sound-leads",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.8,
+     2.8
+    ],
+    "pause": false,
+    "sfx": "补救碰撞声",
+    "ai_failure": "补救动作变形",
+    "ai_workaround": "生5秒源片裁切；同定妆图只拍单人补救",
+    "why": "让补救动作直接升级冲突。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "再加一级",
+   "position": [
+    40,
+    70
+   ],
+   "function": "大到不合理，人物还在认真应付",
+   "example": {
+    "film": "《魔术师普雷斯托》（Presto，2008）",
+    "what_happens": "魔术师砸烂胡萝卜报复，兔子用帽子把他的手指送进电插座。",
+    "source_url": "https://en.wikipedia.org/wiki/Presto_(film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     0.9,
+     1.6
+    ],
+    "pause": false,
+    "sfx": "连续警报声",
+    "ai_failure": "升级物件数量乱变",
+    "ai_workaround": "生5秒源片裁切；同构图替换更大物件",
+    "why": "相同画面位置让升级一眼可比。",
+    "basis": "Adobe：匹配剪辑"
+   }
+  },
+  {
+   "name": "翻转",
+   "position": [
+    70,
+    92
+   ],
+   "function": "最后一下把整件事翻过来",
+   "example": {
+    "film": "《魔术师普雷斯托》（Presto，2008）",
+    "what_happens": "魔术师从高处跌落将被钢琴砸中，兔子反用魔术帽救他。",
+    "source_url": "https://en.wikipedia.org/wiki/Presto_(film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
+    ],
+    "camera": "pull-out",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2.0,
+     3.2
+    ],
+    "pause": true,
+    "sfx": "真相揭露声",
+    "ai_failure": "揭底提前露馅",
+    "ai_workaround": "生5秒源片裁切；另起远些的揭底镜头",
+    "why": "留半拍后揭出此前冲突的另一层意义。",
+    "basis": "默奇《眨眼之间》：剪辑六要素"
+   }
+  },
+  {
+   "name": "余味",
+   "position": [
+    92,
+    100
+   ],
+   "function": "一个收尾的小包袱",
+   "example": {
+    "film": "《魔术师普雷斯托》（Presto，2008）",
+    "what_happens": "魔术师终于给兔子胡萝卜，海报还为兔子添上署名。",
+    "source_url": "https://en.wikipedia.org/wiki/Presto_(film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2.5,
+     4.0
+    ],
+    "pause": true,
+    "sfx": "轻小回响",
+    "ai_failure": "包袱表情僵硬",
+    "ai_workaround": "生5秒源片裁切；定妆图单人静止反应",
+    "why": "给观众笑完再发现第二层小包袱。",
+    "basis": "经验"
+   }
+  }
+ ],
+ "beats_source": "人工归纳",
+ "how_to_compress": "60秒：确立规则、两次更高代价、一次反向结论；15秒：保留一次小升级和一次极端升级，直接翻转。绝不能删的是每次升级遵守同一规则。",
+ "common_mistakes": [
+  "升级对象每次都换",
+  "把音量或特效变大当升级",
+  "翻转与此前行为无因果"
+ ],
+ "ai_video_notes": "连续升级若每条生成换场景或角色，观众认不出同一规则。锁定同一服装、机位和关键物，只改变一个可见变量；翻转单独生成。",
+ "related": "G3；G2可用于任何戏剧冲突且终点是意义反向，G3专指喜剧游戏的荒诞递增。",
+ "sources": [
+  {
+   "title": "Heightening | Concepts",
+   "url": "https://improvarchive.org/learn-improv/concepts/heightening",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "默奇《眨眼之间》：剪辑六要素",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+  },
+  {
+   "title": "Adobe：匹配剪辑",
+   "url": "https://www.adobe.com/creativecloud/video/post-production/cuts-in-film.html"
+  },
+  {
+   "title": "TikTok for Business：前三秒抓住观众",
+   "url": "https://ads.tiktok.com/business/en/guides/video-advertising-guide"
+  }
+ ]
+}

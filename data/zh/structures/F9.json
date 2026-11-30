@@ -1,0 +1,190 @@
+{
+ "id": "F9",
+ "name": "TED 式",
+ "aliases": [
+  "TED演讲式表达",
+  "单一核心观点演讲"
+ ],
+ "kind": "skeleton",
+ "summary": "围绕一个核心观点，用故事、证据和例子逐步展开，最后回扣观点。",
+ "originator": "克里斯·安德森（Chris Anderson），2016年《TED Talks: The Official TED Guide to Public Speaking》；并非官方固定节拍模板",
+ "drivers": [
+  "desire",
+  "rhythm-mood"
+ ],
+ "length_range_seconds": [
+  180,
+  1080
+ ],
+ "type_tags": [
+  "voiceover"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "知识短讲",
+  "观点表达",
+  "人物经验分享"
+ ],
+ "not_for": "需要多线剧情或纯动作推进的内容；演讲的论证节奏可能削弱戏剧行动。",
+ "rhythm_trend": "long-then-short",
+ "first_shot_max_seconds": 3,
+ "beats": [
+  {
+   "name": "开场故事或切入",
+   "position": null,
+   "function": "让观众进入具体情境并建立兴趣。",
+   "example": {
+    "film": "《大独裁者》（The Great Dictator，1940）",
+    "what_happens": "冒充独裁者的理发师走上讲台，开口说自己不想当皇帝。",
+    "source_url": "https://www.charliechaplin.com/en/articles/29-the-final-speech-from-the-great-dictator-What",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "纸张落桌声",
+    "ai_failure": "脸部表情和手势漂移",
+    "ai_workaround": "同一定妆图，单人近景生成5–15秒",
+    "why": "先给一个具体困境，让观众带着问题听下去。",
+    "basis": "Video Advertising Guide for Small Businesses | TikTok for Business"
+   }
+  },
+  {
+   "name": "核心观点",
+   "position": null,
+   "function": "清楚提出整场分享要传递的一个想法。",
+   "example": {
+    "film": "《大独裁者》（The Great Dictator，1940）",
+    "what_happens": "理发师对着麦克风说，人应该彼此帮助，让彼此过得更好。",
+    "source_url": "https://www.charliechaplin.com/en/articles/29-the-final-speech-from-the-great-dictator-What",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     4,
+     7
+    ],
+    "pause": true,
+    "sfx": "短促吸气声",
+    "ai_failure": "口型或画中文字变形",
+    "ai_workaround": "同定妆图固定机位拍5–15秒，观点后期叠字",
+    "why": "停一拍再直说主张，给观众明确的理解锚点。",
+    "basis": "TEDx Organizer Guide: Prepare speakers and program"
+   }
+  },
+  {
+   "name": "展开与支撑",
+   "position": null,
+   "function": "用故事、证据和例子解释观点。",
+   "example": {
+    "film": "《大独裁者》（The Great Dictator，1940）",
+    "what_happens": "理发师举飞机和广播为例，说这些发明拉近了人与人的距离。",
+    "source_url": "https://www.charliechaplin.com/en/articles/29-the-final-speech-from-the-great-dictator-What",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium"
+    ],
+    "camera": "follow",
+    "cut_in": "sound-leads",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     2,
+     5
+    ],
+    "pause": false,
+    "sfx": "翻页声",
+    "ai_failure": "图表文字乱码、长镜头中段跳切",
+    "ai_workaround": "同定妆图分拍5–15秒，图表和文字后期加",
+    "why": "用例证不断兑现观点，让信息推进带着节奏。",
+    "basis": "IN THE BLINK OF AN EYE — THE RULE OF SIX"
+   }
+  },
+  {
+   "name": "结尾",
+   "position": null,
+   "function": "回扣核心想法并留下启发。",
+   "example": {
+    "film": "《大独裁者》（The Great Dictator，1940）",
+    "what_happens": "理发师号召众人团结，又呼唤汉娜抬头。汉娜听着广播，转向阳光。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Great_Dictator",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close"
+    ],
+    "camera": "pull-out",
+    "cut_in": "match-cut",
+    "music": "out",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     4,
+     7
+    ],
+    "pause": true,
+    "sfx": "室内余响",
+    "ai_failure": "回扣画面构图接不上",
+    "ai_workaround": "同定妆图拍5–15秒静止落幅，末帧续接",
+    "why": "回到开场的人或物，把观点落成可记住的余味。",
+    "basis": "经验"
+   }
+  }
+ ],
+ "how_to_compress": "60秒用一个情境开场、一个观点、一个证据或例子、一个回扣；15秒只留情境和观点，若要说服则保留最有力的一条证据。",
+ "common_mistakes": [
+  "把TED误当成统一的四段剧本公式",
+  "观点太多导致中心消失",
+  "开头铺垫过长或结尾重复总结"
+ ],
+ "ai_video_notes": "多段口播若生成长镜头易出现口型和人物漂移；按观点拆成短镜头，旁白后配，画面用单人或单物证据镜头。",
+ "related": "像论证文或纪录短片，区别是TED指南强调传达一个值得分享的核心想法，并不规定剧情节拍次序。",
+ "sources": [
+  {
+   "title": "TED Talks: The Official TED Guide to Public Speaking",
+   "url": "https://www.ted.com/about/programs-initiatives/ted-talks-the-official-ted-guide-to-public-speaking",
+   "checked": true
+  },
+  {
+   "title": "TEDx Speaker Guide",
+   "url": "https://storage.ted.com/tedx/manuals/tedx_speaker_guide.pdf",
+   "checked": false
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "TEDx Organizer Guide: Prepare speakers and program",
+   "url": "https://www.ted.com/tedx/organizer-guide/prepare-speakers-and-program"
+  },
+  {
+   "title": "IN THE BLINK OF AN EYE — THE RULE OF SIX",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+  },
+  {
+   "title": "Video Advertising Guide for Small Businesses | TikTok for Business",
+   "url": "https://ads.tiktok.com/business/en/guides/video-advertising-guide?redirected=1"
+  }
+ ]
+}

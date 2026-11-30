@@ -1,153 +1,153 @@
 {
- "编号": "N60",
- "名": "布雷蒙叙事可能性基本序列",
- "别名": [
-  "可能—实现或不实现—成败"
+ "id": "N60",
+ "name": "Bremond's Elementary Sequence of Narrative Possibilities",
+ "aliases": [
+  "Possibility – actualisation or non-actualisation – success or failure"
  ],
- "种类": "骨架",
- "一句话": "把事件写为可能被打开、是否实施及成败分岔",
- "提出者": "克洛德·布雷蒙（Claude Bremond）；1966年《叙事可能性的逻辑》",
- "推动": [
-  "欲望",
-  "意外"
+ "kind": "skeleton",
+ "summary": "Write an event as an opened possibility, whether it is carried out, and a fork into success or failure.",
+ "originator": "Claude Bremond; \"The Logic of Narrative Possibilities\" (1966)",
+ "drivers": [
+  "desire",
+  "surprise"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   14400
  ],
- "类型标签": [
-  "戏"
+ "type_tags": [
+  "drama"
  ],
- "适合类型": [
-  "选择故事",
-  "冒险",
-  "寓言"
+ "suits": [
+  "choice story",
+  "adventure",
+  "fable"
  ],
- "不适合": "分析的是行动逻辑，可在不实施处终止；不能误读成每个故事必有相同的英雄成功链。",
- "节奏走势": "先长后短",
- "首镜最长秒": 2,
- "节拍": [
+ "not_for": "It analyses the logic of action and may stop where nothing is carried out; do not misread it as meaning that every story has the same chain of hero's success.",
+ "rhythm_trend": "long-then-short",
+ "first_shot_max_seconds": 2,
+ "beats": [
   {
-   "名": "可能性的开启",
-   "位置": null,
-   "作用": "出现可做的行为或可预期的事件。",
-   "例子": {
-    "片": "《回到未来》（Back to the Future，1985）",
-    "发生了什么": "马蒂拿出钟楼雷击传单，博士发现可借闪电为时间车供能。",
-    "出处网址": "https://en.wikipedia.org/wiki/Back_to_the_Future",
-    "核对": "新补"
+   "name": "Opening of Possibility",
+   "position": null,
+   "function": "A feasible act or an expectable event appears.",
+   "example": {
+    "film": "Back to the Future (1985)",
+    "what_happens": "Marty takes out the flyer about the clock-tower lightning strike, and Doc realises lightning can power the time machine.",
+    "source_url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
     ],
-    "运镜": "推",
-    "进切法": "开场",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": false,
-    "音效": "门轴轻响",
-    "AI易错": "门与人物相对位置漂移",
-    "AI绕法": "固定单人单门，生成8秒剪稳定段",
-    "为什么": "让行动可能先变得具体可见，观众随即开始预判结果。",
-    "依据": "STORY MAKES HISTORY, THEORY MAKES STORY: DEVELOPING RÜSEN'S HISTORIK IN LOGICAL AND SEMIOTIC DIRECTIONS"
+    "pause": false,
+    "sfx": "soft creak of a door hinge",
+    "ai_failure": "the relative position of door and character drifts",
+    "ai_workaround": "fix one person and one door; generate 8 seconds and cut the stable section",
+    "why": "Make the possibility of action concrete and visible first, so the audience starts predicting the result.",
+    "basis": "STORY MAKES HISTORY, THEORY MAKES STORY: DEVELOPING RÜSEN'S HISTORIK IN LOGICAL AND SEMIOTIC DIRECTIONS"
    }
   },
   {
-   "名": "实现或不实现",
-   "位置": null,
-   "作用": "决定可能是否转化成行动；未实现可以直接关闭该过程。",
-   "例子": {
-    "片": "《回到未来》（Back to the Future，1985）",
-    "发生了什么": "马蒂赴约会合博士，并将时间车返程时间调早十分钟。",
-    "出处网址": "https://en.wikipedia.org/wiki/Back_to_the_Future",
-    "核对": "新补"
+   "name": "Actualisation or Non-actualisation",
+   "position": null,
+   "function": "Decide whether the possibility is turned into action; non-actualisation can close the process directly.",
+   "example": {
+    "film": "Back to the Future (1985)",
+    "what_happens": "Marty goes to meet Doc as arranged, and sets the time machine's return time ten minutes earlier.",
+    "source_url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "匹配剪辑",
-    "音乐": "骤停",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": true,
-    "音效": "门闩卡住声",
-    "AI易错": "门把手动作和前镜对不上",
-    "AI绕法": "前镜静止落幅，对齐门把手位置续拍",
-    "为什么": "以相同形状和位置接切，清楚显示机会正被执行或放弃。",
-    "依据": "Editing and finishing · CINE-101 Lesson 11 · HSM University"
+    "pause": true,
+    "sfx": "latch catching",
+    "ai_failure": "the door-handle action does not match the previous shot",
+    "ai_workaround": "the previous shot ends on a still frame; continue shooting aligned to the door-handle position",
+    "why": "Cutting on matching shape and position shows clearly that the chance is being taken or abandoned.",
+    "basis": "Editing and finishing · CINE-101 Lesson 11 · HSM University"
    }
   },
   {
-   "名": "成功或失败",
-   "位置": null,
-   "作用": "行动若展开，判断预期结果是否达到。",
-   "例子": {
-    "片": "《回到未来》（Back to the Future，1985）",
-    "发生了什么": "闪电击中，时间车把马蒂送回1985年，返程成功。",
-    "出处网址": "https://en.wikipedia.org/wiki/Back_to_the_Future",
-    "核对": "新补"
+   "name": "Success or Failure",
+   "position": null,
+   "function": "If the action unfolds, judge whether the expected result is reached.",
+   "example": {
+    "film": "Back to the Future (1985)",
+    "what_happens": "The lightning strikes, the time machine sends Marty back to 1985, and the return succeeds.",
+    "source_url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "全景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "full"
     ],
-    "运镜": "拉",
-    "进切法": "硬切",
-    "音乐": "收",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "pull-out",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      1,
      3
     ],
-    "停顿": false,
-    "音效": "门开后风声",
-    "AI易错": "运动接续速度断裂或场景突变",
-    "AI绕法": "沿同方向视频续写，生成8秒后截结果",
-    "为什么": "迅速揭示行动后果，让结果成为这一小段的落点。",
-    "依据": "Quicker, Faster, Darker: Changes in Hollywood Film over 75 Years"
+    "pause": false,
+    "sfx": "wind after the door opens",
+    "ai_failure": "motion continuation breaks in speed, or the scene changes abruptly",
+    "ai_workaround": "extend the video in the same direction; generate 8 seconds and cut at the result",
+    "why": "Reveal the consequence of the action quickly, making the result the landing point of this small segment.",
+    "basis": "Quicker, Faster, Darker: Changes in Hollywood Film over 75 Years"
    }
   }
  ],
- "短片怎么压": "60秒：一项可能、一项是否行动的选择、一个成败结果；15秒：让动作启动和结果紧邻。绝不能删可能与结果的逻辑联系；不实施的路线可以不拍。",
- "常见用错": [
-  "把三阶段写成必然成功",
-  "忘记不行动也是分岔",
-  "把叙事逻辑图当唯一播放顺序"
+ "how_to_compress": "60 seconds: one possibility, one choice of whether to act, one result of success or failure; 15 seconds: put the start of the action and its result right next to each other. Never cut the logical link between the possibility and the result; routes that are not carried out need not be shot.",
+ "common_mistakes": [
+  "Writing the three stages as guaranteed success",
+  "Forgetting that not acting is also a fork",
+  "Treating the diagram of narrative logic as the only playback order"
  ],
- "AI视频要注意": "分岔点容易用对白解释过多。用一个接近选择又撤回的动作外化犹豫；结果单独生成，避免同一镜头同时演互斥路线。",
- "和谁像": "像普罗普功能链，但布雷蒙强调每个过程的可能分岔，反对把所有故事限定为单一路径；也不是三幕的同义重命名。",
- "出处": [
+ "ai_video_notes": "Fork points tend to over-explain through dialogue. Externalise hesitation with an action that approaches a choice and then withdraws; generate the result separately, so that one shot does not play mutually exclusive routes at once.",
+ "related": "Resembles Propp's chain of functions, but Bremond stresses the possible fork in every process and rejects restricting all stories to a single path; nor is it a renaming of Three-Act Structure.",
+ "sources": [
   {
-   "标题": "叙事可能性的逻辑（La logique des possibles narratifs），克洛德·布雷蒙，《传播》第8期，1966，第60—76页",
-   "网址": "https://www.persee.fr/doc/comm_0588-8018_1966_num_8_1_1115",
-   "核对过": true
+   "title": "The Logic of Narrative Possibilities (La logique des possibles narratifs), Claude Bremond, Communications no. 8, 1966, pp. 60–76",
+   "url": "https://www.persee.fr/doc/comm_0588-8018_1966_num_8_1_1115",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "STORY MAKES HISTORY, THEORY MAKES STORY: DEVELOPING RÜSEN'S HISTORIK IN LOGICAL AND SEMIOTIC DIRECTIONS",
-   "网址": "https://onlinelibrary.wiley.com/doi/10.1111/hith.12047"
+   "title": "STORY MAKES HISTORY, THEORY MAKES STORY: DEVELOPING RÜSEN'S HISTORIK IN LOGICAL AND SEMIOTIC DIRECTIONS",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/hith.12047"
   },
   {
-   "标题": "Quicker, Faster, Darker: Changes in Hollywood Film over 75 Years",
-   "网址": "https://journals.sagepub.com/doi/10.1068/i0441aap"
+   "title": "Quicker, Faster, Darker: Changes in Hollywood Film over 75 Years",
+   "url": "https://journals.sagepub.com/doi/10.1068/i0441aap"
   },
   {
-   "标题": "Editing and finishing · CINE-101 Lesson 11 · HSM University",
-   "网址": "https://www.hsmuniversity.org/us/course/cine-101-moving-image-production-i/lesson-11-editing-and-finishing"
+   "title": "Editing and finishing · CINE-101 Lesson 11 · HSM University",
+   "url": "https://www.hsmuniversity.org/us/course/cine-101-moving-image-production-i/lesson-11-editing-and-finishing"
   }
  ]
 }

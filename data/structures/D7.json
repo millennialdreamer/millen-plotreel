@@ -1,198 +1,198 @@
 {
- "编号": "D7",
- "名": "套层 / 戏中戏",
- "别名": [
-  "故事中的故事",
-  "框架叙事",
-  "嵌套叙事"
+ "id": "D7",
+ "name": "Frame Story / Play Within a Play",
+ "aliases": [
+  "Story within a story",
+  "Frame narrative",
+  "Embedded narrative"
  ],
- "种类": "骨架",
- "一句话": "让外层人物讲述或观看内层故事，再把影响交回外层。",
- "提出者": "通行说法",
- "推动": [
-  "欲望",
-  "母题"
+ "kind": "skeleton",
+ "summary": "Has outer-layer characters tell or watch an inner-layer story, then returns its effect to the outer layer.",
+ "originator": "common account",
+ "drivers": [
+  "desire",
+  "motif"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   20,
   10800
  ],
- "类型标签": [
-  "戏",
-  "意识流"
+ "type_tags": [
+  "drama",
+  "stream"
  ],
- "类型已校": true,
- "适合类型": [
-  "奇幻",
-  "悬疑",
-  "家庭剧",
-  "元叙事"
+ "types_reviewed": true,
+ "suits": [
+  "fantasy",
+  "mystery",
+  "family drama",
+  "metafiction"
  ],
- "不适合": "外层人物没有任何诉求或反应，内层讲完后外层也毫无变化，框架会拖延观众进入故事。",
- "节奏走势": "无固定",
- "首镜最长秒": 3,
- "节拍": [
+ "not_for": "If the outer-layer characters have no desire or reaction, and nothing changes in the outer layer after the inner one ends, the frame only delays the audience's entry into the story.",
+ "rhythm_trend": "free",
+ "first_shot_max_seconds": 3,
+ "beats": [
   {
-   "名": "外层：开始讲述",
-   "位置": null,
-   "作用": "让观众知道谁要讲、谁在听，以及听者为何愿意或不愿意进入内层。四拍按美国电影学会对《公主新娘》的梗概归并。",
-   "例子": {
-    "片": "《公主新娘》（The Princess Bride，1987）",
-    "发生了什么": "祖父带书探望生病的孙子；孙子起初不情愿，仍让他读。",
-    "出处网址": "https://en.wikipedia.org/wiki/The_Princess_Bride",
-    "核对": "原样保留"
+   "name": "Outer: telling begins",
+   "position": null,
+   "function": "Lets the audience know who tells and who listens, and why the listener is willing or unwilling to enter the inner layer. The four beats are grouped according to the American Film Institute's synopsis of The Princess Bride.",
+   "example": {
+    "film": "The Princess Bride (1987)",
+    "what_happens": "A grandfather brings a book to visit his sick grandson; the boy is reluctant at first but lets him read.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Princess_Bride",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
     ],
-    "运镜": "固定",
-    "进切法": "开场",
-    "音乐": "无",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "none",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      3
     ],
-    "停顿": false,
-    "音效": "翻页声",
-    "AI易错": "讲者听者串脸，书页文字乱变",
-    "AI绕法": "每人同一定妆图分生5秒，书页不入焦",
-    "为什么": "0—8秒以3、2、3秒拍讲者、听者、讲者，先立拒听关系。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "page turning",
+    "ai_failure": "teller and listener swap faces; book text changes randomly",
+    "ai_workaround": "generate each person separately for 5 s from the same character reference image; keep the book pages out of focus",
+    "why": "0–8 s: shots of 3, 2 and 3 s on teller, listener, teller establish the listener's refusal first.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "内层：故事开始",
-   "位置": null,
-   "作用": "确立内层的人物关系和欲望，让内层能独立吸引观众。",
-   "例子": {
-    "片": "《公主新娘》（The Princess Bride，1987）",
-    "发生了什么": "农场姑娘毛茛使唤韦斯利；他总答应，她渐渐明白那是爱的表达。",
-    "出处网址": "https://en.wikipedia.org/wiki/The_Princess_Bride",
-    "核对": "原样保留"
+   "name": "Inner: story begins",
+   "position": null,
+   "function": "Establishes the inner layer's relationships and desires, so the inner layer can hold the audience on its own.",
+   "example": {
+    "film": "The Princess Bride (1987)",
+    "what_happens": "The farm girl Buttercup orders Westley about; he always agrees, and she gradually realises that this is how he expresses love.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Princess_Bride",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
     ],
-    "运镜": "跟",
-    "进切法": "硬切",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": false,
-    "音效": "内层脚步声",
-    "AI易错": "内外层混景，同一人物换脸",
-    "AI绕法": "内层同一定妆图生5秒，单人单动作",
-    "为什么": "8—28秒五镜先交代目标再追随人物，外层旁白延后半秒退场。",
-    "依据": "奥多比剪辑教程：声音先入与声音延后"
+    "pause": false,
+    "sfx": "footsteps of the inner layer",
+    "ai_failure": "inner and outer scenes blend; the same character changes face",
+    "ai_workaround": "inner layer: generate 5 s from the same character reference image, one person, one action",
+    "why": "8–28 s, five shots: state the goal first, then follow the character; the outer-layer narration exits half a second late.",
+    "basis": "Adobe editing tutorial: sound leading in and sound trailing out (J-cut and L-cut)"
    }
   },
   {
-   "名": "外层插话后续讲内层",
-   "位置": null,
-   "作用": "让听者的反应成为讲述现场的行动，同时改变观众对内层的期待。",
-   "例子": {
-    "片": "《公主新娘》（The Princess Bride，1987）",
-    "发生了什么": "重逢接吻时孙子打断，问是不是接吻书；祖父接着讲后续。",
-    "出处网址": "https://diymfa.com/reading/three-act-analysis-of-the-princess-bride/",
-    "核对": "改了：孙子打断接吻戏，并非要求跳到火沼泽"
+   "name": "Outer interruption, then inner story continues",
+   "position": null,
+   "function": "Makes the listener's reaction an action in the telling scene, while changing the audience's expectations of the inner layer.",
+   "example": {
+    "film": "The Princess Bride (1987)",
+    "what_happens": "During the reunion kiss the grandson interrupts, asking whether this is a kissing book; the grandfather goes on with the rest of the story.",
+    "source_url": "https://diymfa.com/reading/three-act-analysis-of-the-princess-bride/",
+    "check_note": "changed: the grandson interrupts the kissing scene, and does not ask to skip to the Fire Swamp"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "中景"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "medium"
     ],
-    "运镜": "固定",
-    "进切法": "声音先入",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1,
      3
     ],
-    "停顿": false,
-    "音效": "吸气声提前0.3秒入",
-    "AI易错": "多人反打视线错，回内层变服装",
-    "AI绕法": "各人同一定妆图分生5秒，分层后配音",
-    "为什么": "28—44秒先听者再讲者再回内层，插话后改换内层行动。",
-    "依据": "奥多比剪辑教程：声音先入与声音延后"
+    "pause": false,
+    "sfx": "inhale enters 0.3 s early",
+    "ai_failure": "eyelines wrong in multi-person reverse shots; costume changes on return to the inner layer",
+    "ai_workaround": "generate each person for 5 s from the same character reference image; layer the shots and add voice in post",
+    "why": "28–44 s: listener, then teller, then back to the inner layer; after the interruption the inner layer switches to a different action.",
+    "basis": "Adobe editing tutorial: sound leading in and sound trailing out (J-cut and L-cut)"
    }
   },
   {
-   "名": "内层讲完，外层收束",
-   "位置": null,
-   "作用": "让观众看到内层的故事如何改变外层的关系。",
-   "例子": {
-    "片": "《公主新娘》（The Princess Bride，1987）",
-    "发生了什么": "听完故事，孙子请祖父明天再读；祖父答“如你所愿”。",
-    "出处网址": "https://en.wikipedia.org/wiki/The_Princess_Bride",
-    "核对": "原样保留"
+   "name": "Inner story ends, outer layer closes",
+   "position": null,
+   "function": "Shows the audience how the inner story changes the relationship in the outer layer.",
+   "example": {
+    "film": "The Princess Bride (1987)",
+    "what_happens": "After hearing the story, the grandson asks his grandfather to read again tomorrow; the grandfather answers 'As you wish.'",
+    "source_url": "https://en.wikipedia.org/wiki/The_Princess_Bride",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "中景"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "medium"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "收",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      4,
      6
     ],
-    "停顿": false,
-    "音效": "合书声",
-    "AI易错": "拥抱交接手部变形，外层换脸",
-    "AI绕法": "外层同一定妆图生8秒，只拍点头不交接",
-    "为什么": "44—60秒内层4秒、听者6秒、讲者6秒，让听者主动挽留。",
-    "依据": "美国电影学会《公主新娘》梗概（四拍为输入归并，具体拍法与秒数为经验）"
+    "pause": false,
+    "sfx": "book closing",
+    "ai_failure": "hands deform in the embrace or handover; the outer layer changes face",
+    "ai_workaround": "generate the outer layer for 8 s from the same character reference image; film only a nod, no handover",
+    "why": "44–60 s: inner layer 4 s, listener 6 s, teller 6 s, so that the listener actively asks him to stay.",
+    "basis": "American Film Institute synopsis of The Princess Bride (the four beats are a grouping made for this entry; the specific shot treatment and seconds are experience)"
    }
   }
  ],
- "短片怎么压": "60秒把讲述缘由和入层动作合为一镜，内层只演一个会影响外层的选择。15秒保留外层触发、内层一个动作、外层一个反应。可删中途插话，绝不能删让观众认出层级转换的标记和外层回应。",
- "常见用错": [
-  "内外层都开太多支线，退出内层时观众已忘了外层在等什么",
-  "用同一组视听标记拍摄两个层级，观众误认叙事层",
-  "把局部的一场戏中戏误当成全片都要反复套层的规则"
+ "how_to_compress": "At 60 s, merge the reason for telling and the act of entering the inner layer into one shot; the inner layer plays only one choice that affects the outer layer. At 15 s, keep the outer trigger, one inner action and one outer reaction. The mid-story interruption can go; never cut the marker that lets the audience recognise the change of layer, or the outer-layer response.",
+ "common_mistakes": [
+  "Opening too many subplots in both layers, so that when leaving the inner layer the audience has forgotten what the outer layer was waiting for",
+  "Shooting both layers with the same set of audiovisual markers, so the audience misreads the narrative layer",
+  "Mistaking a local play within a play for a rule that the whole film must keep nesting layers"
  ],
- "AI视频要注意": "最易栽在进出内层。外层固定同一观察机位，内层用不同视觉或声音区分；以持续讲述声、画面边界或过渡物作接口，两层分别锁定角色参考。",
- "和谁像": "D1 倒叙。D1 调整事件的时间顺序，D7 调整讲述层级。内层也可以演虚构故事、同时发生的戏或一场排演。",
- "出处": [
+ "ai_video_notes": "Entering and leaving the inner layer is where it most often fails. Fix one observation camera position for the outer layer and distinguish the inner layer by different visuals or sound; use continuing narration, a frame boundary or a transitional object as the interface, and lock character references for each layer separately.",
+ "related": "D1 Flashback. D1 adjusts the time order of events; D7 adjusts the level of telling. The inner layer can also play a fictional story, simultaneous action or a rehearsal.",
+ "sources": [
   {
-   "标题": "《构框》（Framing），莎士比亚电影教学项目",
-   "网址": "https://screenshakespeare.org/cinematography/framing/",
-   "核对过": true
+   "title": "Framing, Screen Shakespeare project",
+   "url": "https://screenshakespeare.org/cinematography/framing/",
+   "checked": true
   },
   {
-   "标题": "威廉·莎士比亚（William Shakespeare）《哈姆雷特》（Hamlet）第三幕第二场",
-   "核对过": true
+   "title": "William Shakespeare, Hamlet, Act 3, Scene 2",
+   "checked": true
   },
   {
-   "标题": "美国电影学会《公主新娘》（The Princess Bride）影片梗概",
-   "网址": "https://catalog.afi.com/Film/57788-the-princessbride",
-   "核对过": true
+   "title": "American Film Institute: The Princess Bride film synopsis",
+   "url": "https://catalog.afi.com/Film/57788-the-princessbride",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "美国电影学会《公主新娘》梗概（四拍为输入归并，具体拍法与秒数为经验）",
-   "网址": "https://catalog.afi.com/Catalog/moviedetails/57788"
+   "title": "American Film Institute synopsis of The Princess Bride (the four beats are a grouping made for this entry; the specific shot treatment and seconds are experience)",
+   "url": "https://catalog.afi.com/Catalog/moviedetails/57788"
   },
   {
-   "标题": "奥多比剪辑教程：声音先入与声音延后",
-   "网址": "https://www.adobe.com/uk/creativecloud/video/discover/j-cut-and-l-cut.html"
+   "title": "Adobe editing tutorial: sound leading in and sound trailing out (J-cut and L-cut)",
+   "url": "https://www.adobe.com/uk/creativecloud/video/discover/j-cut-and-l-cut.html"
   },
   {
-   "标题": "默奇访谈：《眨眼之间》剪辑六要素，情绪、故事与节奏优先",
-   "网址": "https://www.provideocoalition.com/aotc-murch-books/"
+   "title": "Murch interview: the Rule of Six from In the Blink of an Eye, with emotion, story and rhythm first",
+   "url": "https://www.provideocoalition.com/aotc-murch-books/"
   }
  ]
 }

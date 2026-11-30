@@ -1,0 +1,318 @@
+{
+ "id": "A4",
+ "name": "故事圈8步",
+ "aliases": [
+  "丹·哈蒙故事圈（Dan Harmon Story Circle）",
+  "胚芽（Embryo）"
+ ],
+ "kind": "skeleton",
+ "summary": "让人物为欲望离开舒适区，付代价后改变归来。",
+ "originator": "丹·哈蒙（Dan Harmon），通行说法为21世纪初形成",
+ "drivers": [
+  "desire"
+ ],
+ "length_range_seconds": [
+  30,
+  1800
+ ],
+ "type_tags": [
+  "drama",
+  "no-dialogue",
+  "comedy",
+  "short-drama"
+ ],
+ "types_reviewed": true,
+ "common_uses": true,
+ "suits": [
+  "情景喜剧",
+  "短片",
+  "单集剧集",
+  "成长故事"
+ ],
+ "not_for": "没有明确欲望或回归状态的散文式故事；圆环的闭合会误导你强造“回家”。",
+ "must_keep": [
+  "付出"
+ ],
+ "rhythm_trend": "free",
+ "first_shot_max_seconds": 3,
+ "beats": [
+  {
+   "name": "你（YOU）",
+   "position": null,
+   "function": "建立人物的舒适区和默认状态。",
+   "example": {
+    "film": "《绿野仙踪》（The Wizard of Oz，1939）",
+    "what_happens": "多萝茜住在堪萨斯农场，担心托托被邻居带走。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Wizard_of_Oz",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "室内时钟",
+    "ai_failure": "5-15秒；生活空间过度杂乱",
+    "ai_workaround": "锁定妆图；固定角度与少量关键道具",
+    "why": "稳定构图让舒适区一眼可辨，作为后续变化的标尺。",
+    "basis": "Dan Harmon 故事圈八阶段图示"
+   }
+  },
+  {
+   "name": "需要（NEED）",
+   "position": null,
+   "function": "暴露使日常不再够用的欲望或缺口。",
+   "example": {
+    "film": "《绿野仙踪》（The Wizard of Oz，1939）",
+    "what_happens": "多萝茜唱《彩虹之上》，向往更美好的地方。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Wizard_of_Oz",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "push-in",
+    "cut_in": "sound-leads",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "空腹咕噜声",
+    "ai_failure": "5-15秒；道具文字细节扭曲",
+    "ai_workaround": "锁定妆图；用空盘或空位表达缺口，避免可读文字",
+    "why": "从缺少的具体物件推近，把抽象欲望视觉化。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "前往（GO）",
+   "position": null,
+   "function": "把人送进陌生情境。",
+   "example": {
+    "film": "《绿野仙踪》（The Wizard of Oz，1939）",
+    "what_happens": "龙卷风将多萝茜和房子卷到奥兹国。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Wizard_of_Oz",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
+    ],
+    "camera": "follow",
+    "cut_in": "match-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "脚步出门",
+    "ai_failure": "5-15秒；人物移动方向和速度跳变",
+    "ai_workaround": "锁定妆图；同方向移动用视频续写，保持环境声连续",
+    "why": "跟随离开动作并匹配门槛切点，确认进入陌生情境。",
+    "basis": "Adobe：J-cut 与 L-cut 的声音过渡"
+   }
+  },
+  {
+   "name": "寻找（SEARCH）",
+   "position": null,
+   "function": "让人物适应新规则、尝试与结盟。",
+   "example": {
+    "film": "《绿野仙踪》（The Wizard of Oz，1939）",
+    "what_happens": "她沿黄砖路结识稻草人、铁皮人和狮子。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Wizard_of_Oz",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
+    ],
+    "camera": "track",
+    "cut_in": "jump-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     3
+    ],
+    "pause": false,
+    "sfx": "脚步与门响",
+    "ai_failure": "5-15秒；多人或手部操作变形",
+    "ai_workaround": "锁定妆图；用环境空镜与单人反应交替，省略复杂操作",
+    "why": "跳过重复尝试，只保留适应规则的关键变化。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "找到（FIND）",
+   "position": null,
+   "function": "暂时获得想要之物。",
+   "example": {
+    "film": "《绿野仙踪》（The Wizard of Oz，1939）",
+    "what_happens": "众人取得女巫扫帚交给巫师，却发现他无力送多萝茜回家。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Wizard_of_Oz",
+    "check_note": "改了：原例只是巫师提出任务，尚未获得目标"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "push-in",
+    "cut_in": "sound-leads",
+    "music": "in",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "目标物轻响",
+    "ai_failure": "5-15秒；静物接帧位置偏移",
+    "ai_workaround": "锁定妆图；末帧锁定物件构图，后镜只做微推",
+    "why": "声音先确认发现，再给目标特写兑现阶段性成功。",
+    "basis": "Dan Harmon 故事圈八阶段图示"
+   }
+  },
+  {
+   "name": "付出（TAKE）",
+   "position": null,
+   "function": "让获得带来重价或失去。",
+   "example": {
+    "film": "《绿野仙踪》（The Wizard of Oz，1939）",
+    "what_happens": "巫师的热气球起飞时，多萝茜为追托托而错过返乡。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Wizard_of_Oz",
+    "check_note": "改了：改为取得扫帚之后实际付出的返乡代价"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "pull-out",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": true,
+    "sfx": "物件坠地",
+    "ai_failure": "5-15秒；手部交接或破损过程失真",
+    "ai_workaround": "锁定妆图；分别生成完整物件与结果镜头，剪辑省略过程",
+    "why": "从得到切到代价，把快乐迅速翻转成失去。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "返回（RETURN）",
+   "position": null,
+   "function": "把人物带回原有世界/秩序。",
+   "example": {
+    "film": "《绿野仙踪》（The Wizard of Oz，1939）",
+    "what_happens": "格琳达告诉她红宝石鞋一直能带她回堪萨斯。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Wizard_of_Oz",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "wide",
+     "full"
+    ],
+    "camera": "follow",
+    "cut_in": "dissolve",
+    "music": "bed",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "熟悉街道底噪",
+    "ai_failure": "5-15秒；运动镜头末帧接续速度断开",
+    "ai_workaround": "锁定妆图；回程运动用视频续写并保留环境声",
+    "why": "以较完整的回返镜头让代价后的重量留在人物身上。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "改变（CHANGE）",
+   "position": null,
+   "function": "以新认识重写初始状态。",
+   "example": {
+    "film": "《绿野仙踪》（The Wizard of Oz，1939）",
+    "what_happens": "多萝茜醒来后感叹：“没有地方比得上家。”",
+    "source_url": "https://en.wikipedia.org/wiki/The_Wizard_of_Oz",
+    "check_note": "改了：改为影片实际台词"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "out",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": true,
+    "sfx": "室内时钟重现",
+    "ai_failure": "5-15秒；前后状态差别不明显",
+    "ai_workaround": "锁定妆图；复刻开场构图，只改人物动作与关键道具",
+    "why": "回到原空间并复现开场画面，让改变由对照说出来。",
+    "basis": "Dan Harmon 故事圈八阶段图示"
+   }
+  }
+ ],
+ "how_to_compress": "60秒每步一镜或合并“你/需要”“前往/寻找”“找到/付出”“返回/改变”；15秒四镜：缺口、越界、代价、改变。绝不能删“付出”，否则找到就没有戏剧价格。",
+ "common_mistakes": [
+  "把NEED写成抽象主题而没有可拍欲望",
+  "FIND以后没有真正代价",
+  "把CHANGE仅写成一句口号"
+ ],
+ "ai_video_notes": "“前往—寻找”常因每镜生成不同环境而断裂；先定世界锚点图，重复标志与服装，变化只放在目标和关键物上。",
+ "related": "最像英雄之旅；它删除神话角色和细节，强调欲望、价格、回返的八个功能。",
+ "sources": [
+  {
+   "title": "Dan Harmon",
+   "url": "https://en.wikipedia.org/wiki/Dan_Harmon",
+   "checked": true
+  },
+  {
+   "title": "Dan Harmon’s Story Circle",
+   "url": "https://content.govdelivery.com/attachments/UKCOVENTRY/2022/01/07/file_attachments/2040102/Meanwhile...Education.pdf",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "Dan Harmon 故事圈八阶段图示",
+   "url": "https://content.govdelivery.com/attachments/UKCOVENTRY/2022/01/07/file_attachments/2040102/Meanwhile...Education.pdf"
+  },
+  {
+   "title": "Adobe：J-cut 与 L-cut 的声音过渡",
+   "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/trim-clips/perform-j-cuts-and-l-cuts.html"
+  }
+ ]
+}

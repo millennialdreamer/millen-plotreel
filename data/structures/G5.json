@@ -1,51 +1,51 @@
 {
- "编号": "G5",
- "名": "身份错位／鱼离开水",
- "别名": [
-  "误认身份",
+ "id": "G5",
+ "name": "Fish Out of Water / Identity Mismatch",
+ "aliases": [
+  "Mistaken identity",
   "fish out of water",
-  "错置喜剧"
+  "Comedy of displacement"
  ],
- "种类": "原型",
- "一句话": "把不属此地或被认错的人放入规则严苛的新环境。",
- "提出者": "通行说法；“鱼离水”一语至少19世纪已成陈词",
- "推动": [
-  "冲突",
-  "意外"
+ "kind": "archetype",
+ "summary": "Put a person who does not belong, or who is mistaken for someone else, into a new environment with strict rules.",
+ "originator": "Common usage; the phrase \"fish out of water\" was already a cliché by at least the 19th century",
+ "drivers": [
+  "conflict",
+  "surprise"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   7200
  ],
- "类型标签": [
-  "戏",
-  "喜剧"
+ "type_tags": [
+  "drama",
+  "comedy"
  ],
- "适合类型": [
-  "喜剧",
-  "讽刺",
-  "成长",
-  "冒险"
+ "suits": [
+  "comedy",
+  "satire",
+  "coming-of-age",
+  "adventure"
  ],
- "不适合": "主角能轻易适应或新旧规则没有差异；错位就没有可演的摩擦。",
- "短片怎么压": "60秒：旧身份能力、新环境规则、一次公开失配、意外利用旧能力解决；15秒：用服装/场景一镜显示错位，直接给失配与反应。绝不能删的是两套规则的鲜明对照。",
- "常见用错": [
-  "只换地点不换规则",
-  "误认靠观众看不见的信息硬撑",
-  "主角没有具体目标"
+ "not_for": "If the protagonist adapts easily or the old and new rules do not differ, the mismatch has no friction to play.",
+ "how_to_compress": "60 seconds: the old identity's skill, the new environment's rules, one public mismatch, an unexpected use of the old skill to solve it; 15 seconds: show the mismatch in one shot through costume or setting, then go straight to the mismatch and the reaction. What can never be cut is the sharp contrast between the two sets of rules.",
+ "common_mistakes": [
+  "Changing the place but not the rules",
+  "Propping up the mistaken identity with information the audience cannot see",
+  "The protagonist has no concrete goal"
  ],
- "AI视频要注意": "错位必须一眼可读；生成时用服装、道具、标识三重对照，避免依赖长篇背景说明。身份误认要用特写证件/称呼的切镜证明。",
- "和谁像": "H1的“傻瓜胜利”；G5重在环境或身份不匹配，后者重在被低估者反胜。",
- "出处": [
+ "ai_video_notes": "The mismatch must read at a glance; use a triple contrast of costume, props and signage, and avoid relying on long background explanations. Prove a mistaken identity with cutaways to close-ups of documents or forms of address.",
+ "related": "H1's \"fool's victory\"; G5 is about a mismatch of environment or identity, while the latter is about the underestimated coming out on top.",
+ "sources": [
   {
-   "标题": "The Fish Out of Water Myth in Popular Culture and Political Discourse",
-   "网址": "https://ujoc.org/archives-2/vol-1-no-1/the-fish-out-of-water-myth-in-popular-culture-and-political-discourse/",
-   "核对过": true
+   "title": "The Fish Out of Water Myth in Popular Culture and Political Discourse",
+   "url": "https://ujoc.org/archives-2/vol-1-no-1/the-fish-out-of-water-myth-in-popular-culture-and-political-discourse/",
+   "checked": true
   },
   {
-   "标题": "Mistaken identity (plot device)",
-   "网址": "https://en.wikipedia.org/wiki/Mistaken_identity_(plot_device)",
-   "核对过": false
+   "title": "Mistaken identity (plot device)",
+   "url": "https://en.wikipedia.org/wiki/Mistaken_identity_(plot_device)",
+   "checked": false
   }
  ]
 }

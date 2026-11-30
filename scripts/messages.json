@@ -1,0 +1,1806 @@
+{
+ "common.library_empty": {
+  "en": "The structure library is empty: {dir}",
+  "zh": "结构库是空的：{dir}"
+ },
+ "common.what_file": {
+  "en": "file",
+  "zh": "文件"
+ },
+ "common.cannot_read": {
+  "en": "Cannot read {what} {path}: check the path",
+  "zh": "读不到{what} {path}：看看路径对不对"
+ },
+ "common.bad_json": {
+  "en": "{what} {path} is not valid JSON (near line {line}): usually a missing comma, quote or bracket from editing by hand",
+  "zh": "{what} {path} 不是合法的 JSON（第 {line} 行附近）：多半是手改时漏了逗号、引号或括号"
+ },
+ "common.not_object": {
+  "en": "{what} {path} should hold one JSON object ({{…}}), but it holds: {kind}",
+  "zh": "{what} {path} 里应该是一个 JSON 对象（{{…}}），现在是 {kind}"
+ },
+ "common.cannot_read_answer": {
+  "en": "Cannot read {path}",
+  "zh": "读不到 {path}"
+ },
+ "common.answer_no_object": {
+  "en": "No JSON object found in {path}. Have the sub-agent write only the JSON itself into the file, with no explanation around it.",
+  "zh": "{path} 里没找到一个 JSON 对象。让子代理只把 JSON 本体写进文件，不要加说明文字。"
+ },
+ "common.answer_no_array": {
+  "en": "No JSON array found in {path}. Have the sub-agent write only the JSON itself into the file, with no explanation around it.",
+  "zh": "{path} 里没找到一个 JSON 数组。让子代理只把 JSON 本体写进文件，不要加说明文字。"
+ },
+ "common.answer_missing": {
+  "en": "{path} is missing: {missing}. Have the sub-agent answer every item the question asks for.",
+  "zh": "{path} 里缺这几项：{missing}。让子代理照题目把每一项都答上。"
+ },
+ "common.model_failed": {
+  "en": "The model command failed: {err}",
+  "zh": "模型命令出错：{err}"
+ },
+ "common.model_wont_run": {
+  "en": "The model command would not run ({kind}: {err})",
+  "zh": "模型命令跑不起来（{kind}: {err}）"
+ },
+ "common.need_ffmpeg": {
+  "en": "This step needs ffmpeg and ffprobe. Install them first (macOS: brew install ffmpeg; Ubuntu: apt install ffmpeg; Windows: winget install ffmpeg)",
+  "zh": "这一步要 ffmpeg 和 ffprobe：先装上（macOS: brew install ffmpeg；Ubuntu: apt install ffmpeg）"
+ },
+ "common.ffmpeg_cannot_read": {
+  "en": "ffmpeg cannot read {video}: {err}",
+  "zh": "ffmpeg 读不了 {video}：{err}"
+ },
+ "common.trend_explain": {
+  "en": "In this skeleton, shot lengths should follow the trend \"{trend}\"; the average shot length per beat is currently {lengths}",
+  "zh": "这个骨架的镜头长度该「{trend}」，现在各拍平均单镜秒是 {lengths}"
+ },
+ "common.risk_line": {
+  "en": "{category}: {note}",
+  "zh": "{category}：{note}"
+ },
+ "common.risk_line_local": {
+  "en": "{category}: {note} (local list)",
+  "zh": "{category}：{note}（本机档案）"
+ },
+ "common.risk_file_unreadable": {
+  "en": "Cannot read the local risk list ({err}); using the built-in one only",
+  "zh": "本机高危档案读不了（{err}），只用内置的"
+ },
+ "common.unknown_type": {
+  "en": "Unknown type: {bad}. Use one of: {allowed}",
+  "zh": "类型不认识：{bad}。只能用：{allowed}"
+ },
+ "beats.too_short": {
+  "en": "The film must be at least 3 seconds long: give --seconds 3 or more.",
+  "zh": "片长至少 3 秒"
+ },
+ "beats.not_in_library": {
+  "en": "The library has no structure {id}. Check the id (the file names in data/structures/ are the ids).",
+  "zh": "库里没有 {id}"
+ },
+ "beats.not_a_skeleton": {
+  "en": "{id} {name} is not a skeleton (kind: {kind}), so it has no beats to lay out; it can only be layered on a skeleton. How to use it: {usage}",
+  "zh": "{id} {name} 是{kind}，排不出节拍，只能叠在骨架上。用法：{usage}"
+ },
+ "beats.what_teardown": {
+  "en": "teardown file",
+  "zh": "拆片"
+ },
+ "beats.teardown_unmerged": {
+  "en": "This teardown has no answers merged into it yet (it only holds cut data). First have an agent that can look at images answer the questions, then run: python3 teardown.py REFERENCE_VIDEO --out teardown.json --answer answers.json",
+  "zh": "这份拆片还没并进答案（里面只有切点数据）。先让能看图的代理按题作答，再跑：python3 teardown.py 参考片 --出 拆片.json --答 答.json"
+ },
+ "beats.wrong_skeleton": {
+  "en": "The reference film was taken apart as {got} {got_name}, which is not the skeleton you want to lay out ({id}). Lay out {got} instead, or leave out --like.",
+  "zh": "参考片拆出来的是 {got} {got_name}，和你要排的 {id} 不是一个骨架。改排 {got}，或不带 --照。"
+ },
+ "beats.no_beat_match": {
+  "en": "None of the reference film's beat names match the beat names of {id} (or none of them has a share), so there is nothing to lay out after it. When you redo the teardown, have the person answering use the beat names given in the questions, or leave out --like.",
+  "zh": "参考片的拍名和 {id} 的拍名一拍也对不上（或者都没有占比），没法照它排。重拆时让作答的人照题里给的拍名写，或不带 --照。"
+ },
+ "beats.note_missing_beats": {
+  "en": "The reference film has no such beats, so they were left out: {names}. Add them back yourself if you want them.",
+  "zh": "参考片里没有这几拍，没排进来：{names}。要的话自己加回去。"
+ },
+ "beats.note_order": {
+  "en": "In the reference film these beats come in the order {order}, which differs from the skeleton's order (for example, an opening in flashback). They are laid out here in the skeleton's order, and each beat only borrows its share of the length.",
+  "zh": "参考片里这几拍的先后是 {order}，和骨架的顺序不一样（比如倒叙开场）。这里按骨架的顺序排，每拍只借它的长短占比。"
+ },
+ "beats.note_reference": {
+  "en": "Seconds and shot rhythm follow the reference film \"{source}\" ({seconds} s), scaled in proportion. Its hook: {hook}; what keeps viewers: {keeps}. What you borrow is the skeleton and the rhythm; the pictures and the story must be your own.",
+  "zh": "秒数和镜头节奏是照参考片「{source}」（{seconds} 秒）按比例排的。它的钩子：{hook}；留人靠：{keeps}。借的是骨架和节奏，画面和故事要是你自己的。"
+ },
+ "beats.not_written": {
+  "en": "the library does not say",
+  "zh": "库里没写"
+ },
+ "beats.note_too_many_beats": {
+  "en": "This skeleton has {n} beats, and {seconds} seconds cannot give each beat one second. First merge beats, following how_to_compress: {how}",
+  "zh": "这个骨架有 {n} 拍，{seconds} 秒排不下一拍一秒。照「短片怎么压」先合并：{how}"
+ },
+ "beats.note_even_split": {
+  "en": "The source of this skeleton gives no position for each beat, so the seconds below are an equal split. Adjust them yourself, following each beat's should_achieve and how_to_compress.",
+  "zh": "这个骨架出处没给每拍的位置，下面的秒数是平分的，照每拍的「该做到」和「短片怎么压」自己调。"
+ },
+ "beats.note_crowded": {
+  "en": "Under 3 seconds per beat on average is too crowded. Merge a few beats, following how_to_compress: {how}",
+  "zh": "平均每拍不到 3 秒，太挤。照「短片怎么压」合并几拍：{how}"
+ },
+ "beats.note_must_keep": {
+  "en": "Beats that must not be dropped: {names}",
+  "zh": "不能删的拍：{names}"
+ },
+ "beats.semicolon": {
+  "en": " ",
+  "zh": "；"
+ },
+ "beats.note_common_mistakes": {
+  "en": "Common mistakes: {items}",
+  "zh": "常见用错：{items}"
+ },
+ "beats.draft_feeling": {
+  "en": "What the audience should feel after watching (the blind read will be checked against it)",
+  "zh": "观众看完该有什么感觉（盲读会拿它对）"
+ },
+ "beats.draft_opening_question": {
+  "en": "The question the audience is left holding in the first three seconds (for rhythm-and-mood structures, write what keeps them watching in the first three seconds)",
+  "zh": "前三秒观众欠着什么问题（节奏情绪类写：前三秒靠什么留人）"
+ },
+ "beats.reference_beat": {
+  "en": "This beat in the reference film: {text}",
+  "zh": "参考片这一拍：{text}"
+ },
+ "beats.example_ref": {
+  "en": "{film}: {what}",
+  "zh": "{film}：{what}"
+ },
+ "beats.how_to_fill": {
+  "en": "In \"picture\", write what the audience can really see and hear. In \"link\", use only but or therefore (rhythm-and-mood and motif structures may also use variation/faster/slower/pause). setups = what this beat plants; payoffs = what this beat uses of what was planted earlier. Anything deliberately left to pay off in the next episode goes into left_for_next_episode. A beat that is merged or dropped is written as {{\"{beat_key}\": beat name, \"{reason_key}\": …}}; when two beats become one, register the beat that was merged away too. Seconds may be changed, but they must stay continuous and add up to the total seconds. should_achieve, reference and how_to_fill are hints; you do not need to edit them.",
+  "zh": "画面写观众真能看到听到的；接上一拍只填 但是/所以（节奏情绪、母题类可填 变奏/加快/放慢/停）；种=这一拍埋下的东西，收=这一拍用上的前面埋的东西；故意留到下一集才收的，写进「留给下一集」；合并或删掉的拍写 {{\"{beat_key}\": 拍名, \"{reason_key}\": …}}，两拍并成一拍也要登记被并掉的那拍；秒数可以改，但要连着、加起来等于总秒。「该做到」「参考」「填法」是提示，不用改。"
+ },
+ "beats.written": {
+  "en": "Empty beat sheet written to {path}. Fill it in, then run: check.py {path}",
+  "zh": "空稿已写到 {path}，填完跑：check.py {path}"
+ },
+ "blindread.what_beat_sheet": {
+  "en": "beat sheet",
+  "zh": "节拍稿"
+ },
+ "blindread.unknown_skeleton": {
+  "en": "The skeleton named in the beat sheet is not in the library. Check the \"skeleton\" field (the file names in data/structures/ are the ids).",
+  "zh": "稿里的骨架库里没有"
+ },
+ "blindread.no_model": {
+  "en": "No outside model is configured (or it gave no answer). Do it step by step:\n  1) python3 blindread.py {sheet} --question   give the printed questions to a sub-agent with no context and save its answer as answer.json\n  2) python3 blindread.py {sheet} --answer answer.json",
+  "zh": "没配外部模型（或它没答出来）。照三步走：\n  1) python3 blindread.py {sheet} --题   把打印出来的题交给一个没有上下文的子代理，答案存成 答.json\n  2) python3 blindread.py {sheet} --答 答.json"
+ },
+ "blindread.answer_file": {
+  "en": "answer.json",
+  "zh": "答.json"
+ },
+ "blindread.give_to_judge": {
+  "en": "\n↑ Give everything above to another sub-agent with no context, save its answer as verdict.json, then run: python3 blindread.py {sheet} --answer {answer} --judge verdict.json",
+  "zh": "\n↑ 把上面这段交给另一个没有上下文的子代理，答案存成 判.json，再跑：python3 blindread.py {sheet} --答 {answer} --判 判.json"
+ },
+ "blindread.bad_verdict": {
+  "en": "The verdict is not usable: it needs exactly {count} items, each with \"matches\" (true or false). It has {got} items. Ask the judge to answer again, following the questions.",
+  "zh": "判词不对：要正好 {count} 项，每项有「对得上」（true 或 false）。现在是 {got} 项。让判官照题目重答。"
+ },
+ "blindread.sep": {
+  "en": "; ",
+  "zh": "；"
+ },
+ "blindread.no_key_beat": {
+  "en": "(the skeleton names no key beat)",
+  "zh": "（骨架没指定）"
+ },
+ "blindread.beat_line": {
+  "en": "{start}–{end} s: {picture}",
+  "zh": "{start}–{end} 秒：{picture}"
+ },
+ "blindread.beat_span": {
+  "en": "{name} {start}–{end} s",
+  "zh": "{name} {start}–{end} 秒"
+ },
+ "blindread.question_prompt": {
+  "en": "Below are the pictures of a {seconds}-second short film, arranged in time order. You know nothing else about it. Read them literally and do not fill in gaps for the author.\n{beats}\n\nOutput only one JSON object with exactly these keys: {keys}.\nThe first seven keys each get one sentence (what you read; write \"cannot tell\" if you cannot read it). The last key gets an array, one sentence per item, pointing out which two parts do not connect, what you could not follow, and where the film contradicts itself; an empty array if there is none. Output nothing else.\nWhat the keys ask for:\n- first_three_seconds: what you see in the first three seconds\n- question_after_three_seconds: what you most want to know after the first three seconds\n- turns: where the situation reverses (if more than once, list them all and say which one matters most)\n- fastest_and_where_it_stops: where it moves fastest and where it slows down or stops\n- ending: what picture it ends on and what it settles\n- story_in_one_sentence: the story in one sentence\n- feeling_after: what it feels like after watching\n- confusing_parts: the array",
+  "zh": "下面是一条 {seconds} 秒短片按时间排好的画面。你对它一无所知，只照字面读，不要替作者圆。\n{beats}\n\n只输出一个 JSON 对象，键固定为：{keys}。\n前七个键各写一句话（照你读到的写；读不出来就写「读不出」）。最后一个键写数组，每项一句，指出哪两段之间接不上、哪里看不懂、哪里前后打架；没有就写空数组。不要输出别的。"
+ },
+ "blindread.judge_prompt": {
+  "en": "The author wrote a beat sheet for a short film and wrote down their intent. Another reader, who knows nothing about it, saw only the pictures and wrote down what they read.\nJudge item by item whether what the reader read matches the author's intent. Go by meaning, not wording. When unsure, judge it as not matching.\n\nThe author's intent: {intent}\nWhat the reader read: {answer}\n\nOutput only one JSON array of {count} items, each {{\"item\": …, \"matches\": true or false, \"difference\": \"empty string if it matches\"}}, fixed as:\n{items}\nOutput nothing else.",
+  "zh": "作者写了一条短片的节拍稿，并写下了自己的意图。另有一位不知情的读者只看画面，写下了他读到的。\n请逐项判断读者读到的和作者的意图对不对得上。只看意思，不看措辞。拿不准就判对不上。\n\n作者的意图：{intent}\n读者读到的：{answer}\n\n只输出一个 JSON 数组，{count} 项，每项 {{\"项\": …, \"对得上\": true或false, \"差在哪\": \"对得上就写空串\"}}，固定为：\n{items}\n不要输出别的。"
+ },
+ "blindread.item_hook": {
+  "en": "\"hook\": whether what the reader most wanted to know after the first three seconds is the question the author wanted the audience to be left with.",
+  "zh": "\"开头的钩子\"：读者看完前三秒想知道的，是不是作者想让他欠着的那个问题。"
+ },
+ "blindread.item_rhythm": {
+  "en": "\"rhythm\": this skeleton does not rely on reversals but on speed and mood. Whether the fastest point and the stopping point the reader felt fall where the author placed them (the author's beats: {beats}). If the reader read no change of speed, it does not match.",
+  "zh": "\"节奏\"：这个骨架不靠翻转，靠快慢和气氛。读者感到的最快处和停下来处，是不是落在作者排的位置上（作者各拍：{beats}）。读者没读出快慢变化就算对不上。"
+ },
+ "blindread.item_reversal": {
+  "en": "\"reversal\": whether the turn the reader thinks matters most falls on the author's key beat (if the reader listed several, use the one they call most important; if the skeleton names no key beat, just check that the reader read one reversal).",
+  "zh": "\"翻转\"：读者认为最要紧的那一次翻转，是不是落在作者的关键一拍上（读者列了几次的，看他说最要紧的那次；骨架没指定关键一拍就看读者有没有读出一个翻转）。"
+ },
+ "blindread.item_ending": {
+  "en": "\"ending\": whether what the reader saw at the end (the final picture, what it settles) is what the author says the ending answers. Compare facts only, whether or not the author phrased it as a question.",
+  "zh": "\"结尾\"：读者读到的结尾事实（停在什么画面、交代了什么），是不是作者说的结尾还了的那件事。只比事实，不管是不是用问句说的。"
+ },
+ "blindread.item_story": {
+  "en": "\"whole story\": whether the story the reader told in one sentence is the author's idea.",
+  "zh": "\"整个故事\"：读者一句话讲的故事，是不是作者的想法。"
+ },
+ "blindread.item_feeling": {
+  "en": "\"feeling\": whether the feeling the reader had after watching is of the same kind as the one the author wants.",
+  "zh": "\"感觉\"：读者看完的感觉，和作者想要的是不是一路的。"
+ },
+ "blindread.q_first_three_seconds": {
+  "en": "What it shows in the first three seconds",
+  "zh": "前三秒看到什么"
+ },
+ "blindread.q_question_after_three_seconds": {
+  "en": "What the reader most wants to know after the first three seconds",
+  "zh": "看完前三秒最想知道什么"
+ },
+ "blindread.q_turns": {
+  "en": "Where the situation reverses (and which reversal matters most)",
+  "zh": "局面在哪里翻过来（不止一次就都写，并说哪一次最要紧）"
+ },
+ "blindread.q_fastest_and_where_it_stops": {
+  "en": "Where it moves fastest, where it stops",
+  "zh": "哪里最快、哪里停下来"
+ },
+ "blindread.q_ending": {
+  "en": "What picture it ends on, what it settles",
+  "zh": "结尾停在什么画面、交代了什么"
+ },
+ "blindread.q_story_in_one_sentence": {
+  "en": "The story in one sentence",
+  "zh": "一句话讲这个故事"
+ },
+ "blindread.q_feeling_after": {
+  "en": "How it feels after watching",
+  "zh": "看完是什么感觉"
+ },
+ "blindread.reader_header": {
+  "en": "What the reader read from the pictures alone:",
+  "zh": "读者只看画面读到的："
+ },
+ "blindread.reader_line": {
+  "en": "  {key}: {value}",
+  "zh": "  {key}：{value}"
+ },
+ "blindread.vs_intent": {
+  "en": "\nChecked against the author's intent, item by item:",
+  "zh": "\n和作者的意图逐项对："
+ },
+ "blindread.item_ok": {
+  "en": "  matches   {item}",
+  "zh": "  对得上　{item}"
+ },
+ "blindread.item_bad": {
+  "en": "  no match  {item}: {diff}",
+  "zh": "  对不上　{item}：{diff}"
+ },
+ "blindread.confusing_header": {
+  "en": "\nThe reader also picked out {n} place(s) that were unclear or did not connect (these do not block; read each, and fix only those that affect the main line):",
+  "zh": "\n读者另外挑出 {n} 处看不懂或接不上（不拦；逐条看，影响主线的才改）："
+ },
+ "blindread.confusing_line": {
+  "en": "  · {text}",
+  "zh": "  · {text}"
+ },
+ "blindread.confusing_more": {
+  "en": "  · … {n} more in the answer file",
+  "zh": "  · ……还有 {n} 处，在答案文件里"
+ },
+ "blindread.all_match": {
+  "en": "\nEverything matches; you can go on.",
+  "zh": "\n都对得上，可以往下走。"
+ },
+ "blindread.some_mismatch": {
+  "en": "\n{bad} item(s) do not match. Change the pictures (do not bend the intent fields to fit). If what the reader read is what you really mean to say, or if the ending can never answer the question the opening raises, change the intent or the hook instead. After changing, rerun check.py and the blind read; at most two rounds, and if items still do not match after two rounds, tell the user exactly which ones.",
+  "zh": "\n{bad} 项对不上。改画面（不是改意图那几格去凑）；要是读者读出来的才是你真想讲的，或者开头欠的问题结尾本来就还不上，就改意图或钩子。改完重跑体检和盲读；最多改两轮，两轮还对不上就把对不上的项原样告诉用户。"
+ },
+ "build.help_links": {
+  "en": "also try every source URL to see whether it still opens (slow; needs the internet)",
+  "zh": "另外逐个试出处网址还能不能打开（慢，要联网）"
+ },
+ "build.not_json": {
+  "en": "{file}: not valid JSON ({err})",
+  "zh": "{file}：不是合法 JSON（{err}）"
+ },
+ "build.entry_problem": {
+  "en": "{id} {name}: {problem}",
+  "zh": "{id} {name}：{problem}"
+ },
+ "build.id_mismatch": {
+  "en": "the id does not match the file name {file}; make them the same",
+  "zh": "编号和文件名 {file} 对不上"
+ },
+ "build.missing_field": {
+  "en": "missing \"{field}\"",
+  "zh": "缺「{field}」"
+ },
+ "build.bad_kind": {
+  "en": "kind must be one of: {allowed}",
+  "zh": "种类只能是 {allowed}"
+ },
+ "build.bad_drivers": {
+  "en": "drivers: pick one or two of {allowed}",
+  "zh": "推动要从 {allowed} 里选一到两个"
+ },
+ "build.bad_type_tags": {
+  "en": "type_tags may only use: {allowed}",
+  "zh": "类型标签只能用 {allowed}"
+ },
+ "build.bad_trend": {
+  "en": "rhythm_trend is not in the vocabulary; use one of: {allowed}",
+  "zh": "节奏走势不在词表里"
+ },
+ "build.source_no_title": {
+  "en": "every source needs a title",
+  "zh": "出处要有标题"
+ },
+ "build.source_bad_url": {
+  "en": "a source's url must be an http(s) link; put book titles and chapters in the title instead: {url}",
+  "zh": "出处的网址要是 http(s) 链接；书名章节写进标题：{url}"
+ },
+ "build.source_bad_checked": {
+  "en": "a source's \"checked\" can only be true or false",
+  "zh": "出处的「核对过」只能是 true 或 false"
+ },
+ "build.too_few_beats": {
+  "en": "a skeleton needs at least two beats",
+  "zh": "骨架至少要两拍"
+ },
+ "build.bad_length_range": {
+  "en": "a skeleton needs length_range_seconds as [shortest, longest]",
+  "zh": "骨架要写适合片长秒 [最短, 最长]"
+ },
+ "build.bad_beat_names": {
+  "en": "beat names must not be empty or repeated",
+  "zh": "拍名不能空、不能重"
+ },
+ "build.bad_must_keep": {
+  "en": "\"{name}\" in must_keep is not one of this skeleton's beats",
+  "zh": "不能删里的「{name}」不是这个骨架的拍"
+ },
+ "build.bad_first_music": {
+  "en": "the first beat's music cannot be \"stop\" or \"out\" (no music has come in before it)",
+  "zh": "第一拍的音乐不能是骤停或收（前面还没进过音乐）"
+ },
+ "build.beat_no_function": {
+  "en": "beat \"{beat}\" is missing its function",
+  "zh": "「{beat}」缺作用"
+ },
+ "build.beat_bad_position": {
+  "en": "beat \"{beat}\": position must be [start%, end%] or null",
+  "zh": "「{beat}」位置要是 [起%, 止%] 或 null"
+ },
+ "build.beat_bad_craft": {
+  "en": "beat \"{beat}\": craft {field} is not in the vocabulary; use: {allowed}",
+  "zh": "「{beat}」制作里的{field}不在词表里"
+ },
+ "build.check_crashed": {
+  "en": "{file}: checking failed ({kind}: {err}); most likely a field holds the wrong type of value, e.g. null where a number belongs",
+  "zh": "{file}：检查时出错（{kind}: {err}），多半是某一格的值类型不对，比如该写数字的写成了空值"
+ },
+ "build.risks_bad": {
+  "en": "{file} has a problem: {err}",
+  "zh": "{file} 有问题：{err}"
+ },
+ "build.in_other_library": {
+  "en": "{dir}: {problem}",
+  "zh": "{dir}：{problem}"
+ },
+ "build.parity_missing_ids": {
+  "en": "{dir} lacks {ids}, which {other} has; add them to {dir} or remove them from {other}",
+  "zh": "{dir} 里少了 {ids}（{other} 里有）：两边要补齐或一起删"
+ },
+ "build.parity_keys": {
+  "en": "{loc}: the two libraries have different fields (only in {en_dir}: {only_en}; only in {zh_dir}: {only_zh}); use the same field names in both",
+  "zh": "{loc}：两个库的字段不一样（只在 {en_dir} 里有：{only_en}；只在 {zh_dir} 里有：{only_zh}），两边要用同样的字段名"
+ },
+ "build.parity_length": {
+  "en": "{loc}: {n_en} items in {en_dir} but {n_zh} in {zh_dir}; both must have the same number",
+  "zh": "{loc}：{en_dir} 里有 {n_en} 项，{zh_dir} 里有 {n_zh} 项，两边要一样多"
+ },
+ "build.parity_value": {
+  "en": "{loc}: must be identical in both libraries; {en_dir} has {en}, {zh_dir} has {zh}",
+  "zh": "{loc}：这一格两个库要一模一样，{en_dir} 里是 {en}，{zh_dir} 里是 {zh}"
+ },
+ "build.parity_shape": {
+  "en": "{loc}: the two libraries hold different kinds of value here (a list or object on one side, not on the other)",
+  "zh": "{loc}：两个库里这一格的值不是同一种（一边是列表或对象，另一边不是）"
+ },
+ "build.problem": {
+  "en": "Problem: {problem}",
+  "zh": "不合格：{problem}"
+ },
+ "build.failed_not_updated": {
+  "en": "{n} problem(s); docs/STRUCTURES.md and docs/STRUCTURES.zh.md were not updated. Fix them and run again.",
+  "zh": "{n} 处不合格，docs/STRUCTURES.md 没有更新"
+ },
+ "build.summary_entries": {
+  "en": "{n} entries: {skeletons} skeletons, {addons} add-ons, {archetypes} archetypes; {sourced} with sources",
+  "zh": "{n} 条：骨架 {skeletons}、加料 {addons}、原型 {archetypes}；有出处 {sourced} 条"
+ },
+ "build.summary_beats": {
+  "en": "{n} beats across the skeletons: {examples} with a real-film example, {positions} with a position, {crafts} with the usual craft",
+  "zh": "骨架共 {n} 拍：带真片例子 {examples}、带位置 {positions}、带通行做法 {crafts}"
+ },
+ "build.no_curl": {
+  "en": "curl not found; skipping the URL check",
+  "zh": "没找到 curl，跳过网址检查"
+ },
+ "build.links": {
+  "en": "{n} URLs, {dead} would not open",
+  "zh": "网址 {n} 个，打不开 {dead} 个"
+ },
+ "build.links_dead": {
+  "en": "{n} URLs, {dead} would not open:",
+  "zh": "网址 {n} 个，打不开 {dead} 个："
+ },
+ "build.all_ok": {
+  "en": "All valid; docs/STRUCTURES.md and docs/STRUCTURES.zh.md are up to date",
+  "zh": "全部合格，docs/STRUCTURES.md 已更新"
+ },
+ "build.n_problems": {
+  "en": "{n} problem(s)",
+  "zh": "{n} 处不合格"
+ },
+ "build.doc_title": {
+  "en": "# Structure library",
+  "zh": "# 结构库"
+ },
+ "build.doc_intro": {
+  "en": "Generated by `scripts/build.py` from `data/structures/`; do not edit by hand. {n} entries: {skeletons} skeletons, {addons} add-ons, {archetypes} archetypes.",
+  "zh": "由 `scripts/build.py` 从 `data/structures/` 生成，不要手改。共 {n} 条：骨架 {skeletons}、加料 {addons}、原型 {archetypes}。"
+ },
+ "build.doc_about_skeleton": {
+  "en": "- **skeleton**: runs from beginning to end and gives a full beat sheet.",
+  "zh": "- **骨架**：能从头排到尾，出一版节拍。"
+ },
+ "build.doc_about_addon": {
+  "en": "- **add-on** (`addon`): a technique that can only be layered on top of a skeleton.",
+  "zh": "- **加料**：只能叠在骨架上的手法。"
+ },
+ "build.doc_about_archetype": {
+  "en": "- **archetype**: for choosing a direction.",
+  "zh": "- **原型**：挑方向用。"
+ },
+ "build.doc_contents": {
+  "en": "## Contents",
+  "zh": "## 目录"
+ },
+ "build.doc_table_head": {
+  "en": "| ID | Name | Kind | Summary |",
+  "zh": "| 编号 | 名 | 种类 | 一句话 |"
+ },
+ "build.doc_heading": {
+  "en": "**{name}** ({kind})",
+  "zh": "**{name}**（{kind}）"
+ },
+ "build.doc_drivers_line": {
+  "en": "- Drivers: {drivers} · Length: {length} s · Types: {types}",
+  "zh": "- 推动：{drivers}　片长：{length} 秒　类型：{types}"
+ },
+ "build.doc_originator": {
+  "en": "- Proposed by: {text}",
+  "zh": "- 提出：{text}"
+ },
+ "build.doc_what": {
+  "en": "- What it is: {text}",
+  "zh": "- 是什么：{text}"
+ },
+ "build.doc_not_for": {
+  "en": "- Not for: {text}",
+  "zh": "- 别用：{text}"
+ },
+ "build.doc_rhythm": {
+  "en": "- Editing rhythm: shot-length trend \"{trend}\"",
+  "zh": "- 剪辑节奏：单个镜头的长度「{trend}」"
+ },
+ "build.doc_first_shot": {
+  "en": "; the first shot at most {n} s",
+  "zh": "；第一个镜头不超过 {n} 秒"
+ },
+ "build.doc_beats": {
+  "en": "- Beats:",
+  "zh": "- 节拍："
+ },
+ "build.doc_beats_estimated": {
+  "en": "- Beats (summarised by hand, or the positions are rules of thumb):",
+  "zh": "- 节拍（人工归纳或位置是经验值）："
+ },
+ "build.doc_no_position": {
+  "en": "position not given by the source",
+  "zh": "位置出处没给"
+ },
+ "build.doc_beat": {
+  "en": "  - **{name}** ({pos}): {function}",
+  "zh": "  - **{name}**（{pos}）：{function}"
+ },
+ "build.doc_example": {
+  "en": " Example: {film} — {what}",
+  "zh": " 例：{film}——{what}"
+ },
+ "build.doc_craft": {
+  "en": "    - Usual craft: {sizes} {camera}, {seconds} s per shot, cut in by {cut_in}{pause}; music: {music}. {why} | AI: {ai_join}, likely failure: {failure}, workaround: {workaround} (basis: {basis})",
+  "zh": "    - 通行做法：{sizes} {camera}，单镜 {seconds} 秒，{cut_in}进{pause}；音乐{music}。{why}｜AI：{ai_join}，易错：{failure}，绕法：{workaround}（依据：{basis}）"
+ },
+ "build.doc_pause": {
+  "en": " (stop half a beat early)",
+  "zh": "（先停半拍）"
+ },
+ "build.doc_basis_default": {
+  "en": "rule of thumb",
+  "zh": "经验"
+ },
+ "build.doc_extra": {
+  "en": "- {key}: {text}",
+  "zh": "- {key}：{text}"
+ },
+ "build.doc_key_how_to_compress": {
+  "en": "How to compress",
+  "zh": "短片怎么压"
+ },
+ "build.doc_key_full_length_layout": {
+  "en": "Full-length layout",
+  "zh": "全剧怎么排"
+ },
+ "build.doc_key_ai_video_notes": {
+  "en": "AI video notes",
+  "zh": "AI视频要注意"
+ },
+ "build.doc_key_related": {
+  "en": "Related",
+  "zh": "和谁像"
+ },
+ "build.doc_mistakes": {
+  "en": "- Common mistakes: {items}",
+  "zh": "- 常见用错：{items}"
+ },
+ "build.doc_mistakes_sep": {
+  "en": " ",
+  "zh": "；"
+ },
+ "build.doc_source": {
+  "en": "- Source: {title} {url}",
+  "zh": "- 出处：{title} {url}"
+ },
+ "build.doc_unchecked": {
+  "en": " (not opened to check during research)",
+  "zh": "（调研时没打开核对）"
+ },
+ "build.doc_no_source": {
+  "en": "- Source: none found; follows common usage",
+  "zh": "- 出处：未查到，按通行说法"
+ },
+ "check.what_beat_sheet": {
+  "en": "beat sheet",
+  "zh": "节拍稿"
+ },
+ "check.sep": {
+  "en": "; ",
+  "zh": "；"
+ },
+ "check.fail_detail": {
+  "en": "{name}: {detail}",
+  "zh": "{name}：{detail}"
+ },
+ "check.no_skeleton": {
+  "en": "The beat sheet's skeleton {sid} is not in the library. Check the \"skeleton\" field (an id such as C1; the file names in data/structures/ are the ids)",
+  "zh": "稿里的骨架 {sid} 库里没有"
+ },
+ "check.no_beats": {
+  "en": "there are no beats",
+  "zh": "没有节拍"
+ },
+ "check.first_not_zero": {
+  "en": "the first beat does not start at 0 seconds",
+  "zh": "第一拍不是从 0 秒开始"
+ },
+ "check.last_end": {
+  "en": "the last beat ends at {end} s, but the total length is {total} s",
+  "zh": "最后一拍停在 {end} 秒，总长是 {total} 秒"
+ },
+ "check.gap": {
+  "en": "\"{a}\" does not end where \"{b}\" starts",
+  "zh": "「{a}」到「{b}」秒数没接上"
+ },
+ "check.bad_seconds": {
+  "en": "\"{name}\" has wrong seconds (start and end must be whole numbers, end after start)",
+  "zh": "「{name}」秒数不对"
+ },
+ "check.seconds_ok": {
+  "en": "Seconds run on without gaps and add up to the total length",
+  "zh": "秒数连着、加起来等于总长"
+ },
+ "check.missing": {
+  "en": "missing: {names}",
+  "zh": "少了：{names}"
+ },
+ "check.merged": {
+  "en": "\"{names}\" merges two beats into one; register it under \"merged_or_dropped\"",
+  "zh": "「{names}」把两拍并成了一拍，要在「合并或删掉」里登记"
+ },
+ "check.no_reason": {
+  "en": "dropped without a reason: {names}",
+  "zh": "删了没写理由：{names}"
+ },
+ "check.must_keep_gone": {
+  "en": "beats this skeleton cannot do without were dropped or are missing: {names} (without them the skeleton does not hold; choose another skeleton or put them back)",
+  "zh": "这个骨架不能删的拍被删了或没了：{names}（没有它这个骨架就不成立，换骨架或把它排回来）"
+ },
+ "check.beats_ok": {
+  "en": "Every beat of the skeleton is there, merged or dropped beats are registered, and none that must stay was dropped",
+  "zh": "骨架的每一拍都在，合并删掉的都登记了，不能删的没删"
+ },
+ "check.short_picture": {
+  "en": "\"{name}\": the picture is missing or too short",
+  "zh": "「{name}」画面太短或没写"
+ },
+ "check.invisible": {
+  "en": "\"{name}\" describes what cannot be seen ({words}); rewrite it as an action or image the audience can see",
+  "zh": "「{name}」写了看不见的东西（{words}），改成观众能看到的动作或画面"
+ },
+ "check.pictures_ok": {
+  "en": "Every beat is a picture the audience can see",
+  "zh": "每一拍都是看得见的画面"
+ },
+ "check.no_hook": {
+  "en": "\"opening_question\" is not filled in: write what question the opening leaves the audience with",
+  "zh": "没写开头欠着什么"
+ },
+ "check.first_beat_long": {
+  "en": "The first beat lasts {sec} s: start its \"picture\" with what the first three seconds show",
+  "zh": "第一拍有 {sec} 秒，前三秒具体放什么要在画面里写在最前面"
+ },
+ "check.hook_ok": {
+  "en": "The opening has a hook",
+  "zh": "开头有钩子"
+ },
+ "check.link_bad": {
+  "en": "\"{name}\" has link \"{value}\"",
+  "zh": "「{name}」接上一拍写的是「{value}」"
+ },
+ "check.links_ok_rhythm": {
+  "en": "Beats are linked by a change (variation, faster, slower, pause) or by but / therefore",
+  "zh": "拍与拍之间是变化（变奏、加快、放慢、停）或但是、所以"
+ },
+ "check.links_ok": {
+  "en": "Beats are linked by but or therefore, never by \"and then\"",
+  "zh": "拍与拍之间是但是或所以，没有「然后」"
+ },
+ "check.links_allowed": {
+  "en": "{bad}. Allowed values: {allowed}",
+  "zh": "{bad}。只能填：{allowed}"
+ },
+ "check.payoff_unplanted": {
+  "en": "\"{name}\" pays off \"{item}\", which was never set up before",
+  "zh": "「{name}」用上了「{item}」，前面没埋过"
+ },
+ "check.not_serial": {
+  "en": "Some things are left for the next episode ({items}), but this is not a serial skeleton: make sure there really is a next episode",
+  "zh": "写了留给下一集的东西（{items}），但这不是连载骨架，确认真有下一集"
+ },
+ "check.unpaid": {
+  "en": "set up but never paid off: {items}",
+  "zh": "埋了没用上：{items}"
+ },
+ "check.setups_ok": {
+  "en": "Everything set up is paid off, and everything paid off was set up",
+  "zh": "埋下的都用上了，用上的都埋过"
+ },
+ "check.ending_ok": {
+  "en": "The ending answers the question the opening raised",
+  "zh": "结尾还了开头欠的"
+ },
+ "check.ending_missing": {
+  "en": "\"ending_answer\" is not filled in: write how the ending answers the opening's question",
+  "zh": "没写结尾怎么还开头欠的那个问题"
+ },
+ "check.bad_addons": {
+  "en": "In \"addons\", {ids} are not add-on ids from the library",
+  "zh": "「加料」里的 {ids} 不是库里的加料编号"
+ },
+ "check.departs_ok": {
+  "en": "It says whether the sheet departs from the original idea",
+  "zh": "写明了偏没偏离原想法"
+ },
+ "check.departs_missing": {
+  "en": "fill in \"departs_from_idea\": \"no\", or say where it departs",
+  "zh": "填「没有」或写偏在哪"
+ },
+ "check.ai_long_beat": {
+  "en": "\"{name}\" lasts {sec} s: a generated clip is usually at most 15 s, so split this beat into several clips and plan how they join first",
+  "zh": "「{name}」有 {sec} 秒：一条生成片通常最长 15 秒，这一拍要拆成几条，接头怎么接要先想好"
+ },
+ "check.ai_risk": {
+  "en": "\"{name}\" — {note}",
+  "zh": "「{name}」—{note}"
+ },
+ "check.ai_skeleton_notes": {
+  "en": "About this skeleton itself (the films it mentions are research examples, not your film): {notes}",
+  "zh": "这个骨架本身（里面提到的片是调研时举的例子，不是你这条）：{notes}"
+ },
+ "check.header": {
+  "en": "Skeleton: {sid} {name} · {total} s",
+  "zh": "骨架：{sid} {name} · {total} 秒"
+ },
+ "check.pass_line": {
+  "en": "  PASS  {item}",
+  "zh": "  过　{item}"
+ },
+ "check.fail_line": {
+  "en": "  FAIL  {item}",
+  "zh": "  不过　{item}"
+ },
+ "check.notes_head": {
+  "en": "Notes (not blocking; read them yourself):",
+  "zh": "提醒（不拦，自己看）："
+ },
+ "check.all_passed": {
+  "en": "All passed",
+  "zh": "全过"
+ },
+ "check.some_failed": {
+  "en": "{n} check(s) failed; fix them and run again",
+  "zh": "有 {n} 项不过，改完重跑"
+ },
+ "check.footer": {
+  "en": "{verdict} (the program can only check the form; whether it is any good still needs a person to watch)",
+  "zh": "{verdict}（程序只查得了形式；好不好看还要人看）"
+ },
+ "fit.metavar_idea": {
+  "en": "IDEA",
+  "zh": "想法"
+ },
+ "fit.metavar_script": {
+  "en": "SCRIPT",
+  "zh": "剧本"
+ },
+ "fit.metavar_footage": {
+  "en": "FOOTAGE",
+  "zh": "素材"
+ },
+ "fit.metavar_seconds": {
+  "en": "SECONDS",
+  "zh": "秒"
+ },
+ "fit.metavar_type": {
+  "en": "TYPE",
+  "zh": "类型"
+ },
+ "fit.metavar_out": {
+  "en": "OUT",
+  "zh": "出"
+ },
+ "fit.metavar_answer": {
+  "en": "ANSWER",
+  "zh": "答"
+ },
+ "fit.metavar_like": {
+  "en": "LIKE",
+  "zh": "照"
+ },
+ "fit.help_type": {
+  "en": "allowed: {allowed}",
+  "zh": "只能用：{allowed}"
+ },
+ "fit.help_like": {
+  "en": "a reference film taken apart by teardown.py: match only its skeleton, and lay out the seconds and shot rhythm like it (idea and script entries only)",
+  "zh": "teardown.py 拆出来的参考片：只按它的骨架对，秒数和镜头节奏照它排（想法、剧本入口用）"
+ },
+ "fit.like_with_footage": {
+  "en": "--like works only with --idea and --script; with --footage the cut follows the footage itself and cannot also follow a reference film. Drop one of them.",
+  "zh": "--照 只用于想法和剧本入口；素材入口按素材本身排，不能同时照参考片。去掉其中一个。"
+ },
+ "fit.too_short": {
+  "en": "The film must be at least 3 seconds long",
+  "zh": "片长至少 3 秒"
+ },
+ "fit.file_footage": {
+  "en": "footage.json",
+  "zh": "素材.json"
+ },
+ "fit.file_prompt": {
+  "en": "prompt.txt",
+  "zh": "题.txt"
+ },
+ "fit.file_raw_answer": {
+  "en": "model_answer.txt",
+  "zh": "模型原答.txt"
+ },
+ "fit.file_report": {
+  "en": "fit.json",
+  "zh": "适配.json"
+ },
+ "fit.file_draft": {
+  "en": "version_{v}.json",
+  "zh": "版{v}.json"
+ },
+ "fit.file_plan": {
+  "en": "plan_{v}.json",
+  "zh": "制作单{v}.json"
+ },
+ "fit.frame_file": {
+  "en": "{k:02d}_clip{i}_{sec:.1f}s.jpg",
+  "zh": "{k:02d}_素材{i}_{sec:.1f}s.jpg"
+ },
+ "fit.frame_glob": {
+  "en": "*_clip*_*s.jpg",
+  "zh": "*_素材*_*s.jpg"
+ },
+ "fit.footage_none": {
+  "en": "No video files in {path} (accepted: {exts})",
+  "zh": "{path} 里没有视频文件（认 {exts}）"
+ },
+ "fit.footage_too_many": {
+  "en": "There are {n} clips; at most 40 can be fitted at once. Split them into batches, or move out the ones you clearly won't use.",
+  "zh": "素材有 {n} 条，一次最多 40 条。先分批，或把明显不用的挪走。"
+ },
+ "fit.footage_no_duration": {
+  "en": "Could not measure the length of any of the {n} videos in {path} (broken, or audio only): {names}",
+  "zh": "{path} 里的 {n} 个视频都量不出时长（坏了，或者只有声音）：{names}"
+ },
+ "fit.footage_skipped": {
+  "en": "Note: could not measure the length of these clips, skipped them: {names}",
+  "zh": "提醒：这几条量不出时长，跳过了：{names}"
+ },
+ "fit.cannot_read_script": {
+  "en": "Cannot read the script {path}: check the path",
+  "zh": "读不到 {path}"
+ },
+ "fit.script_too_long": {
+  "en": "The script is longer than 30,000 characters. Split it by episode or by scene and fit one part at a time.",
+  "zh": "剧本超过三万字。按集或按场拆开，一次适配一段。"
+ },
+ "fit.cannot_read_like": {
+  "en": "Cannot read {path} (missing, or not valid JSON)",
+  "zh": "读不了 {path}"
+ },
+ "fit.like_no_skeleton": {
+  "en": "This teardown has no answer merged into it yet (it has no skeleton). First run teardown.py … --answer answer.json",
+  "zh": "这份拆片还没并进答案（里面没有骨架）。先跑 teardown.py … --答 答.json"
+ },
+ "fit.no_candidates": {
+  "en": "No skeleton in the library suits this length and type. Allow more types or change the length.",
+  "zh": "这个片长和类型下，库里没有合适的骨架可对。放宽类型或改片长。"
+ },
+ "fit.what_script": {
+  "en": "a script",
+  "zh": "一份剧本"
+ },
+ "fit.what_idea": {
+  "en": "a one-line idea",
+  "zh": "一句想法"
+ },
+ "fit.pick_three": {
+  "en": "pick the three that fit best (with driving forces as different as possible; give fewer if fewer than three truly fit)",
+  "zh": "挑出最贴的三个（推动方式尽量不同；真贴的不够三个就少给）"
+ },
+ "fit.pick_one": {
+  "en": "use this one skeleton",
+  "zh": "按这一个骨架"
+ },
+ "fit.user_types": {
+  "en": "; the user has said: {types}",
+  "zh": "；用户已说是 {types}"
+ },
+ "fit.seconds_fixed": {
+  "en": " (the user has set {seconds}; copy it)",
+  "zh": "（用户已定 {seconds}，照抄）"
+ },
+ "fit.seconds_guess": {
+  "en": " (estimate a suitable length from how much content there is)",
+  "zh": "（按内容多少估一个合适的）"
+ },
+ "fit.semicolon": {
+  "en": "; ",
+  "zh": "；"
+ },
+ "fit.catalog_entry": {
+  "en": "{id} {name} (driven by {drivers}): {summary}\n   Beats (beat names in square brackets): {beats}",
+  "zh": "{id} {name}（靠{drivers}推动）：{summary}\n   拍（方括号里是拍名）：{beats}"
+ },
+ "fit.catalog_beat": {
+  "en": "[{name}] {function}",
+  "zh": "[{name}] {function}"
+ },
+ "fit.prompt_text": {
+  "en": "Below is {what}. Compare it with each candidate narrative skeleton listed after it, {pick}, and map the content onto every beat.\n\n[{what}]\n{text}\n\nOutput only one JSON object:\n{{\"types\": [one or two of {types}{user_types}],\n \"seconds\": the length of the film in seconds{seconds_note},\n \"feeling\": \"what the audience should feel at the end\", \"story_in_one_line\": \"what it is really about, in one sentence\",\n \"candidates\": [{{\"skeleton\": \"id\", \"fit\": an integer from 1 to 5, \"why\": \"one sentence\",\n   \"beats\": [{{\"name\": \"only the beat name in the square brackets, copied exactly\", \"content\": \"what the audience sees and hears in this beat\", \"origin\": \"in-source or to-add\"}}],\n   \"opening_question\": \"what question the first three seconds leave the audience with\", \"ending_answer\": \"how the ending answers it\", \"unused_source_text\": [\"original content that must be cut to fit this skeleton; empty if none\"]}}]}}\nRules:\n- For every candidate, write out every one of its beats in order, none missing.\n- Mark \"in-source\" only for what the original really contains; anything the original lacks and must be invented to fill the skeleton is \"to-add\", with your suggestion in content.\n- Fit score: the less to add, the less unused, and the more the key beat is already in the original, the higher. Do not score a skeleton high because it is famous.\n- Output nothing else.\n\nCandidate skeletons:\n{catalog}",
+  "zh": "下面是{what}。请把它和后面每个候选的叙事骨架对一对，{pick}，把内容对进每一拍。\n\n【{what}】\n{text}\n\n只输出一个 JSON 对象：\n{{\"类型\": [从 {types} 里选一到两个{user_types}],\n \"秒\": 片长的秒数{seconds_note},\n \"感觉\": \"观众看完该有的感觉\", \"一句话故事\": \"用一句话讲它到底在讲什么\",\n \"候选\": [{{\"骨架\": \"编号\", \"贴合\": 1到5的整数, \"为什么\": \"一句话\",\n   \"节拍\": [{{\"名\": \"只写方括号里的拍名，逐字照抄\", \"内容\": \"这一拍里观众看到、听到什么\", \"来源\": \"原文里有 或 要补\"}}],\n   \"开头欠着\": \"前三秒观众欠着什么问题\", \"结尾还了\": \"结尾怎么还\", \"原文里用不上的\": [\"为了套这个骨架得删掉的原内容，没有就空\"]}}]}}\n规矩：\n- 每个候选都要把它的每一拍按顺序写全，一拍不少。\n- 只有原文真写了的才标「原文里有」；原文没有、为了凑这个骨架要新编的标「要补」，内容写你建议补什么。\n- 贴合度：要补的越少、用不上的越少、关键的那一拍越是原文里本来就有的，分越高。不要因为骨架有名就给高分。\n- 不要输出别的。\n\n候选骨架：\n{catalog}"
+ },
+ "fit.clip_line": {
+  "en": "Footage {no} \"{name}\", {seconds} s{cuts}: {frames}",
+  "zh": "素材{no}「{name}」{seconds} 秒{cuts}：{frames}"
+ },
+ "fit.clip_cuts": {
+  "en": " (cuts inside at: {cuts})",
+  "zh": "（里面有切点：{cuts}）"
+ },
+ "fit.frame_at": {
+  "en": "image {n} = {sec} s",
+  "zh": "图{n}=第{sec}秒"
+ },
+ "fit.footage_seconds_fixed": {
+  "en": " (the user has set {seconds}; keep the total as close to it as you can)",
+  "zh": "（用户已定 {seconds}，排出来的总长尽量贴近）"
+ },
+ "fit.footage_seconds_free": {
+  "en": " (as long as the footage can carry; no need to use all of it)",
+  "zh": "（按素材能撑起来的长度定，不必把素材用完）"
+ },
+ "fit.prompt_footage": {
+  "en": "The attached images come from {count} video clips already shot ({total} seconds in all). First understand what each clip shows, then compare them with each candidate narrative skeleton listed after them, pick the two that fit best, and lay the film out with these clips.\n\n{clips}\n\nOutput only one JSON object:\n{{\"footage\": [{{\"no\": 1 (the clip number), \"seen\": \"what the audience sees in this clip, in 15 words or fewer\", \"shot_size\": \"one of {shot_sizes}\"}}],\n \"types\": [one or two of {types}{user_types}],\n \"seconds\": the length of the finished film in seconds{seconds_note},\n \"feeling\": \"\", \"story_in_one_line\": \"the story these clips can tell best\",\n \"candidates\": [{{\"skeleton\": \"id\", \"fit\": an integer from 1 to 5, \"why\": \"one sentence\",\n   \"beats\": [{{\"name\": \"only the beat name in the square brackets, copied exactly\", \"use\": [{{\"footage\": clip number, \"in\": start second, \"out\": end second}}], \"content\": \"what this beat says\", \"origin\": \"in-footage or to-add\"}}],\n   \"opening_question\": \"\", \"ending_answer\": \"\", \"unused_footage\": [clip numbers]}}]}}\nRules:\n- For every candidate, write out every one of its beats in order. If no clip suits a beat, make \"use\" an empty array, origin \"to-add\", and put what to shoot for it in content.\n- in and out must not go past the length of that clip; a segment is at least 1 second; do not use the same stretch of footage in two beats.\n- Fit score: the fewer beats to add and the more the key beat is carried by footage, the higher.\n- Output nothing else.\n\nCandidate skeletons:\n{catalog}",
+  "zh": "附上的图取自 {count} 条拍好的视频素材（共 {total} 秒）。请先看懂每条素材拍了什么，再把它们和后面每个候选的叙事骨架对一对，挑出最贴的两个，用这些素材把片子排出来。\n\n{clips}\n\n只输出一个 JSON 对象：\n{{\"素材\": [{{\"号\": 1, \"看到什么\": \"这条素材里观众看到什么，25 字以内\", \"景别\": \"从 {shot_sizes} 里选一个\"}}],\n \"类型\": [从 {types} 里选一到两个{user_types}],\n \"秒\": 成片的秒数{seconds_note},\n \"感觉\": \"\", \"一句话故事\": \"这些素材最能讲成什么故事\",\n \"候选\": [{{\"骨架\": \"编号\", \"贴合\": 1到5的整数, \"为什么\": \"一句话\",\n   \"节拍\": [{{\"名\": \"只写方括号里的拍名，逐字照抄\", \"用\": [{{\"素材\": 号, \"入\": 从第几秒, \"出\": 到第几秒}}], \"内容\": \"这一拍讲什么\", \"来源\": \"素材里有 或 要补\"}}],\n   \"开头欠着\": \"\", \"结尾还了\": \"\", \"用不上的素材\": [号]}}]}}\n规矩：\n- 每个候选都要把它的每一拍按顺序写全。某一拍没有合适的素材，\"用\" 写空数组、来源写「要补」、内容写建议补拍什么。\n- 入、出不能超过那条素材的长度；一段至少 1 秒；同一段素材不要在两拍里重复用。\n- 贴合度：要补的拍越少、关键的那一拍越有素材撑着，分越高。\n- 不要输出别的。\n\n候选骨架：\n{catalog}"
+ },
+ "fit.draft_failed": {
+  "en": "Making the empty beat sheet for {id} failed: {err}",
+  "zh": "排 {id} 的空稿出错：{err}"
+ },
+ "fit.prompt_written": {
+  "en": "Prompt written to {path}{images}.\nGive it to a sub-agent with no context{see}, save only the JSON itself as answer.json, then run:\n  python3 fit.py {args} --answer answer.json",
+  "zh": "题写在 {path}{images}。\n把它交给一个没有上下文的子代理{see}作答，只把 JSON 本体存成 答.json，再跑：\n  python3 fit.py {args} --答 答.json"
+ },
+ "fit.prompt_images": {
+  "en": "; {n} images are in {dir}/",
+  "zh": "，{n} 张图在 {dir}/"
+ },
+ "fit.prompt_see": {
+  "en": " (one that can see images)",
+  "zh": "（要能看图）"
+ },
+ "fit.no_seconds": {
+  "en": "The answer gives no usable length (seconds). Set one with --seconds, or have the sub-agent answer again.",
+  "zh": "答案里没有合适的片长（秒）。加 --秒 指定，或让子代理重答。"
+ },
+ "fit.skip_not_candidate": {
+  "en": "Skipped: skeleton {id} in the answer is not one of this run's candidates",
+  "zh": "跳过：答案里的骨架 {id} 不在这次的候选里"
+ },
+ "fit.skip_incomplete": {
+  "en": "Skipped {id} {name}: the answer does not cover every beat (missing {missing})",
+  "zh": "跳过 {id} {name}：答案没把每一拍写全（缺 {missing}）"
+ },
+ "fit.no_usable": {
+  "en": "No candidate in the answer can be used. Have the sub-agent answer the prompt again (skeleton ids must come from the candidates, and every beat must be written out).",
+  "zh": "答案里没有一个能用的候选。让子代理照题目重答（骨架编号要从候选里选，每一拍都要写全）。"
+ },
+ "fit.entry_footage": {
+  "en": "footage",
+  "zh": "素材"
+ },
+ "fit.entry_script": {
+  "en": "script",
+  "zh": "剧本"
+ },
+ "fit.entry_idea": {
+  "en": "idea",
+  "zh": "想法"
+ },
+ "fit.header": {
+  "en": "Story in one line: {story}\nLength {seconds} s · type {types}\n",
+  "zh": "一句话故事：{story}\n片长 {seconds} 秒 · 类型 {types}\n"
+ },
+ "fit.undecided": {
+  "en": "not set",
+  "zh": "没定"
+ },
+ "fit.skip_no_footage": {
+  "en": "Skipped {id}: the answer gives no usable footage segments",
+  "zh": "跳过 {id}：答案没给出能用的素材段"
+ },
+ "fit.drop_reason": {
+  "en": "None of the footage at hand covers this beat; shoot it or choose another skeleton",
+  "zh": "手头的素材里没有这一拍，要补拍或换骨架"
+ },
+ "fit.note_idea": {
+  "en": "This beat sheet was expanded from a one-line idea: each beat's picture is the model's suggestion, not final. Change it to what you mean.",
+  "zh": "这份稿是照一句想法展开的：每一拍的画面是模型的建议，不是定稿，照你的意思改。"
+ },
+ "fit.note_auto": {
+  "en": "This beat sheet was matched automatically from the {entry}. Beats to add: {beats}. What the \"to add\" beats say is a suggestion; once decided, rewrite it as a picture.",
+  "zh": "这份稿是照{entry}自动对出来的。要补的拍：{beats}。「要补」的拍里写的是建议，定了再改成画面。"
+ },
+ "fit.none": {
+  "en": "none",
+  "zh": "没有"
+ },
+ "fit.note_link": {
+  "en": " \"link\" is not filled in yet.",
+  "zh": "「接上一拍」还没填。"
+ },
+ "fit.plan_how_to_fill": {
+  "en": "This plan was laid out automatically from the footage: each shot's footage, in_point and out_point say which clip to use, from which second to which. You can reorder shots and change in and out points (keep the seconds continuous), then run plan.py --check; roughcut.py cuts a rough cut from it.",
+  "zh": "这份制作单是照素材自动排的：每个镜头的「素材、入点、出点」是用哪条素材的第几秒到第几秒。可以调顺序和入出点（秒数要连着），再跑 plan.py --查；roughcut.py 照它剪出粗剪。"
+ },
+ "fit.version_line": {
+  "en": "[Version {v}] {id} {name} (driven by {drivers}) · fit {fit}/5{matched}{shots}",
+  "zh": "【版{v}】{id} {name}（靠{drivers}推动）· 贴合 {fit}/5{matched}{shots}"
+ },
+ "fit.version_matched": {
+  "en": " · {matched}/{total} beats matched",
+  "zh": " · 对上 {matched}/{total} 拍"
+ },
+ "fit.version_shots": {
+  "en": " · {n} shots, {seconds} s",
+  "zh": " · {n} 个镜头、{seconds} 秒"
+ },
+ "fit.why": {
+  "en": "  Why: {why}",
+  "zh": "  为什么：{why}"
+ },
+ "fit.beat_line": {
+  "en": "    {name} ({start}–{end} s): {picture}",
+  "zh": "    {name}（{start}–{end} 秒）：{picture}"
+ },
+ "fit.to_add": {
+  "en": "  Beats to add: {beats}{key}",
+  "zh": "  要补的拍：{beats}{key}"
+ },
+ "fit.to_add_key": {
+  "en": " ({beats}: the key beat of this skeleton, and your material lacks it, so this skeleton does not really fit)",
+  "zh": "（其中 {beats} 是这个骨架最要紧的一拍，原来没有——这个骨架其实不太贴）"
+ },
+ "fit.unused": {
+  "en": "  Unused: {items}",
+  "zh": "  用不上的：{items}"
+ },
+ "fit.files": {
+  "en": "  Beat sheet: {path}{plan}\n",
+  "zh": "  节拍稿：{path}{plan}\n"
+ },
+ "fit.files_plan": {
+  "en": "\n  Plan: {plan}   → rough cut: python3 roughcut.py {plan} --out rough_{v}.mp4",
+  "zh": "\n  制作单：{plan}　→ 粗剪：python3 roughcut.py {plan} --出 粗剪{v}.mp4"
+ },
+ "fit.nothing": {
+  "en": "No usable version could be laid out.",
+  "zh": "没有排出能用的版本。"
+ },
+ "fit.next": {
+  "en": "Next: pick a version, settle the \"to add\" beats, fill in \"link\", then run check.py and the blind read.{more}",
+  "zh": "下一步：挑一版，把「要补」的拍定下来、填好「接上一拍」，跑 check.py 和盲读。{more}"
+ },
+ "fit.next_more": {
+  "en": " To compare different ways of telling it, take every version forward.",
+  "zh": "想比几版的不同讲法，三版都可以往下走。"
+ },
+ "pick.help_types": {
+  "en": "One or more; put the most important first: {allowed}",
+  "zh": "可多个，最要紧的写第一个：{allowed}"
+ },
+ "pick.help_limits": {
+  "en": "One or more: {allowed}",
+  "zh": "可多个：{allowed}"
+ },
+ "pick.help_need_mood": {
+  "en": "Guarantee at least one skeleton driven by rhythm and mood, or by a motif",
+  "zh": "保证至少一个靠节奏情绪或母题推进的骨架"
+ },
+ "pick.limit_unknown": {
+  "en": "Note: the limit \"{limit}\" is not recognised and has no effect; keep to it yourself when you plan. Limits the program knows: {allowed}",
+  "zh": "提醒：限制「{limit}」程序不认识，没起作用，排的时候自己把住。程序认的：{allowed}"
+ },
+ "pick.length_missing": {
+  "en": "The library gives no length range for it",
+  "zh": "库里没写片长"
+ },
+ "pick.length_fits": {
+  "en": "The length suits it well ({lo}–{hi} seconds)",
+  "zh": "片长正合适（{lo}–{hi} 秒）"
+ },
+ "pick.length_edge": {
+  "en": "The length is at the edge of its range (it is meant for {lo}–{hi} seconds); you will have to compress or stretch it",
+  "zh": "片长在边上（它本来是 {lo}–{hi} 秒），要压或要撑"
+ },
+ "pick.type_matches": {
+  "en": "Matches the type: {types}",
+  "zh": "类型对得上：{types}"
+ },
+ "pick.type_unmarked": {
+  "en": "No type is marked as matching; it was added because of the length",
+  "zh": "类型没写明对得上，是按片长补的"
+ },
+ "pick.niche": {
+  "en": "Rarely used, or its type tags have not been checked by anyone; read its entry before you use it",
+  "zh": "冷门或类型标签没人校过，用之前先读它那一条"
+ },
+ "pick.many_beats": {
+  "en": "Many beats ({n}); at this length you will need to merge some",
+  "zh": "拍数多（{n} 拍），这个片长要合并几拍"
+ },
+ "pick.no_mood_skeleton": {
+  "en": "Note: for this length and type the library has no skeleton driven by rhythm and mood or by a motif; you will have to supply that approach yourself.",
+  "zh": "提醒：这个片长和类型下，库里没有靠节奏情绪或母题的骨架，意识流讲法要自己补。"
+ },
+ "pick.none_found": {
+  "en": "No suitable skeleton in the library: loosen the type or the length and try again.",
+  "zh": "库里没有合适的骨架：放宽类型或片长再试。"
+ },
+ "pick.header": {
+  "en": "Length {seconds} seconds · type {types} · limits {limits}",
+  "zh": "片长 {seconds} 秒 · 类型 {types} · 限制 {limits}"
+ },
+ "pick.not_said": {
+  "en": "not given",
+  "zh": "没说"
+ },
+ "pick.no_limits": {
+  "en": "none",
+  "zh": "无"
+ },
+ "pick.item_title": {
+  "en": "[{i}] {id} {name} (driven by {drivers})",
+  "zh": "【{i}】{id} {name}（靠{drivers}推动）"
+ },
+ "pick.item_what": {
+  "en": "  What it is: {summary}",
+  "zh": "  是什么：{summary}"
+ },
+ "pick.item_why": {
+  "en": "  Why it was picked: {reasons}",
+  "zh": "  为什么挑它：{reasons}"
+ },
+ "pick.reason_sep": {
+  "en": ". ",
+  "zh": "；"
+ },
+ "pick.item_not_for": {
+  "en": "  When not to use it: {text}",
+  "zh": "  别用的情况：{text}"
+ },
+ "pick.item_ai_notes": {
+  "en": "  AI video notes (films it mentions are examples cited during research): {text}",
+  "zh": "  AI 视频要注意（里面提到的片是调研时举的例子）：{text}"
+ },
+ "pick.item_next": {
+  "en": "  Next: beats.py {id} --seconds {seconds}",
+  "zh": "  下一步：beats.py {id} --秒 {seconds}"
+ },
+ "pick.same_driver": {
+  "en": "Note: some of these drive the story the same way; when you plan, make the stories clearly different from each other.",
+  "zh": "提醒：这几个里有推动方式一样的，排的时候把故事拉开差别。"
+ },
+ "pick.addons": {
+  "en": "Add-ons you can layer on: {list}",
+  "zh": "可以叠上去的加料：{list}"
+ },
+ "plan.what_sheet_or_plan": {
+  "en": "beat sheet or plan",
+  "zh": "稿或制作单"
+ },
+ "plan.skeleton_not_in_library": {
+  "en": "The skeleton named in this file (its \"skeleton\" id) is not in the library. Check the id; the file names in data/structures/ are the ids.",
+  "zh": "文件里的骨架库里没有"
+ },
+ "plan.is_beat_sheet": {
+  "en": "This is a beat sheet, not a plan. Make the plan first: python3 plan.py beats.json --out plan.json",
+  "zh": "这是节拍稿，不是制作单。先生成制作单：python3 plan.py 稿.json --出 制作单.json"
+ },
+ "plan.not_beat_sheet": {
+  "en": "This is not a beat sheet. If it is already a plan, use --check",
+  "zh": "这不是节拍稿。已经是制作单的话用 --查"
+ },
+ "plan.need_out": {
+  "en": "Say where to write the plan: --out plan.json",
+  "zh": "要写 --出 制作单.json"
+ },
+ "plan.sheet_fails_check": {
+  "en": "This beat sheet does not pass its check yet. Fix it until it passes: python3 check.py {file}",
+  "zh": "这份稿体检没过，先改到过：python3 check.py {file}"
+ },
+ "plan.bad_clip_seconds": {
+  "en": "--clip-seconds must be written as \"shortest,longest\", for example 5,15",
+  "zh": "--条秒 要写成「最短,最长」，比如 5,15"
+ },
+ "plan.help_clip_seconds": {
+  "en": "shortest and longest clip, in seconds, your video model can generate (default 5,15)",
+  "zh": "你用的视频模型一条能生成几秒到几秒，默认 5,15"
+ },
+ "plan.resplit_done": {
+  "en": "Regrouped into {n} clips; shooting order renumbered from first to last. Clips whose shot numbers did not change keep the end frame, likely failure, workaround and first-frame category already filled in; fill these in for the new clips.",
+  "zh": "重新分成 {n} 条，拍摄顺序按先后重排了。镜号没变的条，已填的落幅、易错、绕法、首帧类别留着；新的条要补。"
+ },
+ "plan.draft_written": {
+  "en": "Draft plan written to {out}: {shots} shots{clips}. Edit and fill it in as its \"how_to_fill\" says, then run: plan.py {out} --check{aigc}",
+  "zh": "制作单草稿已写到 {out}：{shots} 个镜头{clips}。照里面的「填法」改和填，再跑：plan.py {out} --查{aigc}"
+ },
+ "plan.draft_clips": {
+  "en": ", {n} clips to generate",
+  "zh": "、{n} 条生成片"
+ },
+ "plan.same_beat_as_before": {
+  "en": "(same beat as the shot before)",
+  "zh": "（同上一镜那一拍）"
+ },
+ "plan.library_convention": {
+  "en": "{why} (common practice; the usual sound effect is of the \"{sfx}\" kind — that is an example, replace it with a sound from your own film)",
+  "zh": "{why}（通行做法，音效常用「{sfx}」这一类——那是例子，换成你这条片里的声音）"
+ },
+ "plan.how_to_fill": {
+  "en": "Shot sizes, camera moves, cuts, lengths and music cues were laid out from this skeleton's usual practice for each beat. They are only a starting point: change everything that does not fit this story. For every shot write its own \"picture\" (one thing per shot) and \"sfx\" (sounds that are really in this film). The seconds of each \"sound\" entry can be moved to the exact moment the music should come in or stop. shot_size can only be: {shot_sizes}; camera: {camera_moves}; cut_in: {cut_ins}; music: {music_cues}. A shot longer than 8 seconds needs a \"long_shot_reason\"; a first shot over the limit needs a \"first_shot_reason\"; shot lengths that do not follow the \"rhythm_trend\" need a \"rhythm_reason\".",
+  "zh": "景别、运镜、切法、秒数、音乐进出是照这个骨架每一拍的通行做法先摆的，只是起点：不合这个故事的全部改掉。每个镜头自己写「画面」（一个镜头一件事）和「音效」（这条片里真有的声音）。「声音」每条的秒数可以挪到真正该进、该停的那一刻。景别只能用：{shot_sizes}；运镜：{camera_moves}；进切法：{cut_ins}；音乐：{music_cues}。单镜超过 8 秒写「长镜理由」；第一个镜头超过上限写「首镜理由」；镜头长度不照「节奏走势」走写「节奏理由」。"
+ },
+ "plan.how_to_fill_aigc": {
+  "en": " AI video: list the images to make in \"key_images\"; fix left and right and where the light comes from in \"geography\" (what is on which side; never flip it). After editing the shots run --resplit, then write each clip's \"end_frame\" (what the picture settles on when the clip ends; the next clip joins from it), \"likely_failure\" and \"workaround\" for this film. first_frame can only be: {first_frames}.",
+  "zh": " AIGC：「主图」列出要出的图；「方位」写死左右和光从哪来（哪边是什么、不能反）。镜头改完跑 --重分条，再把每条的「落幅」（这条结束时画面停成什么样，下一条靠它接）、「易错」「绕法」写成这条片自己的。首帧类别只能用：{first_frames}。"
+ },
+ "plan.key_image_placeholder": {
+  "en": "The picture that every person, place and light in the film follows (make the most complete one first and derive the others from it)",
+  "zh": "全片的人、地方、光都以哪张图为准（先出最全的那张，别的从它派生）"
+ },
+ "plan.key_image_marker": {
+  "en": "The picture that every person, place and light in the film follows",
+  "zh": "以哪张图为准"
+ },
+ "plan.source_first_clip": {
+  "en": "First clip of the film. If it is a close-up or a detail, make the most complete key image first and derive this clip from it",
+  "zh": "全片第一条。它要是特写、局部，就先出最全的那张主图，这条从主图派生"
+ },
+ "plan.source_after_cut": {
+  "en": "A new picture after a cut. Same place: once clip {prev} is shot, derive from its real frames (people, place and light follow it); if the place or time really changes, change this to \"{new}\" or \"{derive}\"",
+  "zh": "剪了一刀进来的新画面。同一个地方：等第 {prev} 条拍出来，从它的真帧派生（人、地方、光照它的）；真换了地方或时间：改成「{new}」或「{derive}」"
+ },
+ "plan.source_extend": {
+  "en": "No cut, and the camera is moving in the clip before: once clip {prev} is shot, continue it with video extension (keeps the camera speed and the ambient sound)",
+  "zh": "不切，上一条镜头在动：等第 {prev} 条拍出来，用视频续写接着拍（保住镜头速度和环境声）"
+ },
+ "plan.source_last_frame": {
+  "en": "No cut, and the clip before ends still: once clip {prev} is shot, use its real last frame as this clip's first frame",
+  "zh": "不切，上一条落幅是静的：等第 {prev} 条拍出来，取它真实的最后一帧当首帧"
+ },
+ "plan.library_beat_notes": {
+  "en": "Likely failure: {failure}; workaround: {workaround} (examples; replace them with things from your own film)",
+  "zh": "易错：{failure}；绕法：{workaround}（例子，换成你这条片里的东西）"
+ },
+ "plan.failed_item": {
+  "en": "{name}: {detail}",
+  "zh": "{name}：{detail}"
+ },
+ "plan.sep": {
+  "en": "; ",
+  "zh": "；"
+ },
+ "plan.more": {
+  "en": " …",
+  "zh": "……"
+ },
+ "plan.bad_not_zero_to_total": {
+  "en": "the shots do not run from 0 to the total length",
+  "zh": "镜头没有从 0 排到总长"
+ },
+ "plan.bad_gap": {
+  "en": "shot {a} and shot {b} do not meet in time",
+  "zh": "第 {a} 镜到第 {b} 镜秒数没接上"
+ },
+ "plan.bad_too_short": {
+  "en": "shot {n} is {d} seconds; a shot must be at least 1 second",
+  "zh": "第 {n} 镜 {d} 秒，单镜至少 1 秒"
+ },
+ "plan.ok_timing": {
+  "en": "Shot times are continuous and add up to the total length",
+  "zh": "镜头秒数连着、加起来等于总长"
+ },
+ "plan.field_shot_size": {
+  "en": "shot_size",
+  "zh": "景别"
+ },
+ "plan.field_camera": {
+  "en": "camera",
+  "zh": "运镜"
+ },
+ "plan.field_cut_in": {
+  "en": "cut_in",
+  "zh": "进切法"
+ },
+ "plan.bad_vocab_shot": {
+  "en": "shot {n}: {field} \"{value}\" is not in the word list",
+  "zh": "第 {n} 镜{field}「{value}」不在词表里"
+ },
+ "plan.bad_vocab_music": {
+  "en": "music \"{value}\" at {sec} seconds is not in the word list",
+  "zh": "{sec} 秒处音乐「{value}」不在词表里"
+ },
+ "plan.ok_vocab": {
+  "en": "Shot sizes, camera moves, cuts and music all come from the word lists",
+  "zh": "景别、运镜、切法、音乐用的都是词表里的"
+ },
+ "plan.bad_no_picture": {
+  "en": "shot {n} has no picture written",
+  "zh": "第 {n} 镜画面没写"
+ },
+ "plan.bad_invisible": {
+  "en": "shot {n} describes things that cannot be seen ({words})",
+  "zh": "第 {n} 镜写了看不见的东西（{words}）"
+ },
+ "plan.ok_picture": {
+  "en": "Every shot has a picture that can be seen",
+  "zh": "每个镜头都写了看得见的画面"
+ },
+ "plan.ok_sfx": {
+  "en": "Every shot has its sound effects written (if the sound is not fully written, the model adds background music on its own)",
+  "zh": "每个镜头都写了音效（生成时声音没写满，模型会自己补背景音乐）"
+ },
+ "plan.bad_sfx": {
+  "en": "shots {nums} have none",
+  "zh": "第 {nums} 镜没写"
+ },
+ "plan.note_sfx": {
+  "en": "Shots with no sound effects written: {nums}",
+  "zh": "没写音效的镜头：第 {nums} 镜"
+ },
+ "plan.note_first_slow": {
+  "en": "The first shot is {d} seconds. This skeleton opens slowly by nature, but the first three seconds of picture still need something that holds the viewer",
+  "zh": "第一个镜头 {d} 秒。这个骨架开头本来就慢，但前三秒画面里得有东西留人"
+ },
+ "plan.note_first_reference": {
+  "en": "The first shot is {d} seconds; this skeleton usually has to catch the viewer within {max} seconds. It follows the reference film's rhythm; the reference can be this long because its first three seconds show something. Write into the picture what your first three seconds show",
+  "zh": "第一个镜头 {d} 秒，这个骨架通常 {max} 秒内就要抓人。这是照参考片的节奏排的；参考片能这么长是因为它前三秒画面里有东西，你的前三秒有什么要写进画面"
+ },
+ "plan.ok_first": {
+  "en": "The first shot is no longer than {max} seconds, or has a first_shot_reason",
+  "zh": "第一个镜头不超过 {max} 秒，或写了首镜理由"
+ },
+ "plan.bad_first": {
+  "en": "it is {d} seconds now; the opening will not catch the viewer",
+  "zh": "现在是 {d} 秒，开头抓不住人"
+ },
+ "plan.shot_ref": {
+  "en": "shot {n}",
+  "zh": "第 {n} 镜"
+ },
+ "plan.long_item": {
+  "en": "shot {n} ({d} seconds)",
+  "zh": "第 {n} 镜（{d} 秒）"
+ },
+ "plan.note_long": {
+  "en": "Shots over 8 seconds with no long_shot_reason: {shots} (this skeleton runs on rhythm and mood, so this does not fail; make sure something keeps changing in each long shot)",
+  "zh": "超过 8 秒没写长镜理由的镜头：{shots}（这个骨架靠节奏和气氛，没拦；自己确认每个长镜头里一直有变化）"
+ },
+ "plan.ok_long": {
+  "en": "Every shot over 8 seconds has a long_shot_reason",
+  "zh": "超过 8 秒的镜头都写了长镜理由"
+ },
+ "plan.bad_long": {
+  "en": "{shots}: why would the audience sit through that long without a cut?",
+  "zh": "{shots}：这么久不切，观众凭什么不走"
+ },
+ "plan.ok_trend": {
+  "en": "Shot lengths follow this skeleton's rhythm trend, or a rhythm_reason is written",
+  "zh": "镜头长度的走势对得上这个骨架，或写了节奏理由"
+ },
+ "plan.note_trend_reference": {
+  "en": "{text} (laid out after the reference film, so this does not fail)",
+  "zh": "{text}（照参考片排的，没拦）"
+ },
+ "plan.bad_stop_before_in": {
+  "en": "the music stops at {sec} seconds, but no music came in before",
+  "zh": "{sec} 秒处音乐骤停，但前面没有进过音乐"
+ },
+ "plan.bad_sound_outside": {
+  "en": "a sound entry is at {sec} seconds, outside the film's length",
+  "zh": "声音里有一条在 {sec} 秒，超出片长"
+ },
+ "plan.ok_music": {
+  "en": "Music comes in before it stops",
+  "zh": "音乐先进才能停"
+ },
+ "plan.note_jump": {
+  "en": "Shots {a} and {b} have the same shot size and camera move and a hard cut between them; it will look like a jump: change the shot size, or merge them into one shot",
+  "zh": "第 {a}、{b} 镜景别和运镜都一样又是硬切，会像跳了一下：换个景别，或并成一镜"
+ },
+ "plan.bad_no_clips": {
+  "en": "there are no AI clips (add --aigc when making the draft)",
+  "zh": "没有 AI 分条（生成时加 --aigc）"
+ },
+ "plan.bad_clips_stale": {
+  "en": "the shots were changed and the clips were not: run plan.py plan.json --resplit",
+  "zh": "镜头改过了，分条没跟上：跑 plan.py 制作单.json --重分条"
+ },
+ "plan.bad_clip_too_long": {
+  "en": "clip {n} is {d} seconds, longer than the {max} seconds of one clip",
+  "zh": "第 {n} 条 {d} 秒，超过一条 {max} 秒"
+ },
+ "plan.bad_multi_shot": {
+  "en": "clip {n} is multi-shot: it needs 2–6 shots of at least 2 seconds each",
+  "zh": "第 {n} 条是分镜，要 2–6 镜、每镜至少 2 秒"
+ },
+ "plan.bad_no_cut_in_multi": {
+  "en": "clip {n} contains a \"{no_cut}\" shot grouped as a separate shot after the one before: no cut means the same shot; merge them into one shot or run --resplit",
+  "zh": "第 {n} 条里有「{no_cut}」的镜头，却和前一镜排成了分镜：不切就是同一镜，并成一镜或跑 --重分条"
+ },
+ "plan.note_clip_short": {
+  "en": "Clip {n} is only {d} seconds; the shortest generation is {min} seconds: generate a little more and trim it, or merge it into a neighbouring clip",
+  "zh": "第 {n} 条只有 {d} 秒：最短生成 {min} 秒，要多拍一点再剪掉，或并进相邻的条"
+ },
+ "plan.bad_first_frame": {
+  "en": "clip {n}: first_frame \"{value}\" is not in the word list",
+  "zh": "第 {n} 条首帧类别「{value}」不在词表里"
+ },
+ "plan.bad_first_clip": {
+  "en": "clip 1 has no clip before it to join, so its first frame can only be \"{new}\" or \"{derive}\"",
+  "zh": "第 1 条前面没有片子可接，首帧只能是{new}或{derive}"
+ },
+ "plan.bad_no_cut_join": {
+  "en": "clip {n} comes in without a cut, so its first frame can only be \"{last}\" or \"{extend}\"; it says \"{value}\"",
+  "zh": "第 {n} 条是不切接进来的，首帧只能取{last}或{extend}，现在写的是「{value}」"
+ },
+ "plan.bad_cut_join": {
+  "en": "clip {n} opens with a new picture (cut_in \"{cut}\"): it cannot just take the last frame of the clip before or extend it; it needs its own first frame",
+  "zh": "第 {n} 条是{cut}进来的新画面，不能直接接上一条的末帧或续写，要有自己的首帧"
+ },
+ "plan.note_moving_last_frame": {
+  "en": "Clip {n} takes the last frame of the clip before, but the camera is moving there: the camera speed and ambient sound will break at the join. Use video extension, or let the clip before settle on a still end frame",
+  "zh": "第 {n} 条取上一条末帧，但上一条镜头在动：这样接镜头速度和环境声会断，改用视频续写，或让上一条落幅停稳"
+ },
+ "plan.bad_order": {
+  "en": "clip {n} uses what clip {prev} produces but is shot before it: clips can only be shot in order",
+  "zh": "第 {n} 条要用第 {prev} 条拍出来的东西，却排在它前面拍：只能顺着拍"
+ },
+ "plan.bad_no_end_frame": {
+  "en": "clip {n} has no end_frame",
+  "zh": "第 {n} 条没写落幅"
+ },
+ "plan.ok_clips": {
+  "en": "AI clips: none over the limit, multi-shot clips within the rules, joins match the cuts, shot in order, every clip has an end frame",
+  "zh": "AI 分条：每条不超过上限、分镜合规、接法和切法对得上、顺着拍、每条有落幅"
+ },
+ "plan.ok_key_images": {
+  "en": "Key images listed and screen geography fixed",
+  "zh": "列了主图、写死了方位"
+ },
+ "plan.bad_no_key_images": {
+  "en": "no key images listed; ",
+  "zh": "没列主图；"
+ },
+ "plan.bad_no_geography": {
+  "en": "no geography written (what is on which side, where the light comes from; once left and right flip, nothing after matches)",
+  "zh": "没写方位（哪边是什么、光从哪来，左右一反后面全对不上）"
+ },
+ "plan.note_risk": {
+  "en": "Clip {n} — {risk}",
+  "zh": "第 {n} 条—{risk}"
+ },
+ "plan.note_summary": {
+  "en": "{clips} clips to generate and {images} key images in all; {from_key} clips take their first frame from a key image, {from_prev} derive it from the real frames of the clip before. The number of clips is most of the cost: first try the clip you are least sure of, look at it, then shoot the rest",
+  "zh": "共 {clips} 条生成片、主图 {images} 张；从主图派生首帧的 {from_key} 条，从上一条真帧派生的 {from_prev} 条。条数是成本的大头：先试拍最没把握的那一条，看过再拍其余"
+ },
+ "plan.header": {
+  "en": "{id} {name} · {sec} s · {shots} shots\n",
+  "zh": "{id} {name} · {sec} 秒 · {shots} 个镜头\n"
+ },
+ "plan.key_images_line": {
+  "en": "Key images: {items}",
+  "zh": "主图：{items}"
+ },
+ "plan.key_image_item": {
+  "en": "{name} = {what} (used in clips {clips})",
+  "zh": "{name}＝{what}（用在第 {clips} 条）"
+ },
+ "plan.none_listed": {
+  "en": "none listed",
+  "zh": "没列"
+ },
+ "plan.geography_line": {
+  "en": "Geography: {text}\n",
+  "zh": "方位：{text}\n"
+ },
+ "plan.not_written": {
+  "en": "not written",
+  "zh": "没写"
+ },
+ "plan.shot_line": {
+  "en": "  {no:>2} | {start}–{end} s | {beat} | {cut} | {size} · {camera} | {picture}",
+  "zh": "  {no:>2}｜{start}–{end} 秒｜{beat}｜{cut}｜{size}·{camera}｜{picture}"
+ },
+ "plan.shot_sfx": {
+  "en": " | sound: {sfx}",
+  "zh": "｜声：{sfx}"
+ },
+ "plan.sound_line": {
+  "en": "  ♪ {sec} s music {music}",
+  "zh": "  ♪ {sec} 秒 音乐{music}"
+ },
+ "plan.sound_pause": {
+  "en": " (stop half a beat early)",
+  "zh": "（先停半拍）"
+ },
+ "plan.clip_line": {
+  "en": "  clip {no} | {start}–{end} s | {method}, shots {shots} | first frame: {first}, {source} | end frame: {end_frame}",
+  "zh": "  条{no}｜{start}–{end} 秒｜{method} 镜{shots}｜首帧：{first}，{source}｜落幅：{end_frame}"
+ },
+ "plan.clip_failure": {
+  "en": " | likely failure: {x}",
+  "zh": "｜易错：{x}"
+ },
+ "plan.clip_workaround": {
+  "en": " | workaround: {x}",
+  "zh": "｜绕法：{x}"
+ },
+ "plan.passed_line": {
+  "en": "  PASS  {x}",
+  "zh": "  过　{x}"
+ },
+ "plan.failed_line": {
+  "en": "  FAIL  {x}",
+  "zh": "  不过　{x}"
+ },
+ "plan.notes_header": {
+  "en": "\nNotes (not blocking; look for yourself):",
+  "zh": "\n提醒（不拦，自己看）："
+ },
+ "plan.note_line": {
+  "en": "  · {x}",
+  "zh": "  · {x}"
+ },
+ "plan.footer_all_passed": {
+  "en": "\nAll passed (the program can only check that the plan follows the rules; whether it looks good takes a person)",
+  "zh": "\n全过（程序只查得了排得合不合规矩；好不好看还要人看）"
+ },
+ "plan.footer_some_failed": {
+  "en": "\n{n} item(s) failed; fix them and run again (the program can only check that the plan follows the rules; whether it looks good takes a person)",
+  "zh": "\n有 {n} 项不过，改完重跑（程序只查得了排得合不合规矩；好不好看还要人看）"
+ },
+ "roughcut.what_plan": {
+  "en": "plan",
+  "zh": "制作单"
+ },
+ "roughcut.missing_footage": {
+  "en": "This plan has shots missing \"footage\" or \"in_point\", so it cannot be cut{which}. A rough cut only works on a plan built from footage: add footage and in_point to every shot.",
+  "zh": "这份制作单里有镜头没写「素材」和「入点」，剪不了{which}。粗剪只用于照素材排出来的制作单。"
+ },
+ "roughcut.missing_which": {
+  "en": " (shots {nos})",
+  "zh": "（第 {nos} 镜）"
+ },
+ "roughcut.footage_not_found": {
+  "en": "Footage file not found: {path}. Check the \"footage\" path in the plan (a relative path is looked up from the plan's folder).",
+  "zh": "找不到素材文件：{path}"
+ },
+ "roughcut.cut_failed": {
+  "en": "ffmpeg could not make the rough cut: {err}",
+  "zh": "剪不出来：{err}"
+ },
+ "roughcut.done": {
+  "en": "Rough cut written: {out} ({count} shots, {seconds} seconds, hard cuts only). To check it: python3 verify.py {out} {plan}",
+  "zh": "粗剪已出：{out}（{count} 个镜头、{seconds} 秒，只有硬切）。对一下：python3 verify.py {out} {plan}"
+ },
+ "roughcut.short_footage": {
+  "en": "Note: for shot(s) {nos}, the footage after the in point is shorter than the shot, so the last frame was held to fill the end. Change the in point, or use other footage.",
+  "zh": "提醒：第 {nos} 镜的素材从入点往后不够这个镜头长，末尾用最后一帧定格补齐了。改入点，或换一条素材。"
+ },
+ "teardown.cannot_read_subs": {
+  "en": "Cannot read the subtitle file {path}: check the path",
+  "zh": "读不到字幕 {path}"
+ },
+ "teardown.subs_empty": {
+  "en": "Not a single line of dialogue could be read from the subtitle file {path} (it must be .srt: a number, a line like 00:00:01,000 --> 00:00:03,000, then the dialogue). The question is written as if the video had no dialogue.",
+  "zh": "字幕 {path} 里一句台词也没读出来（要 .srt 格式：序号、00:00:01,000 --> 00:00:03,000、台词）。这次按没有台词出题。"
+ },
+ "teardown.catalog_line": {
+  "en": "{id} {name}: {summary} | beats: {beats}",
+  "zh": "{id} {name}：{summary}｜拍：{beats}"
+ },
+ "teardown.frame_at": {
+  "en": "image {n} = {x} s",
+  "zh": "图{n}=第{x}秒"
+ },
+ "teardown.dialogue_head": {
+  "en": "\nThe dialogue of this video (seconds: line):\n",
+  "zh": "\n这条片的台词（秒数：内容）：\n"
+ },
+ "teardown.dialogue_line": {
+  "en": "{sec}s: {text}",
+  "zh": "{sec} 秒：{text}"
+ },
+ "teardown.pick_given": {
+  "en": "Break this video down by the skeleton {sid}: write \"skeleton\": \"{sid}\", \"why_this_one\" (whether it fits, in one sentence) and \"alternative_skeleton\" (the id of a skeleton you think fits better, or an empty string if none)",
+  "zh": "这条片按 {sid} 这个骨架来拆，写 \"骨架\": \"{sid}\"、\"为什么是它\"（它贴不贴，一句话）、\"备选骨架\"（你觉得更贴的编号，没有就写空串）"
+ },
+ "teardown.pick_from_catalog": {
+  "en": "Pick the one skeleton from the catalog below that fits this video best: write \"skeleton\" (its id), \"why_this_one\" (one sentence) and \"alternative_skeleton\" (an id)",
+  "zh": "从下面的骨架目录里挑最贴这条片的一个，写 \"骨架\"（编号）、\"为什么是它\"（一句话）、\"备选骨架\"（编号）"
+ },
+ "teardown.no_cuts_measured": {
+  "en": "none measured",
+  "zh": "没有量到"
+ },
+ "teardown.and_dialogue": {
+  "en": " and the dialogue",
+  "zh": "和台词"
+ },
+ "teardown.unsure_example": {
+  "en": " (for example, the video is clearly driven by dialogue and you have none)",
+  "zh": "（比如明显靠台词推进，而你没有台词）"
+ },
+ "teardown.prompt": {
+  "en": "These images are frames taken in time order from a {seconds:.1f}-second video: {frames}.\nThe program measured hard cuts at these seconds (some may be missed; trust what you see in the images): {cuts}.{dialogue}\nBased on the images{and_dialogue}, do three things and output a single JSON object:\n1. \"per_frame\": an array, each item {{\"frames\": image number, \"seen\": \"what the viewer sees at this moment, 12 words at most\"}}.\n2. {pick}; then cut the video into this skeleton's beats and write \"beats\": an array, each item {{\"name\": \"the beat name in the skeleton, copied exactly\", \"start\": seconds, \"end\": seconds, \"in_this_film\": \"which part of this video this beat is, 15 words at most\"}}, running from 0 to {seconds:.1f} with no gaps; leave out beats this video does not have. Put the beat boundaries where the content changes; they do not have to fall on hard cuts.\n3. \"hook\": what keeps people from swiping away in the first three seconds (images 1 and 2); \"what_keeps_viewers\": what mainly keeps people watching to the end; \"unsure\": what you could not judge{unsure_example}, or an empty string if nothing.\nOutput nothing else.\n\nSkeleton catalog:\n{catalog}",
+  "zh": "这些图是一条 {seconds:.1f} 秒视频里按时间顺序取的画面：{frames}。\n程序量到的硬切点在这些秒数（可能有漏的，以你看到的画面为准）：{cuts}。{dialogue}\n请根据画面{and_dialogue}做三件事，只输出一个 JSON 对象：\n1. \"每图\"：数组，每项 {{\"图\": 编号, \"看到什么\": \"这一刻观众看到什么，20 字以内\"}}。\n2. {pick}；再把这条片按这个骨架的拍切开，写 \"节拍\"：数组，每项 {{\"名\": \"骨架里的拍名，逐字照抄\", \"起\": 秒, \"止\": 秒, \"这片里是什么\": \"这一拍在这条片里具体是哪段，25 字以内\"}}，从 0 排到 {seconds:.1f}，中间连着；这条片没有的拍不写。拍的分界按内容的变化定，不必落在硬切点上。\n3. \"钩子\"：前三秒（图1、图2）靠什么让人不划走；\"留人靠什么\"：全片最主要靠什么让人看完；\"拿不准\"：判断不了的地方{unsure_example}，没有就写空串。\n不要输出别的。\n\n骨架目录：\n{catalog}"
+ },
+ "teardown.unknown_skeleton": {
+  "en": "The skeleton id in the answer is not in the library; only the cut data was kept.",
+  "zh": "答案里的骨架编号库里没有，只留了切点数据。"
+ },
+ "teardown.no_beat_matched": {
+  "en": "Not one beat name in the answer matches a beat name of {sid} (they must be copied exactly); only the cut data was kept. Have whoever answered redo it with the beat names given in the question.",
+  "zh": "答案里的拍名和 {sid} 的拍名一拍也对不上（要逐字照抄），只留了切点数据。让作答的人照题里的拍名重答。"
+ },
+ "teardown.skeleton_line": {
+  "en": "Skeleton: {sid} {name} - {why}{alternative}",
+  "zh": "骨架：{sid} {name}——{why}{alternative}"
+ },
+ "teardown.alternative": {
+  "en": " (alternative: {sid})",
+  "zh": "（备选 {sid}）"
+ },
+ "teardown.beat_line": {
+  "en": "  {name:<10} {start:>5.1f}–{end:<5.1f} s ({share_start}–{share_end}%) {count} shots, {average} s each on average: {what}",
+  "zh": "  {name:<10} {start:>5.1f}–{end:<5.1f} 秒（{share_start}–{share_end}%）{count} 个镜头、均 {average} 秒：{what}"
+ },
+ "teardown.hook_line": {
+  "en": "Hook: {hook}\nWhat keeps viewers watching: {keeps}",
+  "zh": "钩子：{hook}\n留人靠什么：{keeps}"
+ },
+ "teardown.unsure_line": {
+  "en": "\nUnsure: {unsure}",
+  "zh": "\n拿不准：{unsure}"
+ },
+ "teardown.apply_hint": {
+  "en": "\nTo lay it onto your own idea (borrow the skeleton, {sid}, and the rhythm; the pictures and the story must be your own): python3 fit.py --idea \"…\" --seconds <your length> --like <path to this teardown file>",
+  "zh": "\n套到自己的想法上（借骨架和节奏，画面和故事要是你自己的）：python3 beats.py {sid} --秒 <你的片长> --照 <这份拆片.json>"
+ },
+ "teardown.no_duration": {
+  "en": "Cannot read the length of this video: check that the path is right and that it is a video file ffprobe can open",
+  "zh": "读不出这条片的时长"
+ },
+ "teardown.summary": {
+  "en": "{name}: {seconds:.1f} s, {shots} shots, {average} s per shot on average, first cut at {first} s, longest uncut stretch {longest} s",
+  "zh": "{name}：{seconds:.1f} 秒、{shots} 个镜头、平均 {average} 秒一个、第一次切在 {first} 秒、最长一段不切 {longest} 秒"
+ },
+ "teardown.few_shots": {
+  "en": "Very few shots were measured. If the frames clearly show more shots than this, run the teardown again with --threshold 0.04 (cuts in dark or single-tone footage are easily missed).",
+  "zh": "量到的镜头很少。要是抽出来的图里明显不止这几个镜头，加 --阈值 0.04 重拆（偏暗、同色调的片容易漏）。"
+ },
+ "teardown.not_a_skeleton": {
+  "en": "{sid} is not a skeleton in the library. The file names in data/structures/ are the ids; pick.py lists skeletons that suit a length and type.",
+  "zh": "{sid} 不是库里的骨架"
+ },
+ "teardown.prompt_suffix": {
+  "en": ".prompt.txt",
+  "zh": ".题.txt"
+ },
+ "teardown.no_model": {
+  "en": "\nNo outside model is configured (or it gave no answer). {count} images are in {frames_dir}/ and the question is in {prompt_file}.\nHave an agent that can see images answer the question by looking at them, save the answer as answer.json, then run: python3 teardown.py {video} --out {out} --answer answer.json",
+  "zh": "\n没配外部模型（或它没答出来）。{count} 张图在 {frames_dir}/，题在 {prompt_file}。\n让一个能看图的代理按题目看这些图作答，答案存成 答.json，再跑：python3 teardown.py {video} --出 {out} --答 答.json"
+ },
+ "verify.what_plan": {
+  "en": "plan or beat sheet",
+  "zh": "制作单或节拍稿"
+ },
+ "verify.no_duration": {
+  "en": "Cannot read the duration of this video",
+  "zh": "读不出这条片的时长"
+ },
+ "verify.summary": {
+  "en": "Video: {length:.1f} s (plan: {planned} s) · {count} shots measured · average {avg:.1f} s per shot · first cut at {first_cut} s",
+  "zh": "成片 {length:.1f} 秒（计划 {planned} 秒）· 量到 {count} 个镜头 · 平均 {avg:.1f} 秒一个 · 第一次切在 {first_cut} 秒"
+ },
+ "verify.length_off": {
+  "en": "Total length is {diff:+.1f} s off the plan",
+  "zh": "总长差了 {diff:+.1f} 秒"
+ },
+ "verify.table_head": {
+  "en": "  beat{pad} plan       measured shots / average length   nearest real cut to the start of this beat",
+  "zh": "  拍　　　　计划　　　实际镜头数/均长　这一拍开头最近的真切点"
+ },
+ "verify.row": {
+  "en": "  {name} {start:>3}–{end:<3} s   {count} shots / {avg:.1f} s{planned_part}   {near}",
+  "zh": "  {name:<8} {start:>3}–{end:<3} 秒　{count} 个 / {avg:.1f} 秒{planned_part}　{near}"
+ },
+ "verify.row_planned": {
+  "en": " (planned: {n})",
+  "zh": "（计划 {n} 个）"
+ },
+ "verify.near": {
+  "en": "{near} s ({diff:+.1f} off)",
+  "zh": "{near} 秒（差 {diff:+.1f}）"
+ },
+ "verify.no_cut_at_beat": {
+  "en": "\"{name}\" is planned to start at {start} s with cut_in \"{cut}\", but the video has no cut within 1 s either side of that",
+  "zh": "「{name}」计划在 {start} 秒{cut}进来，片里前后 1 秒内没有切点"
+ },
+ "verify.nearest_is": {
+  "en": " (the nearest cut is at {near} s)",
+  "zh": "（最近的在 {near} 秒）"
+ },
+ "verify.seam_showing": {
+  "en": "Seam showing: shot {n} is planned not to cut at {at} s (it continues from the previous clip), but the video has a cut at {cut} s. The two clips did not join cleanly, or the generated clip cut by itself",
+  "zh": "接头露了：第 {n} 镜计划在 {at} 秒不切（接上一条往下拍），片里 {cut} 秒有一刀——两条之间没接住，或生成片自己切了"
+ },
+ "verify.missed": {
+  "en": "Cuts planned inside a beat but not found in the video: {items}",
+  "zh": "拍里面计划要切、片里没切到的：{items}"
+ },
+ "verify.missed_item": {
+  "en": "shot {n} ({at} s)",
+  "zh": "第 {n} 镜（{at} 秒）"
+ },
+ "verify.extra": {
+  "en": "Cuts in the video that the plan does not have: {items} (a generated clip that cut by itself midway also shows up here; check each one)",
+  "zh": "片里多出来、计划里没有的切点：{items}（生成片中段自己切了一刀也会出现在这里，逐个看）"
+ },
+ "verify.at_seconds": {
+  "en": "{at} s",
+  "zh": "{at} 秒"
+ },
+ "verify.soft": {
+  "en": "The program cannot measure slow transitions such as dissolves; look at these yourself: {items}",
+  "zh": "叠化这类慢转场程序量不准，自己看一眼：{items}"
+ },
+ "verify.longest": {
+  "en": "Longest stretch without a cut: {start}–{end} s, {length:.1f} s in all",
+  "zh": "最长一段不切：{start}–{end} 秒，共 {length:.1f} 秒"
+ },
+ "verify.longest_over": {
+  "en": ", well over the longest shot in the plan ({planned} s)",
+  "zh": "，比计划里最长的镜头（{planned} 秒）长出不少"
+ },
+ "verify.first_shot_late": {
+  "en": "The first shot does not cut until {at:.1f} s; this skeleton wants something that grabs the viewer within {limit} s",
+  "zh": "第一个镜头到 {at:.1f} 秒才切，这个骨架要求 {limit} 秒内就有东西抓人"
+ },
+ "verify.word_now": {
+  "en": "is now",
+  "zh": "现在"
+ },
+ "verify.word_measured": {
+  "en": "in the video is",
+  "zh": "片里量出来"
+ },
+ "verify.no_audio": {
+  "en": "This video has no audio track",
+  "zh": "这条片没有声音轨"
+ },
+ "verify.no_stop_found": {
+  "en": "The plan has the sound stopping abruptly at {at} s, but it does not stop there in the video (measured on the whole mix: below -45 dB for 0.4 s or more)",
+  "zh": "计划在 {at} 秒声音骤停，片里这儿没停（量的是整条混音低于 -45 分贝、持续 0.4 秒以上）"
+ },
+ "verify.silent": {
+  "en": "No sound from {start} to {end} s",
+  "zh": "{start}–{end} 秒没有声音"
+ },
+ "verify.silent_planned": {
+  "en": " (the plan stops the sound here)",
+  "zh": "（计划里这儿本来就停）"
+ },
+ "verify.silent_unplanned": {
+  "en": "; the plan does not stop the sound here: most likely the ambience dropped out between two clips",
+  "zh": "，计划里这儿没安排停：多半是两条之间环境声断了"
+ },
+ "verify.fail_line": {
+  "en": "  MISMATCH  {item}",
+  "zh": "  对不上　{item}"
+ },
+ "verify.notes_head": {
+  "en": "Notes (not blocking, look yourself):",
+  "zh": "提醒（不拦，自己看）："
+ },
+ "verify.verdict_ok": {
+  "en": "Matches the plan",
+  "zh": "对得上"
+ },
+ "verify.verdict_bad": {
+  "en": "{count} mismatch(es)",
+  "zh": "{count} 处对不上"
+ },
+ "verify.footer": {
+  "en": " (the program only measures cuts, length and silence; whether the picture shows what you wanted still needs a full viewing)",
+  "zh": "（程序只量切点、长度、静音；画面里拍没拍出要的东西，还得整条看）"
+ }
+}

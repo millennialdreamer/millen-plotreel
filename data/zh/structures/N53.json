@@ -1,0 +1,216 @@
+{
+ "id": "N53",
+ "name": "托多罗夫五阶段平衡模型",
+ "aliases": [
+  "平衡—破坏—认识—修复—新平衡"
+ ],
+ "kind": "skeleton",
+ "summary": "平衡遭破坏后，经认识和修复进入新平衡",
+ "originator": "茨维坦·托多罗夫（Tzvetan Todorov）；1969年前后的结构叙事研究；常见五阶段表是后来的教学整理",
+ "drivers": [
+  "conflict",
+  "desire"
+ ],
+ "length_range_seconds": [
+  15,
+  14400
+ ],
+ "type_tags": [
+  "drama",
+  "ad"
+ ],
+ "suits": [
+  "家庭冒险",
+  "修复型剧情",
+  "品牌故事"
+ ],
+ "not_for": "以持续无解为目的的故事可有意停在失衡，不能硬加大团圆冒充新平衡。",
+ "rhythm_trend": "shortest-in-middle",
+ "first_shot_max_seconds": 2,
+ "beats": [
+  {
+   "name": "平衡",
+   "position": null,
+   "function": "建立观众可辨认的初始秩序。",
+   "example": {
+    "film": "《海底总动员》（Finding Nemo，2003）",
+    "what_happens": "尼莫开始上学前，与过度保护他的父亲生活在珊瑚礁。",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "稳定的室内底噪",
+    "ai_failure": "人物脸与服装漂移",
+    "ai_workaround": "同张定妆图生成8秒，剪取稳定段",
+    "why": "先让观众一眼读懂日常秩序，后面的破坏才有落差。",
+    "basis": "GCSE Media Studies – Theoretical Framework Teaching Guide"
+   }
+  },
+  {
+   "name": "平衡遭到破坏",
+   "position": null,
+   "function": "使原有生活不能继续。",
+   "example": {
+    "film": "《海底总动员》（Finding Nemo，2003）",
+    "what_happens": "潜水员把尼莫抓进船上，父子分离。",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "whip",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "物件落地声",
+    "ai_failure": "甩镜中物件形变",
+    "ai_workaround": "单物件单动作，生成8秒后截甩动",
+    "why": "用突发声画打断原节奏，让观众立即感到秩序失控。",
+    "basis": "IN THE BLINK OF AN EYE — THE RULE OF SIX"
+   }
+  },
+  {
+   "name": "认识破坏",
+   "position": null,
+   "function": "使人物承认问题并转向应对。",
+   "example": {
+    "film": "《海底总动员》（Finding Nemo，2003）",
+    "what_happens": "马林目睹尼莫被带走，追赶快艇。",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "sound-leads",
+    "music": "in",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": true,
+    "sfx": "短促吸气",
+    "ai_failure": "表情变化过快或面部漂移",
+    "ai_workaround": "破坏镜先静止落幅，沿用末帧定妆",
+    "why": "先听到问题余响，再看人物意识到后果，形成主观转向。",
+    "basis": "IN THE BLINK OF AN EYE — THE RULE OF SIX"
+   }
+  },
+  {
+   "name": "尝试修复",
+   "position": null,
+   "function": "让行动朝恢复秩序推进。",
+   "example": {
+    "film": "《海底总动员》（Finding Nemo，2003）",
+    "what_happens": "马林与多莉追索潜水面罩的线索，前往悉尼。",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
+    ],
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     1,
+     3
+    ],
+    "pause": false,
+    "sfx": "脚步急促",
+    "ai_failure": "长动作中段被模型自行切镜",
+    "ai_workaround": "视频续写同一运动，单次动作不超5秒",
+    "why": "跟拍行动并压短切点，把修复变成有方向的推进。",
+    "basis": "IN THE BLINK OF AN EYE — THE RULE OF SIX"
+   }
+  },
+  {
+   "name": "新平衡",
+   "position": null,
+   "function": "展示经行动改变后的生活。",
+   "example": {
+    "film": "《海底总动员》（Finding Nemo，2003）",
+    "what_happens": "重聚后，马林再次送尼莫上学，愿意让他离开自己独立行动。",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
+    ],
+    "camera": "pull-out",
+    "cut_in": "match-cut",
+    "music": "out",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "窗外风声",
+    "ai_failure": "新场景构图与前镜对不上",
+    "ai_workaround": "修复镜静止落幅，末帧匹配新秩序构图",
+    "why": "以相似构图对照开场，让观众看见相似日常里已经有了变化。",
+    "basis": "GCSE Media Studies – Theoretical Framework Teaching Guide"
+   }
+  }
+ ],
+ "how_to_compress": "60秒：初始秩序一镜，破坏与认识合镜，修复一次行动后给新秩序；15秒：三镜完成原状态、破坏与选择、新状态。绝不能删新旧平衡之间的可辨差别。",
+ "common_mistakes": [
+  "新平衡必须恢复原样",
+  "把五阶段当五等份",
+  "将后来的五阶段教学表当原著逐字节拍"
+ ],
+ "ai_video_notes": "新旧平衡对照容易变场景。复用同一背景与构图，只改变人物动作、关键物位置或关系距离；中间修复动作另开短镜。",
+ "related": "像三幕式，但以秩序的破坏、认识、修复和重建分析功能，不以幕分界或高潮页数为核心。",
+ "sources": [
+  {
+   "title": "欣赏式探究，第二课2.1节：托多罗夫叙事弧（An Appreciative Approach to Inquiry），英国开放大学",
+   "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=139284&section=3.1",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "GCSE Media Studies – Theoretical Framework Teaching Guide",
+   "url": "https://filestore.aqa.org.uk/resources/media-studies/AQA-8572-TG-TF-21.PDF"
+  },
+  {
+   "title": "IN THE BLINK OF AN EYE — THE RULE OF SIX",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+  },
+  {
+   "title": "Video Advertising Guide for Small Businesses | TikTok for Business",
+   "url": "https://ads.tiktok.com/business/en/guides/video-advertising-guide?redirected=1"
+  }
+ ]
+}

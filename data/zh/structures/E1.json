@@ -1,0 +1,251 @@
+{
+ "id": "E1",
+ "name": "目标—冲突—灾难／反应—两难—决定",
+ "aliases": [
+  "场景与续场",
+  "行动场与反应场"
+ ],
+ "kind": "skeleton",
+ "summary": "人物追求目标受挫，消化后果并作出下一步决定。",
+ "originator": "德怀特·V·斯温（Dwight V. Swain），1965年系统化",
+ "drivers": [
+  "conflict",
+  "desire"
+ ],
+ "length_range_seconds": [
+  15,
+  10800
+ ],
+ "type_tags": [
+  "drama",
+  "suspense"
+ ],
+ "suits": [
+  "动作冒险",
+  "悬疑",
+  "人物抉择短片"
+ ],
+ "not_for": "纯氛围或观察式短片若刻意弱化人物意图，强排目标与结果会改变作品的观看方式。",
+ "rhythm_trend": "shortest-in-middle",
+ "first_shot_max_seconds": 3,
+ "beats": [
+  {
+   "name": "目标",
+   "position": null,
+   "function": "让观众知道此刻要争取的具体结果。",
+   "example": {
+    "film": "《海底总动员》（Finding Nemo，2003）",
+    "what_happens": "拖网捕到多莉和石斑鱼群，尼莫与马林要救出她们。",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "改了：明确这是拖网捕获多莉与鱼群后的救援目标"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     3
+    ],
+    "pause": false,
+    "sfx": "目标物件提示声",
+    "ai_failure": "依赖生成文字交代目标，观众读不清",
+    "ai_workaround": "同定妆图各生5秒，目标用实物字幕后贴",
+    "why": "0—9秒人物、目标物、行动各3秒，把想要的结果变成能拍的动作。",
+    "basis": "斯温《畅销作家写作技巧》第四章：场景与续场六拍（具体拍法与秒数为经验）"
+   }
+  },
+  {
+   "name": "冲突",
+   "position": null,
+   "function": "让观众看到眼前的阻力如何阻断这次行动。",
+   "example": {
+    "film": "《海底总动员》（Finding Nemo，2003）",
+    "what_happens": "不断上升的拖网困住多莉和鱼群，马林父子难以靠近。",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "改了：压缩并校正为拖网捕获鱼群的阻碍"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.5,
+     3
+    ],
+    "pause": false,
+    "sfx": "逼近的脚步声",
+    "ai_failure": "多人围堵串脸，双方动作先后颠倒",
+    "ai_workaround": "各人同一定妆图分生5秒，单人反打",
+    "why": "9—24秒尝试与阻挡成对剪，单镜由3秒缩至1.5秒，让阻力升级。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "灾难",
+   "position": null,
+   "function": "让原有办法失效，迫使观众重新判断下一步。",
+   "example": {
+    "film": "《海底总动员》（Finding Nemo，2003）",
+    "what_happens": "鱼群和多莉被拖网带走，马林父子眼看她脱离掌控。",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "改了：原文称拖网捕获多莉与鱼群，未证实她被卷到深处"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "锁舌落下声",
+    "ai_failure": "碰撞交接失真，只拍震惊看不见失败",
+    "ai_workaround": "同定妆图各生5秒，先拍失败物再拍脸",
+    "why": "24—30秒先给不可挽回的结果再切人物，末镜停住，让旧办法失效。",
+    "basis": "斯温《畅销作家写作技巧》第四章：场景与续场六拍（具体拍法与秒数为经验）"
+   }
+  },
+  {
+   "name": "反应",
+   "position": null,
+   "function": "让观众感到挫败的分量，并看清它对角色意味着什么。",
+   "example": {
+    "film": "《海底总动员》（Finding Nemo，2003）",
+    "what_happens": "多莉被困网中，马林急切呼喊；尼莫准备游入网里。",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "改了：删去梗概未确认的呼救细节"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "none",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     4,
+     6
+    ],
+    "pause": true,
+    "sfx": "压住的呼吸声",
+    "ai_failure": "新机位脸型变化，模型自动演成哭喊",
+    "ai_workaround": "同定妆图生8秒，只演呼吸，弃自切版",
+    "why": "30—40秒先承受打击再低头，各5秒，保留沉默让失败有重量。",
+    "basis": "默奇访谈：《眨眼之间》剪辑六要素，情绪、故事与节奏优先"
+   }
+  },
+  {
+   "name": "两难",
+   "position": null,
+   "function": "让观众看见每个可选做法都要承担的代价。",
+   "example": {
+    "film": "《海底总动员》（Finding Nemo，2003）",
+    "what_happens": "尼莫提议入网引鱼群下游；马林担心失去儿子，仍须决定放手。",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     4
+    ],
+    "pause": false,
+    "sfx": "代价声提前0.3秒入",
+    "ai_failure": "两项代价塞同框，手指选择动作变形",
+    "ai_workaround": "同定妆图分生5秒，代价物分镜后配声",
+    "why": "40—52秒两项代价再回人物，共三镜各4秒，让选择的损失可见。",
+    "basis": "斯温《畅销作家写作技巧》第四章：场景与续场六拍（具体拍法与秒数为经验）"
+   }
+  },
+  {
+   "name": "决定",
+   "position": null,
+   "function": "让观众看清角色愿意承担哪项代价，并期待决定带来的行动。",
+   "example": {
+    "film": "《海底总动员》（Finding Nemo，2003）",
+    "what_happens": "马林让尼莫入网引鱼群下游，鱼群挣脱拖网救出多莉。",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "medium"
+    ],
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "迈出的第一步声",
+    "ai_failure": "点头后无行动，连续走动中段自动切镜",
+    "ai_workaround": "同定妆图各生8秒，单一走向，弃自切版",
+    "why": "52—60秒眼神定住3秒后行动5秒，用第一步兑现愿担的代价。",
+    "basis": "斯温《畅销作家写作技巧》第四章：场景与续场六拍（具体拍法与秒数为经验）"
+   }
+  }
+ ],
+ "how_to_compress": "60秒保留一个循环，把目标塞进第一次尝试，灾难后用一个反应镜头接两难，决定直接拍成行动。15秒用三个短段容纳目标与冲突、灾难与反应、两难与决定。删第二轮尝试和口头复盘，务必保住受挫及由此作出的决定。",
+ "common_mistakes": [
+  "人物有愿望却始终没有当下可执行的目标",
+  "灾难靠无关巧合硬塞进来",
+  "反应场只发泄情绪，决定没改变接下来的行动"
+ ],
+ "ai_video_notes": "最易丢的是灾难到决定的因果。用同一角色参考生成尝试、受挫反应和选择结果，每条只拍一个动作；多人冲突拆成反应、阻碍特写和画外声。",
+ "related": "最像E9价值翻转。E1把受挫和决定接成新的行动目标，E9检查的是一场戏让哪项处境变了。",
+ "sources": [
+  {
+   "title": "《畅销书写作技巧》（Techniques of the Selling Writer）第4章《冲突及其构建》（Conflict and How to Build It），场景与续场两节",
+   "checked": true
+  },
+  {
+   "title": "《海底总动员》剧本（Finding Nemo，2003），例子核对",
+   "url": "https://assets.scriptslug.com/live/pdf/scripts/finding-nemo-2003.pdf",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "斯温《畅销作家写作技巧》第四章：场景与续场六拍（具体拍法与秒数为经验）",
+   "url": "https://pdfcoffee.com/techniques-of-the-selling-writerpdf-pdf-free.html"
+  },
+  {
+   "title": "默奇访谈：《眨眼之间》剪辑六要素，情绪、故事与节奏优先",
+   "url": "https://www.provideocoalition.com/aotc-murch-books/"
+  },
+  {
+   "title": "奥多比剪辑教程：声音先入与声音延后",
+   "url": "https://www.adobe.com/uk/creativecloud/video/discover/j-cut-and-l-cut.html"
+  }
+ ]
+}

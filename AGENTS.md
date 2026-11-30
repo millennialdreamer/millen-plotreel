@@ -4,29 +4,31 @@ This file tells an AI agent how to install millen-plotreel and how to change it 
 
 ## What this repo is
 
-One agent skill. `SKILL.md` at the repo root is what the agent reads when it works on a story. `scripts/` holds small Python programs (standard library only), `data/structures/` holds the structure database (one JSON file per entry), `docs/STRUCTURES.md` is generated from it, and `examples/veranda-rain/` is a complete worked run.
+One agent skill. `SKILL.md` at the repo root is what the agent reads when it works on a story. `scripts/` holds small Python programs (standard library only), `data/structures/` holds the structure library (one JSON file per entry, English) and `data/zh/structures/` the same in Chinese; `docs/STRUCTURES.md` and `docs/STRUCTURES.zh.md` are generated from them; `examples/` holds worked runs; `zh/` holds the Chinese documents.
 
-The skill's documents, the data and the program output are in Chinese. Flag names have English aliases (`--seconds`, `--type`, `--out` …); flag values and JSON keys are Chinese. Run the programs as written and tell the user what they printed, in the user's language.
+English is the default. For a user working in Chinese, add `--lang zh` to every command (or set `PLOTREEL_LANG=zh`): messages, questions for sub-agents and written files become Chinese. Files and flag values are accepted in either language. For other languages, run in English and relay the results in the user's language.
 
 ## Installing it for a user
 
 1. Put the repo where the user's agent loads skills from. For Claude Code that is `~/.claude/skills/millen-plotreel`; for Codex it is `~/.agents/skills/millen-plotreel`. Install the whole folder, not only `SKILL.md`: the programs and the data must sit next to it.
 2. Python 3.9 or newer. Nothing to `pip install`. `ffmpeg` and `ffprobe` on `PATH` are needed only for footage, `roughcut`, `verify` and `teardown`.
-3. Run `python3 scripts/selftest.py` in the skill folder. It needs no network and no model, and ends with `全过` ("all passed") when the install works.
+3. Run `python3 scripts/selftest.py` in the skill folder. It needs no network and no model, and ends with `All passed` when the install works.
 4. Do not set `PLOTREEL_LLM_CMD` for the user. Without it the programs write their questions to a file and the agent hands them to a sub-agent with no context; with it, they call whatever command the user configured.
 
 ## Key files
 
 - `SKILL.md`: the rules and the order of the steps.
 - `scripts/fit.py`: the entry point (an idea, a script, or a folder of footage).
-- `scripts/common.py`: shared code, the controlled vocabularies, and the optional local config (`local/local.json`, environment variables `PLOTREEL_LLM_CMD`, `PLOTREEL_RISKS`).
-- `data/structures/*.json`: the database. `scripts/build.py` checks every entry and regenerates `docs/STRUCTURES.md`; never edit that file by hand.
+- `scripts/common.py`: shared code: language, reading and writing files in either language, the optional local config (`local/local.json`, environment variables `PLOTREEL_LLM_CMD`, `PLOTREEL_RISKS`, `PLOTREEL_LANG`), measuring video.
+- `scripts/terms.json`: every field name and fixed value, Chinese → English. `scripts/messages.json`: every sentence the programs print, in English and Chinese.
+- `data/structures/*.json` (English) and `data/zh/structures/*.json` (Chinese): the library. `scripts/build.py` checks both and that they agree, and regenerates `docs/STRUCTURES.md` and `docs/STRUCTURES.zh.md`; never edit those by hand.
 - `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`: let Claude Code install the repo as a plugin. `skills` points at the repo root.
 - `CHANGELOG.md`: release notes, newest first.
 
 ## Rules for changes
 
-- Standard library only. Video work goes through `ffmpeg` and `ffprobe`; add no third-party package.
+- Standard library only.
+- English first: change the English document or data, then `zh/` or `data/zh/`. A sentence the programs print lives in `scripts/messages.json` in both languages with the same placeholders; no Chinese text or full-width punctuation in the code. Field names and fixed values inside the code are the English ones from `scripts/terms.json`. Video work goes through `ffmpeg` and `ffprobe`; add no third-party package.
 - Every new check needs a test in `scripts/selftest.py` that shows it catches the problem.
 - Every check that can fail must leave a way past it with a written reason. The tool reminds; it does not force every film into one shape.
 - Messages say in plain words what went wrong and what to do next. No stack traces for user mistakes.

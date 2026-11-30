@@ -1,216 +1,216 @@
 {
- "编号": "N53",
- "名": "托多罗夫五阶段平衡模型",
- "别名": [
-  "平衡—破坏—认识—修复—新平衡"
+ "id": "N53",
+ "name": "Todorov's Five-Stage Equilibrium Model",
+ "aliases": [
+  "Equilibrium – disruption – recognition – repair – new equilibrium"
  ],
- "种类": "骨架",
- "一句话": "平衡遭破坏后，经认识和修复进入新平衡",
- "提出者": "茨维坦·托多罗夫（Tzvetan Todorov）；1969年前后的结构叙事研究；常见五阶段表是后来的教学整理",
- "推动": [
-  "冲突",
-  "欲望"
+ "kind": "skeleton",
+ "summary": "After the equilibrium is disrupted, recognition and repair lead to a new equilibrium.",
+ "originator": "Tzvetan Todorov; structural narrative studies around 1969; the commonly seen five-stage table is a later teaching summary",
+ "drivers": [
+  "conflict",
+  "desire"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   14400
  ],
- "类型标签": [
-  "戏",
-  "广告"
+ "type_tags": [
+  "drama",
+  "ad"
  ],
- "适合类型": [
-  "家庭冒险",
-  "修复型剧情",
-  "品牌故事"
+ "suits": [
+  "family adventure",
+  "repair-type drama",
+  "brand story"
  ],
- "不适合": "以持续无解为目的的故事可有意停在失衡，不能硬加大团圆冒充新平衡。",
- "节奏走势": "中间最短",
- "首镜最长秒": 2,
- "节拍": [
+ "not_for": "A story whose purpose is perpetual non-resolution may deliberately stop at disequilibrium; do not tack on a happy ending and pass it off as a new equilibrium.",
+ "rhythm_trend": "shortest-in-middle",
+ "first_shot_max_seconds": 2,
+ "beats": [
   {
-   "名": "平衡",
-   "位置": null,
-   "作用": "建立观众可辨认的初始秩序。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "尼莫开始上学前，与过度保护他的父亲生活在珊瑚礁。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "原样保留"
+   "name": "Equilibrium",
+   "position": null,
+   "function": "Establish an initial order the audience can recognise.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "Before starting school, Nemo lives on the coral reef with his overprotective father.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "中景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
     ],
-    "运镜": "固定",
-    "进切法": "开场",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": false,
-    "音效": "稳定的室内底噪",
-    "AI易错": "人物脸与服装漂移",
-    "AI绕法": "同张定妆图生成8秒，剪取稳定段",
-    "为什么": "先让观众一眼读懂日常秩序，后面的破坏才有落差。",
-    "依据": "GCSE Media Studies – Theoretical Framework Teaching Guide"
+    "pause": false,
+    "sfx": "steady indoor room tone",
+    "ai_failure": "faces and costumes drift",
+    "ai_workaround": "generate 8 seconds from the same look reference and cut out the stable section",
+    "why": "Let the audience read the everyday order at a glance, so the disruption that follows has something to fall from.",
+    "basis": "GCSE Media Studies – Theoretical Framework Teaching Guide"
    }
   },
   {
-   "名": "平衡遭到破坏",
-   "位置": null,
-   "作用": "使原有生活不能继续。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "潜水员把尼莫抓进船上，父子分离。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "原样保留"
+   "name": "Disruption of the Equilibrium",
+   "position": null,
+   "function": "Make the original life impossible to continue.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "A diver snatches Nemo onto a boat, separating father and son.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
     ],
-    "运镜": "甩",
-    "进切法": "硬切",
-    "音乐": "骤停",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "whip",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1,
      2
     ],
-    "停顿": false,
-    "音效": "物件落地声",
-    "AI易错": "甩镜中物件形变",
-    "AI绕法": "单物件单动作，生成8秒后截甩动",
-    "为什么": "用突发声画打断原节奏，让观众立即感到秩序失控。",
-    "依据": "IN THE BLINK OF AN EYE — THE RULE OF SIX"
+    "pause": false,
+    "sfx": "object landing",
+    "ai_failure": "objects deform during the whip pan",
+    "ai_workaround": "one object, one action; generate 8 seconds, then cut out the whip",
+    "why": "A sudden sound and image break the established rhythm, so the audience feels the order slipping out of control at once.",
+    "basis": "In the Blink of an Eye: The Rule of Six"
    }
   },
   {
-   "名": "认识破坏",
-   "位置": null,
-   "作用": "使人物承认问题并转向应对。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "马林目睹尼莫被带走，追赶快艇。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "原样保留"
+   "name": "Recognition of the Disruption",
+   "position": null,
+   "function": "Make the character admit the problem and turn to dealing with it.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "Marlin witnesses Nemo being taken away and chases the speedboat.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "推",
-    "进切法": "声音先入",
-    "音乐": "进",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "sound-leads",
+    "music": "in",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      2,
      3
     ],
-    "停顿": true,
-    "音效": "短促吸气",
-    "AI易错": "表情变化过快或面部漂移",
-    "AI绕法": "破坏镜先静止落幅，沿用末帧定妆",
-    "为什么": "先听到问题余响，再看人物意识到后果，形成主观转向。",
-    "依据": "IN THE BLINK OF AN EYE — THE RULE OF SIX"
+    "pause": true,
+    "sfx": "short, sharp inhale",
+    "ai_failure": "expression changes too fast or the face drifts",
+    "ai_workaround": "end the disruption shot on a still landing and reuse its last frame as the look lock",
+    "why": "Hear the echo of the problem first, then see the character realise the consequence, forming a subjective turn.",
+    "basis": "In the Blink of an Eye: The Rule of Six"
    }
   },
   {
-   "名": "尝试修复",
-   "位置": null,
-   "作用": "让行动朝恢复秩序推进。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "马林与多莉追索潜水面罩的线索，前往悉尼。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "原样保留"
+   "name": "Attempt to Repair",
+   "position": null,
+   "function": "Drive the action toward restoring order.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "Marlin and Dory follow the clue of the diver's mask and head for Sydney.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
     ],
-    "运镜": "跟",
-    "进切法": "硬切",
-    "音乐": "推高",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      1,
      3
     ],
-    "停顿": false,
-    "音效": "脚步急促",
-    "AI易错": "长动作中段被模型自行切镜",
-    "AI绕法": "视频续写同一运动，单次动作不超5秒",
-    "为什么": "跟拍行动并压短切点，把修复变成有方向的推进。",
-    "依据": "IN THE BLINK OF AN EYE — THE RULE OF SIX"
+    "pause": false,
+    "sfx": "hurried footsteps",
+    "ai_failure": "the model cuts by itself in the middle of a long action",
+    "ai_workaround": "extend the video along the same movement, with a single action no longer than 5 seconds",
+    "why": "Follow the action and keep the cuts short, turning the repair into purposeful forward movement.",
+    "basis": "In the Blink of an Eye: The Rule of Six"
    }
   },
   {
-   "名": "新平衡",
-   "位置": null,
-   "作用": "展示经行动改变后的生活。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "重聚后，马林再次送尼莫上学，愿意让他离开自己独立行动。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "原样保留"
+   "name": "New Equilibrium",
+   "position": null,
+   "function": "Show the life as changed by the action.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "After the reunion, Marlin takes Nemo to school again, and is willing to let him act independently of him.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
     ],
-    "运镜": "拉",
-    "进切法": "匹配剪辑",
-    "音乐": "收",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "pull-out",
+    "cut_in": "match-cut",
+    "music": "out",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": false,
-    "音效": "窗外风声",
-    "AI易错": "新场景构图与前镜对不上",
-    "AI绕法": "修复镜静止落幅，末帧匹配新秩序构图",
-    "为什么": "以相似构图对照开场，让观众看见相似日常里已经有了变化。",
-    "依据": "GCSE Media Studies – Theoretical Framework Teaching Guide"
+    "pause": false,
+    "sfx": "wind outside the window",
+    "ai_failure": "the new scene's composition does not match the previous shot",
+    "ai_workaround": "end the repair shot on a still landing, and match the last frame to the new order's composition",
+    "why": "A composition similar to the opening lets the audience see the change inside a similar everyday scene.",
+    "basis": "GCSE Media Studies – Theoretical Framework Teaching Guide"
    }
   }
  ],
- "短片怎么压": "60秒：初始秩序一镜，破坏与认识合镜，修复一次行动后给新秩序；15秒：三镜完成原状态、破坏与选择、新状态。绝不能删新旧平衡之间的可辨差别。",
- "常见用错": [
-  "新平衡必须恢复原样",
-  "把五阶段当五等份",
-  "将后来的五阶段教学表当原著逐字节拍"
+ "how_to_compress": "60 seconds: one shot for the initial order, disruption and recognition in one shot, then the new order after one repair action; 15 seconds: three shots for the original state, the disruption and choice, and the new state. Never cut the discernible difference between the old and new equilibrium.",
+ "common_mistakes": [
+  "Assuming the new equilibrium must restore the original state",
+  "Treating the five stages as five equal parts",
+  "Taking the later five-stage teaching table as the original text's verbatim beats"
  ],
- "AI视频要注意": "新旧平衡对照容易变场景。复用同一背景与构图，只改变人物动作、关键物位置或关系距离；中间修复动作另开短镜。",
- "和谁像": "像三幕式，但以秩序的破坏、认识、修复和重建分析功能，不以幕分界或高潮页数为核心。",
- "出处": [
+ "ai_video_notes": "The old/new equilibrium contrast easily changes scene. Reuse the same background and composition, and change only a character's action, a key object's position or the distance between characters; film the repair action in between as separate short shots.",
+ "related": "Similar to Three-Act Structure, but it analyses function as the disruption, recognition, repair and rebuilding of order, and does not take act boundaries or climax page counts as its core.",
+ "sources": [
   {
-   "标题": "欣赏式探究，第二课2.1节：托多罗夫叙事弧（An Appreciative Approach to Inquiry），英国开放大学",
-   "网址": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=139284&section=3.1",
-   "核对过": true
+   "title": "An Appreciative Approach to Inquiry, Session 2 section 2.1: Todorov's narrative arc, UK Open University",
+   "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=139284&section=3.1",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "GCSE Media Studies – Theoretical Framework Teaching Guide",
-   "网址": "https://filestore.aqa.org.uk/resources/media-studies/AQA-8572-TG-TF-21.PDF"
+   "title": "GCSE Media Studies – Theoretical Framework Teaching Guide",
+   "url": "https://filestore.aqa.org.uk/resources/media-studies/AQA-8572-TG-TF-21.PDF"
   },
   {
-   "标题": "IN THE BLINK OF AN EYE — THE RULE OF SIX",
-   "网址": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+   "title": "In the Blink of an Eye: The Rule of Six",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
   },
   {
-   "标题": "Video Advertising Guide for Small Businesses | TikTok for Business",
-   "网址": "https://ads.tiktok.com/business/en/guides/video-advertising-guide?redirected=1"
+   "title": "Video Advertising Guide for Small Businesses | TikTok for Business",
+   "url": "https://ads.tiktok.com/business/en/guides/video-advertising-guide?redirected=1"
   }
  ]
 }

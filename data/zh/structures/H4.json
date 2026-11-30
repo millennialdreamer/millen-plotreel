@@ -1,0 +1,44 @@
+{
+ "id": "H4",
+ "name": "20种主情节",
+ "aliases": [
+  "二十个主情节",
+  "20 Master Plots"
+ ],
+ "kind": "archetype",
+ "summary": "以二十种核心行动或命运模式为写作起点。",
+ "originator": "罗纳德·B·托拜厄斯（Ronald B. Tobias，1993）",
+ "drivers": [
+  "desire",
+  "conflict"
+ ],
+ "length_range_seconds": [
+  60,
+  10800
+ ],
+ "suits": [
+  "小说改编",
+  "类型片",
+  "长短叙事"
+ ],
+ "not_for": "需要逐分钟节拍表时；目录是分类和原则，不是同一条线性模板。",
+ "how_to_compress": "60秒只保留一个主行动（如逃亡、复仇、发现）及其代价；15秒呈现行动目标与一记后果。绝不能删的是主角主动或被迫的核心行动。",
+ "common_mistakes": [
+  "将“上升/下降”漏算为两种，误称19种",
+  "把冒险、任务、追逐混为同义词",
+  "套类别却没有代价"
+ ],
+ "ai_video_notes": "用可拍的动词替代抽象标签：逃跑、寻找、救人、拒绝。生成模型比“成长/发现”更能稳定执行具体行动。",
+ "related": "H2；H4列出任务、冒险、追逐、救援、逃脱、复仇、谜题、竞争、弱者、诱惑、变形、转变、成熟、爱情、禁忌之爱、牺牲、发现、过度不幸、上升、下降二十类。",
+ "sources": [
+  {
+   "title": "《二十种主情节及其构建法》（20 Master Plots and How to Build Them）目录与各章",
+   "checked": false
+  },
+  {
+   "title": "20 Master Plots",
+   "url": "https://schochsite.pbworks.com/f/20masterplots.pdf",
+   "checked": true
+  }
+ ]
+}

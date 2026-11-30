@@ -1,14 +1,62 @@
 [
- {"类": "人群", "认": "人群|一群|围观|很多人|众人|排队|满街", "说": "人群一会儿有一会儿没，或排得太整齐。只让一两个人看得清，其余做成背影或虚化"},
- {"类": "同框人数多", "认": "(?:[三四五六七八九十]|\\d{1,3}|几十?|十几)(?:个|名|位)|每(?:条|艘)船|全家|同桌", "说": "容易换脸、多出人、少个人。一条里看得清脸的不超过两个"},
- {"类": "手部交接和身体接触", "认": "递给|接过|交给|握手|牵手|拥抱|喂|搀|扶住", "说": "容易错手、穿模。拆成给的手和接的手两个镜头，或避开手部特写"},
- {"类": "画面里的字", "认": "字幕|文字|招牌上写|写着|标题|题字|屏幕上显示|短信内容", "说": "生成的字多半是乱码。字后期加，生成时写明画面里没有文字"},
- {"类": "镜面和倒影", "认": "镜子|倒影|水面映|玻璃上映", "说": "镜里镜外容易对不上。能不拍就不拍，要拍用固定机位"},
- {"类": "凭空出现", "认": "突然出现|凭空|冒出|忽然多了", "说": "凭空冒出的人或物会很假。让它一开始就在画面里，或从画外走进来"},
- {"类": "加速和延时", "认": "加速|延时|快进|快动作|时间流逝|飞逝|变速", "说": "加速段里背景的人会糊掉消失、天色一下跳变。时间跳跃用剪辑做，不在一条里做"},
- {"类": "长镜头", "认": "一镜到底|长镜头|不切|一口气", "说": "动作排得多的长镜头，中段会自己切一刀、背景或机位跳。一条里只排一两个动作，长的拆成几条接"},
- {"类": "形变和成画", "认": "成画|变成.{0,6}画|定格成|褪成|形变|渐渐变成|化作", "说": "两头差得远就会变成两张图硬叠。结尾那条的首帧先摆成目标画面的机位和构图，变的过程给够时间"},
- {"类": "遮挡转场", "认": "遮挡|挡住镜头|擦过镜头|藏切|借.{0,4}换", "说": "没挡满会露出一两帧跳；借遮挡换了机位或地方，观众会觉得跳。挡的东西要盖满画面"},
- {"类": "小道具", "认": "手里拿|握着|拎着|提着|端着|攥着|举着", "说": "小道具大小不对、每条长得不一样。给它一张参考图，或只在一条里出现"},
- {"类": "快速肢体动作", "认": "打斗|奔跑|翻滚|摔倒|跳起|转身就跑|挥拳", "说": "动作快了肢体会变形。一条只拍一个动作，用近景和剪辑做出速度"}
+ {
+  "category": "Crowds",
+  "pattern_match": "(?i)\\b(crowd|crowds|a group of|onlookers|bystanders|many people|queue|queues|lined up|packed street|throng)\\b",
+  "note": "Crowds flicker in and out, or line up too neatly. Keep one or two people clear; make the rest backs or out of focus"
+ },
+ {
+  "category": "Many people in frame",
+  "pattern_match": "(?i)\\b(three|four|five|six|seven|eight|nine|ten|dozens? of|\\d{1,3})\\s+(people|men|women|kids|children|friends|guests|soldiers|passengers)\\b|\\b(whole family|everyone at the table|each boat)\\b",
+  "note": "Faces swap, people appear or vanish. At most two clearly visible faces per clip"
+ },
+ {
+  "category": "Hand-offs and touch",
+  "pattern_match": "(?i)\\b(hands? (it|him|her|them|over)|passes (it|the)|takes (it|the) from|shakes? hands|holds? hands|hug|hugs|embrace|embraces|feeds?|helps? (him|her) up|props? (him|her) up)\\b",
+  "note": "Wrong hands, limbs passing through each other. Split into the giving hand and the receiving hand, or avoid close-ups of hands"
+ },
+ {
+  "category": "Text in the picture",
+  "pattern_match": "(?i)\\b(caption|subtitle|lettering|the sign (says|reads)|reads:|written on|headline|title card|on screen it says|text message)\\b",
+  "note": "Generated text is mostly gibberish. Add text in the edit; say in the prompt that the picture has no text"
+ },
+ {
+  "category": "Mirrors and reflections",
+  "pattern_match": "(?i)\\b(mirror|mirrors|reflection|reflected|reflects)\\b",
+  "note": "The mirror image and the room rarely agree. Avoid it if you can; if not, use a locked-off camera"
+ },
+ {
+  "category": "Appearing out of nowhere",
+  "pattern_match": "(?i)\\b(suddenly appears?|out of nowhere|pops up|materiali[sz]es)\\b",
+  "note": "People or things that pop into existence look fake. Have them in frame from the start, or walk in from off screen"
+ },
+ {
+  "category": "Speed-up and time-lapse",
+  "pattern_match": "(?i)\\b(time-?lapse|fast[- ]forward|sped up|speeds? up|hyperlapse|time passes|time flies|speed ramp)\\b",
+  "note": "In sped-up passages background people smear and vanish, the sky jumps. Do time jumps with cuts, not inside one clip"
+ },
+ {
+  "category": "Long takes",
+  "pattern_match": "(?i)\\b(one take|single take|long take|oner|no cut|unbroken shot|in one go)\\b",
+  "note": "A long take with many actions cuts itself mid-way, or the background or camera jumps. One or two actions per clip; split long ones into joined clips"
+ },
+ {
+  "category": "Morphs and becoming a painting",
+  "pattern_match": "(?i)\\b(turns? into a painting|becomes a painting|freezes into|fades into|morph|morphs|morphing|gradually becomes|transforms into)\\b",
+  "note": "If the two ends differ a lot you get two images crossfaded. Start the final clip already in the target framing, and give the change enough time"
+ },
+ {
+  "category": "Wipe transitions",
+  "pattern_match": "(?i)\\b(wipe|wipes|blocks the (lens|camera)|passes in front of the (lens|camera)|hidden cut|masked cut)\\b",
+  "note": "If the wipe does not fill the frame a frame or two of jump shows; changing camera or place behind it reads as a jump. The wiping object must cover the whole frame"
+ },
+ {
+  "category": "Small props",
+  "pattern_match": "(?i)\\b(holding|holds|clutching|clutches|carrying|carries|gripping|grips|raises|holds up)\\b",
+  "note": "Small props change size and shape from clip to clip. Give the prop a reference image, or let it appear in one clip only"
+ },
+ {
+  "category": "Fast body movement",
+  "pattern_match": "(?i)\\b(fight|fights|fighting|runs|running|sprints|rolls|tumbles|falls down|trips|jumps|leaps|punch|punches|turns and runs)\\b",
+  "note": "Fast movement distorts limbs. One action per clip; build speed with close shots and cutting"
+ }
 ]

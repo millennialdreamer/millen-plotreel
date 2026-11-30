@@ -1,42 +1,42 @@
 {
- "编号": "N43",
- "名": "涌现式叙事",
- "别名": [
-  "系统生成的故事"
+ "id": "N43",
+ "name": "Emergent Narrative",
+ "aliases": [
+  "System-generated stories"
  ],
- "种类": "原型",
- "一句话": "以规则、角色目标和相互作用生成未预写的事件",
- "提出者": "亨利·詹金斯；2004年列为游戏空间叙事方式之一；游戏实践无单一首创者",
- "推动": [
-  "欲望",
-  "意外"
+ "kind": "archetype",
+ "summary": "Generate unscripted events from rules, character goals and their interactions.",
+ "originator": "Henry Jenkins; listed in 2004 as one of the narrative modes of game spaces; game practice has no single originator",
+ "drivers": [
+  "desire",
+  "surprise"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   60,
   86400
  ],
- "类型标签": [
-  "意识流"
+ "type_tags": [
+  "stream"
  ],
- "适合类型": [
-  "生活模拟",
-  "沙盒",
-  "系统实验"
+ "suits": [
+  "life simulation",
+  "sandbox",
+  "system experiment"
  ],
- "不适合": "每一步都必须按预定台词走的线性片，不应把随机生成误称涌现叙事。",
- "短片怎么压": "60秒：给出两个简单规则，让一次相互作用产生结果；15秒：只展示一条规则遇上另一条的意外后果。绝不能删规则与结果的可追踪联系；可删世界背景。",
- "常见用错": [
-  "把掷骰子乱改结局当涌现",
-  "所有结果其实完全预写",
-  "没有保存状态导致后果消失"
+ "not_for": "Linear pieces where every step must follow scripted lines; random generation should not be mislabelled emergent narrative.",
+ "how_to_compress": "60 s: give two simple rules and let one interaction produce a result; 15 s: show only one rule meeting another with an unexpected consequence. Never cut the traceable link between rule and result; the world background can be cut.",
+ "common_mistakes": [
+  "Treating a dice roll that arbitrarily changes the ending as emergence",
+  "All outcomes are in fact fully pre-written",
+  "State is not saved, so consequences vanish"
  ],
- "AI视频要注意": "系统状态不能交给视频模型凭记忆维护。先用规则记录事件，再挑关键状态拍短镜头；人物、资源数量用后期界面统一。",
- "和谁像": "像时间循环或多结局，但涌现来自系统互动，未必回到起点，也未必存在预写好的分支终点。",
- "出处": [
+ "ai_video_notes": "System state cannot be left to the video model to maintain from memory. Record events by rules first, then pick key states and shoot them as short shots; unify characters and resource counts with an interface added in post.",
+ "related": "Like time loop or multiple endings, but emergence comes from system interaction, need not return to the start, and need not have pre-written branch endpoints.",
+ "sources": [
   {
-   "标题": "游戏设计作为叙事建筑（Game Design as Narrative Architecture），亨利·詹金斯，麻省理工学院托管全文",
-   "网址": "https://web.mit.edu/~21fms/People/henry3/games&narrative.html",
-   "核对过": true
+   "title": "Game Design as Narrative Architecture, Henry Jenkins, full text hosted by MIT",
+   "url": "https://web.mit.edu/~21fms/People/henry3/games&narrative.html",
+   "checked": true
   }
  ]
 }

@@ -1,168 +1,168 @@
 {
- "编号": "D5",
- "名": "倒着讲",
- "别名": [
-  "逆时序叙事",
-  "逆序叙事",
-  "场次倒序"
+ "id": "D5",
+ "name": "Reverse Chronology",
+ "aliases": [
+  "Reverse-chronological narrative",
+  "Reverse-order narrative",
+  "Reverse scene order"
  ],
- "种类": "骨架",
- "一句话": "按从结果到起因的顺序排场次，让每段揭开上段前因。",
- "提出者": "通行说法。克里斯托弗·诺兰（Christopher Nolan）在2001年采访中解释了《记忆碎片》（Memento，2000）的双向时序设计。",
- "推动": [
-  "意外",
-  "欲望"
+ "kind": "skeleton",
+ "summary": "Arrange scenes from result to cause, so that each segment reveals what lies behind the previous one.",
+ "originator": "Common account. Christopher Nolan explained the two-directional timeline design of Memento (2000) in a 2001 interview.",
+ "drivers": [
+  "surprise",
+  "desire"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   20,
   9000
  ],
- "类型标签": [
-  "悬疑"
+ "type_tags": [
+  "suspense"
  ],
- "类型已校": true,
- "适合类型": [
-  "悬疑",
-  "心理惊悚",
-  "犯罪",
-  "人物悲剧"
+ "types_reviewed": true,
+ "suits": [
+  "mystery",
+  "psychological thriller",
+  "crime",
+  "character tragedy"
  ],
- "不适合": "每往前一场仅补一条履历，无法改变观众对后果、人物或责任的看法。",
- "节奏走势": "无固定",
- "首镜最长秒": 3,
- "节拍": [
+ "not_for": "When each step back only adds one item of backstory and cannot change the audience's view of the consequences, the character or the responsibility.",
+ "rhythm_trend": "free",
+ "first_shot_max_seconds": 3,
+ "beats": [
   {
-   "名": "以时序终点开场",
-   "位置": null,
-   "作用": "先公布主行动的结果，悬置原因。节拍顺序取自导演访谈和影片梗概中的开场、交替和汇合。",
-   "例子": {
-    "片": "《记忆碎片》（Memento，2000）",
-    "发生了什么": "片头用倒放的拍立得照片和枪击画面展示泰迪的死亡。",
-    "出处网址": "https://catalog.afi.com/Film/53928-MEMENTO",
-    "核对": "改了：删去人物英文名"
+   "name": "Open at the Chronological End",
+   "position": null,
+   "function": "Announce the result of the main action first and suspend the cause. Beat order is taken from the opening, alternation and convergence in director interviews and film synopses.",
+   "example": {
+    "film": "Memento (2000)",
+    "what_happens": "The opening shows Teddy's death with a Polaroid running backwards and the shooting.",
+    "source_url": "https://catalog.afi.com/Film/53928-MEMENTO",
+    "check_note": "changed: removed the character's English name"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "大特写"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "extreme-close-up"
     ],
-    "运镜": "拉",
-    "进切法": "开场",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "pull-out",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1,
      3
     ],
-    "停顿": false,
-    "音效": "相机快门",
-    "AI易错": "倒放物理细节不可信",
-    "AI绕法": "拍静物倒放，单条5-15秒",
-    "为什么": "先给结果的冲击形象，同时扣住观众追问原因。",
-    "依据": "From the Sundance Archives: How Well Do You Remember ‘Memento’?"
+    "pause": false,
+    "sfx": "camera shutter",
+    "ai_failure": "Physical detail in reverse playback is not believable",
+    "ai_workaround": "Shoot a still object and reverse it; single clips of 5-15 s",
+    "why": "Give the striking image of the result first, while keeping the audience asking about the cause.",
+    "basis": "From the Sundance Archives: How Well Do You Remember ‘Memento’?"
    }
   },
   {
-   "名": "顺序黑白段与倒序彩色段交替",
-   "位置": null,
-   "作用": "给观众一个顺向参照，同时让彩色段逐次补出较晚事件的前因。",
-   "例子": {
-    "片": "《记忆碎片》（Memento，2000）",
-    "发生了什么": "开场后黑白段切到伦纳德的旅馆房间，彩色段补出他拆信看见泰迪驾照复印件。",
-    "出处网址": "https://catalog.afi.com/Film/53928-MEMENTO",
-    "核对": "改了：把车牌查询结果具体写成信封里的泰迪驾照复印件"
+   "name": "Forward Black-and-White and Reverse Color Segments Alternate",
+   "position": null,
+   "function": "Give the audience a forward-running reference, while the colour segments supply, one by one, the causes of the later events.",
+   "example": {
+    "film": "Memento (2000)",
+    "what_happens": "After the opening, a black-and-white segment cuts to Leonard's motel room, and a colour segment supplies him opening a letter and seeing a photocopy of Teddy's driver's licence.",
+    "source_url": "https://catalog.afi.com/Film/53928-MEMENTO",
+    "check_note": "changed: the licence-plate lookup result is made specific as a photocopy of Teddy's driver's licence in the envelope"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      6
     ],
-    "停顿": false,
-    "音效": "电话忙音",
-    "AI易错": "黑白彩色时间线视觉区分不足",
-    "AI绕法": "两线分开生成，各条5-15秒",
-    "为什么": "每次交替都给顺向参照，再让彩色段补出更早原因。",
-    "依据": "Masterclass: I AM Christopher Nolan — I AM FILM"
+    "pause": false,
+    "sfx": "phone busy tone",
+    "ai_failure": "The black-and-white and colour timelines are not visually distinct enough",
+    "ai_workaround": "Generate the two lines separately, each clip 5-15 s",
+    "why": "Every alternation gives a forward reference, then lets the colour segment supply an earlier cause.",
+    "basis": "Masterclass: I AM Christopher Nolan — I AM FILM"
    }
   },
   {
-   "名": "两股叙述汇合",
-   "位置": null,
-   "作用": "揭开倒序主线的因果起点，迫使观众重判开场。",
-   "例子": {
-    "片": "《记忆碎片》（Memento，2000）",
-    "发生了什么": "吉米尸体的拍立得照片显影时转为彩色，伦纳德把泰迪的车牌记作追查线索。",
-    "出处网址": "https://en.wikipedia.org/wiki/Memento_(film)",
-    "核对": "改了：明确黑白转彩色发生在拍立得照片显影时"
+   "name": "The Two Strands Converge",
+   "position": null,
+   "function": "Reveal the causal starting point of the reverse main line and force the audience to reassess the opening.",
+   "example": {
+    "film": "Memento (2000)",
+    "what_happens": "As the Polaroid of Jimmy's body develops it turns to colour, and Leonard notes Teddy's licence plate as a lead to follow.",
+    "source_url": "https://en.wikipedia.org/wiki/Memento_(film)",
+    "check_note": "changed: made explicit that black-and-white turns to colour as the Polaroid develops"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "推",
-    "进切法": "匹配剪辑",
-    "音乐": "骤停",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "match-cut",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      3,
      7
     ],
-    "停顿": true,
-    "音效": "录音带咔嗒",
-    "AI易错": "运动镜头接末帧会断速",
-    "AI绕法": "静止末帧接，单条5-15秒",
-    "为什么": "两条时间线在重复意象上相接，迫使观众重判开场。",
-    "依据": "From the Sundance Archives: How Well Do You Remember ‘Memento’?"
+    "pause": true,
+    "sfx": "tape recorder click",
+    "ai_failure": "Speed breaks when a moving shot is joined from its last frame",
+    "ai_workaround": "Join from a still last frame; single clips of 5-15 s",
+    "why": "The two timelines meet on a repeated image, forcing the audience to reassess the opening.",
+    "basis": "From the Sundance Archives: How Well Do You Remember ‘Memento’?"
    }
   }
  ],
- "短片怎么压": "60秒只排结果、直接诱因、最早选择三段，复用一个动作或道具当接缝。15秒保留同样的三段各一个画面，可删《记忆碎片》式的顺行副线。绝不能删能重新解释开场结果的起因。",
- "常见用错": [
-  "把逆序写成所有动作倒放",
-  "回跳间距没有参照，观众无法判断哪段更早",
-  "结尾只公布最早的日期，没有补出能改变理解的原因"
+ "how_to_compress": "For 60 s, arrange only three segments: result, direct trigger and earliest choice, reusing one action or prop as the seam. For 15 s, keep the same three segments with one image each; the Memento-style forward-running side strand can go. Never cut the cause that re-explains the opening result.",
+ "common_mistakes": [
+  "Writing reverse order as every action played backwards",
+  "The jump-back intervals have no reference, so the audience cannot tell which segment is earlier",
+  "The ending only announces the earliest date and does not supply a cause that changes understanding"
  ],
- "AI视频要注意": "最容易栽在两个逆序片段的接缝。先按故事时间列清关键物状态并生成关键画面，再逆序剪辑；相邻场次复用边界动作、上一帧或特写。",
- "和谁像": "D1 倒叙。D1 可以一次回到过去后顺讲，D5 的主线持续由后往前拆解。",
- "出处": [
+ "ai_video_notes": "It fails most easily at the seam between two reversed segments. First list the key objects' states in story time and generate the key frames, then edit in reverse order; adjacent scenes reuse a boundary action, the previous frame or a close-up.",
+ "related": "D1 Flashback. D1 can go back to the past once and then proceed forward; D5's main line keeps unpicking from later to earlier.",
+ "sources": [
   {
-   "标题": "《编剧与导演克里斯托弗·诺兰》（Screen Writer and Director Christopher Nolan）访谈",
-   "网址": "https://freshairarchive.org/segments/screen-writer-and-director-christopher-nolan",
-   "核对过": true
+   "title": "Screen Writer and Director Christopher Nolan (interview)",
+   "url": "https://freshairarchive.org/segments/screen-writer-and-director-christopher-nolan",
+   "checked": true
   },
   {
-   "标题": "美国电影学会《记忆碎片》（Memento）影片梗概",
-   "网址": "https://catalog.afi.com/Film/53928-MEMENTO",
-   "核对过": true
+   "title": "American Film Institute: synopsis of Memento",
+   "url": "https://catalog.afi.com/Film/53928-MEMENTO",
+   "checked": true
   },
   {
-   "标题": "圣丹斯档案《你还记得多少〈记忆碎片〉？》（From the Sundance Archives: How Well Do You Remember ‘Memento’?）",
-   "网址": "https://www.sundance.org/blogs/from-the-sundance-archives-how-well-do-you-remember-memento-3/",
-   "核对过": true
+   "title": "From the Sundance Archives: How Well Do You Remember ‘Memento’?",
+   "url": "https://www.sundance.org/blogs/from-the-sundance-archives-how-well-do-you-remember-memento-3/",
+   "checked": true
   },
   {
-   "标题": "《记忆碎片》（Memento）剧情条目",
-   "网址": "https://en.wikipedia.org/wiki/Memento_(film)#Plot",
-   "核对过": true
+   "title": "Memento: plot entry",
+   "url": "https://en.wikipedia.org/wiki/Memento_(film)#Plot",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "Masterclass: I AM Christopher Nolan — I AM FILM",
-   "网址": "https://iamfilm.org/press/iamchristophernolan"
+   "title": "Masterclass: I AM Christopher Nolan — I AM FILM",
+   "url": "https://iamfilm.org/press/iamchristophernolan"
   },
   {
-   "标题": "From the Sundance Archives: How Well Do You Remember ‘Memento’?",
-   "网址": "https://www.sundance.org/blogs/from-the-sundance-archives-how-well-do-you-remember-memento-3/"
+   "title": "From the Sundance Archives: How Well Do You Remember ‘Memento’?",
+   "url": "https://www.sundance.org/blogs/from-the-sundance-archives-how-well-do-you-remember-memento-3/"
   }
  ]
 }

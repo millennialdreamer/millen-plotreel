@@ -1,60 +1,60 @@
 {
- "编号": "E8",
- "名": "麦格芬",
- "别名": [
-  "麦高芬",
-  "麦古芬",
-  "麦克古芬"
+ "id": "E8",
+ "name": "MacGuffin",
+ "aliases": [
+  "Màigāofēn (麦高芬)",
+  "Màigǔfēn (麦古芬)",
+  "Màikègǔfēn (麦克古芬)"
  ],
- "种类": "加料",
- "一句话": "给角色一个非争不可的目标，把戏落在争夺的后果。",
- "提出者": "一般归于安格斯·麦克费尔（Angus MacPhail）命名，确切年份未证实。阿尔弗雷德·希区柯克（Alfred Hitchcock）自20世纪30年代推广",
- "推动": [
-  "欲望",
-  "冲突"
+ "kind": "addon",
+ "summary": "Give the characters a goal they must fight for, and place the drama in the consequences of the struggle.",
+ "originator": "Generally credited to Angus MacPhail as the coiner, though the exact year is unverified. Popularised by Alfred Hitchcock from the 1930s",
+ "drivers": [
+  "desire",
+  "conflict"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   10,
   10800
  ],
- "类型标签": [
-  "戏",
-  "悬疑"
+ "type_tags": [
+  "drama",
+  "suspense"
  ],
- "适合类型": [
-  "间谍惊悚",
-  "追逐片",
-  "劫案片"
+ "suits": [
+  "spy thriller",
+  "chase film",
+  "heist film"
  ],
- "不适合": "当观众的核心兴趣是弄懂物件的性质或使用规则时，把它当作可替换的争夺目标会削弱观众最想看的兑现。",
- "短片怎么压": "60秒同场交代谁要拿走目标以及失手会怎样，用一次易手逼出人物的选择。15秒用一个标记建立目标，紧接阻拦与选择结果，删来历与内部细节。务必保住角色为了得到或保住它而采取行动的因果。",
- "常见用错": [
-  "只展示神秘道具，没有让人知道角色为何在乎",
-  "大量解释道具历史，压过人物之间的冲突",
-  "争夺告一段落时，人物关系和选择也跟着无故中断"
+ "not_for": "When the audience's core interest is in understanding the nature of the object or its rules of use, treating it as an interchangeable object of contest weakens the payoff they most want to see.",
+ "how_to_compress": "60 seconds: in a single scene establish who wants to take the goal and what happens if they fail, and force a character's choice through one change of hands. 15 seconds: establish the goal with one marker, then immediately show the obstruction and the result of the choice; cut its origin and internal details. Always keep the causality of characters acting to obtain or keep it.",
+ "common_mistakes": [
+  "Showing only a mysterious prop, without letting the audience know why the characters care",
+  "Explaining the prop's history at length, overriding the conflict between characters",
+  "When the contest pauses, the relationships and choices of the characters also stop for no reason"
  ],
- "AI视频要注意": "最易翻车的是抢夺镜头里目标物换样或归属不清。固定一个形状和醒目标记，分别生成两只手各自的持有镜头，用伸手、遮挡切以及事后持有者交代易手。",
- "和谁像": "最像E3契诃夫的枪。E8靠角色争夺的动机推动行动，具体内容可以保持模糊。E3靠被强调元素在后文实际起作用兑现承诺。",
- "出处": [
+ "ai_video_notes": "The most common failure is the target object changing appearance or ownership becoming unclear in grab shots. Fix one shape and one conspicuous marker, generate separate holding shots for each of the two hands, and convey the change of hands through reaching, cutting on occlusion, and showing the holder afterwards.",
+ "related": "Closest to E3 Chekhov's Gun. E8 drives action through the characters' motive to contest, and the specifics can stay vague. E3 pays off its promise when the emphasised element actually takes effect later.",
+ "sources": [
   {
-   "标题": "《电影里的麦格芬》（Movie MacGuffins）",
-   "网址": "https://www.tcm.com/articles/020933/movie-mac-guffins-3-5-and-3-12",
-   "核对过": true
+   "title": "Movie MacGuffins",
+   "url": "https://www.tcm.com/articles/020933/movie-mac-guffins-3-5-and-3-12",
+   "checked": true
   },
   {
-   "标题": "《迪克·卡维特访谈》（The Dick Cavett Show）希区柯克访谈字幕，1972年",
-   "网址": "https://www.subtitlecat.com/subs/1155/1972%20-%20The%20Dick%20Cavett%20Show%20-%20Alfred%20Hitchcock.html",
-   "核对过": true
+   "title": "The Dick Cavett Show, Alfred Hitchcock interview subtitles, 1972",
+   "url": "https://www.subtitlecat.com/subs/1155/1972%20-%20The%20Dick%20Cavett%20Show%20-%20Alfred%20Hitchcock.html",
+   "checked": true
   },
   {
-   "标题": "《麦格芬》（マクガフィン），日文术语对照",
-   "网址": "https://ja.wikipedia.org/wiki/マクガフィン",
-   "核对过": true
+   "title": "Makugafin (マクガフィン), Japanese terminology comparison",
+   "url": "https://ja.wikipedia.org/wiki/マクガフィン",
+   "checked": true
   },
   {
-   "标题": "《麦格芬》（MacGuffin），术语沿革",
-   "网址": "https://en.wikipedia.org/wiki/MacGuffin",
-   "核对过": true
+   "title": "MacGuffin, history of the term",
+   "url": "https://en.wikipedia.org/wiki/MacGuffin",
+   "checked": true
   }
  ]
 }

@@ -1,0 +1,43 @@
+{
+ "id": "N24",
+ "name": "突转与发现的复杂情节",
+ "aliases": [
+  "亚里士多德复杂行动"
+ ],
+ "kind": "addon",
+ "summary": "让行动逆转与身份认识共同改写人物命运",
+ "originator": "亚里士多德（Aristotle）；约公元前四世纪《诗学》",
+ "drivers": [
+  "surprise",
+  "conflict"
+ ],
+ "length_range_seconds": [
+  15,
+  10800
+ ],
+ "type_tags": [
+  "drama",
+  "suspense"
+ ],
+ "suits": [
+  "悲剧",
+  "身份悬疑",
+  "伦理戏"
+ ],
+ "not_for": "只有随机惊吓、没有必然或可能的因果联系时，不符合其复杂情节原则。",
+ "how_to_compress": "60秒：一次为解困而采取的行动同时暴露身份并招致相反后果；15秒：一件证明材料改变人物关系即可。绝不能删认识变化与命运变化的联系。",
+ "common_mistakes": [
+  "把任何惊讶都叫突转",
+  "揭秘不改变行动",
+  "把《诗学》误称现代三幕页数表"
+ ],
+ "ai_video_notes": "发现身份的一拍最易靠相似面孔造成歧义。用可读物证、固定饰物与人物反应分镜表达，文字后期制作。",
+ "related": "像价值翻转，但复杂情节强调突转与从不知到知的发现及其因果关系，不只是正负价值符号互换。",
+ "sources": [
+  {
+   "title": "《诗学》（Poetics），第十一、十八章，原典英译",
+   "url": "https://classics.mit.edu/Aristotle/poetics.2.2.html",
+   "checked": true
+  }
+ ]
+}

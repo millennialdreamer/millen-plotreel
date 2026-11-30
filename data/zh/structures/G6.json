@@ -1,0 +1,47 @@
+{
+ "id": "G6",
+ "name": "回扣",
+ "aliases": [
+  "callback",
+  "内部照应",
+  "旧梗回收"
+ ],
+ "kind": "addon",
+ "summary": "让先前材料在新语境重现，获得识别与升级的笑。",
+ "originator": "通行说法",
+ "drivers": [
+  "rhythm-mood",
+  "surprise"
+ ],
+ "length_range_seconds": [
+  15,
+  7200
+ ],
+ "type_tags": [
+  "comedy",
+  "suspense",
+  "short-drama"
+ ],
+ "suits": [
+  "喜剧",
+  "悬疑",
+  "系列短剧",
+  "舞台表演"
+ ],
+ "not_for": "观众来不及记住前件或作品可被随意从中点观看时；回忆负担会压过效果。",
+ "how_to_compress": "60秒：前15秒植入醒目小物/句式，中段让它消失在注意外，结尾换语境回收；15秒：开头0—3秒植入，最后2秒回收。绝不能删的是前件的清晰呈现。",
+ "common_mistakes": [
+  "前件太隐蔽",
+  "重复原笑话而没有新语境",
+  "回扣距离太远却无复述线索"
+ ],
+ "ai_video_notes": "同一道具跨镜不一致会令回扣失效。选形状、颜色极强的英雄道具；保存同一参考帧或改用字幕/音效回扣。",
+ "related": "伏笔—兑现；回扣的目标通常是再次发笑或形成内部梗，伏笔更常服务因果和悬念。",
+ "sources": [
+  {
+   "title": "Callback Comedy: How to Perform and Write Callbacks",
+   "url": "https://www.backstage.com/magazine/article/callback-comedy-explained-76712/",
+   "checked": true
+  }
+ ]
+}

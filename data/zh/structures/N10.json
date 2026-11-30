@@ -1,0 +1,42 @@
+{
+ "id": "N10",
+ "name": "情景喜剧主、副、跑梗线编织",
+ "aliases": [
+  "甲乙丙故事线",
+  "主线／副线／轻量跑梗"
+ ],
+ "kind": "addon",
+ "summary": "主线占重、副线反衬、跑梗穿插并错峰收束",
+ "originator": "通行说法；美国电视写作传统，费里斯对《杰茜驾到》的分析提供具体编排实例",
+ "drivers": [
+  "conflict",
+  "rhythm-mood"
+ ],
+ "length_range_seconds": [
+  60,
+  3600
+ ],
+ "type_tags": [
+  "comedy"
+ ],
+ "suits": [
+  "情景喜剧",
+  "固定班底单元剧"
+ ],
+ "not_for": "三个事件没有主题关系、互相挤占结尾时别硬铺三线；不是每集必须三线。",
+ "how_to_compress": "60秒：缩成主线与一条跑梗，跑梗先收，主线后收；15秒：把跑梗改成结尾一个反应镜头。绝不能删主线的完整结果，副线可整体删除。",
+ "common_mistakes": [
+  "三线平分时长",
+  "副线没有自身收束",
+  "所有悬念一起揭晓"
+ ],
+ "ai_video_notes": "三线会增加出场人数。将每线限制在一人一地，靠同一时间提示串接；跑梗优先用物件而非新增角色。",
+ "related": "像多线并进，但有明确主次权重与喜剧跑梗职责；出处实例中第三幕按丙、乙、甲顺序收尾，非通行硬规定。",
+ "sources": [
+  {
+   "title": "迈克尔·费里斯编剧文章：《杰茜驾到》的情节骨架分析（Screenwriting Tips and Articles；New Girl）",
+   "url": "https://www.write-bros.com/michael-ferris.html",
+   "checked": true
+  }
+ ]
+}

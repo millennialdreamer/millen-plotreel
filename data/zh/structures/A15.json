@@ -1,0 +1,45 @@
+{
+ "id": "A15",
+ "name": "雪花法（Snowflake Method）",
+ "aliases": [
+  "十步雪花法",
+  "渐进细化法"
+ ],
+ "kind": "addon",
+ "summary": "从一句话梗概逐层扩展到人物、场景和初稿的规划法。",
+ "originator": "兰迪·英格曼森（Randy Ingermanson，2002年前后）",
+ "drivers": [
+  "motif",
+  "desire"
+ ],
+ "length_range_seconds": [
+  60,
+  72000
+ ],
+ "type_tags": [
+  "drama",
+  "short-drama"
+ ],
+ "suits": [
+  "长片",
+  "剧集",
+  "小说改编",
+  "世界观复杂作品"
+ ],
+ "not_for": "依赖即兴发现、纪录观察或必须先拍后写的项目；过早细化会扼杀现场发现。",
+ "how_to_compress": "60秒只用一句话梗概→一段梗概→主角目标与三场列表；15秒只写“谁想要什么、遇到什么、怎样变了”。绝不能删一句话中因果相连的冲突。",
+ "common_mistakes": [
+  "把十步当剧本内的十个节拍",
+  "无限扩写设定却不回查一句话核心",
+  "把人物表写成履历而非会逼出选择的欲望与冲突"
+ ],
+ "ai_video_notes": "雪花法适合先产出镜头圣经：角色外观、场景、道具逐层锁定。最易栽在先生成大量漂亮素材、后发现它们无法接戏；每扩一层先生成一张角色与场景定妆参考。",
+ "related": "最像大纲法；区别是它规定由小到大、反复扩展的工作流程，而不是故事播放时的节拍表。",
+ "sources": [
+  {
+   "title": "The Snowflake Method - An Interview with Randy Ingermanson",
+   "url": "https://www.creative-writing-now.com/the-snowflake-method.html",
+   "checked": true
+  }
+ ]
+}

@@ -1,39 +1,39 @@
 {
- "编号": "N21",
- "名": "等身战后巨大化二次决战",
- "别名": [
-  "战队双尺度战斗"
+ "id": "N21",
+ "name": "Life-Size Fight, Then Giant-Scale Second Showdown",
+ "aliases": [
+  "Sentai two-scale battle"
  ],
- "种类": "加料",
- "一句话": "等身胜利后改变战斗尺度，再用巨大力量决战",
- "提出者": "通行说法；日本超级战队系列的长期惯例，1980年《电子战队电磁人》（電子戦隊デンジマン）以后常见",
- "推动": [
-  "冲突",
-  "节奏情绪"
+ "kind": "addon",
+ "summary": "After a win at human scale, change the scale of the fight and settle it with giant power.",
+ "originator": "Common usage; a long-standing convention of Japan's Super Sentai series, common since Denshi Sentai Denziman (電子戦隊デンジマン, 1980)",
+ "drivers": [
+  "conflict",
+  "rhythm-mood"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   30,
   3600
  ],
- "适合类型": [
-  "战队",
-  "机甲",
-  "特摄仿作"
+ "suits": [
+  "sentai team",
+  "mecha",
+  "tokusatsu pastiche"
  ],
- "不适合": "多数假面骑士或写实英雄片并无这一固定模式，不能泛化为全部特摄公式。",
- "短片怎么压": "60秒：等身战只保留获胜瞬间，巨大化做尺度揭示，决战一击；15秒：假胜、巨大影子、新应对三镜。绝不能删尺度改变带来的新问题；可删整段变身展示。",
- "常见用错": [
-  "巨大化后仍拍同样的战斗",
-  "只增加体型不增加约束",
-  "把商品展示代替解决方法"
+ "not_for": "Most Kamen Rider or realist hero films have no such fixed pattern; do not generalise it into the whole tokusatsu formula.",
+ "how_to_compress": "60 seconds: keep the life-size fight only to the moment of victory, use the enlargement as a scale reveal, then one decisive blow. 15 seconds: three shots: false victory, giant shadow, new response. Never cut the new problem that the change of scale brings; the whole transformation display can go.",
+ "common_mistakes": [
+  "Filming the same kind of fight after the enlargement",
+  "Adding body size but no new constraint",
+  "Letting merchandise display replace the solution"
  ],
- "AI视频要注意": "巨大化的连续变形最易崩。用地面人物反应、巨大投影、模型全景三次硬切，等身与巨型各建一套参考，避免长镜头中改变比例。",
- "和谁像": "像升级—翻转，但这里特指战斗尺度和解决工具的二次转换；是类型中的加料，不是新造通用四拍。",
- "出处": [
+ "ai_video_notes": "The continuous morphing of the enlargement is the most likely to collapse. Use three hard cuts: a ground-level character reaction, a giant projected shadow, a model-style wide shot; build a separate reference for the life-size and the giant forms, and avoid changing proportions within a long take.",
+ "related": "Like Escalation–Reversal, but here it specifically means a second conversion of battle scale and solving tools; it is an add-on within the genre, not a newly made general-purpose four-beat structure.",
+ "sources": [
   {
-   "标题": "惯例：怪人的巨大化（お約束：怪人の巨大化），爱好者资料站",
-   "网址": "https://w.atwiki.jp/sentai-kaijin/pages/1535.html",
-   "核对过": true
+   "title": "Convention: Monster Enlargement (お約束: 怪人の巨大化), fan reference site",
+   "url": "https://w.atwiki.jp/sentai-kaijin/pages/1535.html",
+   "checked": true
   }
  ]
 }

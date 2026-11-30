@@ -1,42 +1,42 @@
 {
- "编号": "N11",
- "名": "冷开场与片尾短尾",
- "别名": [
-  "片头前引子／片尾短场"
+ "id": "N11",
+ "name": "Cold Open and Short Tag",
+ "aliases": [
+  "Teaser before the title sequence / short tag scene at the end"
  ],
- "种类": "加料",
- "一句话": "片头前先给独立事件，片尾再添一个短场",
- "提出者": "通行说法；广播、电视传统，二十世纪中期以来广泛应用",
- "推动": [
-  "节奏情绪",
-  "意外"
+ "kind": "addon",
+ "summary": "Give a self-contained event before the title sequence, then add a short scene after the end.",
+ "originator": "Common usage; a broadcast and television tradition, widely used since the mid-twentieth century",
+ "drivers": [
+  "rhythm-mood",
+  "surprise"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   7200
  ],
- "类型标签": [
-  "喜剧",
-  "悬疑"
+ "type_tags": [
+  "comedy",
+  "suspense"
  ],
- "适合类型": [
-  "情景喜剧",
-  "悬疑单元剧"
+ "suits": [
+  "sitcom",
+  "mystery anthology episode"
  ],
- "不适合": "片头本身不存在时，其意义主要变成普通开场钩子，不宜宣称新骨架。",
- "短片怎么压": "60秒：冷开场做一个完整小事件，再用极短片名切入主情节；15秒：删片名和短尾，只保留一个可独立成立的冷开场。绝不能删引子本身的可理解性。",
- "常见用错": [
-  "只拍半句谜语就出片名",
-  "引子与主片调性脱节",
-  "把短尾当必须补解释的尾声"
+ "not_for": "When there is no title sequence, its meaning mostly reduces to an ordinary opening hook, and it should not be claimed as a new skeleton.",
+ "how_to_compress": "60 seconds: the cold open plays one complete small event, then a very short title card cuts into the main plot; 15 seconds: drop the title card and the short tag, and keep only a cold open that stands on its own. Never cut the teaser's own intelligibility.",
+ "common_mistakes": [
+  "Shooting only half a riddle before the title card",
+  "A teaser whose tone is out of step with the main film",
+  "Treating the short tag as an epilogue that has to supply explanation"
  ],
- "AI视频要注意": "冷开场常把惊险大场面挤在5秒内。改为一处异常、一个反应；片尾短场用已经生成的单人定机位素材。",
- "和谁像": "像黄金三秒或从中间开始，但定义依赖片头片尾的位置，可是一则与主线无关的完整笑话，也可不用倒叙。",
- "出处": [
+ "ai_video_notes": "Cold opens often cram a big, dangerous set piece into 5 seconds. Change it to one anomaly and one reaction; for the short tag scene, use the single-character fixed-camera footage already generated.",
+ "related": "Similar to the Golden Three Seconds or In Medias Res, but its definition depends on the position relative to the title sequence and the end; it can be a complete joke unrelated to the main line, and needs no flashback.",
+ "sources": [
   {
-   "标题": "电视格式基础：单机位情景喜剧（TV Format Fundamentals: Single-Cam Sitcoms）",
-   "网址": "https://www.wgfoundation.org/blog/2021/11/1/single-cam-sitcoms",
-   "核对过": true
+   "title": "TV Format Fundamentals: Single-Cam Sitcoms",
+   "url": "https://www.wgfoundation.org/blog/2021/11/1/single-cam-sitcoms",
+   "checked": true
   }
  ]
 }

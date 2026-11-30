@@ -1,45 +1,47 @@
-C1 起承转合 · 60 秒 · 10 个镜头
+C1 Qi-cheng-zhuan-he (setup, development, turn, conclusion) · 60 s · 10 shots
 
-主图：檐廊全景＝檐廊侧面全景：女孩、檐廊、院子、草丛、天光都以它为准（用在第 1、2、3、4、5、6 条）；红蜻蜓＝红蜻蜓停在竹竿上的近照：颜色、翅膀、大小以它为准（用在第 1、4、5、6 条）
-方位：檐廊在画面右边，院子在左边；女孩面朝左坐；草丛在院子左下角；光从左上（院子那边）来
+Key images: porch wide shot = Side wide shot of the porch: the girl, the porch, the yard, the grass and the light all follow it (used in clips 1, 2, 3, 4, 5, 6); red dragonfly = Close shot of the red dragonfly on the bamboo pole: its colour, wings and size follow it (used in clips 1, 4, 5, 6)
+Geography: The porch is on the right of frame, the yard on the left; the girl sits facing left; the grass is at the bottom left of the yard; the light comes from the upper left (the yard side)
 
-   1｜0–3 秒｜起｜开场｜特写·固定｜一只小手攥着捕虫网的竹竿，网兜在风里一晃一晃；后面虚掉的是院子｜声：蝉鸣，风吹网兜
-   2｜3–8 秒｜起｜硬切｜全景·固定｜檐廊侧面：女孩一只脚迈下檐廊，伸网去够草丛上停着的红蜻蜓；一滴雨砸在网兜上，蜻蜓飞走，她抬头，把脚缩回来｜声：蝉鸣一下停了，第一滴雨砸在网上
-   3｜8–14 秒｜承｜硬切｜远景·固定｜从屋里往外看：暴雨倒下来，院子白茫茫一片，外婆弯腰跑过去收被单｜声：暴雨砸瓦，木屐踩水
-   4｜14–20 秒｜承｜硬切｜中景·固定｜女孩抱着捕虫网坐在檐廊边，雨帘就在她脚尖前面；她盯着蜻蜓飞走的方向｜声：雨声，檐水滴进石槽
-   5｜20–25 秒｜承｜硬切｜近景·固定｜一道闪电照白她的脸，她捂住耳朵缩起肩，眼睛还朝着草丛｜声：炸雷
-   6｜25–31 秒｜转｜硬切｜中景·固定｜还是檐廊边：那只红蜻蜓淋得歪歪斜斜飞进檐下，落在她怀里的竹竿上｜声：雨声压低，翅膀扑簌
-   7｜31–39 秒｜转｜硬切｜大特写·固定｜蜻蜓在竹竿上抖翅膀，水珠一粒粒甩掉；后面虚着的女孩屏住气凑近｜声：只剩雨的底噪和她的呼吸
-   8｜39–45 秒｜转｜硬切｜近景·固定｜她握着竹竿把网兜慢慢抬到蜻蜓上方，停住；网兜轻轻挪开，被她放到身后｜声：雨渐渐小了
-   9｜45–52 秒｜合｜叠化｜全景·固定｜雨停了，斜光照进院子，水洼发亮；蜻蜓从竹竿上飞起，越过檐廊飞向院子｜声：檐水滴答，蝉又叫起来
-  10｜52–60 秒｜合｜硬切｜全景·拉｜女孩光脚踩进水洼追着蜻蜓看；镜头慢慢后拉，捕虫网靠在檐廊柱子上没拿，外婆把一盘西瓜放在它旁边｜声：踩水声，远处的蝉
+   1 | 0–3 s | Qi (setup) | opening | close-up · static | A small hand grips the bamboo pole of a butterfly net; the net sways in the wind; the yard behind is out of focus | sound: cicadas, wind in the net
+   2 | 3–8 s | Qi (setup) | hard-cut | full · static | Side view of the porch: the girl steps one foot off the porch and reaches the net toward a red dragonfly on the grass; a raindrop smacks the net, the dragonfly flies off, she looks up and pulls her foot back | sound: the cicadas stop at once; the first raindrop hits the net
+   3 | 8–14 s | Cheng (development) | hard-cut | wide · static | Looking out from inside the house: rain pours down, the yard goes white, grandmother runs across bent over to take in the sheets | sound: rain hammering the roof tiles, wooden sandals in water
+   4 | 14–20 s | Cheng (development) | hard-cut | medium · static | The girl sits on the edge of the porch hugging the net, a curtain of rain just past her toes; she stares where the dragonfly flew | sound: rain, water from the eaves dripping into a stone trough
+   5 | 20–25 s | Cheng (development) | hard-cut | medium-close · static | Lightning turns her face white; she covers her ears and hunches her shoulders, her eyes still on the grass | sound: a crack of thunder
+   6 | 25–31 s | Zhuan (turn) | hard-cut | medium · static | Still the edge of the porch: the red dragonfly, soaked and lurching, flies in under the eaves and lands on the bamboo pole in her lap | sound: the rain drops lower, a flutter of wings
+   7 | 31–39 s | Zhuan (turn) | hard-cut | extreme-close-up · static | The dragonfly shakes its wings on the pole, flicking off drops of water one by one; behind it, out of focus, the girl leans in holding her breath | sound: only the low hiss of rain and her breathing
+   8 | 39–45 s | Zhuan (turn) | hard-cut | medium-close · static | Holding the pole, she slowly raises the net above the dragonfly and stops; she gently moves the net away and puts it behind her | sound: the rain eases
+   9 | 45–52 s | He (conclusion) | dissolve | full · static | The rain has stopped; low sun slants into the yard, puddles shine; the dragonfly lifts off the pole and flies over the porch into the yard | sound: drips from the eaves, the cicadas start again
+  10 | 52–60 s | He (conclusion) | hard-cut | full · pull-out | The girl steps barefoot into a puddle, following the dragonfly with her eyes; the camera slowly pulls back: the net leans against a porch post, untouched, and grandmother sets a plate of watermelon beside it | sound: splashing, distant cicadas
 
-  ♪ 0 秒 音乐无
-  ♪ 25 秒 音乐进（先停半拍）
-  ♪ 45 秒 音乐铺
-  ♪ 57 秒 音乐收
+  ♪ 0 s music none
+  ♪ 25 s music in (stop half a beat early)
+  ♪ 45 s music bed
+  ♪ 57 s music out
 
-  条1｜0–8 秒｜分镜 镜[1, 2]｜首帧：从主图派生，先出「檐廊全景」主图；这条开头的手部特写从主图派生｜落幅：女孩缩回檐廊，两脚并在檐廊边，抬头看天｜易错：捕虫网前后大小不一；蜻蜓太小，会被画成别的虫｜绕法：捕虫网和红蜻蜓各给一张参考图；蜻蜓飞走只拍它离开草叶的那一下
-  条2｜8–20 秒｜分镜 镜[3, 4]｜首帧：从上一条真帧派生，等第 1 条拍出来，从它的全景真帧派生屋里往外看的画面（院子、被单、光都照它的）｜落幅：女孩抱着网坐定，盯着画面左下角的草丛｜易错：外婆跑过时脸会变；被单数量前后不一｜绕法：外婆只给背影和侧影；被单写死两条
-  条3｜20–25 秒｜一镜 镜[5]｜首帧：从上一条真帧派生，从第 2 条女孩坐定的真帧裁近｜落幅：她捂着耳朵，眼睛朝左｜易错：闪电把整张脸照成另一个人｜绕法：闪光只亮一下，前后各留一秒正常光
-  条4｜25–39 秒｜分镜 镜[6, 7]｜首帧：从上一条真帧派生，和第 2 条同一个机位：从它的中景真帧派生｜落幅：蜻蜓在竹竿上停稳，翅膀平展，女孩虚在后面｜易错：蜻蜓落下时多出一只，或落到别处；大特写里翅膀数不对｜绕法：蜻蜓只拍从画左飞进、落定两步；大特写那一镜对着「红蜻蜓」主图
-  条5｜39–45 秒｜一镜 镜[8]｜首帧：从上一条真帧派生，从第 4 条的落幅派生（蜻蜓的位置照它的）｜落幅：手放回膝盖，蜻蜓还在竹竿上｜易错：手指数目不对；手抬起的方向乱｜绕法：手只做抬起、停住、放下三步，不碰任何东西
-  条6｜45–60 秒｜分镜 镜[9, 10]｜首帧：从主图派生，雨停了，光变了：从「檐廊全景」主图派生一张雨后的（水洼、斜光），不从暴雨里的真帧派生｜落幅：镜头拉远停住：空檐廊、柱边的捕虫网、一盘西瓜，女孩在院子里的背影｜易错：后拉时檐廊的结构变样；西瓜盘凭空出现｜绕法：外婆端着盘子从屋里走出来放下；后拉的幅度小一点
+  clip 1 | 0–8 s | multi-shot, shots [1, 2] | first frame: from-key-image, Make the "porch wide shot" key image first; this clip's opening close-up of the hand is derived from it | end frame: The girl back on the porch, both feet together at its edge, looking up at the sky | likely failure: The net changes size between shots; the dragonfly is so small it gets drawn as another insect | workaround: Give the net and the red dragonfly a reference image each; for the dragonfly flying off, show only the moment it leaves the blade of grass
+  clip 2 | 8–20 s | multi-shot, shots [3, 4] | first frame: from-previous-real-frame, Once clip 1 is shot, derive the view from inside the house from its wide real frame (yard, sheets and light all follow it) | end frame: The girl settled with the net in her arms, staring at the grass at the bottom left of frame | likely failure: Grandmother's face changes as she runs past; the number of sheets changes | workaround: Show grandmother only from behind and in profile; fix the sheets at two
+  clip 3 | 20–25 s | single-shot, shots [5] | first frame: from-previous-real-frame, Crop in from the real frame of clip 2 where the girl has settled | end frame: She covers her ears, eyes to the left | likely failure: The lightning turns her whole face into someone else | workaround: One flash only, with a second of normal light before and after
+  clip 4 | 25–39 s | multi-shot, shots [6, 7] | first frame: from-previous-real-frame, Same camera position as clip 2: derive from its medium real frame | end frame: The dragonfly settled on the pole, wings flat, the girl out of focus behind it | likely failure: An extra dragonfly appears as it lands, or it lands somewhere else; the wrong number of wings in the extreme close-up | workaround: Show the dragonfly only flying in from the left and settling, two steps; the extreme close-up follows the "red dragonfly" key image
+  clip 5 | 39–45 s | single-shot, shots [8] | first frame: from-previous-real-frame, Derived from clip 4's end frame (the dragonfly's position follows it) | end frame: Her hand back on her knee, the dragonfly still on the pole | likely failure: The wrong number of fingers; the hand rises in the wrong direction | workaround: The hand only rises, stops and comes down, three steps, touching nothing
+  clip 6 | 45–60 s | multi-shot, shots [9, 10] | first frame: from-key-image, The rain has stopped and the light has changed: derive an after-rain version (puddles, low sun) from the "porch wide shot" key image, not from a real frame of the downpour | end frame: The pull-back stops: the empty porch, the net by the post, a plate of watermelon, the girl seen from behind in the yard | likely failure: The porch changes shape during the pull-back; the plate of watermelon appears out of nowhere | workaround: Grandmother walks out of the house carrying the plate and puts it down; keep the pull-back small
 
-  过　镜头秒数连着、加起来等于总长
-  过　景别、运镜、切法、音乐用的都是词表里的
-  过　每个镜头都写了看得见的画面
-  过　每个镜头都写了音效（生成时声音没写满，模型会自己补背景音乐）
-  过　第一个镜头不超过 4 秒，或写了首镜理由
-  过　超过 8 秒的镜头都写了长镜理由
-  过　镜头长度的走势对得上这个骨架，或写了节奏理由
-  过　音乐先进才能停
-  过　AI 分条：每条不超过上限、分镜合规、接法和切法对得上、顺着拍、每条有落幅
-  过　列了主图、写死了方位
+  PASS  Shot times are continuous and add up to the total length
+  PASS  Shot sizes, camera moves, cuts and music all come from the word lists
+  PASS  Every shot has a picture that can be seen
+  PASS  Every shot has its sound effects written (if the sound is not fully written, the model adds background music on its own)
+  PASS  The first shot is no longer than 4 seconds, or has a first_shot_reason
+  PASS  Every shot over 8 seconds has a long_shot_reason
+  PASS  Shot lengths follow this skeleton's rhythm trend, or a rhythm_reason is written
+  PASS  Music comes in before it stops
+  PASS  AI clips: none over the limit, multi-shot clips within the rules, joins match the cuts, shot in order, every clip has an end frame
+  PASS  Key images listed and screen geography fixed
 
-提醒（不拦，自己看）：
-  · 第 1 条—小道具：小道具大小不对、每条长得不一样。给它一张参考图，或只在一条里出现
-  · 第 5 条—小道具：小道具大小不对、每条长得不一样。给它一张参考图，或只在一条里出现
-  · 共 6 条生成片、主图 2 张；从主图派生首帧的 2 条，从上一条真帧派生的 4 条。条数是成本的大头：先试拍最没把握的那一条，看过再拍其余
+Notes (not blocking; look for yourself):
+  · Clip 1 — Small props: Small props change size and shape from clip to clip. Give the prop a reference image, or let it appear in one clip only
+  · Clip 2 — Fast body movement: Fast movement distorts limbs. One action per clip; build speed with close shots and cutting
+  · Clip 4 — Small props: Small props change size and shape from clip to clip. Give the prop a reference image, or let it appear in one clip only
+  · Clip 5 — Small props: Small props change size and shape from clip to clip. Give the prop a reference image, or let it appear in one clip only
+  · 6 clips to generate and 2 key images in all; 2 clips take their first frame from a key image, 4 derive it from the real frames of the clip before. The number of clips is most of the cost: first try the clip you are least sure of, look at it, then shoot the rest
 
-全过（程序只查得了排得合不合规矩；好不好看还要人看）
+All passed (the program can only check that the plan follows the rules; whether it looks good takes a person)

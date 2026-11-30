@@ -1,0 +1,51 @@
+{
+ "id": "E5",
+ "name": "种与收",
+ "aliases": [
+  "铺垫与兑现",
+  "种植与回收",
+  "设置与回报"
+ ],
+ "kind": "addon",
+ "summary": "前段种入一句话或细节，后段让它以新用途回归。",
+ "originator": "通行说法",
+ "drivers": [
+  "surprise",
+  "motif"
+ ],
+ "length_range_seconds": [
+  10,
+  10800
+ ],
+ "type_tags": [
+  "drama",
+  "comedy",
+  "suspense"
+ ],
+ "suits": [
+  "人物短片",
+  "喜剧",
+  "悬疑",
+  "冒险"
+ ],
+ "not_for": "片段没有可供观众先记住、后认出的两处位置时，硬塞回收会挤掉正在进行的冲突。",
+ "how_to_compress": "60秒把种子并入自然动作，把回收并入关键行动或表态，删复述种子的台词。15秒用同一声音、动作或图形连接前后两镜，删中途复现。务必保住回收时那个细节获得的新用途或新意义。",
+ "common_mistakes": [
+  "种子太弱导致回收时观众认不出来",
+  "回收只是复读，没产生新作用或意思",
+  "临到结尾才补说角色早就会这项技能"
+ ],
+ "ai_video_notes": "最易翻车的是前后素材无法相认。留存并复用原始音频、实物参考图或动作构图。回收镜头单独生成结果，让变化集中在意义上，保留至少一个完全相同的可识别特征。",
+ "related": "最像E3契诃夫的枪。E5能回收语句、技能或情感承诺，E3首先追问被特意强调的元素是否兑现了它引起的期待。",
+ "sources": [
+  {
+   "title": "《淡入：编剧基础指南》（FADE IN: A Guide to Screenwriting Basics）第7章《操控时间》（Manipulating Time），铺垫与兑现小节（Set-Up/Payoff）",
+   "checked": true
+  },
+  {
+   "title": "《预料意外：《惊魂记》（Psycho，1960）与铺垫和兑现的类型》（Expect the Unexpected: Psycho and the Types of Planting and Payoff）",
+   "url": "https://people.uncw.edu/berlinert/research/documents/BerlinerExpecttheExpectedStyle53.1.pdf",
+   "checked": true
+  }
+ ]
+}

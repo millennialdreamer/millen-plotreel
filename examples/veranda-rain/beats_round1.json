@@ -1,0 +1,74 @@
+{
+ "idea": "Summer, the porch of grandmother's house: a thunderstorm traps a little girl who wants to catch a dragonfly; the dragonfly comes to her by itself, and she lets it be",
+ "seconds": 60,
+ "types": [
+  "no-dialogue"
+ ],
+ "feeling": "quiet, with a breath of relief at the end",
+ "skeleton": "C1",
+ "skeleton_name": "Qi-cheng-zhuan-he (setup, development, turn, conclusion)",
+ "addons": [],
+ "opening_question": "She grips a butterfly net and has one foot off the porch, reaching for a dragonfly, when the rain hits: will she catch it today?",
+ "ending_answer": "The rain stops; she runs barefoot into the yard after the dragonfly, the net left on the porch: she does not catch it",
+ "beats": [
+  {
+   "name": "Qi (setup)",
+   "start": 0,
+   "end": 8,
+   "should_achieve": "Lets the audience identify the characters, the setting and the initial situation.",
+   "reference": "For the Birds (2000): Small birds land on the wire one after another, squabbling over places.",
+   "picture": "A girl grips a butterfly net, steps one foot off the porch and reaches the net toward a red dragonfly resting on the grass; a raindrop smacks the net, the dragonfly flies off, the sky darkens, and she pulls her foot back onto the porch",
+   "link": "opening",
+   "setups": [
+    "butterfly net",
+    "red dragonfly"
+   ],
+   "payoffs": []
+  },
+  {
+   "name": "Cheng (development)",
+   "start": 8,
+   "end": 25,
+   "should_achieve": "Carries the original situation forward so the audience forms an expectation.",
+   "reference": "For the Birds (2000): The small birds first mock the big bird. After it lands on the wire, two small birds peck at its toes.",
+   "picture": "Rain pours down, the yard goes white; grandmother runs out bent over to take in the sheets; the girl sits on the edge of the porch hugging the net; lightning, a crack of thunder, she covers her ears, her eyes still on where the dragonfly flew",
+   "link": "but",
+   "setups": [],
+   "payoffs": []
+  },
+  {
+   "name": "Zhuan (turn)",
+   "start": 25,
+   "end": 45,
+   "should_achieve": "Rewrites the earlier expectation with a new development.",
+   "reference": "For the Birds (2000): The big bird's last toe comes off the wire; the wire snaps back and flings the small birds into the sky.",
+   "picture": "The red dragonfly, soaked and lurching, flies in under the eaves and lands on the bamboo pole of the net in her lap, right by the rim; she holds her breath and slowly raises the net above it (one flick and it is caught), stops, then gently moves the net away behind her and only leans in to watch it shake the water off its wings",
+   "link": "but",
+   "setups": [],
+   "payoffs": [
+    "butterfly net",
+    "red dragonfly"
+   ]
+  },
+  {
+   "name": "He (conclusion)",
+   "start": 45,
+   "end": 60,
+   "should_achieve": "Pays off the turn and returns to the original relationship between the characters.",
+   "reference": "For the Birds (2000): When the small birds fall back, they have lost all their feathers and are mocked in turn by the big bird.",
+   "picture": "The rain stops, low sun slants into the yard, the dragonfly takes off; the girl steps barefoot into a puddle following it with her eyes; the net leans against a porch post, untouched, and grandmother sets a plate of watermelon down beside it",
+   "link": "therefore",
+   "setups": [],
+   "payoffs": []
+  }
+ ],
+ "merged_or_dropped": [],
+ "left_for_next_episode": [],
+ "departs_from_idea": "no",
+ "reference_shots": {},
+ "how_to_fill": "Write in picture what the audience can really see and hear. For link, fill in only but/therefore (rhythm-and-mood and motif structures may also use variation/faster/slower/pause). setups = what this beat plants; payoffs = what this beat uses of what was planted earlier. Anything deliberately left to pay off in the next episode goes into left_for_next_episode. A beat that is merged or dropped is written as {\"beat\": beat name, \"reason\": …}; when two beats become one, register the beat that was merged away too. Seconds may be changed, but they must stay continuous and add up to the total seconds. should_achieve, reference and how_to_fill are hints; you do not need to edit them.",
+ "notes": [
+  "Beats that must not be dropped: Zhuan (turn)",
+  "Common mistakes: Writing Zhuan as a change of subject with no preparation, so that He cannot call back to anything. Writing He as explanatory dialogue in place of a visible result. Mistaking the panel ratio of four-panel manga for the running-time ratio of film."
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "id": "D5",
+ "name": "倒着讲",
+ "aliases": [
+  "逆时序叙事",
+  "逆序叙事",
+  "场次倒序"
+ ],
+ "kind": "skeleton",
+ "summary": "按从结果到起因的顺序排场次，让每段揭开上段前因。",
+ "originator": "通行说法。克里斯托弗·诺兰（Christopher Nolan）在2001年采访中解释了《记忆碎片》（Memento，2000）的双向时序设计。",
+ "drivers": [
+  "surprise",
+  "desire"
+ ],
+ "length_range_seconds": [
+  20,
+  9000
+ ],
+ "type_tags": [
+  "suspense"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "悬疑",
+  "心理惊悚",
+  "犯罪",
+  "人物悲剧"
+ ],
+ "not_for": "每往前一场仅补一条履历，无法改变观众对后果、人物或责任的看法。",
+ "rhythm_trend": "free",
+ "first_shot_max_seconds": 3,
+ "beats": [
+  {
+   "name": "以时序终点开场",
+   "position": null,
+   "function": "先公布主行动的结果，悬置原因。节拍顺序取自导演访谈和影片梗概中的开场、交替和汇合。",
+   "example": {
+    "film": "《记忆碎片》（Memento，2000）",
+    "what_happens": "片头用倒放的拍立得照片和枪击画面展示泰迪的死亡。",
+    "source_url": "https://catalog.afi.com/Film/53928-MEMENTO",
+    "check_note": "改了：删去人物英文名"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "extreme-close-up"
+    ],
+    "camera": "pull-out",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     3
+    ],
+    "pause": false,
+    "sfx": "相机快门",
+    "ai_failure": "倒放物理细节不可信",
+    "ai_workaround": "拍静物倒放，单条5-15秒",
+    "why": "先给结果的冲击形象，同时扣住观众追问原因。",
+    "basis": "From the Sundance Archives: How Well Do You Remember ‘Memento’?"
+   }
+  },
+  {
+   "name": "顺序黑白段与倒序彩色段交替",
+   "position": null,
+   "function": "给观众一个顺向参照，同时让彩色段逐次补出较晚事件的前因。",
+   "example": {
+    "film": "《记忆碎片》（Memento，2000）",
+    "what_happens": "开场后黑白段切到伦纳德的旅馆房间，彩色段补出他拆信看见泰迪驾照复印件。",
+    "source_url": "https://catalog.afi.com/Film/53928-MEMENTO",
+    "check_note": "改了：把车牌查询结果具体写成信封里的泰迪驾照复印件"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     6
+    ],
+    "pause": false,
+    "sfx": "电话忙音",
+    "ai_failure": "黑白彩色时间线视觉区分不足",
+    "ai_workaround": "两线分开生成，各条5-15秒",
+    "why": "每次交替都给顺向参照，再让彩色段补出更早原因。",
+    "basis": "Masterclass: I AM Christopher Nolan — I AM FILM"
+   }
+  },
+  {
+   "name": "两股叙述汇合",
+   "position": null,
+   "function": "揭开倒序主线的因果起点，迫使观众重判开场。",
+   "example": {
+    "film": "《记忆碎片》（Memento，2000）",
+    "what_happens": "吉米尸体的拍立得照片显影时转为彩色，伦纳德把泰迪的车牌记作追查线索。",
+    "source_url": "https://en.wikipedia.org/wiki/Memento_(film)",
+    "check_note": "改了：明确黑白转彩色发生在拍立得照片显影时"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "match-cut",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     3,
+     7
+    ],
+    "pause": true,
+    "sfx": "录音带咔嗒",
+    "ai_failure": "运动镜头接末帧会断速",
+    "ai_workaround": "静止末帧接，单条5-15秒",
+    "why": "两条时间线在重复意象上相接，迫使观众重判开场。",
+    "basis": "From the Sundance Archives: How Well Do You Remember ‘Memento’?"
+   }
+  }
+ ],
+ "how_to_compress": "60秒只排结果、直接诱因、最早选择三段，复用一个动作或道具当接缝。15秒保留同样的三段各一个画面，可删《记忆碎片》式的顺行副线。绝不能删能重新解释开场结果的起因。",
+ "common_mistakes": [
+  "把逆序写成所有动作倒放",
+  "回跳间距没有参照，观众无法判断哪段更早",
+  "结尾只公布最早的日期，没有补出能改变理解的原因"
+ ],
+ "ai_video_notes": "最容易栽在两个逆序片段的接缝。先按故事时间列清关键物状态并生成关键画面，再逆序剪辑；相邻场次复用边界动作、上一帧或特写。",
+ "related": "D1 倒叙。D1 可以一次回到过去后顺讲，D5 的主线持续由后往前拆解。",
+ "sources": [
+  {
+   "title": "《编剧与导演克里斯托弗·诺兰》（Screen Writer and Director Christopher Nolan）访谈",
+   "url": "https://freshairarchive.org/segments/screen-writer-and-director-christopher-nolan",
+   "checked": true
+  },
+  {
+   "title": "美国电影学会《记忆碎片》（Memento）影片梗概",
+   "url": "https://catalog.afi.com/Film/53928-MEMENTO",
+   "checked": true
+  },
+  {
+   "title": "圣丹斯档案《你还记得多少〈记忆碎片〉？》（From the Sundance Archives: How Well Do You Remember ‘Memento’?）",
+   "url": "https://www.sundance.org/blogs/from-the-sundance-archives-how-well-do-you-remember-memento-3/",
+   "checked": true
+  },
+  {
+   "title": "《记忆碎片》（Memento）剧情条目",
+   "url": "https://en.wikipedia.org/wiki/Memento_(film)#Plot",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "Masterclass: I AM Christopher Nolan — I AM FILM",
+   "url": "https://iamfilm.org/press/iamchristophernolan"
+  },
+  {
+   "title": "From the Sundance Archives: How Well Do You Remember ‘Memento’?",
+   "url": "https://www.sundance.org/blogs/from-the-sundance-archives-how-well-do-you-remember-memento-3/"
+  }
+ ]
+}

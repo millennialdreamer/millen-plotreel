@@ -1,18 +1,17 @@
-成片 60.0 秒（计划 60 秒）· 量到 10 个镜头 · 平均 6.0 秒一个 · 第一次切在 3.0 秒
+Video: 60.0 s (plan: 60 s) · 10 shots measured · average 6.0 s per shot · first cut at 3.0 s
 
-  拍　　　　计划　　　实际镜头数/均长　这一拍开头最近的真切点
-  起          0–8   秒　2 个 / 4.0 秒（计划 2 个）　—
-  承          8–25  秒　3 个 / 5.7 秒（计划 3 个）　8.0 秒（差 +0.0）
-  转         25–45  秒　2 个 / 10.0 秒（计划 3 个）　25.0 秒（差 +0.0）
-  合         45–60  秒　3 个 / 5.0 秒（计划 2 个）　45.0 秒（差 +0.0）
+  beat                plan       measured shots / average length   nearest real cut to the start of this beat
+  Qi (setup)            0–8   s   2 shots / 4.0 s (planned: 2)   —
+  Cheng (development)   8–25  s   3 shots / 5.7 s (planned: 3)   8.0 s (+0.0 off)
+  Zhuan (turn)         25–45  s   2 shots / 10.0 s (planned: 3)   25.0 s (+0.0 off)
+  He (conclusion)      45–60  s   3 shots / 5.0 s (planned: 2)   45.0 s (+0.0 off)
 
-  对不上　最长一段不切：31.0–45.0 秒，共 14.0 秒，比计划里最长的镜头（8 秒）长出不少
-  对不上　50.02–51.01 秒没有声音，计划里这儿没安排停：多半是两条之间环境声断了
+  MISMATCH  Longest stretch without a cut: 31.0–45.0 s, 14.0 s in all, well over the longest shot in the plan (8 s)
+  MISMATCH  No sound from 50.02 to 51.01 s; the plan does not stop the sound here: most likely the ambience dropped out between two clips
 
-提醒（不拦，自己看）：
-  · 拍里面计划要切、片里没切到的：第 8 镜（39 秒）
-  · 片里多出来、计划里没有的切点：56.0 秒（生成片中段自己切了一刀也会出现在这里，逐个看）
-  · 叠化这类慢转场程序量不准，自己看一眼：45 秒
-  · 24.52–25.31 秒没有声音（计划里这儿本来就停）
+Notes (not blocking, look yourself):
+  · Cuts planned inside a beat but not found in the video: shot 8 (39 s)
+  · Cuts in the video that the plan does not have: 56.0 s (a generated clip that cut by itself midway also shows up here; check each one)
+  · The program cannot measure slow transitions such as dissolves; look at these yourself: 45 s
 
-2 处对不上（程序只量切点、长度、静音；画面里拍没拍出要的东西，还得整条看）
+2 mismatch(es) (the program only measures cuts, length and silence; whether the picture shows what you wanted still needs a full viewing)

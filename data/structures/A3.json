@@ -1,435 +1,435 @@
 {
- "编号": "A3",
- "名": "英雄之旅12步",
- "别名": [
-  "沃格勒英雄之旅（Vogler’s Hero’s Journey）"
+ "id": "A3",
+ "name": "The Hero's Journey (12 Stages)",
+ "aliases": [
+  "Vogler’s Hero’s Journey"
  ],
- "种类": "骨架",
- "一句话": "把离开、试炼、带着所得归来压成12个神话阶段。",
- "提出者": "克里斯托弗·沃格勒（Christopher Vogler），1992；改写约瑟夫·坎贝尔（Joseph Campbell）1949年的原型理论",
- "推动": [
-  "欲望",
-  "冲突"
+ "kind": "skeleton",
+ "summary": "Compresses departure, trials and return with a gain into 12 mythic stages.",
+ "originator": "Christopher Vogler, 1992; adapted from Joseph Campbell's 1949 archetype theory",
+ "drivers": [
+  "desire",
+  "conflict"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   600,
   9000
  ],
- "类型标签": [
-  "戏"
+ "type_tags": [
+  "drama"
  ],
- "类型已校": true,
- "适合类型": [
-  "冒险",
-  "奇幻",
-  "成长",
-  "动作"
+ "types_reviewed": true,
+ "suits": [
+  "adventure",
+  "fantasy",
+  "coming-of-age",
+  "action"
  ],
- "不适合": "主角不变、无“归来”价值或以群像/日常观察为核心的故事；硬套会神话化一切。",
- "节奏走势": "先长后短",
- "首镜最长秒": 3,
- "节拍": [
+ "not_for": "Stories where the protagonist does not change, where a “return” has no value, or which centre on an ensemble or on observing everyday life; forcing it onto them mythologises everything.",
+ "rhythm_trend": "long-then-short",
+ "first_shot_max_seconds": 3,
+ "beats": [
   {
-   "名": "日常世界（Ordinary World）",
-   "位置": null,
-   "作用": "建立英雄尚未改变的常态。",
-   "例子": {
-    "片": "《星球大战：新希望》（Star Wars，1977）",
-    "发生了什么": "卢克在塔图因的农场生活。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "原样保留"
+   "name": "Ordinary World",
+   "position": null,
+   "function": "Establish the hero's unchanged normal state.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "Luke lives on the farm on Tatooine.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "中景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
     ],
-    "运镜": "移",
-    "进切法": "开场",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "track",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": false,
-    "音效": "日常钟声",
-    "AI易错": "5-15秒；环境细节与人物服装跳变",
-    "AI绕法": "锁定妆图；定妆图锁服装，建立固定场景参考",
-    "为什么": "以平稳空间展示尚未改变的生活尺度。",
-    "依据": "Christopher Vogler《作家之旅》：英雄之旅十二阶段"
+    "pause": false,
+    "sfx": "everyday bell chime",
+    "ai_failure": "5-15 seconds; environment details and costume jump",
+    "ai_workaround": "Lock the look reference; the look reference locks costume, and a fixed scene reference is set up",
+    "why": "A steady space shows the scale of the life that has not yet changed.",
+    "basis": "Christopher Vogler, The Writer’s Journey: the twelve stages of the Hero’s Journey"
    }
   },
   {
-   "名": "冒险召唤（Call to Adventure）",
-   "位置": null,
-   "作用": "让新目标进入视野。",
-   "例子": {
-    "片": "《星球大战：新希望》（Star Wars，1977）",
-    "发生了什么": "卢克发现莉娅请求欧比旺援助的录影讯息。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "改了：明确召唤进入卢克视野，而非莉娅直接召唤欧比旺"
+   "name": "Call to Adventure",
+   "position": null,
+   "function": "Bring a new goal into view.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "Luke discovers the recorded message in which Leia asks Obi-Wan for help.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "changed: makes explicit that the call enters Luke's view, rather than Leia calling Obi-Wan directly"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
     ],
-    "运镜": "推",
-    "进切法": "声音先入",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "sound-leads",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      3
     ],
-    "停顿": false,
-    "音效": "手机震动",
-    "AI易错": "5-15秒；屏幕文字乱码",
-    "AI绕法": "锁定妆图；屏幕只呈光块，信息用后期字幕",
-    "为什么": "先听到召唤，再推近目标物，明确新方向。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "phone vibration",
+    "ai_failure": "5-15 seconds; on-screen text turns to gibberish",
+    "ai_workaround": "Lock the look reference; show the screen only as a block of light and put the information in post-production subtitles",
+    "why": "Hear the call first, then push in on the target object, making the new direction clear.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "拒绝召唤（Refusal of the Call）",
-   "位置": null,
-   "作用": "显露恐惧和离开的代价。",
-   "例子": {
-    "片": "《星球大战：新希望》（Star Wars，1977）",
-    "发生了什么": "卢克说自己不能离开叔叔婶婶。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "原样保留"
+   "name": "Refusal of the Call",
+   "position": null,
+   "function": "Reveal fear and the cost of leaving.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "Luke says he cannot leave his aunt and uncle.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "拉",
-    "进切法": "硬切",
-    "音乐": "骤停",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "pull-out",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": true,
-    "音效": "手机震动停止",
-    "AI易错": "5-15秒；表情跳变显得不连贯",
-    "AI绕法": "锁定妆图；静止落幅接同一角度的眼神回避",
-    "为什么": "拉远和静音让拒绝看起来是退缩而非单纯停步。",
-    "依据": "Christopher Vogler《作家之旅》：英雄之旅十二阶段"
+    "pause": true,
+    "sfx": "phone vibration stops",
+    "ai_failure": "5-15 seconds; expression jumps make the shot look incoherent",
+    "ai_workaround": "Lock the look reference; a still final frame, then the same angle on averted eyes",
+    "why": "Pulling back and silencing the music make the refusal look like a retreat rather than a mere pause.",
+    "basis": "Christopher Vogler, The Writer’s Journey: the twelve stages of the Hero’s Journey"
    }
   },
   {
-   "名": "遇见导师（Meeting with the Mentor）",
-   "位置": null,
-   "作用": "给主角知识、工具或勇气。",
-   "例子": {
-    "片": "《星球大战：新希望》（Star Wars，1977）",
-    "发生了什么": "欧比旺交给卢克父亲的光剑，并讲述原力。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "原样保留"
+   "name": "Meeting with the Mentor",
+   "position": null,
+   "function": "Give the protagonist knowledge, tools or courage.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "Obi-Wan gives Luke his father's lightsaber and tells him about the Force.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
     ],
-    "运镜": "固定",
-    "进切法": "声音先入",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": false,
-    "音效": "工具放桌声",
-    "AI易错": "5-15秒；交接物品时手指畸形",
-    "AI绕法": "锁定妆图；分镜拍桌面工具与导师反应，不拍递接",
-    "为什么": "用示范与工具呈现帮助，避开解释性对话堆叠。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "tool set down on a table",
+    "ai_failure": "5-15 seconds; fingers deform when an object is handed over",
+    "ai_workaround": "Lock the look reference; split into shots of the tool on the table and the mentor's reaction, and do not film the handover",
+    "why": "Show help through demonstration and tools, avoiding a pile of explanatory dialogue.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "跨越第一道门槛（Crossing the Threshold）",
-   "位置": null,
-   "作用": "不可逆地进入特殊世界。",
-   "例子": {
-    "片": "《星球大战：新希望》（Star Wars，1977）",
-    "发生了什么": "卢克离开被焚毁的农场，随欧比旺前往莫斯艾斯利。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "原样保留"
+   "name": "Crossing the Threshold",
+   "position": null,
+   "function": "Enter the special world irreversibly.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "Luke leaves the burned-out farm and follows Obi-Wan to Mos Eisley.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "中景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
     ],
-    "运镜": "跟",
-    "进切法": "匹配剪辑",
-    "音乐": "推高",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "match-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      2,
      3
     ],
-    "停顿": false,
-    "音效": "脚步落地",
-    "AI易错": "5-15秒；跨门连续动作中间自切",
-    "AI绕法": "锁定妆图；用视频续写保持运动方向与环境声",
-    "为什么": "在动作中匹配切点，明确进入新世界而不丢动能。",
-    "依据": "卡雷尔·赖兹《电影剪辑技巧》：选择与强调动作"
+    "pause": false,
+    "sfx": "footsteps landing",
+    "ai_failure": "5-15 seconds; the model cuts by itself in the middle of a continuous action through a doorway",
+    "ai_workaround": "Lock the look reference; use video extension to keep motion direction and ambient sound",
+    "why": "Matching the cut on action makes the entry into the new world clear without losing momentum.",
+    "basis": "Karel Reisz, Technique of Film Editing: selecting and emphasizing action"
    }
   },
   {
-   "名": "试炼、盟友、敌人（Tests, Allies, Enemies）",
-   "位置": null,
-   "作用": "以连续试炼教会新世界规则。",
-   "例子": {
-    "片": "《星球大战：新希望》（Star Wars，1977）",
-    "发生了什么": "卢克结识韩和丘巴卡，并在酒馆遭人挑衅。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "原样保留"
+   "name": "Tests, Allies, Enemies",
+   "position": null,
+   "function": "Teach the rules of the new world through a series of trials.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "Luke meets Han and Chewbacca, and is provoked in the cantina.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
     ],
-    "运镜": "手持",
-    "进切法": "跳切",
-    "音乐": "推高",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "handheld",
+    "cut_in": "jump-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1,
      3
     ],
-    "停顿": false,
-    "音效": "短促喘息",
-    "AI易错": "5-15秒；多人同框肢体脸部串位",
-    "AI绕法": "锁定妆图；盟友敌人分开生成，用反应镜头拼接",
-    "为什么": "用短镜头连续试错，让新规则通过结果而非说明被学会。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "short, sharp breaths",
+    "ai_failure": "5-15 seconds; limbs and faces swap between people sharing the frame",
+    "ai_workaround": "Lock the look reference; generate allies and enemies separately and join them with reaction shots",
+    "why": "Short shots chain trial and error so the new rules are learned through results rather than explanation.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "接近最深洞穴（Approach to the Inmost Cave）",
-   "位置": null,
-   "作用": "逼近核心危险并准备深入。",
-   "例子": {
-    "片": "《星球大战：新希望》（Star Wars，1977）",
-    "发生了什么": "千年隼被牵引光束拖进死星，众人潜入其中。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "原样保留"
+   "name": "Approach to the Inmost Cave",
+   "position": null,
+   "function": "Close in on the core danger and prepare to go deeper.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "The Millennium Falcon is pulled into the Death Star by a tractor beam, and the group sneaks inside.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "远景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "wide",
+     "medium-close"
     ],
-    "运镜": "推",
-    "进切法": "叠化",
-    "音乐": "铺",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "dissolve",
+    "music": "bed",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": false,
-    "音效": "低频风声",
-    "AI易错": "5-15秒；推进速度前后不一致",
-    "AI绕法": "锁定妆图；同一推进用视频续写，不用静帧拼运动",
-    "为什么": "缓慢推进危险中心，先拉高预期再进入考验。",
-    "依据": "Christopher Vogler《作家之旅》：英雄之旅十二阶段"
+    "pause": false,
+    "sfx": "low-frequency wind",
+    "ai_failure": "5-15 seconds; push-in speed is inconsistent from start to end",
+    "ai_workaround": "Lock the look reference; use video extension for the same push-in, and do not build motion from stills",
+    "why": "A slow push toward the centre of danger raises expectation before the test begins.",
+    "basis": "Christopher Vogler, The Writer’s Journey: the twelve stages of the Hero’s Journey"
    }
   },
   {
-   "名": "严酷考验（Ordeal）",
-   "位置": null,
-   "作用": "用象征性死亡/重生考验英雄。",
-   "例子": {
-    "片": "《星球大战：新希望》（Star Wars，1977）",
-    "发生了什么": "欧比旺与维达决斗后消失，卢克目睹导师“死亡”。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "原样保留"
+   "name": "Ordeal",
+   "position": null,
+   "function": "Test the hero with a symbolic death and rebirth.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "After duelling Vader, Obi-Wan vanishes, and Luke witnesses his mentor's “death”.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "大特写"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "extreme-close-up"
     ],
-    "运镜": "手持",
-    "进切法": "硬切",
-    "音乐": "骤停",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "handheld",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1,
      3
     ],
-    "停顿": true,
-    "音效": "重击后耳鸣",
-    "AI易错": "5-15秒；打斗与肢体接触不可信",
-    "AI绕法": "锁定妆图；拍受击反应、落地物件，不生成身体碰撞",
-    "为什么": "省略危险动作本身，切到冲击后的反应强化生死感。",
-    "依据": "卡雷尔·赖兹《电影剪辑技巧》：选择与强调动作"
+    "pause": true,
+    "sfx": "ringing in the ears after a heavy blow",
+    "ai_failure": "5-15 seconds; fights and body contact are unconvincing",
+    "ai_workaround": "Lock the look reference; film reactions to the hit and objects landing, and do not generate body collisions",
+    "why": "Omit the dangerous action itself and cut to the reaction after impact to strengthen the sense of life and death.",
+    "basis": "Karel Reisz, Technique of Film Editing: selecting and emphasizing action"
    }
   },
   {
-   "名": "奖赏（Reward）",
-   "位置": null,
-   "作用": "英雄取得宝物、知识或关系成果。",
-   "例子": {
-    "片": "《星球大战：新希望》（Star Wars，1977）",
-    "发生了什么": "卢克一行救出莉娅并逃离死星。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "原样保留"
+   "name": "Reward",
+   "position": null,
+   "function": "The hero gains a treasure, knowledge or a relationship.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "Luke and his companions rescue Leia and escape the Death Star.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
     ],
-    "运镜": "拉",
-    "进切法": "声音先入",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
-     2,
-     4
-    ],
-    "停顿": false,
-    "音效": "锁扣弹开",
-    "AI易错": "5-15秒；奖赏物件外形变化",
-    "AI绕法": "锁定妆图；单独生成物件静物，前后保持同一参考图",
-    "为什么": "先听见解锁，再揭示所得，让释放感有明确落点。",
-    "依据": "Christopher Vogler《作家之旅》：英雄之旅十二阶段"
-   }
-  },
-  {
-   "名": "归途（The Road Back）",
-   "位置": null,
-   "作用": "让所得带来回返压力或新的追击。",
-   "例子": {
-    "片": "《星球大战：新希望》（Star Wars，1977）",
-    "发生了什么": "他们回到反抗军基地，发现帝国借追踪器找到了基地。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "原样保留"
-   },
-   "制作": {
-    "景别": [
-     "全景",
-     "中景"
-    ],
-    "运镜": "跟",
-    "进切法": "硬切",
-    "音乐": "铺",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "pull-out",
+    "cut_in": "sound-leads",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": false,
-    "音效": "远处追逐声",
-    "AI易错": "5-15秒；运动方向或环境声突然断层",
-    "AI绕法": "锁定妆图；追行镜头以视频续写接，不用末帧连接移动镜",
-    "为什么": "将归返变成继续承压的行动，避免奖赏后情绪泄力。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "latch snapping open",
+    "ai_failure": "5-15 seconds; the reward object changes shape",
+    "ai_workaround": "Lock the look reference; generate the object as a separate still life and keep the same reference image throughout",
+    "why": "Hear the unlocking first, then reveal what was gained, giving the release a clear landing point.",
+    "basis": "Christopher Vogler, The Writer’s Journey: the twelve stages of the Hero’s Journey"
    }
   },
   {
-   "名": "复活（Resurrection）",
-   "位置": null,
-   "作用": "在高潮做最后一次、代价更高的考验。",
-   "例子": {
-    "片": "《星球大战：新希望》（Star Wars，1977）",
-    "发生了什么": "卢克在死星战壕关闭瞄准电脑，凭原力完成一击。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "原样保留"
+   "name": "The Road Back",
+   "position": null,
+   "function": "Let what was gained bring pressure to return, or a new pursuit.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "They return to the Rebel base and find that the Empire has used a tracking device to locate it.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
     ],
-    "运镜": "推",
-    "进切法": "匹配剪辑",
-    "音乐": "推高",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "distant chase sounds",
+    "ai_failure": "5-15 seconds; sudden break in motion direction or ambient sound",
+    "ai_workaround": "Lock the look reference; join chase shots by video extension, and do not join moving shots by last frame",
+    "why": "Turn the return into action that keeps up the pressure, avoiding an emotional drop after the reward.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Resurrection",
+   "position": null,
+   "function": "Stage one last test at the climax, at a higher cost.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "In the Death Star trench, Luke switches off his targeting computer and makes the shot with the Force.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "kept as is"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "match-cut",
+    "music": "lift",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      1,
      3
     ],
-    "停顿": true,
-    "音效": "心跳后吸气",
-    "AI易错": "5-15秒；移动中硬接造成速度跳变",
-    "AI绕法": "锁定妆图；先落幅静止，再以末帧接反应特写",
-    "为什么": "以熟悉动作的再次出现证明主角已能承受更高代价。",
-    "依据": "Christopher Vogler《作家之旅》：英雄之旅十二阶段"
+    "pause": true,
+    "sfx": "heartbeat, then an inhale",
+    "ai_failure": "5-15 seconds; forcing a join mid-movement causes a speed jump",
+    "ai_workaround": "Lock the look reference; end on a still landing first, then join the reaction close-up from the last frame",
+    "why": "The reappearance of a familiar action proves the protagonist can now bear a higher cost.",
+    "basis": "Christopher Vogler, The Writer’s Journey: the twelve stages of the Hero’s Journey"
    }
   },
   {
-   "名": "带着灵药归来（Return with the Elixir）",
-   "位置": null,
-   "作用": "让改变或所得惠及原世界。",
-   "例子": {
-    "片": "《星球大战：新希望》（Star Wars，1977）",
-    "发生了什么": "死星毁灭后，反抗军在颁奖礼表彰卢克和韩。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "原样保留"
+   "name": "Return with the Elixir",
+   "position": null,
+   "function": "Let the change or the gain benefit the original world.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "After the Death Star is destroyed, the Rebels honour Luke and Han at an award ceremony.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "匹配剪辑",
-    "音乐": "收",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "out",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": false,
-    "音效": "熟悉环境声复现",
-    "AI易错": "5-15秒；首尾人物构图和道具不一致",
-    "AI绕法": "锁定妆图；复用日常世界构图，静止落幅接镜",
-    "为什么": "用回归构图展示所得如何改变原世界。",
-    "依据": "Christopher Vogler《作家之旅》：英雄之旅十二阶段"
+    "pause": false,
+    "sfx": "familiar ambient sound returns",
+    "ai_failure": "5-15 seconds; figure composition and props differ between first and last shots",
+    "ai_workaround": "Lock the look reference; reuse the Ordinary World composition and join on a still landing",
+    "why": "A returning composition shows how what was gained has changed the original world.",
+    "basis": "Christopher Vogler, The Writer’s Journey: the twelve stages of the Hero’s Journey"
    }
   }
  ],
- "短片怎么压": "60秒合并“召唤/拒绝/导师”为一次选择，合并试炼与洞穴，合并奖赏/归途；15秒用“日常缺口—跨门槛—严酷考验—带回改变”。绝不能删跨门槛或最后改变。",
- "常见用错": [
-  "把坎贝尔17段与沃格勒12段混写",
-  "让导师替主角解决高潮",
-  "把每位配角硬贴一种原型"
+ "how_to_compress": "At 60 seconds, merge “Call to Adventure / Refusal of the Call / Meeting with the Mentor” into a single choice, merge Tests, Allies, Enemies with Approach to the Inmost Cave, and merge Reward with The Road Back; at 15 seconds use “a gap in the Ordinary World — Crossing the Threshold — Ordeal — return with the change”. Never cut Crossing the Threshold or the final change.",
+ "common_mistakes": [
+  "Mixing Campbell's 17 stages with Vogler's 12",
+  "Letting the mentor solve the climax for the protagonist",
+  "Forcing an archetype label onto every supporting character"
  ],
- "AI视频要注意": "最易在试炼段加入过多角色，导致外形和阵营混乱；限制为一位盟友、一位对手，用色彩和固定服装区分，并拆分关键考验。",
- "和谁像": "最像故事圈；故事圈是哈蒙把神话旅程压为八步的可重复剧集工具，英雄之旅保留导师、门槛与归来等神话功能。",
- "出处": [
+ "ai_video_notes": "Tests, Allies, Enemies most easily takes on too many characters, muddling looks and allegiances; limit it to one ally and one opponent, tell them apart by colour and fixed costume, and split up the key test.",
+ "related": "Closest to Story Circle; Story Circle is Dan Harmon's repeatable episodic tool that compresses the mythic journey into eight steps, while the Hero's Journey keeps mythic functions such as mentor, threshold and return.",
+ "sources": [
   {
-   "标题": "《作家的旅程：作家神话结构》（The Writer’s Journey: Mythic Structure for Writers）",
-   "网址": "https://www.mccc.edu/~voorhees/dma135/Vogler_Practical_Guide.pdf",
-   "核对过": true
+   "title": "The Writer’s Journey: Mythic Structure for Writers",
+   "url": "https://www.mccc.edu/~voorhees/dma135/Vogler_Practical_Guide.pdf",
+   "checked": true
   },
   {
-   "标题": "Hero's journey",
-   "网址": "https://en.wikipedia.org/wiki/Hero%27s_journey",
-   "核对过": true
+   "title": "Hero's journey",
+   "url": "https://en.wikipedia.org/wiki/Hero%27s_journey",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "Christopher Vogler《作家之旅》：英雄之旅十二阶段",
-   "网址": "https://www.mccc.edu/~voorhees/dma135/Vogler_Practical_Guide.pdf"
+   "title": "Christopher Vogler, The Writer’s Journey: the twelve stages of the Hero’s Journey",
+   "url": "https://www.mccc.edu/~voorhees/dma135/Vogler_Practical_Guide.pdf"
   },
   {
-   "标题": "卡雷尔·赖兹《电影剪辑技巧》：选择与强调动作",
-   "网址": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf"
+   "title": "Karel Reisz, Technique of Film Editing: selecting and emphasizing action",
+   "url": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf"
   }
  ]
 }

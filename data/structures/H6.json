@@ -1,49 +1,49 @@
 {
- "编号": "H6",
- "名": "类型契约",
- "别名": [
+ "id": "H6",
+ "name": "Genre Contract",
+ "aliases": [
   "genre contract",
-  "类型承诺",
-  "观众期待"
+  "Genre promise",
+  "Audience expectation"
  ],
- "种类": "加料",
- "一句话": "先许诺类型快感，再以熟悉加新意的方式兑现。",
- "提出者": "史蒂夫·尼尔（Steve Neale，1980）等类型研究通行说法",
- "推动": [
-  "母题",
-  "节奏情绪"
+ "kind": "addon",
+ "summary": "Promise the genre's pleasure first, then deliver it in a way that mixes the familiar with something new.",
+ "originator": "Steve Neale (1980) and common usage in genre studies",
+ "drivers": [
+  "motif",
+  "rhythm-mood"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   5,
   10800
  ],
- "类型标签": [
-  "短剧"
+ "type_tags": [
+  "short-drama"
  ],
- "适合类型": [
-  "所有类型片",
-  "预告片",
-  "系列内容"
+ "suits": [
+  "all genre films",
+  "trailers",
+  "serial content"
  ],
- "不适合": "作者刻意要让观众无类型预设且能接受高流失时；否则违约会被误读为失手。",
- "短片怎么压": "60秒在首10秒给类型信号，中段至少一次兑现，结尾给变体；15秒首镜即信号、末镜即兑现。绝不能删的是可识别的类型承诺。",
- "常见用错": [
-  "只复制陈词滥调而无新意",
-  "故意反类型却没先建立契约",
-  "用海报/标签承诺与正片不同的体验"
+ "not_for": "When the author deliberately wants an audience with no genre presumptions and can accept high drop-off; otherwise breaking the contract will be misread as a failure.",
+ "how_to_compress": "60 seconds: give the genre signal in the first 10 seconds, at least one payoff in the middle, and a variation at the end; 15 seconds: the first shot is the signal and the last shot is the payoff. The recognisable genre promise must never be cut.",
+ "common_mistakes": [
+  "Copying only clichés with nothing new",
+  "Deliberately subverting the genre without first establishing the contract",
+  "Using the poster or label to promise an experience different from the feature"
  ],
- "AI视频要注意": "首镜的类型符号最关键：恐怖的受限空间/威胁声、爱情的关系张力、动作的目标与危险。先固定色彩、镜头语法与声效，避免模型每镜跳类型。",
- "和谁像": "H1；类型契约是观众—作品的期待关系，H1是选择并构造某种故事类型的工具。",
- "出处": [
+ "ai_video_notes": "The genre symbols in the first shot matter most: for horror, a confined space and threatening sound; for romance, tension in the relationship; for action, a goal and danger. Fix the colour, camera grammar and sound design first, so the model does not jump genre from shot to shot.",
+ "related": "H1; the genre contract is the audience–work relationship of expectation, whereas H1 is a tool for choosing and constructing a certain kind of story genre.",
+ "sources": [
   {
-   "标题": "Film/Genre",
-   "网址": "https://api.pageplace.de/preview/DT0400.9781838715809_A40384850/preview-9781838715809_A40384850.pdf",
-   "核对过": true
+   "title": "Film/Genre",
+   "url": "https://api.pageplace.de/preview/DT0400.9781838715809_A40384850/preview-9781838715809_A40384850.pdf",
+   "checked": true
   },
   {
-   "标题": "Film, Cinema, Genre: The Steve Neale Reader",
-   "网址": "https://www.jstor.org/stable/jj.28460432",
-   "核对过": false
+   "title": "Film, Cinema, Genre: The Steve Neale Reader",
+   "url": "https://www.jstor.org/stable/jj.28460432",
+   "checked": false
   }
  ]
 }

@@ -1,0 +1,139 @@
+{
+ "id": "N20",
+ "name": "落语枕—本题—落",
+ "aliases": [
+  "引谈、故事与收尾"
+ ],
+ "kind": "skeleton",
+ "summary": "先调适听众，再讲故事，以落句收束",
+ "originator": "通行说法；日本落语在江户时代形成并持续演变",
+ "drivers": [
+  "rhythm-mood",
+  "surprise"
+ ],
+ "length_range_seconds": [
+  15,
+  5400
+ ],
+ "type_tags": [
+  "drama",
+  "comedy"
+ ],
+ "suits": [
+  "口述喜剧",
+  "独角戏",
+  "角色模仿"
+ ],
+ "not_for": "复杂事件需要频繁换景时，一人多角的口述形式可能增加理解成本。",
+ "rhythm_trend": "long-then-short",
+ "first_shot_max_seconds": 3,
+ "beats": [
+  {
+   "name": "枕",
+   "position": null,
+   "function": "用闲谈或小故事解除距离，试探听众并解释必要语义。",
+   "example": null,
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     4,
+     7
+    ],
+    "pause": false,
+    "sfx": "观众轻笑",
+    "ai_failure": "口型抖动、扇子形状变化",
+    "ai_workaround": "单人对镜讲述；扇子单独入镜，锁定道具形状",
+    "why": "先以亲近闲谈建立信任和共同语境。",
+    "basis": "Keio Times：落语的枕—本题—落结构"
+   }
+  },
+  {
+   "name": "本题",
+   "position": null,
+   "function": "进入正式故事，靠角色言行推进。",
+   "example": null,
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
+    ],
+    "camera": "push-in",
+    "cut_in": "sound-leads",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "木屐踏地",
+    "ai_failure": "一镜多角色导致脸与服饰串换",
+    "ai_workaround": "单人定妆图，每角色分独立镜头；用视线剪接",
+    "why": "把听众带进故事世界，以言行推动情境变化。",
+    "basis": "剑桥大学出版社《The Comic Storytelling of Western Japan》节选"
+   }
+  },
+  {
+   "name": "落／下",
+   "position": null,
+   "function": "以巧语或认知转向结束；原传统也存在不依通常落句收尾的例外。",
+   "example": null,
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "extreme-close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": true,
+    "sfx": "扇骨啪地合拢",
+    "ai_failure": "表情夸张失真或落点提前泄露",
+    "ai_workaround": "反应只做微表情，落句同期声后置；定格落幅",
+    "why": "用认知翻转和短促落句完成笑点或余味。",
+    "basis": "Keio Times：落语的枕—本题—落结构"
+   }
+  }
+ ],
+ "how_to_compress": "60秒：枕兼作故事环境说明，本题只留一轮误解；15秒：枕压成半句，本题与落各一动作。绝不能删使落句可理解的语言前提；可删寒暄。",
+ "common_mistakes": [
+  "枕比故事还长",
+  "落句需要事后解释",
+  "误以为所有演目都是同类笑话"
+ ],
+ "ai_video_notes": "一人分饰多角时容易换脸。用同一人物的左右视线、声线与稳定标记区分角色，分镜拍摄，配音后期完成。",
+ "related": "像铺垫—笑点，但枕承担当场调适听众、解释旧词与导入演目的功能，不只是笑点的因果铺垫。",
+ "sources": [
+  {
+   "title": "落语的特点：枕、本题与收尾（芸の特徴：マクラ＋本題＋サゲで構成），日本艺术文化振兴会",
+   "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/tokucyo1.html",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "Keio Times：落语的枕—本题—落结构",
+   "url": "https://www.keio.ac.jp/en/keiotimes/1-2/"
+  },
+  {
+   "title": "剑桥大学出版社《The Comic Storytelling of Western Japan》节选",
+   "url": "https://assets.cambridge.org/97811088/31505/excerpt/9781108831505_excerpt.pdf"
+  },
+  {
+   "title": "Karel Reisz、Gavin Millar《The Technique of Film Editing》",
+   "url": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf"
+  }
+ ]
+}

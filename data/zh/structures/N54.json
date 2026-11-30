@@ -1,0 +1,247 @@
+{
+ "id": "N54",
+ "name": "拉波夫口述叙事六要素",
+ "aliases": [
+  "摘要、定位、复杂行动、评价、解决、尾声"
+ ],
+ "kind": "skeleton",
+ "summary": "用六种口述功能说明发生什么以及为何值得讲",
+ "originator": "威廉·拉波夫（William Labov）与约书亚·瓦莱茨基（Joshua Waletzky）；1967年研究，拉波夫1972年进一步阐发",
+ "drivers": [
+  "desire",
+  "rhythm-mood"
+ ],
+ "length_range_seconds": [
+  15,
+  7200
+ ],
+ "type_tags": [
+  "drama",
+  "documentary"
+ ],
+ "suits": [
+  "亲历口述",
+  "人物自述",
+  "纪录访谈"
+ ],
+ "not_for": "六要素是叙事功能而非强制六场；评价可穿插全篇，摘要和尾声也可能省略。",
+ "rhythm_trend": "free",
+ "first_shot_max_seconds": 2,
+ "beats": [
+  {
+   "name": "摘要",
+   "position": null,
+   "function": "告诉听者将讲什么，提出听下去的理由。",
+   "example": {
+    "film": "《伴我同行》（Stand by Me，1986）",
+    "what_happens": "开场旁白预告：戈迪十二岁将满十三岁时，第一次见到尸体。",
+    "source_url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=stand-by-me",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "一声电话提示音",
+    "ai_failure": "开头信息靠画面文字易乱码",
+    "ai_workaround": "画面只留人物与物件，字幕后期加",
+    "why": "先亮出最值得讲的异常细节，给听者继续看的理由。",
+    "basis": "Lesson 9: Schema and Narrative Analysis – HSCI 841"
+   }
+  },
+  {
+   "name": "定位",
+   "position": null,
+   "function": "交代人物、时间、地点及背景。",
+   "example": {
+    "film": "《伴我同行》（Stand by Me，1986）",
+    "what_happens": "旁白交代1959年夏天、俄勒冈州城堡岩镇，以及童年伙伴。",
+    "source_url": "https://en.wikipedia.org/wiki/Stand_by_Me_(film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
+    ],
+    "camera": "pan",
+    "cut_in": "sound-leads",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "街道远处车声",
+    "ai_failure": "场景细节和人物外观不稳定",
+    "ai_workaround": "同张定妆图，单人空景生成8秒",
+    "why": "声音先交代环境再给画面坐标，让时间地点落得清楚。",
+    "basis": "Lesson 9: Schema and Narrative Analysis – HSCI 841"
+   }
+  },
+  {
+   "name": "复杂行动",
+   "position": null,
+   "function": "推进发生了什么的时间序列。",
+   "example": {
+    "film": "《伴我同行》（Stand by Me，1986）",
+    "what_happens": "四个男孩沿铁轨寻找失踪少年的尸体，途中遇火车和水蛭。",
+    "source_url": "https://en.wikipedia.org/wiki/Stand_by_Me_(film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
+    ],
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     1,
+     3
+    ],
+    "pause": false,
+    "sfx": "连续脚步声",
+    "ai_failure": "连续动作中段自行切镜或变速",
+    "ai_workaround": "视频续写同方向运动，分动作生成8秒",
+    "why": "按事件先后剪成清晰动作链，短切逐步抬高紧迫感。",
+    "basis": "The Technique of Film Editing - Google Books"
+   }
+  },
+  {
+   "name": "评价",
+   "position": null,
+   "function": "说明为何这件事值得讲，展示情感与重要性；不限定只出现在此处。",
+   "example": {
+    "film": "《伴我同行》（Stand by Me，1986）",
+    "what_happens": "成年戈迪写道，后来再没有过十二岁时那样的朋友。",
+    "source_url": "https://en.wikipedia.org/wiki/Stand_by_Me_(film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "no-cut",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": true,
+    "sfx": "压低的呼吸声",
+    "ai_failure": "细微表情夸张或不连贯",
+    "ai_workaround": "行动镜静止落幅，接同人定妆近景",
+    "why": "停掉配乐并留住反应，让事件的情感分量有时间显出来。",
+    "basis": "Lesson 9: Schema and Narrative Analysis – HSCI 841"
+   }
+  },
+  {
+   "name": "结果／解决",
+   "position": null,
+   "function": "回答后来怎样。",
+   "example": {
+    "film": "《伴我同行》（Stand by Me，1986）",
+    "what_happens": "找到尸体后，戈迪持枪逼退恶少；四人放弃邀功，匿名报案。",
+    "source_url": "https://en.wikipedia.org/wiki/Stand_by_Me_(film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "门锁咔哒声",
+    "ai_failure": "手部操作和细小物件错位",
+    "ai_workaround": "避开手部交接，分拍单拍门锁状态",
+    "why": "把最终状态拍成看得见的证据，直接回答事情后来怎样。",
+    "basis": "Lesson 9: Schema and Narrative Analysis – HSCI 841"
+   }
+  },
+  {
+   "name": "尾声",
+   "position": null,
+   "function": "把听者带回当下，标明讲述结束。",
+   "example": {
+    "film": "《伴我同行》（Stand by Me，1986）",
+    "what_happens": "画面回到成年戈迪写作的当下，孩子催他出门，他答应马上来。",
+    "source_url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=stand-by-me",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
+    ],
+    "camera": "pull-out",
+    "cut_in": "dissolve",
+    "music": "out",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "恢复的环境底噪",
+    "ai_failure": "回到当下时空间关系跳变",
+    "ai_workaround": "结果镜静止落幅，沿用同一环境末帧",
+    "why": "从结果退回讲述当下，给听者明确的结束感。",
+    "basis": "Online learning | How to Edit a Film | ACMI"
+   }
+  }
+ ],
+ "how_to_compress": "60秒：摘要与定位合并，评价插在关键行动中，解决与尾声合并；15秒：只留事件、它为何重要、结果。绝不能删可理解的事件关系与讲述意义；可删独立尾声。",
+ "common_mistakes": [
+  "评价只写成片尾道德总结",
+  "摘要讲完所有细节",
+  "六要素机械按时间均分"
+ ],
+ "ai_video_notes": "回忆口述易被做成长口型镜头。声音独立录制，画面用5秒角色状态与关键物特写；时代变化以清晰声桥过渡。",
+ "related": "像品牌七步或TED式，但来源是自然口述叙事分析，评价与回到讲述当下的尾声具有明确话语功能。",
+ "sources": [
+  {
+   "title": "《文学话语的言语行为理论》（Toward a Speech Act Theory of Literary Discourse），玛丽·路易丝·普拉特（Mary Louise Pratt），讨论拉波夫叙事要素",
+   "url": "https://publish.iupress.indiana.edu/read/toward-a-speech-act-theory-of-literary-discourse/section/b309bf83-4277-4ec5-8ef8-07103e4c53ac",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "Lesson 9: Schema and Narrative Analysis – HSCI 841",
+   "url": "https://www.sfu-epi.ca/modules/HSCI_841_Lesson_9_Schema_and_Narrative_Analysis.html"
+  },
+  {
+   "title": "Online learning | How to Edit a Film | ACMI",
+   "url": "https://www.acmi.net.au/education/school-program-and-resources/film-it-editing/"
+  },
+  {
+   "title": "The Technique of Film Editing - Google Books",
+   "url": "https://books.google.com/books/about/The_Technique_of_Film_Editing.html?id=heW7nNFD8i4C"
+  }
+ ]
+}

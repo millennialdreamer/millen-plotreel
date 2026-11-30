@@ -1,42 +1,42 @@
 {
- "编号": "N8",
- "名": "碎裂并联叙事",
- "别名": [
-  "断裂式平行叙事"
+ "id": "N8",
+ "name": "Fractured Parallel Narrative",
+ "aliases": [
+  "Broken parallel narrative"
  ],
- "种类": "原型",
- "一句话": "将等权人物线打碎时序再揭示意外关联",
- "提出者": "琳达·阿伦森；2010年《二十一世纪剧本》及官网分类",
- "推动": [
-  "意外",
-  "母题"
+ "kind": "archetype",
+ "summary": "Breaks up the timeline of equally weighted character lines, then reveals unexpected connections.",
+ "originator": "Linda Aronson; The 21st Century Screenplay (2010) and the classification on her website",
+ "drivers": [
+  "surprise",
+  "motif"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   180,
   14400
  ],
- "类型标签": [
-  "戏"
+ "type_tags": [
+  "drama"
  ],
- "适合类型": [
-  "社会群像",
-  "事故连锁",
-  "命运交叉"
+ "suits": [
+  "social ensemble",
+  "chain of accidents",
+  "crossing fates"
  ],
- "不适合": "主角、年代、关联都缺乏识别标记时，碎裂只会制造认知负担。",
- "短片怎么压": "60秒：两条线和一个共同事件即可，按后果、起因、交会呈现；15秒：仅保留同一事件的两个后果及连接证物。绝不能删因果交点。",
- "常见用错": [
-  "随意洗乱场景",
-  "每条线没有独立欲望",
-  "靠字幕补完全部关系"
+ "not_for": "When protagonists, periods and connections all lack identifying marks, fracturing only creates cognitive load.",
+ "how_to_compress": "60 s: two lines and one shared event are enough, presented as consequence, cause, convergence. 15 s: keep only two consequences of the same event and the evidence that connects them. Never cut the causal intersection.",
+ "common_mistakes": [
+  "Shuffling scenes at random",
+  "No line has its own desire",
+  "Relying on subtitles to supply all the relationships"
  ],
- "AI视频要注意": "时序识别比多线生成更难。每线固定场景色与服饰，关键事件拍一个共享道具特写，剪辑承担重排。",
- "和谁像": "像多线并进和倒叙的组合，但特指等权故事的碎裂呈现及事故关联；多线并进（D3）不包含这一约束。",
- "出处": [
+ "ai_video_notes": "Recognising the time order is harder than generating several lines. Fix a scene colour and costume for each line, shoot one close-up of a shared prop at the key event, and leave the reordering to the edit.",
+ "related": "Resembles a combination of multi-strand progression and flashback, but refers specifically to the fractured presentation of equally weighted stories and accident-linked connections; multi-strand progression (D3) does not include this constraint.",
+ "sources": [
   {
-   "标题": "哪一种平行叙事结构适合我的故事？（Which Type of Parallel Narrative Structure Suits My Story?）",
-   "网址": "https://www.lindaaronson.com/articles/which-type-of-parallel-narrative-structure-suits-my-story",
-   "核对过": true
+   "title": "Which Type of Parallel Narrative Structure Suits My Story?",
+   "url": "https://www.lindaaronson.com/articles/which-type-of-parallel-narrative-structure-suits-my-story",
+   "checked": true
   }
  ]
 }

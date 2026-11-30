@@ -1,0 +1,46 @@
+{
+ "id": "E6",
+ "name": "戏剧反讽",
+ "aliases": [
+  "剧中反讽",
+  "观众先知式反讽"
+ ],
+ "kind": "addon",
+ "summary": "先让观众知道角色不知的事实，再看角色如何行动。",
+ "originator": "通行说法",
+ "drivers": [
+  "rhythm-mood",
+  "surprise"
+ ],
+ "length_range_seconds": [
+  8,
+  10800
+ ],
+ "type_tags": [
+  "drama",
+  "comedy",
+  "suspense"
+ ],
+ "suits": [
+  "惊悚",
+  "误会喜剧",
+  "悲剧",
+  "家庭剧情"
+ ],
+ "not_for": "核心效果依靠观众与主角同步破案时，提前给观众看破局事实会泄掉谜题。",
+ "how_to_compress": "60秒在角色行动前单独给观众看一次事实，再让角色按错误判断行动，必要时揭晓。15秒用一镜提供事实、一镜拍角色照常行动，删解释和角色事后得知的部分。务必保住信息差已经改变观众对该行动的理解。",
+ "common_mistakes": [
+  "观众只看到模糊暗示，无法确认自己比角色多知道什么",
+  "关键角色其实已知实情，后续行为却假装不知",
+  "展示事实后立即让所有角色知道，信息差没来得及产生效果"
+ ],
+ "ai_video_notes": "最易翻车的是观众专享镜头拍得像角色主观镜头。先用独立道具特写或另一空间的镜头确立事实，再切角色单人镜头。用门、遮挡或画外声音明确角色为什么发现不了。",
+ "related": "最像E7红鲱鱼。E6让观众先拿到真实信息，E7让观众从真实或看似可信的线索走向错误推论。",
+ "sources": [
+  {
+   "title": "《戏剧反讽》（Dramatic Irony），埃布斯科文学资料条目",
+   "url": "https://www.ebsco.com/research-starters/literature-and-writing/dramatic-irony/",
+   "checked": true
+  }
+ ]
+}

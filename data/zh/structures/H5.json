@@ -1,0 +1,971 @@
+{
+ "id": "H5",
+ "name": "普罗普31功能",
+ "aliases": [
+  "31项功能",
+  "《民间故事形态学》（Morphology of the Folktale）"
+ ],
+ "kind": "skeleton",
+ "summary": "俄国神奇故事可由固定顺序的31种行动功能组成。",
+ "originator": "弗拉基米尔·普罗普（Vladimir Propp，1928）",
+ "drivers": [
+  "conflict",
+  "desire"
+ ],
+ "length_range_seconds": [
+  300,
+  10800
+ ],
+ "type_tags": [
+  "drama"
+ ],
+ "suits": [
+  "童话",
+  "奇幻冒险",
+  "任务故事"
+ ],
+ "not_for": "写现实主义群像或将31项当每部故事都必须齐全；原理论样本是俄国神奇故事。",
+ "rhythm_trend": "free",
+ "first_shot_max_seconds": 2.5,
+ "beats": [
+  {
+   "name": "离家（absentation）",
+   "position": null,
+   "function": "家庭成员离开，制造可被破坏的空缺。",
+   "example": {
+    "film": "《阿拉丁》（Aladdin，1992）",
+    "what_happens": "茉莉公主不满宫中生活，乔装逃出王宫走进市集。",
+    "source_url": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "none",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.6,
+     2.2
+    ],
+    "pause": false,
+    "sfx": "关门声",
+    "ai_failure": "人物走出时变脸",
+    "ai_workaround": "生5秒源片裁切；定妆图拍离开背影五秒截取",
+    "why": "空位出现，观众立刻知道有人离开。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "禁令（interdiction）",
+   "position": null,
+   "function": "向主人公提出禁止或命令。",
+   "example": {
+    "film": "《阿拉丁》（Aladdin，1992）",
+    "what_happens": "奇迹之洞的守护者准阿拉丁入洞，警告他只能碰神灯。",
+    "source_url": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "none",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.2,
+     1.8
+    ],
+    "pause": false,
+    "sfx": "低声警告",
+    "ai_failure": "画面文字乱码",
+    "ai_workaround": "生5秒源片裁切；用实物封条，禁令后配音",
+    "why": "一句禁令使下一动作有代价。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "违禁（violation）",
+   "position": null,
+   "function": "禁令被违反，危险得以进入。",
+   "example": {
+    "film": "《阿拉丁》（Aladdin，1992）",
+    "what_happens": "阿布伸手拿走洞中宝石，洞窟随即坍塌。",
+    "source_url": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "in",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     1.1,
+     1.7
+    ],
+    "pause": false,
+    "sfx": "封条撕裂声",
+    "ai_failure": "末帧不静止导致跳变",
+    "ai_workaround": "生5秒源片裁切；先让封条静止再续拍撕开",
+    "why": "切到禁物动作完成违规。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "侦察（reconnaissance）",
+   "position": null,
+   "function": "反派探知猎物或宝物。",
+   "example": null,
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.1,
+     1.6
+    ],
+    "pause": false,
+    "sfx": "窥视呼吸声",
+    "ai_failure": "反派脸突然换人",
+    "ai_workaround": "生5秒源片裁切；同反派定妆图只拍眼睛",
+    "why": "让反派先发现目标。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "透露（delivery）",
+   "position": null,
+   "function": "反派取得所需情报。",
+   "example": {
+    "film": "《白雪公主与七个小矮人》（Snow White and the Seven Dwarfs，1937）",
+    "what_happens": "魔镜告诉王后，白雪公主仍活着，住在七矮人家。",
+    "source_url": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "extreme-close-up"
+    ],
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     0.9,
+     1.4
+    ],
+    "pause": false,
+    "sfx": "纸张翻动声",
+    "ai_failure": "情报字样乱码",
+    "ai_workaround": "生5秒源片裁切；只拍标记图案，信息后配音",
+    "why": "观众看见秘密已落入敌手。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "欺骗（trickery）",
+   "position": null,
+   "function": "反派伪装以骗取信任。",
+   "example": {
+    "film": "《白雪公主与七个小矮人》（Snow White and the Seven Dwarfs，1937）",
+    "what_happens": "王后喝药变成卖货老妇，带毒苹果来到矮人小屋。",
+    "source_url": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.4,
+     2.0
+    ],
+    "pause": false,
+    "sfx": "伪装布摩擦声",
+    "ai_failure": "变装中脸融化",
+    "ai_workaround": "生5秒源片裁切；定妆图生伪装完成态",
+    "why": "用外貌反差告知骗局启动。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "共谋（complicity）",
+   "position": null,
+   "function": "受害者受骗而助敌。",
+   "example": {
+    "film": "《白雪公主与七个小矮人》（Snow White and the Seven Dwarfs，1937）",
+    "what_happens": "白雪公主信了老妇的劝诱，亲口咬下毒苹果。",
+    "source_url": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.1,
+     1.7
+    ],
+    "pause": false,
+    "sfx": "门锁轻响",
+    "ai_failure": "双人交接手错位",
+    "ai_workaround": "生5秒源片裁切；单拍受害者开门避交接",
+    "why": "受害者自己的动作让陷阱生效。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "加害或匮乏（villainy/lack）",
+   "position": null,
+   "function": "造成伤害或暴露缺失，任务成立。",
+   "example": {
+    "film": "《白雪公主与七个小矮人》（Snow White and the Seven Dwarfs，1937）",
+    "what_happens": "白雪公主吃下毒苹果，倒地陷入假死般的沉睡。",
+    "source_url": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
+    ],
+    "camera": "whip",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.5,
+     2.2
+    ],
+    "pause": true,
+    "sfx": "空箱落地声",
+    "ai_failure": "伤害场面人物增减",
+    "ai_workaround": "生5秒源片裁切；拍空位与缺失物件",
+    "why": "用结果画面把任务明确化。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "中介（mediation）",
+   "position": null,
+   "function": "不幸被传知，英雄被请求或命令行动。",
+   "example": {
+    "film": "《白雪公主与七个小矮人》（Snow White and the Seven Dwarfs，1937）",
+    "what_happens": "动物识破王后伪装，赶去矿场向七矮人示警。",
+    "source_url": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.2,
+     1.8
+    ],
+    "pause": false,
+    "sfx": "求救声",
+    "ai_failure": "报信人和英雄混脸",
+    "ai_workaround": "生5秒源片裁切；画外求救配英雄反应",
+    "why": "让不幸传到英雄那里。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "开始反行动（beginning counteraction）",
+   "position": null,
+   "function": "英雄同意或决定补救。",
+   "example": {
+    "film": "《怪物史瑞克》（Shrek，2001）",
+    "what_happens": "童话人物涌入沼泽，史瑞克决定找法夸德要求迁走他们。",
+    "source_url": "https://en.wikipedia.org/wiki/Shrek",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     1.1,
+     1.8
+    ],
+    "pause": false,
+    "sfx": "握拳衣料声",
+    "ai_failure": "推镜接末帧失速",
+    "ai_workaround": "生5秒源片裁切；前条落稳后接静止脸",
+    "why": "决心必须成为看得见的选择。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "出发（departure）",
+   "position": null,
+   "function": "英雄离开家。",
+   "example": {
+    "film": "《怪物史瑞克》（Shrek，2001）",
+    "what_happens": "史瑞克让知道杜洛克道路的驴子同行，离开沼泽。",
+    "source_url": "https://en.wikipedia.org/wiki/Shrek",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.3,
+     2.0
+    ],
+    "pause": false,
+    "sfx": "急促脚步声",
+    "ai_failure": "跟拍中段自行跳切",
+    "ai_workaround": "生5秒源片裁切；定妆图新起跟拍",
+    "why": "动作跨过门槛把目标推向外部。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "赠予者的首要功能（first function of donor）",
+   "position": null,
+   "function": "英雄遭试验、询问或攻击。",
+   "example": null,
+   "craft": {
+    "shot_size": [
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.4,
+     2.0
+    ],
+    "pause": false,
+    "sfx": "试验机关响",
+    "ai_failure": "两人同框比例乱",
+    "ai_workaround": "生5秒源片裁切；只拍单人面对机关",
+    "why": "试验以物理阻碍呈现。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "英雄反应（hero's reaction）",
+   "position": null,
+   "function": "英雄通过或未通过试验。",
+   "example": null,
+   "craft": {
+    "shot_size": [
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "none",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.1,
+     1.7
+    ],
+    "pause": false,
+    "sfx": "一次用力喘息",
+    "ai_failure": "手部操作扭曲",
+    "ai_workaround": "生5秒源片裁切；拍脸和机关结果交叉",
+    "why": "让观众从结果判断是否通过。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "获得神奇物（receipt of magical agent）",
+   "position": null,
+   "function": "取得魔法工具或助手。",
+   "example": {
+    "film": "《阿拉丁》（Aladdin，1992）",
+    "what_happens": "阿布拿回神灯，阿拉丁在洞中擦灯唤出神灯精灵。",
+    "source_url": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.3,
+     1.9
+    ],
+    "pause": false,
+    "sfx": "金属清鸣",
+    "ai_failure": "赠物双手交接错位",
+    "ai_workaround": "生5秒源片裁切；空台上神奇物独立显现",
+    "why": "道具特写让新能力易认。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "引路（guidance）",
+   "position": null,
+   "function": "英雄被带到目标处。",
+   "example": {
+    "film": "《怪物史瑞克》（Shrek，2001）",
+    "what_happens": "驴子认得去杜洛克的路，领史瑞克前往法夸德城堡。",
+    "source_url": "https://en.wikipedia.org/wiki/Shrek",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "wide"
+    ],
+    "camera": "track",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.3,
+     2.0
+    ],
+    "pause": false,
+    "sfx": "远处风声",
+    "ai_failure": "移动镜头空间漂移",
+    "ai_workaround": "生5秒源片裁切；截取平稳移动",
+    "why": "方向明确，观众知道要去哪。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "斗争（struggle）",
+   "position": null,
+   "function": "英雄与反派直接交锋。",
+   "example": {
+    "film": "《阿拉丁》（Aladdin，1992）",
+    "what_happens": "阿拉丁从冰原返回王宫，与贾方争夺神灯。",
+    "source_url": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close"
+    ],
+    "camera": "handheld",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.2,
+     1.9
+    ],
+    "pause": false,
+    "sfx": "兵器撞击声",
+    "ai_failure": "双人打斗肢体混合",
+    "ai_workaround": "生5秒源片裁切；分拍双方单人出招与受击",
+    "why": "切速上扬但交锋方向仍清楚。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "标记（branding）",
+   "position": null,
+   "function": "英雄获得可辨认记号。",
+   "example": {
+    "film": "《灰姑娘》（Cinderella，1950）",
+    "what_happens": "灰姑娘午夜逃离舞会，在宫殿台阶遗下一只玻璃鞋。",
+    "source_url": "https://en.wikipedia.org/wiki/Cinderella_(1950_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "extreme-close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     0.9,
+     1.4
+    ],
+    "pause": false,
+    "sfx": "皮肤擦碰声",
+    "ai_failure": "伤痕位置变来变去",
+    "ai_workaround": "生5秒源片裁切；固定身体部位生成单一标记",
+    "why": "记号留作后面认出的证据。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "胜利（victory）",
+   "position": null,
+   "function": "反派被击败。",
+   "example": {
+    "film": "《阿拉丁》（Aladdin，1992）",
+    "what_happens": "阿拉丁诱贾方许愿变精灵，贾方反被囚入自己的神灯。",
+    "source_url": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.4,
+     2.0
+    ],
+    "pause": false,
+    "sfx": "倒地重响",
+    "ai_failure": "敌人倒地形体融化",
+    "ai_workaround": "生5秒源片裁切；先拍敌影消失再拍英雄",
+    "why": "明确反派失势。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "消除不幸或匮乏（liquidation）",
+   "position": null,
+   "function": "最初的伤害或缺失被补足。",
+   "example": {
+    "film": "《白雪公主与七个小矮人》（Snow White and the Seven Dwarfs，1937）",
+    "what_happens": "王子来到玻璃棺前亲吻白雪公主，解除毒苹果魔咒。",
+    "source_url": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.3,
+     1.9
+    ],
+    "pause": false,
+    "sfx": "原物归位声",
+    "ai_failure": "失物外形不一致",
+    "ai_workaround": "生5秒源片裁切；用同道具参考图拍归位",
+    "why": "回到最初缺口，完成第一轮目标。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "返回（return）",
+   "position": null,
+   "function": "英雄回程。",
+   "example": {
+    "film": "《怪物史瑞克》（Shrek，2001）",
+    "what_happens": "史瑞克把菲奥娜交给法夸德后，独自回到空荡沼泽。",
+    "source_url": "https://en.wikipedia.org/wiki/Shrek",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "wide"
+    ],
+    "camera": "follow",
+    "cut_in": "sound-leads",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.2,
+     1.8
+    ],
+    "pause": false,
+    "sfx": "熟悉钟声",
+    "ai_failure": "返程跟拍中段自切",
+    "ai_workaround": "生5秒源片裁切；定妆图新起返程跟拍",
+    "why": "声音先把家带回叙事。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "追赶（pursuit）",
+   "position": null,
+   "function": "英雄受追击。",
+   "example": {
+    "film": "《灰姑娘》（Cinderella，1950）",
+    "what_happens": "灰姑娘午夜奔出王宫，宫廷卫兵在身后追赶。",
+    "source_url": "https://en.wikipedia.org/wiki/Cinderella_(1950_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close"
+    ],
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     1.0,
+     1.6
+    ],
+    "pause": false,
+    "sfx": "追兵脚步声",
+    "ai_failure": "追逐续段换场景",
+    "ai_workaround": "生5秒源片裁切；同向续写再截取五秒素材",
+    "why": "追击声压近制造新的危险。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "援救（rescue）",
+   "position": null,
+   "function": "英雄逃离追赶。",
+   "example": {
+    "film": "《灰姑娘》（Cinderella，1950）",
+    "what_happens": "魔法在午夜消失，灰姑娘与动物朋友躲进林中避开卫兵。",
+    "source_url": "https://en.wikipedia.org/wiki/Cinderella_(1950_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.2,
+     1.8
+    ],
+    "pause": false,
+    "sfx": "闸门合拢声",
+    "ai_failure": "多人救援动作错乱",
+    "ai_workaround": "生5秒源片裁切；拍闸门阻隔追兵避同框",
+    "why": "一声关门让观众知道已脱险。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "不被认出的抵达（unrecognized arrival）",
+   "position": null,
+   "function": "英雄以未认出身份到达。",
+   "example": null,
+   "craft": {
+    "shot_size": [
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "dissolve",
+    "music": "none",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.3,
+     1.9
+    ],
+    "pause": true,
+    "sfx": "街市细语声",
+    "ai_failure": "主角伪装后换脸",
+    "ai_workaround": "生5秒源片裁切；原定妆图仅换斗篷与逆光",
+    "why": "熟悉地方里的陌生待遇建立悬念。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "无根据的要求（unfounded claims）",
+   "position": null,
+   "function": "假英雄提出冒功或权利要求。",
+   "example": {
+    "film": "《灰姑娘》（Cinderella，1950）",
+    "what_happens": "两位继姐争着试穿玻璃鞋，试图被当作舞会上的姑娘。",
+    "source_url": "https://en.wikipedia.org/wiki/Cinderella_(1950_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.2,
+     1.8
+    ],
+    "pause": false,
+    "sfx": "冒领宣称声",
+    "ai_failure": "假英雄与主角混脸",
+    "ai_workaround": "生5秒源片裁切；假英雄单独定妆单人拍",
+    "why": "让冒功者先占据话语权。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "艰难任务（difficult task）",
+   "position": null,
+   "function": "英雄被交付难题。",
+   "example": {
+    "film": "《灰姑娘》（Cinderella，1950）",
+    "what_happens": "继母把灰姑娘锁进阁楼，她必须赶上公爵的试鞋。",
+    "source_url": "https://en.wikipedia.org/wiki/Cinderella_(1950_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.3,
+     2.0
+    ],
+    "pause": false,
+    "sfx": "机关启动声",
+    "ai_failure": "机关结构连续变化",
+    "ai_workaround": "生5秒源片裁切；用同一机关参考图拍静态",
+    "why": "以清晰障碍设立判胜标准。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "解决（solution）",
+   "position": null,
+   "function": "难题被完成。",
+   "example": {
+    "film": "《灰姑娘》（Cinderella，1950）",
+    "what_happens": "老鼠偷回钥匙救她出阁楼；玻璃鞋被摔碎后她拿出另一只。",
+    "source_url": "https://en.wikipedia.org/wiki/Cinderella_(1950_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.1,
+     1.7
+    ],
+    "pause": false,
+    "sfx": "机关解锁声",
+    "ai_failure": "机关解锁前后变形",
+    "ai_workaround": "生5秒源片裁切；同机关参考图拍解锁结果",
+    "why": "同构图前后对照直接证明完成。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "认出（recognition）",
+   "position": null,
+   "function": "真英雄身份被识别。",
+   "example": {
+    "film": "《灰姑娘》（Cinderella，1950）",
+    "what_happens": "公爵为灰姑娘穿上另一只玻璃鞋，确认她是舞会姑娘。",
+    "source_url": "https://en.wikipedia.org/wiki/Cinderella_(1950_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "extreme-close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.2,
+     1.8
+    ],
+    "pause": true,
+    "sfx": "认出时吸气声",
+    "ai_failure": "标记形状与前面不符",
+    "ai_workaround": "生5秒源片裁切；沿用标记参考图单拍",
+    "why": "旧记号回收，让身份有证据。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "揭露（exposure）",
+   "position": null,
+   "function": "假英雄或反派被揭穿。",
+   "example": {
+    "film": "《灰姑娘》（Cinderella，1950）",
+    "what_happens": "两位继姐试鞋均失败；灰姑娘亮出另一只，继母大惊。",
+    "source_url": "https://en.wikipedia.org/wiki/Cinderella_(1950_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.0,
+     1.6
+    ],
+    "pause": false,
+    "sfx": "面具坠地声",
+    "ai_failure": "摘面具过程换脸",
+    "ai_workaround": "生5秒源片裁切；直接生成面具落地后的脸",
+    "why": "切到假英雄失势，完成指认。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "变形（transfiguration）",
+   "position": null,
+   "function": "英雄获得新外貌或地位标志。",
+   "example": null,
+   "craft": {
+    "shot_size": [
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "dissolve",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.3,
+     1.9
+    ],
+    "pause": false,
+    "sfx": "披风展开声",
+    "ai_failure": "变身过程身体融化",
+    "ai_workaround": "生5秒源片裁切；同定妆图生成前后两态叠化",
+    "why": "外观变化表现身份提高。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "惩罚（punishment）",
+   "position": null,
+   "function": "反派受惩。",
+   "example": {
+    "film": "《阿拉丁》（Aladdin，1992）",
+    "what_happens": "贾方变精灵后被关进神灯，精灵把灯扔回奇迹之洞。",
+    "source_url": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "wide"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.1,
+     1.7
+    ],
+    "pause": false,
+    "sfx": "铁门关闭声",
+    "ai_failure": "群体押送人数乱变",
+    "ai_workaround": "生5秒源片裁切；只拍反派被门隔开的背影",
+    "why": "把反派退出画面当作结算。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  },
+  {
+   "name": "婚礼（wedding）",
+   "position": null,
+   "function": "英雄成婚和／或登位。",
+   "example": {
+    "film": "《怪物史瑞克》（Shrek，2001）",
+    "what_happens": "史瑞克与菲奥娜在沼泽成婚，童话人物到场庆祝。",
+    "source_url": "https://en.wikipedia.org/wiki/Shrek",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.8,
+     2.5
+    ],
+    "pause": false,
+    "sfx": "礼钟一响",
+    "ai_failure": "婚礼群演脸和手错乱",
+    "ai_workaround": "生5秒源片裁切；只拍双人剪影或王座",
+    "why": "以仪式图像确认新秩序。",
+    "basis": "普罗普《故事形态学》：31项功能"
+   }
+  }
+ ],
+ "how_to_compress": "60秒取“匮乏—出发—试验/神奇物—斗争—消除匮乏”五项；15秒取“匮乏—行动—解决”三项。绝不能删的是触发任务的加害/匮乏。",
+ "common_mistakes": [
+  "强塞31项",
+  "误把角色当功能",
+  "忽略功能虽按固定序但可省略"
+ ],
+ "ai_video_notes": "特殊物、标记、变形跨镜极易不连续；将其设计为颜色和形状稳定的单一关键物，每次用特写确认，避免长镜头连续变身。",
+ "related": "英雄之旅；普罗普是对特定民间故事动作功能的序列分析，不是坎贝尔的心理成长阶段。",
+ "sources": [
+  {
+   "title": "《民间故事形态学》（Morphology of the Folktale）第III章“功能”",
+   "checked": false
+  },
+  {
+   "title": "Folktale Classification and Structure",
+   "url": "https://guides.library.harvard.edu/fairytales/structure",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "普罗普《故事形态学》：31项功能",
+   "url": "https://www.buffalo.edu/content/dam/www/advancement/loyalblues/bookclub/MorphologyoftheFolktale.pdf"
+  },
+  {
+   "title": "波德维尔《好莱坞怎样讲故事》：平均镜头长度",
+   "url": "https://imagesociale.fr/wp-content/uploads/Bordwell-_TheWayHollywoodTellsIt.pdf"
+  },
+  {
+   "title": "赖兹《电影剪辑技巧》：声音与视觉节奏",
+   "url": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf"
+  }
+ ]
+}

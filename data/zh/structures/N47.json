@@ -1,0 +1,43 @@
+{
+ "id": "N47",
+ "name": "爱森斯坦五种蒙太奇方法",
+ "aliases": [
+  "长度、节奏、调性、泛调性与理性蒙太奇"
+ ],
+ "kind": "addon",
+ "summary": "分别按长度、运动、情绪及观念组织镜头关系",
+ "originator": "谢尔盖·爱森斯坦（Sergei Eisenstein）；1929年《蒙太奇的方法》，后收入《电影形式》（Film Form）",
+ "drivers": [
+  "rhythm-mood",
+  "motif"
+ ],
+ "length_range_seconds": [
+  5,
+  14400
+ ],
+ "type_tags": [
+  "drama",
+  "stream"
+ ],
+ "suits": [
+  "实验短片",
+  "政治电影",
+  "动作蒙太奇"
+ ],
+ "not_for": "五种是分类而非五个先后节拍；不要所有段落同时堆五法。",
+ "how_to_compress": "60秒：选择一种主导法组织一组镜头，其余辅助；15秒：理性法用两个冲突意象，节奏法用一个运动及其切点。绝不能删镜头间的计算关系；可删解释字幕。",
+ "common_mistakes": [
+  "五法按顺序各拍一段",
+  "把节奏法简化为机械踩点",
+  "认为理性法就是配哲理旁白"
+ ],
+ "ai_video_notes": "泛调性的多要素叠加易失控。先把画面生成成简单、稳定的独立素材，镜头时长和冲突关系都在剪辑中计算。",
+ "related": "像联想蒙太奇，但此分类区分固定长度、画内运动、情绪主调、综合刺激与观念冲突；联想只是可能效果之一。",
+ "sources": [
+  {
+   "title": "谢尔盖·爱森斯坦：批评笔记（Sergei Eisenstein: Critical Notes），彼得·汤普森（Peter Thompson）讲义，1990修订，概述《电影形式》中的蒙太奇方法",
+   "url": "https://www.chicagomediaworks.com/2instructworks/3editing_doc/Eisenstein.pdf",
+   "checked": true
+  }
+ ]
+}

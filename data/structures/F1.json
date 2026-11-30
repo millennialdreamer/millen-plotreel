@@ -1,201 +1,201 @@
 {
- "编号": "F1",
- "名": "钩子—升级—反转—余味",
- "别名": [
-  "悬念起手—加压—翻转—回响"
+ "id": "F1",
+ "name": "Hook—Escalation—Twist—Aftertaste",
+ "aliases": [
+  "Suspense opening—added pressure—flip—echo"
  ],
- "种类": "骨架",
- "一句话": "悬念起手，冲突递升，翻转后留回响。",
- "提出者": "通行说法；四拍连称未查到可核实的首创者",
- "推动": [
-  "冲突",
-  "意外"
+ "kind": "skeleton",
+ "summary": "Open on suspense, escalate the conflict, then leave an echo after the twist.",
+ "originator": "Common usage; no verifiable first originator of the four-beat sequence was found",
+ "drivers": [
+  "conflict",
+  "surprise"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   8,
   180
  ],
- "类型标签": [
-  "戏",
-  "喜剧",
-  "广告",
-  "短剧",
-  "口播"
+ "type_tags": [
+  "drama",
+  "comedy",
+  "ad",
+  "short-drama",
+  "voiceover"
  ],
- "类型已校": true,
- "常用": true,
- "适合类型": [
-  "竖屏短剧单集",
-  "反转短片",
-  "悬疑喜剧",
-  "情绪短视频"
+ "types_reviewed": true,
+ "common_uses": true,
+ "suits": [
+  "single episode of a vertical short drama",
+  "twist short",
+  "suspense comedy",
+  "emotional short video"
  ],
- "不适合": "纪实调查或需要充分解释复杂关系的片子；硬塞反转会损害可信度。付费连载的普通集若每次都收尽余味，会削弱下一集动机。",
- "不能删": [
-  "反转"
+ "not_for": "Documentary investigation, or films that must fully explain complex relationships; forcing in a twist harms credibility. In ordinary episodes of a paid serial, resolving the aftertaste every time weakens the motivation for the next episode.",
+ "must_keep": [
+  "Twist"
  ],
- "节奏走势": "中间最短",
- "首镜最长秒": 2,
- "节拍": [
+ "rhythm_trend": "shortest-in-middle",
+ "first_shot_max_seconds": 2,
+ "beats": [
   {
-   "名": "钩子",
-   "位置": [
+   "name": "Hook",
+   "position": [
     0,
     7
    ],
-   "作用": "第一眼抛出可见的异常或冲突，让观众问出具体问题；1—2分钟竖屏剧宜从已经发生的对抗切入。",
-   "例子": {
-    "片": "《黑洞》（The Black Hole，2008）",
-    "发生了什么": "加班职员发现复印出的黑洞纸，纸杯从纸洞穿过。",
-    "出处网址": "https://www.filta.org.uk/filta_resources/EFL/StudyPack_BlackHole.pdf",
-    "核对": "原样保留"
+   "function": "Throw out a visible anomaly or conflict at first glance so the audience asks a concrete question; for 1–2 minute vertical dramas, start from a confrontation already under way.",
+   "example": {
+    "film": "The Black Hole (2008)",
+    "what_happens": "An employee working overtime finds the black-hole paper he has photocopied; a paper cup passes through the hole in the paper.",
+    "source_url": "https://www.filta.org.uk/filta_resources/EFL/StudyPack_BlackHole.pdf",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "中景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium"
     ],
-    "运镜": "跟",
-    "进切法": "开场",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1,
      3
     ],
-    "停顿": false,
-    "音效": "异常机械卡响",
-    "AI易错": "解释台词太长，异常靠模型写字才成立",
-    "AI绕法": "同定妆图各生5秒，首镜剪2秒显异常",
-    "为什么": "0—6秒异常2秒、受威胁者3秒、追动1秒，让观众立即问出问题。",
-    "依据": "短视频平台广告创意建议：前三秒交代内容、前六秒设置钩子（仅支持钩子，四拍组合属经验）"
+    "pause": false,
+    "sfx": "abnormal mechanical clunk",
+    "ai_failure": "Explanatory dialogue too long; the anomaly only works if the model writes text",
+    "ai_workaround": "Generate 5 s each with the same character reference image; cut the first shot to 2 s to show the anomaly",
+    "why": "0–6 s: anomaly 2 s, threatened person 3 s, following movement 1 s, so the audience asks the question at once.",
+    "basis": "Short-video platform ad creative advice: say what the content is in the first three seconds, set the hook in the first six (supports the hook only; the four-beat combination is rule of thumb)"
    }
   },
   {
-   "名": "升级",
-   "位置": [
+   "name": "Escalation",
+   "position": [
     7,
     55
    ],
-   "作用": "让同一能力或矛盾造成更高代价，观众的期待随人物行动上升。",
-   "例子": {
-    "片": "《黑洞》（The Black Hole，2008）",
-    "发生了什么": "他用黑洞纸从自动售货机取零食，再贴上保险柜取钱。",
-    "出处网址": "https://shortfilmweb.com/the-black-hole-2008/",
-    "核对": "原样保留"
+   "function": "Have the same ability or contradiction cause a higher cost, with the audience's expectation rising as the character acts.",
+   "example": {
+    "film": "The Black Hole (2008)",
+    "what_happens": "He uses the black-hole paper to take snacks from a vending machine, then sticks it on a safe to take money.",
+    "source_url": "https://shortfilmweb.com/the-black-hole-2008/",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
     ],
-    "运镜": "跟",
-    "进切法": "不切",
-    "音乐": "推高",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "no-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      1,
      2
     ],
-    "停顿": false,
-    "音效": "连续急促脚步声",
-    "AI易错": "运动靠末帧硬接，镜头速度与环境声断裂",
-    "AI绕法": "同定妆图逐条续写5秒，脚步底噪后铺",
-    "为什么": "6—36秒先续上追动1秒，再按2至1秒剪尝试与损失，逐次加码。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "continuous rapid footsteps",
+    "ai_failure": "Motion joined by hard last-frame matching; shot speed and ambient sound break",
+    "ai_workaround": "Extend clip by clip at 5 s with the same character reference image; lay the footstep ambience in afterwards",
+    "why": "6–36 s: first continue the following movement for 1 s, then cut attempts and losses at 2 to 1 s each, raising the stakes every time.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "反转",
-   "位置": [
+   "name": "Twist",
+   "position": [
     55,
     83
    ],
-   "作用": "既有规则反过来作用于主角，使前面的行为得到意外后果。",
-   "例子": {
-    "片": "《黑洞》（The Black Hole，2008）",
-    "发生了什么": "他钻进保险柜取钱，黑洞纸脱落，反被困在柜中。",
-    "出处网址": "https://shortfilmweb.com/the-black-hole-2008/",
-    "核对": "原样保留"
+   "function": "An established rule turns back on the protagonist, so his earlier behaviour has an unexpected consequence.",
+   "example": {
+    "film": "The Black Hole (2008)",
+    "what_happens": "He climbs into the safe to take the money, the black-hole paper falls off, and he is trapped in the safe.",
+    "source_url": "https://shortfilmweb.com/the-black-hole-2008/",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "骤停",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": true,
-    "音效": "同一机械声反向卡响",
-    "AI易错": "凭空生成新规则，多人揭底关系混乱",
-    "AI绕法": "同定妆图各生5秒，旧道具演反用后切脸",
-    "为什么": "36—48秒旧线索、反噬结果、人物各4秒，让先前规则反过来伤人。",
-    "依据": "经验"
+    "pause": true,
+    "sfx": "same mechanical sound clunking in reverse",
+    "ai_failure": "Invents new rules out of nowhere; several people revealing the truth confuses the relationships",
+    "ai_workaround": "Generate 5 s each with the same character reference image; show the old prop being used in reverse, then cut to the face",
+    "why": "36–48 s: old clue, backfire result and character, 4 s each, so the earlier rule hurts the person in return.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "余味",
-   "位置": [
+   "name": "Aftertaste",
+   "position": [
     83,
     100
    ],
-   "作用": "用结果画面让观众自行补全代价或主题；连载时可同时留下下一集的具体问题。",
-   "例子": {
-    "片": "《黑洞》（The Black Hole，2008）",
-    "发生了什么": "散落的钱留在柜外，贪心职员被封在保险柜里。",
-    "出处网址": "https://shortfilmweb.com/the-black-hole-2008/",
-    "核对": "原样保留"
+   "function": "Use a picture of the result to let the audience fill in the cost or theme themselves; in a serial, also leave a concrete question for the next episode.",
+   "example": {
+    "film": "The Black Hole (2008)",
+    "what_happens": "The scattered money lies outside the safe; the greedy employee is sealed inside it.",
+    "source_url": "https://shortfilmweb.com/the-black-hole-2008/",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "全景"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "full"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "无",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "none",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      5,
      7
     ],
-    "停顿": false,
-    "音效": "空房间风声渐远",
-    "AI易错": "强行哭笑解释主题，长持镜头中途自切",
-    "AI绕法": "同定妆图各生8秒，一次微反应，弃自切版",
-    "为什么": "48—60秒人物与缺失的位置各6秒，让观众从结果补全代价。",
-    "依据": "默奇访谈：《眨眼之间》剪辑六要素，情绪、故事与节奏优先"
+    "pause": false,
+    "sfx": "wind in an empty room fading away",
+    "ai_failure": "Forced crying or laughing to explain the theme; long held shot cuts itself midway",
+    "ai_workaround": "Generate 8 s each with the same character reference image; one small reaction; discard versions with self-cuts",
+    "why": "48–60 s: the character and the missing place, 6 s each, so the audience fills in the cost from the result.",
+    "basis": "Murch interview: the six editing criteria in In the Blink of an Eye; emotion, story and rhythm come first"
    }
   }
  ],
- "位置来源": "经验值",
- "短片怎么压": "60秒：钩子直接给异常或受压，升级只保留一次最能抬高代价的行动，反转与结果同场完成，余味留一个无解释的反应镜头。15秒：钩子与升级合在首个动作，反转与余味合在末个画面；绝不能删掉能重新解释前事的反转。付费集若要卡断，余味改为下一集开头兑现。",
- "全剧怎么排": "按传统小程序付费剧的80—100集体量，前1—3集把主角受压、目标和反击能力摆明；免费段持续累积委屈，同时给小回报。央视网2024年调查的10部剧多为前10—15集免费，收费前一集卡在反杀、身份或真相将揭未揭处；《证券时报》2024年采访的内容负责人把第10、30、50集称为常见的三处付费点。这是受访者口径，不是所有平台的硬规定。单集依照征稿方的1—2分钟要求，在开头3秒给可见冲突，每20—30秒安排小转折或爽点，先受压再反击，结尾留下一件具体未完成的事；下一集尽快兑现，再立新障碍。出处：央视网《微短剧“爽”点多套路深 行业监管和自律要加强》https://news.cctv.cn/2024/03/27/ARTIJmpOhrbS9MgH7hRLlZUj240327.shtml；《证券时报》2024年9月4日特别报道 https://epaper.stcn.com/att/202409/04/5ddc699f-b0a1-4038-ad4e-166fc5ada0d3.pdf；抖几句《视频号的仿真人竖屏ai短剧下沉剧剧本》https://www.shenmaio.com/home/requirement_page/n62rxff5d57e。",
- "常见用错": [
-  "开头先介绍身世，真正的钩子来得太晚",
-  "升级只是重复同一种侮辱，没有抬高风险",
-  "反转依靠临时加的新规则，前面没有可回看的线索"
+ "position_source": "rule of thumb",
+ "how_to_compress": "60 s: the Hook gives the anomaly or pressure directly, Escalation keeps only the one action that raises the cost most, the Twist and the result happen in the same scene, and the Aftertaste is one unexplained reaction shot. 15 s: Hook and Escalation merge into the first action, Twist and Aftertaste merge into the last picture; never cut the Twist that reinterprets what came before. If a paid episode needs a cliffhanger, make the Aftertaste the opening of the next episode, where it is paid off.",
+ "full_length_layout": "For a traditional mini-program paid drama of 80–100 episodes, episodes 1–3 lay out the protagonist's pressure, goal and ability to strike back; the free section keeps accumulating grievance while giving small rewards. Of the 10 dramas surveyed by CCTV.com in 2024, most were free for the first 10–15 episodes, and the episode before the paywall stopped at the point where a counterstrike, an identity or the truth was about to be revealed but was not yet; the content head interviewed by Securities Times in 2024 called episodes 10, 30 and 50 the three common paywall points. This is the interviewee's account, not a hard rule on every platform. For a single episode, following the 1–2 minute requirement of the commissioning party, give a visible conflict in the first 3 seconds, schedule a small turn or payoff every 20–30 seconds, put pressure first and counterstrike second, and end on one concrete unfinished matter; the next episode pays it off quickly and sets up a new obstacle. Sources: CCTV.com, 'Micro-dramas full of \"thrill\" points and formulaic tricks: industry regulation and self-discipline need strengthening' https://news.cctv.cn/2024/03/27/ARTIJmpOhrbS9MgH7hRLlZUj240327.shtml; Securities Times special report, 4 September 2024 https://epaper.stcn.com/att/202409/04/5ddc699f-b0a1-4038-ad4e-166fc5ada0d3.pdf; Dou Jiju (抖几句), 'Script for lower-tier-market realistic-human vertical AI short dramas on WeChat Channels' https://www.shenmaio.com/home/requirement_page/n62rxff5d57e.",
+ "common_mistakes": [
+  "Opening with the backstory, so the real hook comes too late",
+  "Escalation just repeats the same insult without raising the risk",
+  "The twist relies on a rule added on the spot, with no earlier clue to look back on"
  ],
- "AI视频要注意": "最容易在反转拍翻车：同一人物或关键物跨镜变样，观众看不出依据。把伏笔做成可复用单物特写，升级用短片段，反转靠切镜与声音接力。",
- "和谁像": "像F2短剧爽点循环；F1收束于意义翻转与余味，F2靠一次次受压、反击和新欠账维持连续追看。",
- "制作依据": [
+ "ai_video_notes": "Most likely to fail at the Twist: the same character or key object changes look across shots and the audience cannot see the basis. Make the setup a reusable single-object close-up, use short clips for Escalation, and carry the Twist with the cut and a sound relay.",
+ "related": "Resembles F2, the short-drama thrill loop; F1 closes on a flip of meaning and an aftertaste, while F2 sustains continuous viewing through repeated pressure, counterstrike and new debts.",
+ "craft_sources": [
   {
-   "标题": "短视频平台广告创意建议：前三秒交代内容、前六秒设置钩子（仅支持钩子，四拍组合属经验）",
-   "网址": "https://ads.tiktok.com/resources/help/article/creative-best-practices?redirected=1"
+   "title": "Short-video platform ad creative advice: say what the content is in the first three seconds, set the hook in the first six (supports the hook only; the four-beat combination is rule of thumb)",
+   "url": "https://ads.tiktok.com/resources/help/article/creative-best-practices?redirected=1"
   },
   {
-   "标题": "波德维尔《强化连续性》：平均镜头长度与段落差异（历史统计，非短片秒数处方）",
-   "网址": "https://www.scribd.com/document/237086107/Bord-Well"
+   "title": "Bordwell, 'Intensified Continuity': average shot length and differences between sequences (historical statistics, not a prescription for short-film seconds)",
+   "url": "https://www.scribd.com/document/237086107/Bord-Well"
   },
   {
-   "标题": "默奇访谈：《眨眼之间》剪辑六要素，情绪、故事与节奏优先",
-   "网址": "https://www.provideocoalition.com/aotc-murch-books/"
+   "title": "Murch interview: the six editing criteria in In the Blink of an Eye; emotion, story and rhythm come first",
+   "url": "https://www.provideocoalition.com/aotc-murch-books/"
   }
  ]
 }

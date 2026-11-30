@@ -1,410 +1,410 @@
 {
- "编号": "N1",
- "名": "豪格六阶段与五转折点",
- "别名": [
-  "外部目标六阶段"
+ "id": "N1",
+ "name": "Hauge's Six Stages and Five Turning Points",
+ "aliases": [
+  "Six stages of the external goal"
  ],
- "种类": "骨架",
- "一句话": "用六阶段和五个转折定位可见目标",
- "提出者": "迈克尔·豪格（Michael Hauge）；1988年《卖座电影剧本写作》（Writing Screenplays That Sell）及后续教学",
- "推动": [
-  "欲望",
-  "冲突"
+ "kind": "skeleton",
+ "summary": "Use six stages and five turning points to locate a visible goal.",
+ "originator": "Michael Hauge; Writing Screenplays That Sell, 1988, and his later teaching",
+ "drivers": [
+  "desire",
+  "conflict"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   60,
   10800
  ],
- "类型标签": [
-  "戏"
+ "type_tags": [
+  "drama"
  ],
- "适合类型": [
-  "商业剧情片",
-  "励志",
-  "爱情"
+ "suits": [
+  "commercial feature drama",
+  "inspirational",
+  "romance"
  ],
- "不适合": "缺少可见终点的散文作品不宜强套；本文件片长范围、压缩法与AI提示均为本次应用建议，不是出处规定。",
- "节奏走势": "无固定",
- "首镜最长秒": 2.5,
- "节拍": [
+ "not_for": "Prose works without a visible endpoint should not be forced into it; the running-time range, compression method and AI prompts in this file are suggestions for this application, not rules from the source.",
+ "rhythm_trend": "free",
+ "first_shot_max_seconds": 2.5,
+ "beats": [
   {
-   "名": "铺设",
-   "位置": [
+   "name": "Setup",
+   "position": [
     0,
     10
    ],
-   "作用": "建立共情与日常处境。",
-   "例子": {
-    "片": "《永不妥协》（Erin Brockovich，2000）",
-    "发生了什么": "失业的单亲母亲艾琳求职受挫，车祸官司也败诉。",
-    "出处网址": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
-    "核对": "原样保留"
+   "function": "Establish empathy and the everyday situation.",
+   "example": {
+    "film": "Erin Brockovich (2000)",
+    "what_happens": "Erin, an unemployed single mother, is frustrated in her job search and also loses her car-accident lawsuit.",
+    "source_url": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
     ],
-    "运镜": "固定",
-    "进切法": "开场",
-    "音乐": "无",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "none",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2.0,
      2.5
     ],
-    "停顿": false,
-    "音效": "日常工作声",
-    "AI易错": "人物初始外貌不稳",
-    "AI绕法": "生5秒源片裁切；定妆图单人拍熟悉动作",
-    "为什么": "前两秒用可共情的麻烦抓人。",
-    "依据": "TikTok for Business：前三秒抓住观众"
+    "pause": false,
+    "sfx": "everyday work sounds",
+    "ai_failure": "character's initial appearance unstable",
+    "ai_workaround": "generate a 5 s source clip and crop; character reference image, a single person doing a familiar action",
+    "why": "Grab the audience in the first two seconds with a relatable problem.",
+    "basis": "TikTok for Business: grab the audience in the first three seconds"
    }
   },
   {
-   "名": "机会",
-   "位置": null,
-   "作用": "打开新欲望。",
-   "例子": {
-    "片": "《永不妥协》（Erin Brockovich，2000）",
-    "发生了什么": "艾琳到律所质问埃德，并要求他给自己一份工作。",
-    "出处网址": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
-    "核对": "原样保留"
+   "name": "Opportunity",
+   "position": null,
+   "function": "Open up a new desire.",
+   "example": {
+    "film": "Erin Brockovich (2000)",
+    "what_happens": "Erin goes to the law firm, confronts Ed, and demands that he give her a job.",
+    "source_url": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "特写"
+   "craft": {
+    "shot_size": [
+     "close-up"
     ],
-    "运镜": "推",
-    "进切法": "声音先入",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "sound-leads",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.8,
      2.7
     ],
-    "停顿": false,
-    "音效": "机会提示声",
-    "AI易错": "机会信息文字乱码",
-    "AI绕法": "生5秒源片裁切；拍物件反应，字后期加",
-    "为什么": "在约一成处让新欲望可见。",
-    "依据": "豪格：六阶段与五个转折点"
+    "pause": false,
+    "sfx": "opportunity alert tone",
+    "ai_failure": "garbled text in the opportunity information",
+    "ai_workaround": "generate a 5 s source clip and crop; shoot the object and the reaction, add text in post",
+    "why": "Make the new desire visible at about the ten percent mark.",
+    "basis": "Hauge: six stages and five turning points"
    }
   },
   {
-   "名": "新情况",
-   "位置": [
+   "name": "New Situation",
+   "position": [
     10,
     25
    ],
-   "作用": "让观众随主人公熟悉新环境。",
-   "例子": {
-    "片": "《永不妥协》（Erin Brockovich，2000）",
-    "发生了什么": "她查房地产文件，发现欣克利居民档案中夹有医疗材料。",
-    "出处网址": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
-    "核对": "原样保留"
+   "function": "Let the audience get to know the new environment along with the protagonist.",
+   "example": {
+    "film": "Erin Brockovich (2000)",
+    "what_happens": "She goes through real-estate files and finds medical records mixed into the Hinkley residents' files.",
+    "source_url": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "中景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
     ],
-    "运镜": "移",
-    "进切法": "叠化",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "track",
+    "cut_in": "dissolve",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2.5,
      4.0
     ],
-    "停顿": false,
-    "音效": "陌生空间底噪",
-    "AI易错": "新场景空间漂移",
-    "AI绕法": "生5秒源片裁切；空景后单人入画",
-    "为什么": "给观众一口气理解新环境。",
-    "依据": "豪格：六阶段与五个转折点"
+    "pause": false,
+    "sfx": "ambient hum of an unfamiliar space",
+    "ai_failure": "space of the new scene drifts",
+    "ai_workaround": "generate a 5 s source clip and crop; empty establishing shot, then a single person walks into frame",
+    "why": "Give the audience the new environment in one go.",
+    "basis": "Hauge: six stages and five turning points"
    }
   },
   {
-   "名": "改变计划",
-   "位置": null,
-   "作用": "将欲望变为可判胜负的目标。",
-   "例子": {
-    "片": "《永不妥协》（Erin Brockovich，2000）",
-    "发生了什么": "她查出六价铬污染，埃德看见证据后让她继续负责案件。",
-    "出处网址": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
-    "核对": "原样保留"
+   "name": "Change of Plans",
+   "position": null,
+   "function": "Turn the desire into a goal where winning or losing can be judged.",
+   "example": {
+    "film": "Erin Brockovich (2000)",
+    "what_happens": "She uncovers the hexavalent chromium contamination, and Ed, seeing the evidence, lets her stay in charge of the case.",
+    "source_url": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium-close"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "推高",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2.0,
      3.0
     ],
-    "停顿": true,
-    "音效": "落笔声",
-    "AI易错": "写下目标时字乱码",
-    "AI绕法": "生5秒源片裁切；拍目标物，目标字后期加",
-    "为什么": "约四分之一处明确可判胜负的终点。",
-    "依据": "豪格：六阶段与五个转折点"
+    "pause": true,
+    "sfx": "pen-down sound",
+    "ai_failure": "garbled text when the goal is written down",
+    "ai_workaround": "generate a 5 s source clip and crop; shoot the goal object, add the goal text in post",
+    "why": "At about the quarter mark, make clear the endpoint where winning or losing can be judged.",
+    "basis": "Hauge: six stages and five turning points"
    }
   },
   {
-   "名": "进展",
-   "位置": [
+   "name": "Progress",
+   "position": [
     25,
     50
    ],
-   "作用": "以阶段性成果建立希望。",
-   "例子": {
-    "片": "《永不妥协》（Erin Brockovich，2000）",
-    "发生了什么": "艾琳逐户走访欣克利居民，取得信任并扩大原告群体。",
-    "出处网址": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
-    "核对": "原样保留"
+   "function": "Build hope through stage-by-stage results.",
+   "example": {
+    "film": "Erin Brockovich (2000)",
+    "what_happens": "Erin visits the Hinkley residents door to door, wins their trust and widens the plaintiff group.",
+    "source_url": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "匹配剪辑",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.5,
      2.4
     ],
-    "停顿": false,
-    "音效": "连续完成提示声",
-    "AI易错": "进度道具每条变样",
-    "AI绕法": "生5秒源片裁切；固定同道具和同构图分条生成",
-    "为什么": "一连串可见成果抬高希望。",
-    "依据": "豪格：六阶段与五个转折点"
+    "pause": false,
+    "sfx": "chime of repeated completions",
+    "ai_failure": "progress props change in every clip",
+    "ai_workaround": "generate a 5 s source clip and crop; fix the same prop and the same composition and generate in separate clips",
+    "why": "A run of visible results lifts hope.",
+    "basis": "Hauge: six stages and five turning points"
    }
   },
   {
-   "名": "不归点",
-   "位置": null,
-   "作用": "让退出的代价骤增。",
-   "例子": {
-    "片": "《永不妥协》（Erin Brockovich，2000）",
-    "发生了什么": "埃德改为约束性仲裁，艾琳回镇说服634名原告同意。",
-    "出处网址": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
-    "核对": "改了：将“正式提起诉讼”改为片中明确的约束性仲裁与集体同意"
+   "name": "Point of No Return",
+   "position": null,
+   "function": "Make the cost of quitting rise sharply.",
+   "example": {
+    "film": "Erin Brockovich (2000)",
+    "what_happens": "Ed switches to binding arbitration, and Erin returns to town to persuade 634 plaintiffs to agree.",
+    "source_url": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
+    "check_note": "changed: replaced \"formally filing suit\" with the binding arbitration and collective consent explicitly shown in the film"
    },
-   "制作": {
-    "景别": [
-     "全景"
+   "craft": {
+    "shot_size": [
+     "full"
     ],
-    "运镜": "跟",
-    "进切法": "硬切",
-    "音乐": "骤停",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2.0,
      3.0
     ],
-    "停顿": true,
-    "音效": "门在身后锁响",
-    "AI易错": "跟拍中段自行跳切",
-    "AI绕法": "生5秒源片裁切；定妆图新起跟拍并铺连续底噪",
-    "为什么": "约中点让退路真的消失。",
-    "依据": "豪格：六阶段与五个转折点"
+    "pause": true,
+    "sfx": "door locking behind her",
+    "ai_failure": "the follow shot cuts itself midway",
+    "ai_workaround": "generate a 5 s source clip and crop; start a new follow shot from the character reference image and lay continuous room tone",
+    "why": "At about the midpoint, make the way back truly disappear.",
+    "basis": "Hauge: six stages and five turning points"
    }
   },
   {
-   "名": "复杂化与提高赌注",
-   "位置": [
+   "name": "Complications and Higher Stakes",
+   "position": [
     50,
     75
    ],
-   "作用": "成功变难，损失变大。",
-   "例子": {
-    "片": "《永不妥协》（Erin Brockovich，2000）",
-    "发生了什么": "案件缺少总部知情证据，PG&E可借拖延和上诉压低赔偿。",
-    "出处网址": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
-    "核对": "新补"
+   "function": "Success gets harder and the losses grow.",
+   "example": {
+    "film": "Erin Brockovich (2000)",
+    "what_happens": "The case lacks evidence that headquarters knew; PG&E can push compensation down through delay and appeals.",
+    "source_url": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium-close"
     ],
-    "运镜": "手持",
-    "进切法": "跳切",
-    "音乐": "推高",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "handheld",
+    "cut_in": "jump-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.4,
      2.2
     ],
-    "停顿": false,
-    "音效": "障碍接连撞击",
-    "AI易错": "障碍群像和手部乱",
-    "AI绕法": "生5秒源片裁切；单人反应配独立障碍特写",
-    "为什么": "把阻碍与损失压到人物身上。",
-    "依据": "豪格：六阶段与五个转折点"
+    "pause": false,
+    "sfx": "obstacles hitting one after another",
+    "ai_failure": "crowd of obstacles and hands garbled",
+    "ai_workaround": "generate a 5 s source clip and crop; a single-person reaction plus separate close-ups of the obstacles",
+    "why": "Press the obstacles and losses onto the character.",
+    "basis": "Hauge: six stages and five turning points"
    }
   },
   {
-   "名": "重大挫折",
-   "位置": null,
-   "作用": "使原胜利方案近乎失效。",
-   "例子": {
-    "片": "《永不妥协》（Erin Brockovich，2000）",
-    "发生了什么": "若找不到总部知情文件，原告只能获得受限赔偿。",
-    "出处网址": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
-    "核对": "新补"
+   "name": "Major Setback",
+   "position": null,
+   "function": "Make the original plan for winning nearly useless.",
+   "example": {
+    "film": "Erin Brockovich (2000)",
+    "what_happens": "If no documents showing headquarters knew can be found, the plaintiffs can only get limited compensation.",
+    "source_url": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "特写"
+   "craft": {
+    "shot_size": [
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "骤停",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2.2,
      3.2
     ],
-    "停顿": true,
-    "音效": "失败一声闷响",
-    "AI易错": "表情突然反转失真",
-    "AI绕法": "生5秒源片裁切；定妆图生成失败后的静态脸",
-    "为什么": "约四分之三处让原方案归零。",
-    "依据": "豪格：六阶段与五个转折点"
+    "pause": true,
+    "sfx": "a single dull thud of failure",
+    "ai_failure": "expression suddenly reverses and distorts",
+    "ai_workaround": "generate a 5 s source clip and crop; generate a static face after the failure from the character reference image",
+    "why": "At about the three-quarter mark, reduce the original plan to zero.",
+    "basis": "Hauge: six stages and five turning points"
    }
   },
   {
-   "名": "最后冲刺",
-   "位置": null,
-   "作用": "起于75%，结束于90%—99%之间的高潮；终点浮动，位置留空。",
-   "例子": {
-    "片": "《永不妥协》（Erin Brockovich，2000）",
-    "发生了什么": "查尔斯·恩布里交出销毁文件留下的总部知情备忘录。",
-    "出处网址": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
-    "核对": "新补"
+   "name": "Final Push",
+   "position": null,
+   "function": "Starts at 75% and ends at the climax, somewhere between 90% and 99%; the endpoint floats, so the position is left empty.",
+   "example": {
+    "film": "Erin Brockovich (2000)",
+    "what_happens": "Charles Embry hands over the memo, left behind from the destroyed documents, showing that headquarters knew.",
+    "source_url": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "跟",
-    "进切法": "声音先入",
-    "音乐": "推高",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "sound-leads",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.2,
      2.0
     ],
-    "停顿": false,
-    "音效": "急促脚步声",
-    "AI易错": "奔跑镜头中段自切",
-    "AI绕法": "生5秒源片裁切；定妆图新起跟拍并铺连续底噪",
-    "为什么": "从挫折后持续推进，给高潮留浮动空间。",
-    "依据": "豪格：六阶段与五个转折点"
+    "pause": false,
+    "sfx": "hurried footsteps",
+    "ai_failure": "running shot cuts itself midway",
+    "ai_workaround": "generate a 5 s source clip and crop; start a new follow shot from the character reference image and lay continuous room tone",
+    "why": "Keep pushing forward after the setback, leaving the climax room to float.",
+    "basis": "Hauge: six stages and five turning points"
    }
   },
   {
-   "名": "高潮",
-   "位置": [
+   "name": "Climax",
+   "position": [
     90,
     99
    ],
-   "作用": "解决外部目标；位置表示出处允许的落点范围，不是持续时长。",
-   "例子": {
-    "片": "《永不妥协》（Erin Brockovich，2000）",
-    "发生了什么": "法官判PG&E支付3.33亿美元集体和解金。",
-    "出处网址": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
-    "核对": "原样保留"
+   "function": "Resolve the external goal; the position gives the range of landing points the source allows, not a duration.",
+   "example": {
+    "film": "Erin Brockovich (2000)",
+    "what_happens": "The judge orders PG&E to pay a $333 million class settlement.",
+    "source_url": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "骤停",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2.5,
      4.0
     ],
-    "停顿": true,
-    "音效": "目标达成声",
-    "AI易错": "胜负动作含混",
-    "AI绕法": "生5秒源片裁切；先拍结果特写再拍主角反应",
-    "为什么": "在约54至59秒用明确结果解决外部目标。",
-    "依据": "豪格：六阶段与五个转折点"
+    "pause": true,
+    "sfx": "sound of the goal achieved",
+    "ai_failure": "winning or losing action unclear",
+    "ai_workaround": "generate a 5 s source clip and crop; shoot the close-up of the result first, then the protagonist's reaction",
+    "why": "At about 54 to 59 s, resolve the external goal with a clear result.",
+    "basis": "Hauge: six stages and five turning points"
    }
   },
   {
-   "名": "后果",
-   "位置": null,
-   "作用": "展示目标解决后的新生活；起点随高潮浮动。",
-   "例子": {
-    "片": "《永不妥协》（Erin Brockovich，2000）",
-    "发生了什么": "埃德把奖金支票交给艾琳，并把奖金提高到200万美元。",
-    "出处网址": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
-    "核对": "改了：删除剧情梗概未明确支持的“继续在律所工作”"
+   "name": "Aftermath",
+   "position": null,
+   "function": "Show the new life after the goal is resolved; the start floats with the climax.",
+   "example": {
+    "film": "Erin Brockovich (2000)",
+    "what_happens": "Ed hands Erin the bonus cheque and raises the bonus to $2 million.",
+    "source_url": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
+    "check_note": "changed: removed \"continues working at the firm\", which the plot synopsis does not explicitly support"
    },
-   "制作": {
-    "景别": [
-     "中景"
+   "craft": {
+    "shot_size": [
+     "medium"
     ],
-    "运镜": "固定",
-    "进切法": "叠化",
-    "音乐": "收",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "dissolve",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3.0,
      5.0
     ],
-    "停顿": true,
-    "音效": "新日常环境声",
-    "AI易错": "人物新状态变脸",
-    "AI绕法": "生5秒源片裁切；同定妆图只换场景与姿态",
-    "为什么": "高潮后随剩余时长看见新生活。",
-    "依据": "豪格：六阶段与五个转折点"
+    "pause": true,
+    "sfx": "ambience of the new everyday life",
+    "ai_failure": "character's face changes in the new state",
+    "ai_workaround": "generate a 5 s source clip and crop; same character reference image, change only the scene and posture",
+    "why": "After the climax, show the new life for the remaining running time.",
+    "basis": "Hauge: six stages and five turning points"
    }
   }
  ],
- "短片怎么压": "60秒：将机会、新情况、改计划合并，进展与不归点合并；15秒：保留目标、挫折、最后行动和结果。绝不能删可判胜负的目标；压缩后不再照搬长片比例。",
- "常见用错": [
-  "把机会当成最终目标",
-  "机械卡秒忽略因果",
-  "高潮后没有结果"
+ "how_to_compress": "60 s: merge Opportunity, New Situation and Change of Plans, and merge Progress and Point of No Return; 15 s: keep the goal, the setback, the final action and the result. The goal where winning or losing can be judged can never be cut; once compressed, stop copying the proportions of the feature.",
+ "common_mistakes": [
+  "Treating the opportunity as the final goal",
+  "Timing seconds mechanically and ignoring causality",
+  "No outcome after the climax"
  ],
- "AI视频要注意": "最后冲刺最容易塞入连续复杂动作。拆成三个5秒以内的独立镜头，用同一线索或服饰承接，结果用稳定特写呈现。",
- "和谁像": "像三幕式，但额外区分机会与25%目标确立，并给出五个具体转折落点；不是仅将三幕换名。",
- "出处": [
+ "ai_video_notes": "The Final Push most easily gets stuffed with continuous complex action. Split it into three independent shots of under 5 s each, linked by one clue or costume item, and show the result in a stable close-up.",
+ "related": "Like three-act structure, but it additionally separates the opportunity from the goal set at 25%, and gives five concrete turning-point landing spots; it is not just three acts renamed.",
+ "sources": [
   {
-   "标题": "故事结构：成功剧本的五个关键转折点（Story Structure: The 5 Key Turning Points of All Successful Screenplays）",
-   "网址": "https://storymastery.com/screenplay-structure-five-key-turning-points-successful-scripts/",
-   "核对过": true
+   "title": "Story Structure: The 5 Key Turning Points of All Successful Screenplays",
+   "url": "https://storymastery.com/screenplay-structure-five-key-turning-points-successful-scripts/",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "豪格：六阶段与五个转折点",
-   "网址": "https://storymastery.com/screenplay-structure-five-key-turning-points-successful-scripts/"
+   "title": "Hauge: six stages and five turning points",
+   "url": "https://storymastery.com/screenplay-structure-five-key-turning-points-successful-scripts/"
   },
   {
-   "标题": "默奇《眨眼之间》：剪辑六要素",
-   "网址": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+   "title": "Murch, In the Blink of an Eye: The Rule of Six",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
   },
   {
-   "标题": "TikTok for Business：前三秒抓住观众",
-   "网址": "https://ads.tiktok.com/business/en/guides/video-advertising-guide"
+   "title": "TikTok for Business: grab the audience in the first three seconds",
+   "url": "https://ads.tiktok.com/business/en/guides/video-advertising-guide"
   }
  ]
 }

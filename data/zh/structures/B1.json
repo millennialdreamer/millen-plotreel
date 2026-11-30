@@ -1,0 +1,43 @@
+{
+ "id": "B1",
+ "name": "三种弧线（Three Character Arcs）",
+ "aliases": [
+  "正向弧线、负向弧线、平面弧线（Positive, Negative, Flat Arcs）"
+ ],
+ "kind": "archetype",
+ "summary": "选主角最终接受真相、屈从谎言，或持守真相改变世界。",
+ "originator": "K·M·韦兰德（K.M. Weiland，2016）",
+ "drivers": [
+  "motif",
+  "desire"
+ ],
+ "length_range_seconds": [
+  15,
+  72000
+ ],
+ "type_tags": [
+  "drama"
+ ],
+ "suits": [
+  "人物剧情",
+  "成长",
+  "悲剧",
+  "英雄叙事"
+ ],
+ "not_for": "刻意维持人物不可知、或主角只是观察者的作品；硬造弧会伪心理化。",
+ "how_to_compress": "60秒选一种终局并只设置一次真相／谎言选择；15秒用开头信念和最后行动的反差证明弧线。绝不能删终局选择。",
+ "common_mistakes": [
+  "把平面弧线误当没有性格的角色",
+  "把负向弧线仅写成变坏、没有信念逻辑",
+  "用台词宣告改变却没有代价性行动"
+ ],
+ "ai_video_notes": "人物弧线最怕多镜头换脸使“同一人改变”不成立。全片锁一套服装与发型，用姿态、构图和一个重复道具表现信念变化。",
+ "related": "最像想要与需要；区别是三种弧线先决定变化方向，想要与需要描述促成变化的两股拉力。",
+ "sources": [
+  {
+   "title": "《塑造人物弧线》（Creating Character Arcs）",
+   "url": "https://www.helpingwritersbecomeauthors.com/learn-5-types-of-character-arc-at-a-glance/",
+   "checked": true
+  }
+ ]
+}

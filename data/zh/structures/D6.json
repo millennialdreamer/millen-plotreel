@@ -1,0 +1,219 @@
+{
+ "id": "D6",
+ "name": "时间循环",
+ "aliases": [
+  "重复日",
+  "时间重置叙事"
+ ],
+ "kind": "skeleton",
+ "summary": "让故事时间反复重置，用跨轮保留的信息推动新行动。",
+ "originator": "通行说法。丹尼·鲁宾（Danny Rubin）与哈罗德·雷米斯（Harold Ramis）创作了1993年的电影范例《土拨鼠之日》（Groundhog Day）。",
+ "drivers": [
+  "surprise",
+  "desire"
+ ],
+ "length_range_seconds": [
+  15,
+  10800
+ ],
+ "type_tags": [
+  "drama",
+  "comedy"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "奇幻喜剧",
+  "惊悚",
+  "爱情",
+  "成长故事"
+ ],
+ "not_for": "重置不改变人物选择、知识或观众对局面的理解，几轮之后便没有推进。",
+ "conflicts_with": [
+  "ai-video"
+ ],
+ "rhythm_trend": "shortest-in-middle",
+ "first_shot_max_seconds": 3,
+ "beats": [
+  {
+   "name": "第一天：确立可辨认的日常",
+   "position": null,
+   "function": "建立观众能用来识别重置的时间和感官标记。五拍按美国电影学会对上映版的梗概分组。",
+   "example": {
+    "film": "《土拨鼠之日》（Groundhog Day，1993）",
+    "what_happens": "菲尔在民宿早晨六点被电台歌曲唤醒，随后去报道土拨鼠日活动。",
+    "source_url": "https://catalog.afi.com/Catalog/moviedetails/59539?mobile-app=true&theme=false",
+    "check_note": "改了：写明住宿地点是民宿并压缩表述"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     6
+    ],
+    "pause": false,
+    "sfx": "收音机报时",
+    "ai_failure": "背景标记或人物位置漂移",
+    "ai_workaround": "定妆图锁脸，固定机位5-15秒",
+    "why": "先立时间提示音和日常构图，之后才有可比较的重复。",
+    "basis": "AFI|Catalog"
+   }
+  },
+  {
+   "name": "重复的一天：识别并验证重置",
+   "position": null,
+   "function": "让观众确定故事时间回到了同一个起点。",
+   "example": {
+    "film": "《土拨鼠之日》（Groundhog Day，1993）",
+    "what_happens": "菲尔再次在六点听见同样的节目。他折断铅笔留在床边，再醒来时铅笔完好。",
+    "source_url": "https://catalog.afi.com/Catalog/moviedetails/59539?mobile-app=true&theme=false",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "闹钟响起",
+    "ai_failure": "道具复位和构图难精确",
+    "ai_workaround": "静止落幅取真末帧，单条5-15秒",
+    "why": "准确重演触发点，让观众亲自确认时间重置。",
+    "basis": "AFI|Catalog"
+   }
+  },
+  {
+   "name": "利用循环并遭遇挫败",
+   "position": null,
+   "function": "用不同选择暴露主角旧有目标或策略的局限。",
+   "example": {
+    "film": "《土拨鼠之日》（Groundhog Day，1993）",
+    "what_happens": "菲尔摸清丽塔的喜好，照着安排约会，仍被她扇耳光，接连碰壁。",
+    "source_url": "https://catalog.afi.com/Catalog/moviedetails/59539?mobile-app=true&theme=false",
+    "check_note": "改了：用丽塔扇耳光的动作写出约会受挫"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "follow",
+    "cut_in": "jump-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     3
+    ],
+    "pause": false,
+    "sfx": "纸笔划过",
+    "ai_failure": "多轮动作差异细节漂移",
+    "ai_workaround": "动作拆短组接，各条5-15秒",
+    "why": "缩短镜头并反复试错，压出策略失效的喜剧和焦躁。",
+    "basis": "AFI|Catalog"
+   }
+  },
+  {
+   "name": "改变过这一天的方式",
+   "position": null,
+   "function": "用跨轮累积的经验和不同选择展示人物改变。",
+   "example": {
+    "film": "《土拨鼠之日》（Groundhog Day，1993）",
+    "what_happens": "菲尔学弹琴、在镇上帮人，丽塔在节庆派对发现他正在带领乐队演奏。",
+    "source_url": "https://catalog.afi.com/Catalog/moviedetails/59539?mobile-app=true&theme=false",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "track",
+    "cut_in": "sound-leads",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "孩子笑声",
+    "ai_failure": "多人互动与手部动作易错",
+    "ai_workaround": "拆成单人镜头，各条5-15秒",
+    "why": "从抢先利用规律转向关注他人，镜头重新获得呼吸。",
+    "basis": "AFI|Catalog"
+   }
+  },
+  {
+   "name": "新的一天",
+   "position": null,
+   "function": "让观众从同一触发点看见规则已发生变化。",
+   "example": {
+    "film": "《土拨鼠之日》（Groundhog Day，1993）",
+    "what_happens": "早晨六点，丽塔躺在菲尔身旁，伸手关掉收音机。菲尔望向窗外，街景已变。",
+    "source_url": "https://catalog.afi.com/Catalog/moviedetails/59539?mobile-app=true&theme=false",
+    "check_note": "改了：丽塔躺在菲尔身旁，菲尔从室内望向窗外"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "out",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     4,
+     7
+    ],
+    "pause": true,
+    "sfx": "清晨鸟鸣",
+    "ai_failure": "循环提示和结尾细节对不上",
+    "ai_workaround": "静止末帧接，单条5-15秒",
+    "why": "重现同一触发点却改变反应，让新的一天一眼可辨。",
+    "basis": "AFI|Catalog"
+   }
+  }
+ ],
+ "how_to_compress": "60秒把日常和首次重置并成同一机位的两遍，把试错压成两三个剪影，保留一次新选择和突破的证据。15秒只给触发点、同一触发点重演、一次改变及其结果。可删机制解释和多轮挫败，绝不能删让观众认出重置的重复标记。",
+ "common_mistakes": [
+  "每一轮都完整重演，删掉轮次也不影响故事",
+  "随剧情方便更改谁保留记忆、什么东西会复原",
+  "把循环结束硬讲成某条规则，片中却没有情节支持"
+ ],
+ "ai_video_notes": "重置拍最容易失去同一性。重复触发镜头沿用同一素材和声音，另生成每轮唯一改变的动作；先列清复原状态与保留信息，再做参考。",
+ "related": "D2 环形只让讲述回返，D6 让角色实际经历重置。D8 的形式复现也可跨场出现，只有D6要求故事时间本身回到原点。",
+ "sources": [
+  {
+   "title": "美国电影学会《土拨鼠之日》（Groundhog Day）影片梗概",
+   "url": "https://catalog.afi.com/Film/59539-GROUNDHOG-DAY?cxt=ymal",
+   "checked": true
+  },
+  {
+   "title": "《丹尼·鲁宾谈〈土拨鼠之日〉》（Danny Rubin – Groundhog Day）访谈",
+   "url": "https://www.fifteenminuteswith.com/2018/04/22/danny-rubin-groundhog-day/",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "AFI|Catalog",
+   "url": "https://catalog.afi.com/Film/59539-GROUNDHOG-DAY?cxt=ymal"
+  }
+ ]
+}

@@ -1,42 +1,42 @@
 {
- "编号": "N17",
- "名": "扮猪吃虎",
- "别名": [
-  "隐藏能力后反制"
+ "id": "N17",
+ "name": "Ban zhu chi hu (playing the pig to eat the tiger)",
+ "aliases": [
+  "Hidden ability, then counter-strike"
  ],
- "种类": "原型",
- "一句话": "先隐藏真实能力，诱使对手误判后集中反制",
- "提出者": "通行说法；旧有成语式策略在中文网文、影视中的类型化用法",
- "推动": [
-  "冲突",
-  "意外"
+ "kind": "archetype",
+ "summary": "Conceal real ability first, induce the opponent to misjudge, then strike back in concentrated form.",
+ "originator": "Common attribution; the genre use, in Chinese web fiction and screen drama, of an old idiom-style stratagem",
+ "drivers": [
+  "conflict",
+  "surprise"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   10800
  ],
- "类型标签": [
-  "喜剧"
+ "type_tags": [
+  "comedy"
  ],
- "适合类型": [
-  "逆袭",
-  "喜剧",
-  "谍战"
+ "suits": [
+  "underdog comeback",
+  "comedy",
+  "espionage"
  ],
- "不适合": "主角没有隐瞒的理由，或反派反复无视证据时，会破坏人物可信度。",
- "短片怎么压": "60秒：示弱、对手加码、一次能力揭示、反应；15秒：合并示弱与误判，直接给反制证据。绝不能删误判成立的依据；羞辱可缩短。",
- "常见用错": [
-  "把真正的弱者成长当成隐藏强者",
-  "底牌未铺任何规则",
-  "反派只会重复嘲笑"
+ "not_for": "If the protagonist has no reason to conceal, or the villain keeps ignoring the evidence, character credibility is damaged.",
+ "how_to_compress": "60 s: show weakness, opponent raises the stakes, one reveal of ability, reaction; 15 s: merge the show of weakness with the misjudgement and go straight to the proof of the counter-strike. Never cut the grounds on which the misjudgement holds; the humiliation can be shortened.",
+ "common_mistakes": [
+  "Mistaking a genuine weakling's growth for a strong person in hiding",
+  "A hidden card with no rules laid down beforehand",
+  "A villain who only repeats mockery"
  ],
- "AI视频要注意": "揭底牌常依赖多人震惊同框。先给隐藏能力的单人证据，再切一个对手反应；服饰变化不要与能力揭示同时发生。",
- "和谁像": "像身份错位／鱼离开水，但主角通常知道自己是谁并主动隐瞒优势，观众等待误判被纠正；未必进入陌生环境。",
- "出处": [
+ "ai_video_notes": "The reveal of the hidden card often depends on several shocked people in one frame. Give single-person evidence of the hidden ability first, then cut to one opponent's reaction; do not change costume at the same time as the ability reveal.",
+ "related": "Like Mistaken Identity / Fish Out of Water, but the protagonist usually knows who they are and actively conceals their advantage, and the audience waits for the misjudgement to be corrected; they need not enter an unfamiliar setting.",
+ "sources": [
   {
-   "标题": "2020年网络小说管窥，贾想",
-   "网址": "https://wyb.chinawriter.com.cn/Pad/content/202102/19/content58627.html",
-   "核对过": true
+   "title": "A Glimpse of Web Novels in 2020, Jia Xiang",
+   "url": "https://wyb.chinawriter.com.cn/Pad/content/202102/19/content58627.html",
+   "checked": true
   }
  ]
 }

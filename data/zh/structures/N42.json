@@ -1,0 +1,44 @@
+{
+ "id": "N42",
+ "name": "环境中的嵌入式叙事",
+ "aliases": [
+  "空间遗痕叙事"
+ ],
+ "kind": "addon",
+ "summary": "把既往事件藏进空间遗痕，让观众重建因果",
+ "originator": "亨利·詹金斯（Henry Jenkins）；2004年《游戏设计作为叙事建筑》系统区分相关空间叙事方式，实践先于理论",
+ "drivers": [
+  "desire",
+  "motif"
+ ],
+ "length_range_seconds": [
+  15,
+  14400
+ ],
+ "type_tags": [
+  "drama",
+  "no-dialogue",
+  "suspense"
+ ],
+ "suits": [
+  "探索游戏",
+  "悬疑空间",
+  "无对白短片"
+ ],
+ "not_for": "关键线索不可见或无法辨别因果时，不应期待观众凭气氛推断出精确事件。",
+ "how_to_compress": "60秒：三个有关系的空间痕迹构成一项假说，再给一项验证；15秒：同一物件的破坏痕迹与使用方式两镜。绝不能删可据以推断事件的空间关系；背景装饰可删。",
+ "common_mistakes": [
+  "把环境美术等同叙事",
+  "每个角落都放说明文本",
+  "线索互不支持只能靠旁白揭晓"
+ ],
+ "ai_video_notes": "环境线索连续性最易被模型重排。先锁定一张空间总图，分别生成局部特写，重要证物用同一素材合成，别让模型每镜重新设计房间。",
+ "related": "像契诃夫的枪或种与收，但目标是让观众从现存空间重建未直接拍出的事件；线索不必服务未来行动。",
+ "sources": [
+  {
+   "title": "游戏设计作为叙事建筑（Game Design as Narrative Architecture），亨利·詹金斯，麻省理工学院托管全文",
+   "url": "https://web.mit.edu/~21fms/People/henry3/games&narrative.html",
+   "checked": true
+  }
+ ]
+}

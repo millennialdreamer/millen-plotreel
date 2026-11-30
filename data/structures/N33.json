@@ -1,180 +1,180 @@
 {
- "编号": "N33",
- "名": "野兽先生分钟段留存编排",
- "别名": [
-  "兑现标题—快速进展—再吸引—后半收束"
+ "id": "N33",
+ "name": "MrBeast Minute-Window Retention Plan",
+ "aliases": [
+  "Pay off the title, rapid progress, re-hook, second-half resolution"
  ],
- "种类": "骨架",
- "一句话": "先兑现点击承诺，再以进展和新变量重获注意",
- "提出者": "吉米·唐纳森（Jimmy Donaldson，艺名MrBeast）；2024年广泛流传的团队手册副本，原始编写年代与副本完整性未获官方认证",
- "推动": [
-  "欲望",
-  "节奏情绪"
+ "kind": "skeleton",
+ "summary": "Pay off the click promise first, then regain attention with progress and new variables.",
+ "originator": "Jimmy Donaldson (known as MrBeast); a copy of the team handbook widely circulated in 2024; its original writing date and the copy's completeness are not officially verified",
+ "drivers": [
+  "desire",
+  "rhythm-mood"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   60,
   3600
  ],
- "类型标签": [
-  "意识流"
+ "type_tags": [
+  "stream"
  ],
- "适合类型": [
-  "挑战",
-  "淘汰竞赛",
-  "实验娱乐"
+ "suits": [
+  "challenge",
+  "elimination competition",
+  "experimental entertainment"
  ],
- "不适合": "手册对应特定频道和长视频，分钟段不是全平台比例定律；本项出处版本可信度仍有限。 出处以分钟给窗口、没有固定总片长，因此未换算统一百分比。",
- "节奏走势": "中间最短",
- "首镜最长秒": 3,
- "节拍": [
+ "not_for": "The handbook applies to specific channels and long videos; the minute windows are not a law of proportions for all platforms; the reliability of this item's source version is still limited. The source gives windows in minutes with no fixed total length, so no uniform percentages were calculated.",
+ "rhythm_trend": "shortest-in-middle",
+ "first_shot_max_seconds": 3,
+ "beats": [
   {
-   "名": "第一分钟",
-   "位置": null,
-   "作用": "使内容符合标题缩略图承诺，前置可见吸引力。",
-   "例子": {
-    "片": "《现实版鱿鱼游戏：奖金45.6万美元》（$456,000 Squid Game in Real Life!，2021）",
-    "发生了什么": "开头亮出456名选手和45.6万美元奖金，立刻开玩红绿灯。",
-    "出处网址": "https://www.youtubetranscript.dev/charts/top-mrbeast-videos/0e3GPea1Tyg/456000-squid-game-in-real-life",
-    "核对": "新补"
+   "name": "First Minute",
+   "position": null,
+   "function": "Make the content match the title and thumbnail promise, with visible appeal up front.",
+   "example": {
+    "film": "$456,000 Squid Game in Real Life! (2021)",
+    "what_happens": "The opening shows 456 contestants and a $456,000 prize, and the Red Light, Green Light game starts at once.",
+    "source_url": "https://www.youtubetranscript.dev/charts/top-mrbeast-videos/0e3GPea1Tyg/456000-squid-game-in-real-life",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "推",
-    "进切法": "开场",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1,
      2
     ],
-    "停顿": false,
-    "音效": "挑战装置启动",
-    "AI易错": "奖金额和计时字乱码、多人反应串脸",
-    "AI绕法": "同定妆图生5秒后裁，字后贴、角色分拍",
-    "为什么": "0—6秒先亮标题承诺的实物与人脸反应，强拍落在证据上以兑现点击。",
-    "依据": "《如何在野兽先生制作团队成功》第一章分钟段说明（公开流传手册）"
+    "pause": false,
+    "sfx": "challenge device starting up",
+    "ai_failure": "Prize amount and timer text garbled; faces blend across several people's reactions",
+    "ai_workaround": "Generate 5 seconds from the same costume reference image, then crop; add text afterwards and shoot characters separately",
+    "why": "At 0–6 s, show first the physical object and the face reactions that the title promises, with the strong beat landing on the proof to pay off the click.",
+    "basis": "How to Succeed in MrBeast Production, Chapter 1 minute-window description (circulated handbook)"
    }
   },
   {
-   "名": "第一至第三分钟",
-   "位置": null,
-   "作用": "从宣传转入执行，以快速进展增加投入；约第三分钟安排再吸引。",
-   "例子": {
-    "片": "《现实版鱿鱼游戏：奖金45.6万美元》（$456,000 Squid Game in Real Life!，2021）",
-    "发生了什么": "1—3分钟，选手不断淘汰，首批过线者出现，倒计时加压。",
-    "出处网址": "https://www.youtubetranscript.dev/charts/top-mrbeast-videos/0e3GPea1Tyg/456000-squid-game-in-real-life",
-    "核对": "新补"
+   "name": "Minutes 1–3",
+   "position": null,
+   "function": "Move from promotion to execution, raising investment through rapid progress; schedule a re-hook at about minute three.",
+   "example": {
+    "film": "$456,000 Squid Game in Real Life! (2021)",
+    "what_happens": "Minutes 1–3: contestants are eliminated one after another, the first to cross the line appear, and a countdown adds pressure.",
+    "source_url": "https://www.youtubetranscript.dev/charts/top-mrbeast-videos/0e3GPea1Tyg/456000-squid-game-in-real-life",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
     ],
-    "运镜": "跟",
-    "进切法": "跳切",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "jump-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1,
      1.8
     ],
-    "停顿": false,
-    "音效": "工具落下",
-    "AI易错": "跨阶段道具漂移、直接生成进度字幕乱码",
-    "AI绕法": "各完成态生成5秒，固定道具，字幕后贴",
-    "为什么": "6—18秒跳切三个完成态，轻鼓不断拍，末抛新限制以进展换投入。",
-    "依据": "《如何在野兽先生制作团队成功》第一章分钟段说明（公开流传手册）"
+    "pause": false,
+    "sfx": "tool dropping",
+    "ai_failure": "Props drift between stages; directly generated progress captions are garbled",
+    "ai_workaround": "Generate 5 seconds for each completed state, fix the props, add captions afterwards",
+    "why": "At 6–18 s, jump-cut three completed states, with light drums keeping the beat; a new restriction at the end trades progress for investment.",
+    "basis": "How to Succeed in MrBeast Production, Chapter 1 minute-window description (circulated handbook)"
    }
   },
   {
-   "名": "第三至第六分钟",
-   "位置": null,
-   "作用": "集中清晰、精彩的进展，约第六分钟再引入重要刺激。",
-   "例子": {
-    "片": "《现实版鱿鱼游戏：奖金45.6万美元》（$456,000 Squid Game in Real Life!，2021）",
-    "发生了什么": "约3分半转入抠糖饼；临近6分钟，有人偷偷投放打火机。",
-    "出处网址": "https://www.youtubetranscript.dev/charts/top-mrbeast-videos/0e3GPea1Tyg/456000-squid-game-in-real-life",
-    "核对": "新补"
+   "name": "Minutes 3–6",
+   "position": null,
+   "function": "Concentrate clear, exciting progress, and bring in a major stimulus at about minute six.",
+   "example": {
+    "film": "$456,000 Squid Game in Real Life! (2021)",
+    "what_happens": "At about 3:30 it moves to the dalgona candy carving; near minute 6, someone secretly slips in a lighter.",
+    "source_url": "https://www.youtubetranscript.dev/charts/top-mrbeast-videos/0e3GPea1Tyg/456000-squid-game-in-real-life",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "推高",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      0.8,
      1.5
     ],
-    "停顿": false,
-    "音效": "新障碍落锁",
-    "AI易错": "障碍与人物挤在同框、快剪指令诱发自切",
-    "AI绕法": "障碍与反应各生5秒，后期快剪并铺声场",
-    "为什么": "18—36秒障碍全貌接应对反应，每镜只报一件事，鼓点加密后再揭大变量。",
-    "依据": "《如何在野兽先生制作团队成功》第一章分钟段说明（公开流传手册）"
+    "pause": false,
+    "sfx": "new obstacle locking in",
+    "ai_failure": "Obstacle and people crowded into one frame; fast-cut prompts induce self-cuts",
+    "ai_workaround": "Generate 5 seconds each for the obstacle and the reaction; fast-cut in post and lay a sound bed",
+    "why": "At 18–36 s, the full view of the obstacle is followed by the reaction to it, each shot reporting only one thing; the drumbeat thickens before the big variable is revealed.",
+    "basis": "How to Succeed in MrBeast Production, Chapter 1 minute-window description (circulated handbook)"
    }
   },
   {
-   "名": "后半段",
-   "位置": null,
-   "作用": "利用已建立的投入展开后果并完成结果；不提前向观众暗示内容已结束。",
-   "例子": {
-    "片": "《现实版鱿鱼游戏：奖金45.6万美元》（$456,000 Squid Game in Real Life!，2021）",
-    "发生了什么": "玻璃桥继续淘汰选手，末轮抢椅子决出079号赢得大奖。",
-    "出处网址": "https://www.youtubetranscript.dev/charts/top-mrbeast-videos/0e3GPea1Tyg/456000-squid-game-in-real-life",
-    "核对": "新补"
+   "name": "Second Half",
+   "position": null,
+   "function": "Use the investment already built to unfold the consequences and complete the result; do not hint to the audience ahead of time that the content is ending.",
+   "example": {
+    "film": "$456,000 Squid Game in Real Life! (2021)",
+    "what_happens": "The glass bridge keeps eliminating contestants; in the final musical-chairs round, No. 079 wins the prize.",
+    "source_url": "https://www.youtubetranscript.dev/charts/top-mrbeast-videos/0e3GPea1Tyg/456000-squid-game-in-real-life",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "手持",
-    "进切法": "声音先入",
-    "音乐": "推高",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "handheld",
+    "cut_in": "sound-leads",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": false,
-    "音效": "结果装置落定",
-    "AI易错": "领奖交接坏手、结尾人群庆祝不断换脸",
-    "AI绕法": "同图单人生成5秒，奖品静物另拍5秒",
-    "为什么": "36—60秒后果声先入0.4秒接代价与结果，鼓点撑至兑现即切尾以免泄劲。",
-    "依据": "《如何在野兽先生制作团队成功》第一章分钟段说明（公开流传手册）"
+    "pause": false,
+    "sfx": "result device settling",
+    "ai_failure": "Bad hands in the prize handoff; the celebrating crowd at the end keeps changing faces",
+    "ai_workaround": "Generate a single person for 5 seconds from the same image; shoot the prize still life as a separate 5 seconds",
+    "why": "At 36–60 s, the sound of the consequences enters 0.4 s early, then cost and result follow; the drumbeat holds until the payoff, then the ending is cut at once so the energy does not leak.",
+    "basis": "How to Succeed in MrBeast Production, Chapter 1 minute-window description (circulated handbook)"
    }
   }
  ],
- "短片怎么压": "60秒：直接展示任务，两次规则或难度变化后给结果；15秒：只保留承诺、一次看得见的进展、结果。绝不能删点击承诺的兑现；原分钟段全部放弃。",
- "常见用错": [
-  "把快切当故事进展",
-  "只砸规模不改变任务",
-  "在结局前先长篇总结"
+ "how_to_compress": "60 seconds: show the task directly, and give the result after two changes of rules or difficulty; 15 seconds: keep only the promise, one visible piece of progress, and the result. Never cut the payoff of the click promise; the original minute windows are dropped entirely.",
+ "common_mistakes": [
+  "Treating fast cuts as story progress",
+  "Only piling on scale without changing the task",
+  "Summarising at length before the ending"
  ],
- "AI视频要注意": "升级阶段易堆人群和巨物，导致尺度崩坏。每次只改一个变量，以单人反应、尺度参照和局部景别体现升级；数值后期添加。",
- "和谁像": "像升级—翻转，但此处是来源明确的分钟段留存管理，包含兑现点击承诺和定点再吸引；不是必须不断反转。",
- "出处": [
+ "ai_video_notes": "Escalation stages tend to pile on crowds and giant objects, which collapses scale. Change only one variable at a time, and show escalation through single-person reactions, scale references and partial shot sizes; add numbers in post.",
+ "related": "Like Escalation–Reversal, but this is minute-window retention management with a clear source, including paying off the click promise and re-hooking at fixed points; it does not require constant reversals.",
+ "sources": [
   {
-   "标题": "如何在野兽先生制作团队取得成功（How to Succeed in MrBeast Production），公开流传的内部手册副本，第7—8页；未取得官方版本认证",
-   "网址": "https://cdn.alexanderjarvis.com/2024/09/How-To-Succeed-At-MrBeast-Production.pdf",
-   "核对过": true
+   "title": "How to Succeed in MrBeast Production, a circulated copy of the internal handbook, pp. 7–8; official version not verified",
+   "url": "https://cdn.alexanderjarvis.com/2024/09/How-To-Succeed-At-MrBeast-Production.pdf",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "《如何在野兽先生制作团队成功》第一章分钟段说明（公开流传手册）",
-   "网址": "https://cdn1.tenchat.ru/static/vbc-gostinder/2024-09-18/1388388c-1e8a-41e0-81f9-66bbc6287b66.pdf"
+   "title": "How to Succeed in MrBeast Production, Chapter 1 minute-window description (circulated handbook)",
+   "url": "https://cdn1.tenchat.ru/static/vbc-gostinder/2024-09-18/1388388c-1e8a-41e0-81f9-66bbc6287b66.pdf"
   },
   {
-   "标题": "抖音国际版《效果广告创意最佳实践》（前三秒与前六秒建议适用于广告）",
-   "网址": "https://ads.tiktok.com/resources/help/article/creative-best-practices"
+   "title": "TikTok, Creative Best Practices for Performance Ads (the first-three-second and first-six-second advice applies to ads)",
+   "url": "https://ads.tiktok.com/resources/help/article/creative-best-practices"
   }
  ]
 }

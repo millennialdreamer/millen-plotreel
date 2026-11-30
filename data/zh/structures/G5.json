@@ -1,0 +1,51 @@
+{
+ "id": "G5",
+ "name": "身份错位／鱼离开水",
+ "aliases": [
+  "误认身份",
+  "fish out of water",
+  "错置喜剧"
+ ],
+ "kind": "archetype",
+ "summary": "把不属此地或被认错的人放入规则严苛的新环境。",
+ "originator": "通行说法；“鱼离水”一语至少19世纪已成陈词",
+ "drivers": [
+  "conflict",
+  "surprise"
+ ],
+ "length_range_seconds": [
+  15,
+  7200
+ ],
+ "type_tags": [
+  "drama",
+  "comedy"
+ ],
+ "suits": [
+  "喜剧",
+  "讽刺",
+  "成长",
+  "冒险"
+ ],
+ "not_for": "主角能轻易适应或新旧规则没有差异；错位就没有可演的摩擦。",
+ "how_to_compress": "60秒：旧身份能力、新环境规则、一次公开失配、意外利用旧能力解决；15秒：用服装/场景一镜显示错位，直接给失配与反应。绝不能删的是两套规则的鲜明对照。",
+ "common_mistakes": [
+  "只换地点不换规则",
+  "误认靠观众看不见的信息硬撑",
+  "主角没有具体目标"
+ ],
+ "ai_video_notes": "错位必须一眼可读；生成时用服装、道具、标识三重对照，避免依赖长篇背景说明。身份误认要用特写证件/称呼的切镜证明。",
+ "related": "H1的“傻瓜胜利”；G5重在环境或身份不匹配，后者重在被低估者反胜。",
+ "sources": [
+  {
+   "title": "The Fish Out of Water Myth in Popular Culture and Political Discourse",
+   "url": "https://ujoc.org/archives-2/vol-1-no-1/the-fish-out-of-water-myth-in-popular-culture-and-political-discourse/",
+   "checked": true
+  },
+  {
+   "title": "Mistaken identity (plot device)",
+   "url": "https://en.wikipedia.org/wiki/Mistaken_identity_(plot_device)",
+   "checked": false
+  }
+ ]
+}

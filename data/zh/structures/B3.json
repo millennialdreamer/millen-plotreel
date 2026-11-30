@@ -1,0 +1,44 @@
+{
+ "id": "B3",
+ "name": "谎言与真相（Lie and Truth）",
+ "aliases": [
+  "人物相信的谎言（The Lie the Character Believes）",
+  "主题真相（Thematic Truth）"
+ ],
+ "kind": "addon",
+ "summary": "以阻碍人物成长的错误信念，对照故事要验证的真相。",
+ "originator": "K·M·韦兰德（K.M. Weiland，2016）",
+ "drivers": [
+  "motif",
+  "conflict"
+ ],
+ "length_range_seconds": [
+  15,
+  72000
+ ],
+ "type_tags": [
+  "drama"
+ ],
+ "suits": [
+  "成长",
+  "心理剧情",
+  "爱情",
+  "悲剧"
+ ],
+ "not_for": "主题故意多义、或人物无需世界观转变的纯外部动作片；二元化会损失复杂性。",
+ "how_to_compress": "60秒开头用一次错误选择露出谎言，结尾用高代价选择验证或拒绝真相。15秒把两次选择并置；绝不能删让谎言失效的证据。",
+ "common_mistakes": [
+  "把谎言写成事实信息错误而非限制性信念",
+  "真相只被说出来、没经受行动验证",
+  "把反派写成真相的讲课机器"
+ ],
+ "ai_video_notes": "抽象命题难生成。用同一抉择的前后两次可见行为替代解释性独白，且避免多人辩论的长镜头。",
+ "related": "最像想要与需要；区别是谎言／真相处理认知与主题，而想要／需要处理行动目标与内在缺口。",
+ "sources": [
+  {
+   "title": "Learn 5 Types of Character Arc at a Glance",
+   "url": "https://www.helpingwritersbecomeauthors.com/learn-5-types-of-character-arc-at-a-glance/",
+   "checked": true
+  }
+ ]
+}

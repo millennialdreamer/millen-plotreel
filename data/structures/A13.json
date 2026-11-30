@@ -1,45 +1,45 @@
 {
- "编号": "A13",
- "名": "LOCK",
- "别名": [
-  "LOCK系统（LOCK System）",
-  "主角—目标—对抗—震撼结局"
+ "id": "A13",
+ "name": "LOCK",
+ "aliases": [
+  "LOCK System",
+  "Lead–Objective–Confrontation–Knockout"
  ],
- "种类": "加料",
- "一句话": "先锁定可追随的主角、目标、对抗和有力结尾。",
- "提出者": "詹姆斯·斯科特·贝尔（James Scott Bell，2004）",
- "推动": [
-  "欲望",
-  "冲突"
+ "kind": "addon",
+ "summary": "Lock in a lead worth following, an objective, a confrontation and a strong ending first.",
+ "originator": "James Scott Bell (2004)",
+ "drivers": [
+  "desire",
+  "conflict"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   36000
  ],
- "类型标签": [
-  "戏",
-  "悬疑"
+ "type_tags": [
+  "drama",
+  "suspense"
  ],
- "适合类型": [
-  "惊悚",
-  "悬疑",
-  "商业小说改编",
-  "动作"
+ "suits": [
+  "thriller",
+  "mystery",
+  "commercial novel adaptation",
+  "action"
  ],
- "不适合": "群像、无单一主视角或结尾刻意开放且不追求冲击的作品；四项会过度简化其多中心经验。",
- "短片怎么压": "60秒在前5秒让主角与目标同框，中段以一项强对抗逼选，末尾给结果性一击。15秒让目标和对抗在同一画面出现，最后必须落在可感知的结果上；绝不能删目标。",
- "常见用错": [
-  "把O误写成抽象愿望而非可行动的目标",
-  "把C只写成坏人、没有相反议程",
-  "把K理解为反转噱头而非情感与主要问题的结算"
+ "not_for": "Ensemble pieces, works with no single point-of-view character, or works whose ending is deliberately open and not meant to hit hard; the four elements oversimplify their multi-centred experience.",
+ "how_to_compress": "60 seconds: put the lead and the objective in the same frame within the first 5 seconds, force a choice with one strong confrontation in the middle, and end on a knockout that delivers a result. 15 seconds: let the objective and the confrontation appear in the same image, and the last shot must land on a perceivable result; never cut the objective.",
+ "common_mistakes": [
+  "Writing O as an abstract wish rather than an actionable objective",
+  "Writing C only as a villain, with no opposing agenda",
+  "Reading K as a twist gimmick rather than a settling of the emotion and the main question"
  ],
- "AI视频要注意": "L与O在首条5—15秒镜头中若不可见，后续镜头再漂亮也难懂。首镜用同一演员对准明确物件／人／出口，避免多人群像。",
- "和谁像": "最像三幕式的“设定—对抗—解决”；区别是LOCK是四个必备要素的检查表，不规定时长与转折位置。",
- "出处": [
+ "ai_video_notes": "If L and O are not visible in the first 5–15 second shot, later shots are hard to follow however good they look. Open with the same actor aimed at a clear object, person or exit; avoid ensemble crowds.",
+ "related": "Closest to Three-Act Structure's “setup–confrontation–resolution”; the difference is that LOCK is a checklist of four required elements and prescribes neither duration nor turning-point positions.",
+ "sources": [
   {
-   "标题": "《畅销小说写作：LOCK系统是小说的基础》（How to Write Best-Selling Fiction: The LOCK System: A Foundation for Your Novel），第4讲",
-   "网址": "https://storage.googleapis.com/wzukusers/user-30213217/documents/5e35589c78292gxtNihh/2533_How_to_Write_Bestselling_Fiction.pdf",
-   "核对过": true
+   "title": "How to Write Best-Selling Fiction: The LOCK System: A Foundation for Your Novel, Lecture 4",
+   "url": "https://storage.googleapis.com/wzukusers/user-30213217/documents/5e35589c78292gxtNihh/2533_How_to_Write_Bestselling_Fiction.pdf",
+   "checked": true
   }
  ]
 }

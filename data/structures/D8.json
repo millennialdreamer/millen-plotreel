@@ -1,203 +1,203 @@
 {
- "编号": "D8",
- "名": "母题变奏",
- "别名": [
-  "重复与变化",
-  "重复母题",
-  "母题复现"
+ "id": "D8",
+ "name": "Motif and Variation",
+ "aliases": [
+  "Repetition and variation",
+  "Recurring motif",
+  "Motif return"
  ],
- "种类": "骨架",
- "一句话": "在关键转折复现同一声音、物件或动作，每次改变其意义。",
- "提出者": "通行说法",
- "推动": [
-  "母题"
+ "kind": "skeleton",
+ "summary": "Bring back the same sound, object or action at key turning points, changing its meaning each time.",
+ "originator": "common usage",
+ "drivers": [
+  "motif"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   30,
   900
  ],
- "类型标签": [
-  "意识流",
-  "无台词",
-  "MV"
+ "type_tags": [
+  "stream",
+  "no-dialogue",
+  "music-video"
  ],
- "类型已校": true,
- "常用": true,
- "适合类型": [
-  "人物剧",
-  "抒情短片",
-  "喜剧",
-  "悬疑"
+ "types_reviewed": true,
+ "common_uses": true,
+ "suits": [
+  "character drama",
+  "lyrical short",
+  "comedy",
+  "suspense"
  ],
- "不适合": "母题含义只有作者知道，或每次出现都在重复相同的信息，观众难以感知变奏。",
- "不能删": [
-  "最后一次"
+ "not_for": "The motif's meaning is known only to the author, or every appearance repeats the same information, so the audience can hardly perceive the variation.",
+ "must_keep": [
+  "Final Recurrence"
  ],
- "节奏走势": "越来越长",
- "节拍": [
+ "rhythm_trend": "lengthening",
+ "beats": [
   {
-   "名": "立母题",
-   "位置": [
+   "name": "Establish the Motif",
+   "position": [
     0,
     20
    ],
-   "作用": "让观众记住一个物件、动作或画面，此时它只是它自己",
-   "例子": {
-    "片": "《2001太空漫游》（2001: A Space Odyssey，1968）",
-    "发生了什么": "史前猿人醒来，发现族群中立着一块黑色石碑。",
-    "出处网址": "https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey",
-    "核对": "新补"
+   "function": "Make the audience remember an object, action or image; at this point it is only itself.",
+   "example": {
+    "film": "2001: A Space Odyssey (1968)",
+    "what_happens": "Prehistoric apes wake and find a black monolith standing among their group.",
+    "source_url": "https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "中景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium"
     ],
-    "运镜": "固定",
-    "进切法": "开场",
-    "音乐": "无",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "none",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      3
     ],
-    "停顿": false,
-    "音效": "物件轻碰桌面声",
-    "AI易错": "物件外形漂移，手指与物件融合",
-    "AI绕法": "物件同参考、人物同定妆图，各生5秒",
-    "为什么": "0—10秒物件、人物交替四镜，正面定构图，让观众记住原貌。",
-    "依据": "波德维尔、汤普森《电影艺术》第二章：重复与变奏（非固定四拍，秒数为经验）"
+    "pause": false,
+    "sfx": "soft sound of an object touching the table",
+    "ai_failure": "object shape drifts; fingers fuse with the object",
+    "ai_workaround": "same reference for the object and same character reference image for the person, 5 s each",
+    "why": "In 0–10 s, four shots alternate object and person; a frontal view fixes the composition so the audience remembers the original look.",
+    "basis": "Bordwell and Thompson, Film Art, Chapter 2: repetition and variation (not a fixed four-beat pattern; the seconds are rules of thumb)"
    }
   },
   {
-   "名": "第一次变",
-   "位置": [
+   "name": "First Variation",
+   "position": [
     20,
     45
    ],
-   "作用": "同一个东西换个处境再出现，多出一层意思",
-   "例子": {
-    "片": "《2001太空漫游》（2001: A Space Odyssey，1968）",
-    "发生了什么": "人类在月球挖掘出同样的石碑；它发出强烈无线电信号。",
-    "出处网址": "https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey",
-    "核对": "新补"
+   "function": "The same thing returns in a different situation, carrying an extra layer of meaning.",
+   "example": {
+    "film": "2001: A Space Odyssey (1968)",
+    "what_happens": "Humans dig up the same monolith on the Moon; it emits a powerful radio signal.",
+    "source_url": "https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "全景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "full"
     ],
-    "运镜": "拉",
-    "进切法": "匹配剪辑",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "pull-out",
+    "cut_in": "match-cut",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      4
     ],
-    "停顿": false,
-    "音效": "远处关门声",
-    "AI易错": "模型把物件变成新场景，拉镜自行切刀",
-    "AI绕法": "同定妆图生8秒，拉出单人，弃自切版",
-    "为什么": "10—24秒四镜先对齐物件位置再拉出新处境，给原物增加含义。",
-    "依据": "奥多比剪辑教程：以形状、动作或构图建立匹配剪辑"
+    "pause": false,
+    "sfx": "distant door closing",
+    "ai_failure": "model turns the object into a new scene; the pull-out cuts itself",
+    "ai_workaround": "same character reference image, 8 s clip, pull out to a single person, discard self-cut takes",
+    "why": "In 10–24 s, four shots first align the object's position and then pull out to the new situation, adding meaning to the original object.",
+    "basis": "Adobe editing tutorial: building match cuts from shape, movement or composition"
    }
   },
   {
-   "名": "第二次变",
-   "位置": [
+   "name": "Second Variation",
+   "position": [
     45,
     75
    ],
-   "作用": "再出现，意思和第一次相反或更重",
-   "例子": {
-    "片": "《2001太空漫游》（2001: A Space Odyssey，1968）",
-    "发生了什么": "鲍曼在木星轨道发现更大的石碑，离舱前往调查。",
-    "出处网址": "https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey",
-    "核对": "新补"
+   "function": "It appears again, with a meaning opposite to or heavier than the first time.",
+   "example": {
+    "film": "2001: A Space Odyssey (1968)",
+    "what_happens": "Bowman finds a larger monolith in Jupiter orbit and leaves his ship to investigate.",
+    "source_url": "https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "推",
-    "进切法": "硬切",
-    "音乐": "推高",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      4,
      5
     ],
-    "停顿": true,
-    "音效": "物件落桌重响",
-    "AI易错": "多人争抢或手部交接让因果混乱",
-    "AI绕法": "同定妆图分生8秒，交接改成放下后空镜",
-    "为什么": "24—42秒四镜按人物、物件交替，末镜回首拍构图停稳，反转其意义。",
-    "依据": "波德维尔、汤普森《电影艺术》第二章：重复与变奏（非固定四拍，秒数为经验）"
+    "pause": true,
+    "sfx": "heavy thud of the object landing on the table",
+    "ai_failure": "several people grabbing, or a hand-off, muddles cause and effect",
+    "ai_workaround": "same character reference image, generate separately at 8 s each; replace the hand-off with an empty shot after the object is put down",
+    "why": "In 24–42 s, four shots alternate person and object; the last shot returns to the opening composition and holds still, reversing its meaning.",
+    "basis": "Bordwell and Thompson, Film Art, Chapter 2: repetition and variation (not a fixed four-beat pattern; the seconds are rules of thumb)"
    }
   },
   {
-   "名": "最后一次",
-   "位置": [
+   "name": "Final Recurrence",
+   "position": [
     75,
     100
    ],
-   "作用": "回到最初的样子，但观众已经带着前面几层意思去看",
-   "例子": {
-    "片": "《2001太空漫游》（2001: A Space Odyssey，1968）",
-    "发生了什么": "鲍曼在卧室床边再次看见石碑，伸手后化为星孩。",
-    "出处网址": "https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey",
-    "核对": "新补"
+   "function": "Return to the original look, but the audience now watches it carrying the several layers of meaning from before.",
+   "example": {
+    "film": "2001: A Space Odyssey (1968)",
+    "what_happens": "Bowman sees the monolith again beside the bed in the bedroom; after he reaches out he becomes the Star Child.",
+    "source_url": "https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "中景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium"
     ],
-    "运镜": "固定",
-    "进切法": "不切",
-    "音乐": "收",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "no-cut",
+    "music": "out",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      5,
      7
     ],
-    "停顿": false,
-    "音效": "同一物件轻碰声",
-    "AI易错": "重画末帧使物件跳位，持镜中段自切",
-    "AI绕法": "真实末帧顺生8秒，弃自切版，底噪后铺",
-    "为什么": "42—60秒续1秒，再切人物6秒、原物6秒、空位5秒，收回累积含义。",
-    "依据": "波德维尔、汤普森《电影艺术》第二章：重复与变奏（非固定四拍，秒数为经验）"
+    "pause": false,
+    "sfx": "the same soft object sound",
+    "ai_failure": "a redrawn last frame makes the object jump position; the held shot cuts itself midway",
+    "ai_workaround": "continue straight on from the real last frame for 8 s, discard self-cut takes, lay room tone underneath afterwards",
+    "why": "In 42–60 s, continue for 1 s, then cut to the person for 6 s, the original object for 6 s and the empty spot for 5 s, gathering in the accumulated meaning.",
+    "basis": "Bordwell and Thompson, Film Art, Chapter 2: repetition and variation (not a fixed four-beat pattern; the seconds are rules of thumb)"
    }
   }
  ],
- "节拍来源": "人工归纳，位置是经验值",
- "短片怎么压": "60秒放在开端、转折、结尾各复现一次，把中段复现并入人物动作。15秒只留两次复现，先立基准，后改语境。可删解释母题的对白和中间一次复现，绝不能删末次复现带来的意义变化。",
- "常见用错": [
-  "不断添加新意象，观众没有机会识别同一个母题",
-  "只重复道具特写，不改变它与人物行动的关系",
-  "把母题的意义用台词解释一遍，削弱自行联想的空间"
+ "beats_source": "Compiled by hand; the positions are rules of thumb",
+ "how_to_compress": "For 60 s, let the motif recur once each at the opening, the turn and the ending, and fold the middle recurrence into the character's action. For 15 s, keep only two recurrences: set the baseline first, then change the context. The dialogue that explains the motif and the middle recurrence can be cut; never cut the change of meaning that the final recurrence brings.",
+ "common_mistakes": [
+  "Keeping on adding new images, so the audience never gets a chance to recognise the same motif",
+  "Repeating only close-ups of the prop without changing its relation to the character's actions",
+  "Explaining the motif's meaning in dialogue, which weakens the room for the audience's own association"
  ],
- "AI视频要注意": "最容易在变奏处把重复元素生成为另一件东西。直接复用同一声音，或固定关键物参考与构图，只改变持有者、动作或后果中的一个要素。",
- "和谁像": "D2 环形。D8 的母题可在全片多处出现，也可只用于一小段。D2 的回返负责连接开场和结尾。",
- "出处": [
+ "ai_video_notes": "The likeliest failure is that the repeated element is generated as a different thing at the variation. Reuse the same sound directly, or fix the key-object reference and the composition and change only one element: the holder, the action or the consequence.",
+ "related": "D2 Circular structure. The motif in D8 may appear in many places across the whole film, or be used for only a short section. The return in D2 is what links the opening and the ending.",
+ "sources": [
   {
-   "标题": "大卫·波德维尔（David Bordwell）、克里斯汀·汤普森（Kristin Thompson）《电影艺术：形式与风格》（Film Art: An Introduction）第8版第2章〈相似与重复〉及〈差异与变奏〉",
-   "核对过": true
+   "title": "David Bordwell and Kristin Thompson, Film Art: An Introduction, 8th edition, Chapter 2, sections \"Similarity and Repetition\" and \"Difference and Variation\"",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "波德维尔、汤普森《电影艺术》第二章：重复与变奏（非固定四拍，秒数为经验）"
+   "title": "Bordwell and Thompson, Film Art, Chapter 2: repetition and variation (not a fixed four-beat pattern; the seconds are rules of thumb)"
   },
   {
-   "标题": "奥多比剪辑教程：以形状、动作或构图建立匹配剪辑",
-   "网址": "https://www.adobe.com/creativecloud/video/post-production/cuts-in-film.html"
+   "title": "Adobe editing tutorial: building match cuts from shape, movement or composition",
+   "url": "https://www.adobe.com/creativecloud/video/post-production/cuts-in-film.html"
   },
   {
-   "标题": "默奇访谈：《眨眼之间》剪辑六要素，情绪、故事与节奏优先",
-   "网址": "https://www.provideocoalition.com/aotc-murch-books/"
+   "title": "Murch interview: In the Blink of an Eye, the Rule of Six, with emotion, story and rhythm first",
+   "url": "https://www.provideocoalition.com/aotc-murch-books/"
   }
  ]
 }

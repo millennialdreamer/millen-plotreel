@@ -1,0 +1,285 @@
+{
+ "id": "A9",
+ "name": "七点结构（Seven-Point Story Structure）",
+ "aliases": [
+  "丹·威尔斯七点法（Dan Wells' Seven-Point System）",
+  "七点故事结构"
+ ],
+ "kind": "skeleton",
+ "summary": "用七个转折把人物从起点的弱态推向终局。",
+ "originator": "通行说法：丹·威尔斯（Dan Wells，2010年前后以讲座普及；本人称其并非独创）",
+ "drivers": [
+  "conflict",
+  "desire"
+ ],
+ "length_range_seconds": [
+  60,
+  900
+ ],
+ "type_tags": [
+  "drama",
+  "suspense"
+ ],
+ "types_reviewed": true,
+ "common_uses": true,
+ "suits": [
+  "成长",
+  "冒险",
+  "类型片",
+  "系列小说改编"
+ ],
+ "not_for": "极简氛围片或刻意拒绝因果推进的作品；硬凑七拍会把体验切碎。",
+ "must_keep": [
+  "中点"
+ ],
+ "rhythm_trend": "shortest-in-middle",
+ "first_shot_max_seconds": 2,
+ "beats": [
+  {
+   "name": "钩子（Hook）",
+   "position": null,
+   "function": "展示人物起点与尚未解决的缺口。",
+   "example": {
+    "film": "《黑客帝国》（The Matrix, 1999）",
+    "what_happens": "程序员安德森以黑客“尼奥”身份追查“矩阵”之谜。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Matrix",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "钥匙落地",
+    "ai_failure": "开场表情平、手持钥匙变形",
+    "ai_workaround": "单条5–15秒；同定妆图；单人看镜外",
+    "why": "用缺口的视觉证据先抓住目光，再让观众追问原因。",
+    "basis": "TikTok 短视频最佳实践：开头几秒抓注意力"
+   }
+  },
+  {
+   "name": "第一情节点（Plot Turn 1）",
+   "position": null,
+   "function": "引入冲突，使旧常态不能继续。",
+   "example": {
+    "film": "《黑客帝国》（The Matrix, 1999）",
+    "what_happens": "尼奥吞下红药丸，从培养舱醒来，得知现实世界已被机器统治。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Matrix",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "follow",
+    "cut_in": "sound-leads",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "急刹车声",
+    "ai_failure": "运动方向跳变、路面环境音断",
+    "ai_workaround": "同定妆图；单条5–15秒；单向续写",
+    "why": "声先画后引出新事件，迅速证明旧常态已经失效。",
+    "basis": "Dan Wells 七点结构：Writing Excuses 原作者讲解"
+   }
+  },
+  {
+   "name": "第一压力点（Pinch 1）",
+   "position": null,
+   "function": "加压，迫使人物从被动反应。",
+   "example": {
+    "film": "《黑客帝国》（The Matrix, 1999）",
+    "what_happens": "先知暗示尼奥不是“救世主”，并警告他将面临自己或墨菲斯的选择。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Matrix",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "extreme-close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     3
+    ],
+    "pause": false,
+    "sfx": "锁扣弹开",
+    "ai_failure": "机关细节畸变、画面文字乱码",
+    "ai_workaround": "单条5–15秒；同定妆图；结果特写无字",
+    "why": "一刀把威胁压到具体证据上，迫使人物和观众正视危险。",
+    "basis": "Dan Wells 七点结构：Writing Excuses 原作者讲解"
+   }
+  },
+  {
+   "name": "中点（Midpoint）",
+   "position": null,
+   "function": "让人物由反应转为主动。",
+   "example": {
+    "film": "《黑客帝国》（The Matrix, 1999）",
+    "what_happens": "赛弗背叛，特工伏击小队；墨菲斯为保护尼奥被捕。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Matrix",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "orbit",
+    "cut_in": "match-cut",
+    "music": "stop",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "心跳骤停",
+    "ai_failure": "环绕时五官飘移、镜头自行切开",
+    "ai_workaround": "单条生5–15秒；同定妆图；小幅视频续写",
+    "why": "视觉轴心翻转标记由被动反应到主动行动。",
+    "basis": "Dan Wells 七点结构：Writing Excuses 原作者讲解"
+   }
+  },
+  {
+   "name": "第二压力点（Pinch 2）",
+   "position": null,
+   "function": "再次加压，制造近乎无望的局面。",
+   "example": {
+    "film": "《黑客帝国》（The Matrix, 1999）",
+    "what_happens": "史密斯杀死尼奥，现实中的哨兵也正逼近飞船。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Matrix",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "whip",
+    "cut_in": "whip-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "警报骤鸣",
+    "ai_failure": "多人灾难场面混乱、灯光频闪",
+    "ai_workaround": "单条5–15秒；同定妆图；单人配空场",
+    "why": "再次骤然加压，让希望看起来几乎被压尽。",
+    "basis": "默奇《眨眼之间》：剪辑六要素"
+   }
+  },
+  {
+   "name": "第二情节点（Plot Turn 2）",
+   "position": null,
+   "function": "让人物找到解决问题的办法。",
+   "example": {
+    "film": "《黑客帝国》（The Matrix, 1999）",
+    "what_happens": "崔妮蒂坦白爱意；尼奥复活，看懂代码并掌握矩阵规则。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Matrix",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium"
+    ],
+    "camera": "pull-out",
+    "cut_in": "sound-leads",
+    "music": "in",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": true,
+    "sfx": "开关咔哒",
+    "ai_failure": "解法道具形状不一致",
+    "ai_workaround": "单条5–15秒；同定妆图；先静止落幅",
+    "why": "静半拍让新信息被听清，再拉开空间展示解决路径。",
+    "basis": "Dan Wells 七点结构：Writing Excuses 原作者讲解"
+   }
+  },
+  {
+   "name": "结局（Resolution）",
+   "position": null,
+   "function": "兑现胜败与人物改变后的新状态。",
+   "example": {
+    "film": "《黑客帝国》（The Matrix, 1999）",
+    "what_happens": "尼奥摧毁史密斯，逃离矩阵后向系统宣告人类将看见更多可能。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Matrix",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
+    ],
+    "camera": "crane",
+    "cut_in": "match-cut",
+    "music": "out",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": true,
+    "sfx": "门外风声",
+    "ai_failure": "终局动作与开场状态无法呼应",
+    "ai_workaround": "单条5–15秒；同定妆图；复用开场机位",
+    "why": "回扣起点的画面同时展示改变，兑现胜败与人物新状态。",
+    "basis": "Dan Wells 七点结构：Writing Excuses 原作者讲解"
+   }
+  }
+ ],
+ "how_to_compress": "60秒：钩子与第一情节点合一，两个压力点各用一个障碍镜头，中点即主动选择，第二情节点与结局相连。15秒：用一个画面交代钩子+冲突，一个升级障碍，一个主动解法，一个反差结局；绝不能删中点的主动选择。",
+ "common_mistakes": [
+  "把七点当七个必须等长的段落",
+  "中点只塞信息、不改变主角行动方式",
+  "压力点重复同一种阻碍而没有升级"
+ ],
+ "ai_video_notes": "最易栽在两个压力点：不断换场景、对手和物件会让角色漂移。每处限于同一地点的单一可见阻碍，以反应特写连接。",
+ "related": "最像三幕式：同样有启动、对抗、解决；七点法额外明确两次压力与中点的被动转主动。",
+ "sources": [
+  {
+   "title": "Dan Wells — Mormon Artist 访谈",
+   "url": "https://mormonartist.net/interviews/dan-wells/",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "Dan Wells 七点结构：Writing Excuses 原作者讲解",
+   "url": "https://writingexcuses.com/writing-excuses-7-41-seven-point-story-structure/"
+  },
+  {
+   "title": "默奇《眨眼之间》：剪辑六要素",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+  },
+  {
+   "title": "TikTok 短视频最佳实践：开头几秒抓注意力",
+   "url": "https://ads.tiktok.com/business/en-AU/blog/tiktok-short-video-best-practice"
+  }
+ ]
+}

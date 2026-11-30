@@ -1,0 +1,49 @@
+{
+ "id": "H3",
+ "name": "36种戏剧情境",
+ "aliases": [
+  "三十六种戏剧情境",
+  "Les trente-six situations dramatiques"
+ ],
+ "kind": "archetype",
+ "summary": "用36种人物关系困局为戏剧冲突选题。",
+ "originator": "乔治·波尔蒂（Georges Polti，1895）",
+ "drivers": [
+  "conflict",
+  "motif"
+ ],
+ "length_range_seconds": [
+  30,
+  10800
+ ],
+ "type_tags": [
+  "drama",
+  "suspense"
+ ],
+ "suits": [
+  "戏剧",
+  "悬疑",
+  "爱情",
+  "悲剧"
+ ],
+ "not_for": "把它当唯一、穷尽且无重叠的情节科学；它更适合生成冲突。",
+ "how_to_compress": "60秒选一个情境并写清三方（求助者/权力者/对立者等）；15秒只呈现关系困局和不可回避的选择。绝不能删的是彼此相反的欲望。",
+ "common_mistakes": [
+  "只写题名不写角色位置",
+  "把36项误用为完整剧情顺序",
+  "回避老式术语背后的具体关系"
+ ],
+ "ai_video_notes": "用关系一眼能懂的构图：求助者低位、掌权者高位、威胁者在场或以屏幕出现；不要指望长对白交代角色网。",
+ "related": "H4；H3是情境/关系分类，H4是主情节的创作模式。",
+ "sources": [
+  {
+   "title": "《三十六种戏剧情境》（Les trente-six situations dramatiques）",
+   "checked": false
+  },
+  {
+   "title": "Georges Polti's 36 Dramatic Situations",
+   "url": "https://changingminds.org/disciplines/storytelling/plots/polti_situations/polti_situations.htm",
+   "checked": true
+  }
+ ]
+}

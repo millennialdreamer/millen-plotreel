@@ -1,247 +1,247 @@
 {
- "编号": "N54",
- "名": "拉波夫口述叙事六要素",
- "别名": [
-  "摘要、定位、复杂行动、评价、解决、尾声"
+ "id": "N54",
+ "name": "Labov's Six Elements of Oral Narrative",
+ "aliases": [
+  "Abstract, orientation, complicating action, evaluation, resolution, coda"
  ],
- "种类": "骨架",
- "一句话": "用六种口述功能说明发生什么以及为何值得讲",
- "提出者": "威廉·拉波夫（William Labov）与约书亚·瓦莱茨基（Joshua Waletzky）；1967年研究，拉波夫1972年进一步阐发",
- "推动": [
-  "欲望",
-  "节奏情绪"
+ "kind": "skeleton",
+ "summary": "Six oral-narrative functions that say what happened and why it is worth telling.",
+ "originator": "William Labov and Joshua Waletzky; 1967 study, further developed by Labov in 1972",
+ "drivers": [
+  "desire",
+  "rhythm-mood"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   7200
  ],
- "类型标签": [
-  "戏",
-  "纪录"
+ "type_tags": [
+  "drama",
+  "documentary"
  ],
- "适合类型": [
-  "亲历口述",
-  "人物自述",
-  "纪录访谈"
+ "suits": [
+  "first-hand oral account",
+  "personal narration",
+  "documentary interview"
  ],
- "不适合": "六要素是叙事功能而非强制六场；评价可穿插全篇，摘要和尾声也可能省略。",
- "节奏走势": "无固定",
- "首镜最长秒": 2,
- "节拍": [
+ "not_for": "The six elements are narrative functions, not six mandatory scenes; Evaluation can run through the whole piece, and the Abstract and the Coda may be omitted.",
+ "rhythm_trend": "free",
+ "first_shot_max_seconds": 2,
+ "beats": [
   {
-   "名": "摘要",
-   "位置": null,
-   "作用": "告诉听者将讲什么，提出听下去的理由。",
-   "例子": {
-    "片": "《伴我同行》（Stand by Me，1986）",
-    "发生了什么": "开场旁白预告：戈迪十二岁将满十三岁时，第一次见到尸体。",
-    "出处网址": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=stand-by-me",
-    "核对": "新补"
+   "name": "Abstract",
+   "position": null,
+   "function": "Tell the listener what will be told and give a reason to keep listening.",
+   "example": {
+    "film": "Stand by Me (1986)",
+    "what_happens": "The opening voiceover previews that when Gordie was twelve, about to turn thirteen, he saw a dead body for the first time.",
+    "source_url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=stand-by-me",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
     ],
-    "运镜": "推",
-    "进切法": "开场",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1,
      2
     ],
-    "停顿": false,
-    "音效": "一声电话提示音",
-    "AI易错": "开头信息靠画面文字易乱码",
-    "AI绕法": "画面只留人物与物件，字幕后期加",
-    "为什么": "先亮出最值得讲的异常细节，给听者继续看的理由。",
-    "依据": "Lesson 9: Schema and Narrative Analysis – HSCI 841"
+    "pause": false,
+    "sfx": "A single phone alert tone",
+    "ai_failure": "Opening information carried by on-screen text easily garbles",
+    "ai_workaround": "Keep only characters and objects in frame; add subtitles in post",
+    "why": "Show the most tellable anomalous detail first, giving the listener a reason to keep watching.",
+    "basis": "Lesson 9: Schema and Narrative Analysis – HSCI 841"
    }
   },
   {
-   "名": "定位",
-   "位置": null,
-   "作用": "交代人物、时间、地点及背景。",
-   "例子": {
-    "片": "《伴我同行》（Stand by Me，1986）",
-    "发生了什么": "旁白交代1959年夏天、俄勒冈州城堡岩镇，以及童年伙伴。",
-    "出处网址": "https://en.wikipedia.org/wiki/Stand_by_Me_(film)",
-    "核对": "新补"
+   "name": "Orientation",
+   "position": null,
+   "function": "Establish the characters, time, place and background.",
+   "example": {
+    "film": "Stand by Me (1986)",
+    "what_happens": "The voiceover sets out the summer of 1959, the town of Castle Rock, Oregon, and the childhood friends.",
+    "source_url": "https://en.wikipedia.org/wiki/Stand_by_Me_(film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "中景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
     ],
-    "运镜": "摇",
-    "进切法": "声音先入",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "pan",
+    "cut_in": "sound-leads",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": false,
-    "音效": "街道远处车声",
-    "AI易错": "场景细节和人物外观不稳定",
-    "AI绕法": "同张定妆图，单人空景生成8秒",
-    "为什么": "声音先交代环境再给画面坐标，让时间地点落得清楚。",
-    "依据": "Lesson 9: Schema and Narrative Analysis – HSCI 841"
+    "pause": false,
+    "sfx": "distant street traffic",
+    "ai_failure": "Scene details and character appearance are unstable",
+    "ai_workaround": "Use the same character reference image; generate an 8 s single-person empty-scene shot",
+    "why": "Sound establishes the setting before the picture gives its coordinates, so time and place land clearly.",
+    "basis": "Lesson 9: Schema and Narrative Analysis – HSCI 841"
    }
   },
   {
-   "名": "复杂行动",
-   "位置": null,
-   "作用": "推进发生了什么的时间序列。",
-   "例子": {
-    "片": "《伴我同行》（Stand by Me，1986）",
-    "发生了什么": "四个男孩沿铁轨寻找失踪少年的尸体，途中遇火车和水蛭。",
-    "出处网址": "https://en.wikipedia.org/wiki/Stand_by_Me_(film)",
-    "核对": "新补"
+   "name": "Complicating Action",
+   "position": null,
+   "function": "Advance the time sequence of what happened.",
+   "example": {
+    "film": "Stand by Me (1986)",
+    "what_happens": "Four boys follow the railway tracks searching for the body of a missing boy, meeting a train and leeches along the way.",
+    "source_url": "https://en.wikipedia.org/wiki/Stand_by_Me_(film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
     ],
-    "运镜": "跟",
-    "进切法": "硬切",
-    "音乐": "推高",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      1,
      3
     ],
-    "停顿": false,
-    "音效": "连续脚步声",
-    "AI易错": "连续动作中段自行切镜或变速",
-    "AI绕法": "视频续写同方向运动，分动作生成8秒",
-    "为什么": "按事件先后剪成清晰动作链，短切逐步抬高紧迫感。",
-    "依据": "The Technique of Film Editing - Google Books"
+    "pause": false,
+    "sfx": "continuous footsteps",
+    "ai_failure": "Continuous action cuts or changes speed by itself midway",
+    "ai_workaround": "Continue same-direction movement with video extension; generate the action in 8 s segments",
+    "why": "Cut events into a clear action chain in order, with short cuts raising urgency step by step.",
+    "basis": "The Technique of Film Editing - Google Books"
    }
   },
   {
-   "名": "评价",
-   "位置": null,
-   "作用": "说明为何这件事值得讲，展示情感与重要性；不限定只出现在此处。",
-   "例子": {
-    "片": "《伴我同行》（Stand by Me，1986）",
-    "发生了什么": "成年戈迪写道，后来再没有过十二岁时那样的朋友。",
-    "出处网址": "https://en.wikipedia.org/wiki/Stand_by_Me_(film)",
-    "核对": "新补"
+   "name": "Evaluation",
+   "position": null,
+   "function": "Explain why the story is worth telling, showing its emotion and importance; not limited to appearing only here.",
+   "example": {
+    "film": "Stand by Me (1986)",
+    "what_happens": "The adult Gordie writes that he never again had friends like the ones he had at twelve.",
+    "source_url": "https://en.wikipedia.org/wiki/Stand_by_Me_(film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "不切",
-    "音乐": "骤停",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "no-cut",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": true,
-    "音效": "压低的呼吸声",
-    "AI易错": "细微表情夸张或不连贯",
-    "AI绕法": "行动镜静止落幅，接同人定妆近景",
-    "为什么": "停掉配乐并留住反应，让事件的情感分量有时间显出来。",
-    "依据": "Lesson 9: Schema and Narrative Analysis – HSCI 841"
+    "pause": true,
+    "sfx": "subdued breathing",
+    "ai_failure": "Subtle expressions are exaggerated or incoherent",
+    "ai_workaround": "Hold the action shot on a still final frame, then join a close-up from the same character reference image",
+    "why": "Drop the score and hold the reaction, giving the event's emotional weight time to show.",
+    "basis": "Lesson 9: Schema and Narrative Analysis – HSCI 841"
    }
   },
   {
-   "名": "结果／解决",
-   "位置": null,
-   "作用": "回答后来怎样。",
-   "例子": {
-    "片": "《伴我同行》（Stand by Me，1986）",
-    "发生了什么": "找到尸体后，戈迪持枪逼退恶少；四人放弃邀功，匿名报案。",
-    "出处网址": "https://en.wikipedia.org/wiki/Stand_by_Me_(film)",
-    "核对": "新补"
+   "name": "Result / Resolution",
+   "position": null,
+   "function": "Answer what happened afterwards.",
+   "example": {
+    "film": "Stand by Me (1986)",
+    "what_happens": "After finding the body, Gordie holds off the bullies at gunpoint; the four give up claiming credit and report it anonymously.",
+    "source_url": "https://en.wikipedia.org/wiki/Stand_by_Me_(film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
     ],
-    "运镜": "推",
-    "进切法": "硬切",
-    "音乐": "收",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": false,
-    "音效": "门锁咔哒声",
-    "AI易错": "手部操作和细小物件错位",
-    "AI绕法": "避开手部交接，分拍单拍门锁状态",
-    "为什么": "把最终状态拍成看得见的证据，直接回答事情后来怎样。",
-    "依据": "Lesson 9: Schema and Narrative Analysis – HSCI 841"
+    "pause": false,
+    "sfx": "door lock click",
+    "ai_failure": "Hand actions and small objects misaligned",
+    "ai_workaround": "Avoid hand handovers; shoot the state of the lock in a separate single shot",
+    "why": "Shoot the final state as visible evidence that directly answers what happened afterwards.",
+    "basis": "Lesson 9: Schema and Narrative Analysis – HSCI 841"
    }
   },
   {
-   "名": "尾声",
-   "位置": null,
-   "作用": "把听者带回当下，标明讲述结束。",
-   "例子": {
-    "片": "《伴我同行》（Stand by Me，1986）",
-    "发生了什么": "画面回到成年戈迪写作的当下，孩子催他出门，他答应马上来。",
-    "出处网址": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=stand-by-me",
-    "核对": "新补"
+   "name": "Coda",
+   "position": null,
+   "function": "Bring the listener back to the present and mark the end of the telling.",
+   "example": {
+    "film": "Stand by Me (1986)",
+    "what_happens": "The picture returns to the present of the adult Gordie writing; his child urges him to come out, and he says he will be right there.",
+    "source_url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=stand-by-me",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
     ],
-    "运镜": "拉",
-    "进切法": "叠化",
-    "音乐": "收",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "pull-out",
+    "cut_in": "dissolve",
+    "music": "out",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": false,
-    "音效": "恢复的环境底噪",
-    "AI易错": "回到当下时空间关系跳变",
-    "AI绕法": "结果镜静止落幅，沿用同一环境末帧",
-    "为什么": "从结果退回讲述当下，给听者明确的结束感。",
-    "依据": "Online learning | How to Edit a Film | ACMI"
+    "pause": false,
+    "sfx": "restored ambient noise",
+    "ai_failure": "Spatial relations jump on return to the present",
+    "ai_workaround": "End the result shot on a still frame and reuse the last frame of the same environment",
+    "why": "Pulling back from the result to the present of the telling gives the listener a clear sense of ending.",
+    "basis": "Online learning | How to Edit a Film | ACMI"
    }
   }
  ],
- "短片怎么压": "60秒：摘要与定位合并，评价插在关键行动中，解决与尾声合并；15秒：只留事件、它为何重要、结果。绝不能删可理解的事件关系与讲述意义；可删独立尾声。",
- "常见用错": [
-  "评价只写成片尾道德总结",
-  "摘要讲完所有细节",
-  "六要素机械按时间均分"
+ "how_to_compress": "For 60 s: merge Abstract and Orientation, set Evaluation within the key action, and merge Result / Resolution with Coda. For 15 s: keep only the event, why it matters, and the result. Never cut the intelligible relation between events and the meaning of the telling; the separate Coda can go.",
+ "common_mistakes": [
+  "Writing Evaluation only as a moral summary at the end",
+  "The Abstract tells every detail",
+  "Dividing the six elements mechanically by equal time"
  ],
- "AI视频要注意": "回忆口述易被做成长口型镜头。声音独立录制，画面用5秒角色状态与关键物特写；时代变化以清晰声桥过渡。",
- "和谁像": "像品牌七步或TED式，但来源是自然口述叙事分析，评价与回到讲述当下的尾声具有明确话语功能。",
- "出处": [
+ "ai_video_notes": "Recollected oral narration is easily made into long lip-sync shots. Record the voice separately, and for the picture use 5 s character-state shots and close-ups of key objects; handle changes of era with a clear sound bridge.",
+ "related": "Resembles the Brand Seven Steps or the TED style, but the source is the analysis of natural oral narrative, and Evaluation and the Coda that returns to the present of telling have clear discourse functions.",
+ "sources": [
   {
-   "标题": "《文学话语的言语行为理论》（Toward a Speech Act Theory of Literary Discourse），玛丽·路易丝·普拉特（Mary Louise Pratt），讨论拉波夫叙事要素",
-   "网址": "https://publish.iupress.indiana.edu/read/toward-a-speech-act-theory-of-literary-discourse/section/b309bf83-4277-4ec5-8ef8-07103e4c53ac",
-   "核对过": true
+   "title": "Toward a Speech Act Theory of Literary Discourse, Mary Louise Pratt, discussing Labov's narrative elements",
+   "url": "https://publish.iupress.indiana.edu/read/toward-a-speech-act-theory-of-literary-discourse/section/b309bf83-4277-4ec5-8ef8-07103e4c53ac",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "Lesson 9: Schema and Narrative Analysis – HSCI 841",
-   "网址": "https://www.sfu-epi.ca/modules/HSCI_841_Lesson_9_Schema_and_Narrative_Analysis.html"
+   "title": "Lesson 9: Schema and Narrative Analysis – HSCI 841",
+   "url": "https://www.sfu-epi.ca/modules/HSCI_841_Lesson_9_Schema_and_Narrative_Analysis.html"
   },
   {
-   "标题": "Online learning | How to Edit a Film | ACMI",
-   "网址": "https://www.acmi.net.au/education/school-program-and-resources/film-it-editing/"
+   "title": "Online learning | How to Edit a Film | ACMI",
+   "url": "https://www.acmi.net.au/education/school-program-and-resources/film-it-editing/"
   },
   {
-   "标题": "The Technique of Film Editing - Google Books",
-   "网址": "https://books.google.com/books/about/The_Technique_of_Film_Editing.html?id=heW7nNFD8i4C"
+   "title": "The Technique of Film Editing - Google Books",
+   "url": "https://books.google.com/books/about/The_Technique_of_Film_Editing.html?id=heW7nNFD8i4C"
   }
  ]
 }

@@ -1,42 +1,42 @@
 {
- "编号": "N30",
- "名": "世界与趣向",
- "别名": [
-  "既定故事世界加新脚色"
+ "id": "N30",
+ "name": "Sekai and Shukō (world and twist)",
+ "aliases": [
+  "An established story world plus new roles"
  ],
- "种类": "加料",
- "一句话": "借观众熟悉的人物关系框架，叠加新的事件机关",
- "提出者": "通行说法；江户时代歌舞伎作剧传统",
- "推动": [
-  "母题",
-  "意外"
+ "kind": "addon",
+ "summary": "Borrow a framework of character relationships the audience already knows, and overlay a new plot device.",
+ "originator": "Common usage; the Edo-period kabuki playwriting tradition",
+ "drivers": [
+  "motif",
+  "surprise"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   14400
  ],
- "类型标签": [
-  "戏"
+ "type_tags": [
+  "drama"
  ],
- "适合类型": [
-  "经典改编",
-  "历史戏",
-  "熟典反写"
+ "suits": [
+  "classic adaptation",
+  "historical drama",
+  "rewriting a familiar tale"
  ],
- "不适合": "观众不了解所借框架时，必须补足理解线索，不能把背景知识当人人已有。",
- "短片怎么压": "60秒：用一个关系标记唤起熟典，再改变一次关键行动；15秒：熟悉的场面配置加一个逆向选择。绝不能删观众识别原框架的线索；旁支典故可删。",
- "常见用错": [
-  "只换服装就称新趣向",
-  "假定观众知道所有典故",
-  "把世界当成风景设定"
+ "not_for": "When the audience does not know the borrowed framework, clues for understanding must be supplied; do not assume everyone already has the background knowledge.",
+ "how_to_compress": "60 s: use one relationship marker to evoke the familiar tale, then change one key action; 15 s: a familiar scene arrangement plus one reversed choice. The clues by which the audience recognises the original framework must never be cut; side allusions can be cut.",
+ "common_mistakes": [
+  "Changing only the costumes and calling it a new shukō",
+  "Assuming the audience knows every allusion",
+  "Treating the world as scenery"
  ],
- "AI视频要注意": "相似古装人物容易串角色。先用单一标志物确立各角色职责，再拍趣向中的改选；不要同时改人物、年代与视觉风格。",
- "和谁像": "像类型契约，但世界指共享的具体故事关系与前提，不只是喜剧、悬疑等类型期待；趣向是对它的局部改写。",
- "出处": [
+ "ai_video_notes": "Similar period-costume characters are easily mixed up. First fix each character's role with a single emblem, then shoot the changed choice in the shukō; do not change characters, era and visual style at the same time.",
+ "related": "Like a genre contract, but the sekai is the shared, concrete story relationships and premise, not only genre expectations such as comedy or mystery; the shukō is a local rewrite of it.",
+ "sources": [
   {
-   "标题": "歌舞伎的作剧法（歌舞伎の作劇法），日本艺术文化振兴会",
-   "网址": "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/play/dramaturgy.html",
-   "核对过": true
+   "title": "Kabuki dramaturgy (歌舞伎の作劇法), Japan Arts Council",
+   "url": "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/play/dramaturgy.html",
+   "checked": true
   }
  ]
 }

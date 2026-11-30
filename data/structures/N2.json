@@ -1,778 +1,778 @@
 {
- "编号": "N2",
- "名": "英雄目标序列",
- "别名": [
-  "二十至二十三个目标序列",
-  "目标与新消息接龙"
+ "id": "N2",
+ "name": "Hero Goal Sequences",
+ "aliases": [
+  "Twenty to twenty-three goal sequences",
+  "Chain of goals and new information"
  ],
- "种类": "骨架",
- "一句话": "用短期目标和新消息串联二十至二十三段",
- "提出者": "埃里克·埃德森（Eric Edson）；2011年《故事解决方案》（The Story Solution）",
- "推动": [
-  "欲望",
-  "意外"
+ "kind": "skeleton",
+ "summary": "Chain twenty to twenty-three segments through short-term goals and new information.",
+ "originator": "Eric Edson; The Story Solution (2011)",
+ "drivers": [
+  "desire",
+  "surprise"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   300,
   10800
  ],
- "类型标签": [
-  "戏"
+ "type_tags": [
+  "drama"
  ],
- "适合类型": [
-  "单英雄商业片",
-  "冒险"
+ "suits": [
+  "single-hero commercial film",
+  "adventure"
  ],
- "不适合": "没有持续行动主角的群像不宜强套；作者关于所有卖座片的普遍断言不能当成实证定律。",
- "节奏走势": "无固定",
- "首镜最长秒": 2,
- "节拍": [
+ "not_for": "Ensembles with no protagonist taking sustained action should not be forced into it; the author's universal claims about all box-office hits must not be taken as an empirical law.",
+ "rhythm_trend": "free",
+ "first_shot_max_seconds": 2,
+ "beats": [
   {
-   "名": "英雄目标序列1",
-   "位置": null,
-   "作用": "追求一个可见短期目标，收到足以换目标的新消息后结束。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "马林和珊瑚看新家时遭梭鱼袭击，只剩尼莫一枚鱼卵。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "原样保留"
+   "name": "Hero Goal Sequence 1",
+   "position": null,
+   "function": "Pursue one visible short-term goal; end on receiving new information strong enough to change the goal.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "While Marlin and Coral look at their new home, a barracuda attacks, leaving Nemo as the only egg.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
     ],
-    "运镜": "手持",
-    "进切法": "硬切",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "handheld",
+    "cut_in": "hard-cut",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      5
     ],
-    "停顿": false,
-    "音效": "纸张翻动",
-    "AI易错": "动作连贯性断裂或脸部漂移",
-    "AI绕法": "固定机位分动作段；定妆图锁脸；运动接续用视频续写",
-    "为什么": "用目标动作推进，每段末以新消息改写下一步。",
-    "依据": "Eric Edson《The Story Solution》Hero Goal Sequences说明"
+    "pause": false,
+    "sfx": "paper turning",
+    "ai_failure": "Action continuity breaks or face drifts",
+    "ai_workaround": "Fixed camera, split by action segment; character reference image locks the face; join motion with video extend",
+    "why": "Advance through the goal action; at the end of each segment new information rewrites the next step.",
+    "basis": "Eric Edson, The Story Solution: explanation of Hero Goal Sequences"
    }
   },
   {
-   "名": "英雄目标序列2",
-   "位置": null,
-   "作用": "追求一个可见短期目标，收到足以换目标的新消息后结束。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "马林送尼莫上学，得知班级要去礁边的断崖。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "原样保留"
+   "name": "Hero Goal Sequence 2",
+   "position": null,
+   "function": "Pursue one visible short-term goal; end on receiving new information strong enough to change the goal.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "Marlin takes Nemo to school and learns that the class is going to the drop-off at the edge of the reef.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
     ],
-    "运镜": "跟",
-    "进切法": "甩切",
-    "音乐": "推高",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "whip-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      1,
      4
     ],
-    "停顿": false,
-    "音效": "呼吸骤乱",
-    "AI易错": "动作连贯性断裂或脸部漂移",
-    "AI绕法": "同定妆图；运动段视频续写保速和环境声",
-    "为什么": "用目标动作推进，每段末以新消息改写下一步。",
-    "依据": "Eric Edson《The Story Solution》Hero Goal Sequences说明"
+    "pause": false,
+    "sfx": "breathing suddenly ragged",
+    "ai_failure": "Action continuity breaks or face drifts",
+    "ai_workaround": "Same character reference image; for motion segments use video extend to keep speed and ambient sound",
+    "why": "Advance through the goal action; at the end of each segment new information rewrites the next step.",
+    "basis": "Eric Edson, The Story Solution: explanation of Hero Goal Sequences"
    }
   },
   {
-   "名": "英雄目标序列3",
-   "位置": null,
-   "作用": "追求一个可见短期目标，收到足以换目标的新消息后结束。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "马林赶到断崖阻止尼莫，尼莫碰快艇后被潜水员抓走。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "原样保留"
+   "name": "Hero Goal Sequence 3",
+   "position": null,
+   "function": "Pursue one visible short-term goal; end on receiving new information strong enough to change the goal.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "Marlin hurries to the drop-off to stop Nemo; Nemo touches the boat and is taken by a diver.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "骤停",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      1,
      2
     ],
-    "停顿": false,
-    "音效": "远处警笛",
-    "AI易错": "动作连贯性断裂或脸部漂移",
-    "AI绕法": "仅取前条真实末帧；静止落幅续接",
-    "为什么": "用目标动作推进，每段末以新消息改写下一步。",
-    "依据": "Eric Edson《The Story Solution》Hero Goal Sequences说明"
+    "pause": false,
+    "sfx": "distant siren",
+    "ai_failure": "Action continuity breaks or face drifts",
+    "ai_workaround": "Take only the real last frame of the previous clip; join on a still landing",
+    "why": "Advance through the goal action; at the end of each segment new information rewrites the next step.",
+    "basis": "Eric Edson, The Story Solution: explanation of Hero Goal Sequences"
    }
   },
   {
-   "名": "英雄目标序列4",
-   "位置": null,
-   "作用": "追求一个可见短期目标，收到足以换目标的新消息后结束。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "马林追船遇见多莉，因潜水面罩线索加入布鲁斯的聚会。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "原样保留"
+   "name": "Hero Goal Sequence 4",
+   "position": null,
+   "function": "Pursue one visible short-term goal; end on receiving new information strong enough to change the goal.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "Chasing the boat, Marlin meets Dory and, following a clue on the diver's mask, joins Bruce's gathering.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
     ],
-    "运镜": "跟",
-    "进切法": "硬切",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": false,
-    "音效": "脚步急停",
-    "AI易错": "动作连贯性断裂或脸部漂移",
-    "AI绕法": "固定机位分动作段；定妆图锁脸；运动接续用视频续写",
-    "为什么": "用目标动作推进，每段末以新消息改写下一步。",
-    "依据": "Eric Edson《The Story Solution》Hero Goal Sequences说明"
+    "pause": false,
+    "sfx": "footsteps stopping abruptly",
+    "ai_failure": "Action continuity breaks or face drifts",
+    "ai_workaround": "Fixed camera, split by action segment; character reference image locks the face; join motion with video extend",
+    "why": "Advance through the goal action; at the end of each segment new information rewrites the next step.",
+    "basis": "Eric Edson, The Story Solution: explanation of Hero Goal Sequences"
    }
   },
   {
-   "名": "英雄目标序列5",
-   "位置": null,
-   "作用": "追求一个可见短期目标，收到足以换目标的新消息后结束。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "鲨鱼闻到血后失控，海雷爆炸，马林和多莉逃出险境。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "新补"
+   "name": "Hero Goal Sequence 5",
+   "position": null,
+   "function": "Pursue one visible short-term goal; end on receiving new information strong enough to change the goal.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "The sharks go out of control at the smell of blood, a sea mine explodes, and Marlin and Dory escape the danger.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
     ],
-    "运镜": "跟",
-    "进切法": "匹配剪辑",
-    "音乐": "推高",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "match-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      1,
      3
     ],
-    "停顿": true,
-    "音效": "门锁咔哒",
-    "AI易错": "动作连贯性断裂或脸部漂移",
-    "AI绕法": "同定妆图；运动段视频续写保速和环境声",
-    "为什么": "用目标动作推进，每段末以新消息改写下一步。",
-    "依据": "Eric Edson《The Story Solution》Hero Goal Sequences说明"
+    "pause": true,
+    "sfx": "door lock click",
+    "ai_failure": "Action continuity breaks or face drifts",
+    "ai_workaround": "Same character reference image; for motion segments use video extend to keep speed and ambient sound",
+    "why": "Advance through the goal action; at the end of each segment new information rewrites the next step.",
+    "basis": "Eric Edson, The Story Solution: explanation of Hero Goal Sequences"
    }
   },
   {
-   "名": "英雄目标序列6",
-   "位置": null,
-   "作用": "本序列末的新消息构成第一次震惊，进入第二幕。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "多莉在海雷后想起自己能读面罩上的地址，方向明确。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "新补"
+   "name": "Hero Goal Sequence 6",
+   "position": null,
+   "function": "The new information at the end of this sequence forms the first shock and leads into Act Two.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "After the mine, Dory remembers that she can read the address on the mask; the direction is clear.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "声音先入",
-    "音乐": "骤停",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      1,
      2
     ],
-    "停顿": false,
-    "音效": "玻璃碎裂",
-    "AI易错": "动作连贯性断裂或脸部漂移",
-    "AI绕法": "仅取前条真实末帧；静止落幅续接",
-    "为什么": "以突发信息完成第一次震惊并明确第二幕新目标。",
-    "依据": "Eric Edson《The Story Solution》Hero Goal Sequences说明"
+    "pause": false,
+    "sfx": "glass shattering",
+    "ai_failure": "Action continuity breaks or face drifts",
+    "ai_workaround": "Take only the real last frame of the previous clip; join on a still landing",
+    "why": "Complete the first shock with sudden information and fix the new goal of Act Two.",
+    "basis": "Eric Edson, The Story Solution: explanation of Hero Goal Sequences"
    }
   },
   {
-   "名": "英雄目标序列7",
-   "位置": null,
-   "作用": "追求一个可见短期目标，收到足以换目标的新消息后结束。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "多莉把面罩掉进海沟，马林陪她下去寻找。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "新补"
+   "name": "Hero Goal Sequence 7",
+   "position": null,
+   "function": "Pursue one visible short-term goal; end on receiving new information strong enough to change the goal.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "Dory drops the mask into the trench, and Marlin goes down with her to look for it.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
     ],
-    "运镜": "手持",
-    "进切法": "硬切",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "handheld",
+    "cut_in": "hard-cut",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      5
     ],
-    "停顿": false,
-    "音效": "纸张翻动",
-    "AI易错": "动作连贯性断裂或脸部漂移",
-    "AI绕法": "固定机位分动作段；定妆图锁脸；运动接续用视频续写",
-    "为什么": "用目标动作推进，每段末以新消息改写下一步。",
-    "依据": "Eric Edson《The Story Solution》Hero Goal Sequences说明"
+    "pause": false,
+    "sfx": "paper turning",
+    "ai_failure": "Action continuity breaks or face drifts",
+    "ai_workaround": "Fixed camera, split by action segment; character reference image locks the face; join motion with video extend",
+    "why": "Advance through the goal action; at the end of each segment new information rewrites the next step.",
+    "basis": "Eric Edson, The Story Solution: explanation of Hero Goal Sequences"
    }
   },
   {
-   "名": "英雄目标序列8",
-   "位置": null,
-   "作用": "追求一个可见短期目标，收到足以换目标的新消息后结束。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "灯笼鱼袭击，多莉借其发光读出地址，马林困住它。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "新补"
+   "name": "Hero Goal Sequence 8",
+   "position": null,
+   "function": "Pursue one visible short-term goal; end on receiving new information strong enough to change the goal.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "An anglerfish attacks; Dory uses its light to read the address, and Marlin traps the fish.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
     ],
-    "运镜": "跟",
-    "进切法": "甩切",
-    "音乐": "推高",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "whip-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      1,
      4
     ],
-    "停顿": false,
-    "音效": "呼吸骤乱",
-    "AI易错": "动作连贯性断裂或脸部漂移",
-    "AI绕法": "同定妆图；运动段视频续写保速和环境声",
-    "为什么": "用目标动作推进，每段末以新消息改写下一步。",
-    "依据": "Eric Edson《The Story Solution》Hero Goal Sequences说明"
+    "pause": false,
+    "sfx": "breathing suddenly ragged",
+    "ai_failure": "Action continuity breaks or face drifts",
+    "ai_workaround": "Same character reference image; for motion segments use video extend to keep speed and ambient sound",
+    "why": "Advance through the goal action; at the end of each segment new information rewrites the next step.",
+    "basis": "Eric Edson, The Story Solution: explanation of Hero Goal Sequences"
    }
   },
   {
-   "名": "英雄目标序列9",
-   "位置": null,
-   "作用": "追求一个可见短期目标，收到足以换目标的新消息后结束。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "马林想独自上路，多莉求助月鱼群问出东澳洋流方向。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "新补"
+   "name": "Hero Goal Sequence 9",
+   "position": null,
+   "function": "Pursue one visible short-term goal; end on receiving new information strong enough to change the goal.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "Marlin wants to go on alone; Dory asks a school of moonfish and learns the direction of the East Australian Current.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "骤停",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      1,
      2
     ],
-    "停顿": false,
-    "音效": "远处警笛",
-    "AI易错": "动作连贯性断裂或脸部漂移",
-    "AI绕法": "仅取前条真实末帧；静止落幅续接",
-    "为什么": "用目标动作推进，每段末以新消息改写下一步。",
-    "依据": "Eric Edson《The Story Solution》Hero Goal Sequences说明"
+    "pause": false,
+    "sfx": "distant siren",
+    "ai_failure": "Action continuity breaks or face drifts",
+    "ai_workaround": "Take only the real last frame of the previous clip; join on a still landing",
+    "why": "Advance through the goal action; at the end of each segment new information rewrites the next step.",
+    "basis": "Eric Edson, The Story Solution: explanation of Hero Goal Sequences"
    }
   },
   {
-   "名": "英雄目标序列10",
-   "位置": null,
-   "作用": "追求一个可见短期目标，收到足以换目标的新消息后结束。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "两条鱼穿过水母森林，被蜇后昏迷。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "新补"
+   "name": "Hero Goal Sequence 10",
+   "position": null,
+   "function": "Pursue one visible short-term goal; end on receiving new information strong enough to change the goal.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "The two fish cross the jellyfish forest and are stung unconscious.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
     ],
-    "运镜": "跟",
-    "进切法": "硬切",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": true,
-    "音效": "脚步急停",
-    "AI易错": "动作连贯性断裂或脸部漂移",
-    "AI绕法": "固定机位分动作段；定妆图锁脸；运动接续用视频续写",
-    "为什么": "用目标动作推进，每段末以新消息改写下一步。",
-    "依据": "Eric Edson《The Story Solution》Hero Goal Sequences说明"
+    "pause": true,
+    "sfx": "footsteps stopping abruptly",
+    "ai_failure": "Action continuity breaks or face drifts",
+    "ai_workaround": "Fixed camera, split by action segment; character reference image locks the face; join motion with video extend",
+    "why": "Advance through the goal action; at the end of each segment new information rewrites the next step.",
+    "basis": "Eric Edson, The Story Solution: explanation of Hero Goal Sequences"
    }
   },
   {
-   "名": "英雄目标序列11",
-   "位置": null,
-   "作用": "追求一个可见短期目标，收到足以换目标的新消息后结束。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "马林和多莉随海龟进入东澳洋流，旅程传遍海洋。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "新补"
+   "name": "Hero Goal Sequence 11",
+   "position": null,
+   "function": "Pursue one visible short-term goal; end on receiving new information strong enough to change the goal.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "Marlin and Dory ride the East Australian Current with the turtles, and word of their journey spreads across the ocean.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
     ],
-    "运镜": "跟",
-    "进切法": "匹配剪辑",
-    "音乐": "推高",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "match-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      1,
      3
     ],
-    "停顿": false,
-    "音效": "门锁咔哒",
-    "AI易错": "动作连贯性断裂或脸部漂移",
-    "AI绕法": "同定妆图；运动段视频续写保速和环境声",
-    "为什么": "用目标动作推进，每段末以新消息改写下一步。",
-    "依据": "Eric Edson《The Story Solution》Hero Goal Sequences说明"
+    "pause": false,
+    "sfx": "door lock click",
+    "ai_failure": "Action continuity breaks or face drifts",
+    "ai_workaround": "Same character reference image; for motion segments use video extend to keep speed and ambient sound",
+    "why": "Advance through the goal action; at the end of each segment new information rewrites the next step.",
+    "basis": "Eric Edson, The Story Solution: explanation of Hero Goal Sequences"
    }
   },
   {
-   "名": "英雄目标序列12",
-   "位置": null,
-   "作用": "承载中点序列，可出现不归点、时限或揭密；出处未给该序列的起止百分比。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "鹈鹕奈杰尔把马林的消息带给尼莫，水族箱线与寻子线接上。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "新补"
+   "name": "Hero Goal Sequence 12",
+   "position": null,
+   "function": "Carries the midpoint sequence, which may contain a point of no return, a deadline or a revelation; the source gives no start and end percentages for this sequence.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "The pelican Nigel carries Marlin's news to Nemo, linking the aquarium storyline with the search for the son.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
     ],
-    "运镜": "推",
-    "进切法": "声音先入",
-    "音乐": "骤停",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "sound-leads",
+    "music": "stop",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": true,
-    "音效": "钟表停摆声",
-    "AI易错": "中段自动跳切，揭密文字乱码",
-    "AI绕法": "同定妆图；运动段视频续写保速和环境声",
-    "为什么": "让中点信息落地，令原目标不可逆地改变。",
-    "依据": "Eric Edson《The Story Solution》Hero Goal Sequences说明"
+    "pause": true,
+    "sfx": "clock stopping",
+    "ai_failure": "Jump cuts appear automatically mid-clip; reveal text garbled",
+    "ai_workaround": "Same character reference image; for motion segments use video extend to keep speed and ambient sound",
+    "why": "Land the midpoint information so that the original goal changes irreversibly.",
+    "basis": "Eric Edson, The Story Solution: explanation of Hero Goal Sequences"
    }
   },
   {
-   "名": "英雄目标序列13",
-   "位置": null,
-   "作用": "追求一个可见短期目标，收到足以换目标的新消息后结束。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "尼莫成功堵住过滤器，水族箱迅速长满绿藻。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "新补"
+   "name": "Hero Goal Sequence 13",
+   "position": null,
+   "function": "Pursue one visible short-term goal; end on receiving new information strong enough to change the goal.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "Nemo succeeds in blocking the filter, and the tank quickly fills with green algae.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
     ],
-    "运镜": "手持",
-    "进切法": "硬切",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "handheld",
+    "cut_in": "hard-cut",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      5
     ],
-    "停顿": false,
-    "音效": "纸张翻动",
-    "AI易错": "动作连贯性断裂或脸部漂移",
-    "AI绕法": "固定机位分动作段；定妆图锁脸；运动接续用视频续写",
-    "为什么": "用目标动作推进，每段末以新消息改写下一步。",
-    "依据": "Eric Edson《The Story Solution》Hero Goal Sequences说明"
+    "pause": false,
+    "sfx": "paper turning",
+    "ai_failure": "Action continuity breaks or face drifts",
+    "ai_workaround": "Fixed camera, split by action segment; character reference image locks the face; join motion with video extend",
+    "why": "Advance through the goal action; at the end of each segment new information rewrites the next step.",
+    "basis": "Eric Edson, The Story Solution: explanation of Hero Goal Sequences"
    }
   },
   {
-   "名": "英雄目标序列14",
-   "位置": null,
-   "作用": "追求一个可见短期目标，收到足以换目标的新消息后结束。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "谢尔曼清洗鱼缸并换上新过滤器，逃生计划被破坏。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "新补"
+   "name": "Hero Goal Sequence 14",
+   "position": null,
+   "function": "Pursue one visible short-term goal; end on receiving new information strong enough to change the goal.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "Sherman cleans the fish tank and installs a new filter, ruining the escape plan.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
     ],
-    "运镜": "跟",
-    "进切法": "甩切",
-    "音乐": "推高",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "whip-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      1,
      4
     ],
-    "停顿": false,
-    "音效": "呼吸骤乱",
-    "AI易错": "动作连贯性断裂或脸部漂移",
-    "AI绕法": "同定妆图；运动段视频续写保速和环境声",
-    "为什么": "用目标动作推进，每段末以新消息改写下一步。",
-    "依据": "Eric Edson《The Story Solution》Hero Goal Sequences说明"
+    "pause": false,
+    "sfx": "breathing suddenly ragged",
+    "ai_failure": "Action continuity breaks or face drifts",
+    "ai_workaround": "Same character reference image; for motion segments use video extend to keep speed and ambient sound",
+    "why": "Advance through the goal action; at the end of each segment new information rewrites the next step.",
+    "basis": "Eric Edson, The Story Solution: explanation of Hero Goal Sequences"
    }
   },
   {
-   "名": "英雄目标序列15",
-   "位置": null,
-   "作用": "追求一个可见短期目标，收到足以换目标的新消息后结束。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "鲸鱼吞下马林和多莉，多莉劝马林信任鲸鱼。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "新补"
+   "name": "Hero Goal Sequence 15",
+   "position": null,
+   "function": "Pursue one visible short-term goal; end on receiving new information strong enough to change the goal.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "A whale swallows Marlin and Dory, and Dory urges Marlin to trust the whale.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "骤停",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      1,
      2
     ],
-    "停顿": true,
-    "音效": "远处警笛",
-    "AI易错": "动作连贯性断裂或脸部漂移",
-    "AI绕法": "仅取前条真实末帧；静止落幅续接",
-    "为什么": "用目标动作推进，每段末以新消息改写下一步。",
-    "依据": "Eric Edson《The Story Solution》Hero Goal Sequences说明"
+    "pause": true,
+    "sfx": "distant siren",
+    "ai_failure": "Action continuity breaks or face drifts",
+    "ai_workaround": "Take only the real last frame of the previous clip; join on a still landing",
+    "why": "Advance through the goal action; at the end of each segment new information rewrites the next step.",
+    "basis": "Eric Edson, The Story Solution: explanation of Hero Goal Sequences"
    }
   },
   {
-   "名": "英雄目标序列16",
-   "位置": null,
-   "作用": "追求一个可见短期目标，收到足以换目标的新消息后结束。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "鲸鱼把他们从喷水孔送进港口，奈杰尔救下他们。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "新补"
+   "name": "Hero Goal Sequence 16",
+   "position": null,
+   "function": "Pursue one visible short-term goal; end on receiving new information strong enough to change the goal.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "The whale sends them out of its blowhole into the harbour, where Nigel rescues them.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
     ],
-    "运镜": "跟",
-    "进切法": "硬切",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": false,
-    "音效": "脚步急停",
-    "AI易错": "动作连贯性断裂或脸部漂移",
-    "AI绕法": "固定机位分动作段；定妆图锁脸；运动接续用视频续写",
-    "为什么": "用目标动作推进，每段末以新消息改写下一步。",
-    "依据": "Eric Edson《The Story Solution》Hero Goal Sequences说明"
+    "pause": false,
+    "sfx": "footsteps stopping abruptly",
+    "ai_failure": "Action continuity breaks or face drifts",
+    "ai_workaround": "Fixed camera, split by action segment; character reference image locks the face; join motion with video extend",
+    "why": "Advance through the goal action; at the end of each segment new information rewrites the next step.",
+    "basis": "Eric Edson, The Story Solution: explanation of Hero Goal Sequences"
    }
   },
   {
-   "名": "英雄目标序列17",
-   "位置": null,
-   "作用": "追求一个可见短期目标，收到足以换目标的新消息后结束。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "奈杰尔带他们到牙医诊所，尼莫装死躲过达拉。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "新补"
+   "name": "Hero Goal Sequence 17",
+   "position": null,
+   "function": "Pursue one visible short-term goal; end on receiving new information strong enough to change the goal.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "Nigel takes them to the dentist's office, and Nemo plays dead to escape Darla.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
     ],
-    "运镜": "跟",
-    "进切法": "匹配剪辑",
-    "音乐": "推高",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "match-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      1,
      3
     ],
-    "停顿": false,
-    "音效": "门锁咔哒",
-    "AI易错": "动作连贯性断裂或脸部漂移",
-    "AI绕法": "同定妆图；运动段视频续写保速和环境声",
-    "为什么": "用目标动作推进，每段末以新消息改写下一步。",
-    "依据": "Eric Edson《The Story Solution》Hero Goal Sequences说明"
+    "pause": false,
+    "sfx": "door lock click",
+    "ai_failure": "Action continuity breaks or face drifts",
+    "ai_workaround": "Same character reference image; for motion segments use video extend to keep speed and ambient sound",
+    "why": "Advance through the goal action; at the end of each segment new information rewrites the next step.",
+    "basis": "Eric Edson, The Story Solution: explanation of Hero Goal Sequences"
    }
   },
   {
-   "名": "英雄目标序列18",
-   "位置": null,
-   "作用": "本序列末发生第二次震惊，迫使第三幕改用新办法。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "马林误以为尼莫死了；同时多莉和石斑鱼被拖网捕获。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "新补"
+   "name": "Hero Goal Sequence 18",
+   "position": null,
+   "function": "A second shock occurs at the end of this sequence, forcing Act Three to adopt a new approach.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "Marlin wrongly believes Nemo is dead; meanwhile Dory and the grouper are caught in a trawl net.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "声音先入",
-    "音乐": "骤停",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      1,
      2
     ],
-    "停顿": false,
-    "音效": "电源断开",
-    "AI易错": "动作连贯性断裂或脸部漂移",
-    "AI绕法": "仅取前条真实末帧；静止落幅续接",
-    "为什么": "第二次震惊击穿旧办法，为第三幕换策蓄压。",
-    "依据": "Eric Edson《The Story Solution》Hero Goal Sequences说明"
+    "pause": false,
+    "sfx": "power cutting off",
+    "ai_failure": "Action continuity breaks or face drifts",
+    "ai_workaround": "Take only the real last frame of the previous clip; join on a still landing",
+    "why": "The second shock breaks the old approach and builds pressure for Act Three to change tactics.",
+    "basis": "Eric Edson, The Story Solution: explanation of Hero Goal Sequences"
    }
   },
   {
-   "名": "英雄目标序列19",
-   "位置": null,
-   "作用": "第三幕的短期目标；本幕共2—5个序列，实际最后一项负责解结。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "尼莫从下水道逃出，与多莉重逢并认出她认识父亲。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "新补"
+   "name": "Hero Goal Sequence 19",
+   "position": null,
+   "function": "Short-term goal of Act Three; this act has 2–5 sequences in all, and in practice the last one handles the resolution.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "Nemo escapes down the drain, reunites with Dory and recognises that she knows his father.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
     ],
-    "运镜": "手持",
-    "进切法": "硬切",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "handheld",
+    "cut_in": "hard-cut",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      5
     ],
-    "停顿": false,
-    "音效": "纸张翻动",
-    "AI易错": "动作连贯性断裂或脸部漂移",
-    "AI绕法": "固定机位分动作段；定妆图锁脸；运动接续用视频续写",
-    "为什么": "用目标动作推进，每段末以新消息改写下一步。",
-    "依据": "Eric Edson《The Story Solution》Hero Goal Sequences说明"
+    "pause": false,
+    "sfx": "paper turning",
+    "ai_failure": "Action continuity breaks or face drifts",
+    "ai_workaround": "Fixed camera, split by action segment; character reference image locks the face; join motion with video extend",
+    "why": "Advance through the goal action; at the end of each segment new information rewrites the next step.",
+    "basis": "Eric Edson, The Story Solution: explanation of Hero Goal Sequences"
    }
   },
   {
-   "名": "英雄目标序列20",
-   "位置": null,
-   "作用": "第三幕的短期目标；本幕共2—5个序列，实际最后一项负责解结。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "尼莫劝马林相信自己，提出让鱼群向下游泳破网。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "新补"
+   "name": "Hero Goal Sequence 20",
+   "position": null,
+   "function": "Short-term goal of Act Three; this act has 2–5 sequences in all, and in practice the last one handles the resolution.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "Nemo persuades Marlin to believe in him and proposes that the school swim downward to break the net.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
     ],
-    "运镜": "跟",
-    "进切法": "甩切",
-    "音乐": "推高",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "whip-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      1,
      4
     ],
-    "停顿": true,
-    "音效": "呼吸骤乱",
-    "AI易错": "动作连贯性断裂或脸部漂移",
-    "AI绕法": "同定妆图；运动段视频续写保速和环境声",
-    "为什么": "用目标动作推进，每段末以新消息改写下一步。",
-    "依据": "Eric Edson《The Story Solution》Hero Goal Sequences说明"
+    "pause": true,
+    "sfx": "breathing suddenly ragged",
+    "ai_failure": "Action continuity breaks or face drifts",
+    "ai_workaround": "Same character reference image; for motion segments use video extend to keep speed and ambient sound",
+    "why": "Advance through the goal action; at the end of each segment new information rewrites the next step.",
+    "basis": "Eric Edson, The Story Solution: explanation of Hero Goal Sequences"
    }
   },
   {
-   "名": "英雄目标序列21（可选）",
-   "位置": null,
-   "作用": "第三幕的短期目标；本幕共2—5个序列，实际最后一项负责解结。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "马林和鱼群按尼莫的办法下潜，拖网终于裂开。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "新补"
+   "name": "Hero Goal Sequence 21 (optional)",
+   "position": null,
+   "function": "Short-term goal of Act Three; this act has 2–5 sequences in all, and in practice the last one handles the resolution.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "Marlin and the school dive as Nemo proposed, and the trawl net finally tears.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "骤停",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      1,
      2
     ],
-    "停顿": false,
-    "音效": "远处警笛",
-    "AI易错": "动作连贯性断裂或脸部漂移",
-    "AI绕法": "仅取前条真实末帧；静止落幅续接",
-    "为什么": "用目标动作推进，每段末以新消息改写下一步。",
-    "依据": "Eric Edson《The Story Solution》Hero Goal Sequences说明"
+    "pause": false,
+    "sfx": "distant siren",
+    "ai_failure": "Action continuity breaks or face drifts",
+    "ai_workaround": "Take only the real last frame of the previous clip; join on a still landing",
+    "why": "Advance through the goal action; at the end of each segment new information rewrites the next step.",
+    "basis": "Eric Edson, The Story Solution: explanation of Hero Goal Sequences"
    }
   },
   {
-   "名": "英雄目标序列22（可选）",
-   "位置": null,
-   "作用": "第三幕的短期目标；本幕共2—5个序列，实际最后一项负责解结。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "父子在港口重逢，马林承认并赞赏尼莫的勇敢。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "新补"
+   "name": "Hero Goal Sequence 22 (optional)",
+   "position": null,
+   "function": "Short-term goal of Act Three; this act has 2–5 sequences in all, and in practice the last one handles the resolution.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "Father and son reunite at the harbour, and Marlin acknowledges and praises Nemo's courage.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
     ],
-    "运镜": "跟",
-    "进切法": "硬切",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": false,
-    "音效": "脚步急停",
-    "AI易错": "动作连贯性断裂或脸部漂移",
-    "AI绕法": "固定机位分动作段；定妆图锁脸；运动接续用视频续写",
-    "为什么": "用目标动作推进，每段末以新消息改写下一步。",
-    "依据": "Eric Edson《The Story Solution》Hero Goal Sequences说明"
+    "pause": false,
+    "sfx": "footsteps stopping abruptly",
+    "ai_failure": "Action continuity breaks or face drifts",
+    "ai_workaround": "Fixed camera, split by action segment; character reference image locks the face; join motion with video extend",
+    "why": "Advance through the goal action; at the end of each segment new information rewrites the next step.",
+    "basis": "Eric Edson, The Story Solution: explanation of Hero Goal Sequences"
    }
   },
   {
-   "名": "英雄目标序列23（可选）",
-   "位置": null,
-   "作用": "第三幕的短期目标；本幕共2—5个序列，实际最后一项负责解结。",
-   "例子": {
-    "片": "《海底总动员》（Finding Nemo，2003）",
-    "发生了什么": "马林送尼莫上学；水族箱伙伴也滚着袋子逃进海港。",
-    "出处网址": "https://en.wikipedia.org/wiki/Finding_Nemo",
-    "核对": "新补"
+   "name": "Hero Goal Sequence 23 (optional)",
+   "position": null,
+   "function": "Short-term goal of Act Three; this act has 2–5 sequences in all, and in practice the last one handles the resolution.",
+   "example": {
+    "film": "Finding Nemo (2003)",
+    "what_happens": "Marlin takes Nemo to school; the aquarium companions also roll away in their bags and escape into the harbour.",
+    "source_url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
     ],
-    "运镜": "跟",
-    "进切法": "匹配剪辑",
-    "音乐": "收",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "match-cut",
+    "music": "out",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      1,
      3
     ],
-    "停顿": false,
-    "音效": "门锁咔哒",
-    "AI易错": "动作连贯性断裂或脸部漂移",
-    "AI绕法": "同定妆图；运动段视频续写保速和环境声",
-    "为什么": "终段把行动结果落在可见的稳定画面上。",
-    "依据": "Eric Edson《The Story Solution》Hero Goal Sequences说明"
+    "pause": false,
+    "sfx": "door lock click",
+    "ai_failure": "Action continuity breaks or face drifts",
+    "ai_workaround": "Same character reference image; for motion segments use video extend to keep speed and ambient sound",
+    "why": "The final segment lands the result of the action on a visible, stable picture.",
+    "basis": "Eric Edson, The Story Solution: explanation of Hero Goal Sequences"
    }
   }
  ],
- "短片怎么压": "60秒：仅留三个目标序列，合并原六、十二、十八序列的大转折；15秒：一个目标被新消息改变，再给结果。绝不能删新消息造成的目标切换；这种缩写不再是完整二十至二十三段制。",
- "常见用错": [
-  "把每场戏都算一个序列",
-  "新消息没有改变目标",
-  "把二十三当成不可变数目"
+ "how_to_compress": "60 s: keep only three goal sequences, merging the major turns of original sequences 6, 12 and 18; 15 s: one goal is changed by new information, then the result is given. The goal switch caused by new information must never be cut; such a shortened form is no longer the full twenty-to-twenty-three-segment system.",
+ "common_mistakes": [
+  "Counting every scene as a sequence",
+  "The new information does not change the goal",
+  "Treating twenty-three as an unchangeable number"
  ],
- "AI视频要注意": "新消息若靠多角色长对白传递容易失真。用独立提示、线索或证据特写传达，字幕后期制作；每个5—15秒片段只拍一个目标动作。",
- "和谁像": "像八序列，但单位更短，以目标被新消息替换来划分，不按八个宏观段落划分。 克里斯·索思的迷你电影法和保罗·古利诺（Paul Gulino）2004年《编剧：序列法》（Screenwriting: The Sequence Approach）属于八序列（A6）的教学传统，这里不另列。",
- "出处": [
+ "ai_video_notes": "New information carried by long multi-character dialogue tends to distort. Convey it through separate prompts, clues or close-ups of evidence, make subtitles in post, and shoot only one goal action per 5–15 s clip.",
+ "related": "Like the eight-sequence method, but the unit is shorter and is divided by the goal being replaced by new information, not by eight macro-segments. Chris Soth's mini-movie method and Paul Gulino's 2004 Screenwriting: The Sequence Approach belong to the teaching tradition of the eight-sequence method (A6) and are not listed separately here.",
+ "sources": [
   {
-   "标题": "埃里克·埃德森：《所有优秀剧本中的23个故事行动》，附《海底总动员》（Finding Nemo）目标序列分析（23 Story Actions in All Great Screenplays）",
-   "网址": "https://www.thestorysolution.com/wp-content/uploads/2010/07/FINDINGNEMOHGS.pdf",
-   "核对过": true
+   "title": "Eric Edson: 23 Story Actions in All Great Screenplays, with the hero goal sequence analysis of Finding Nemo",
+   "url": "https://www.thestorysolution.com/wp-content/uploads/2010/07/FINDINGNEMOHGS.pdf",
+   "checked": true
   },
   {
-   "标题": "克里斯·索思（Chris Soth）访谈：百万美元迷你电影法（The Million Dollar Mini-Movie Screenwriting Method）；作者自述承接南加州大学序列教学，故不另计八序列同族方法",
-   "网址": "https://indiefilmhustle.com/chris-soth/",
-   "核对过": true
+   "title": "Interview with Chris Soth: The Million Dollar Mini-Movie Screenwriting Method; the author says it continues the University of Southern California sequence teaching, so eight-sequence-family methods are not counted separately",
+   "url": "https://indiefilmhustle.com/chris-soth/",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "Eric Edson《The Story Solution》Hero Goal Sequences说明",
-   "网址": "https://www.thestorysolution.com/character-writing/"
+   "title": "Eric Edson, The Story Solution: explanation of Hero Goal Sequences",
+   "url": "https://www.thestorysolution.com/character-writing/"
   },
   {
-   "标题": "Dramatic Story Structure: A Primer for Screenwriters（Edson 23步节拍）",
-   "网址": "https://repository.unikom.ac.id/62646/1/Edward%20J.%20Fink%20-%20Dramatic%20Story%20Structure_%20A%20Primer%20for%20Screenwriters-Routledge%20%282013%29.pdf"
+   "title": "Dramatic Story Structure: A Primer for Screenwriters (Edson's 23-step beats)",
+   "url": "https://repository.unikom.ac.id/62646/1/Edward%20J.%20Fink%20-%20Dramatic%20Story%20Structure_%20A%20Primer%20for%20Screenwriters-Routledge%20%282013%29.pdf"
   },
   {
-   "标题": "TikTok for Business：Video Advertising Guide",
-   "网址": "https://ads.tiktok.com/business/en/guides/video-advertising-guide"
+   "title": "TikTok for Business: Video Advertising Guide",
+   "url": "https://ads.tiktok.com/business/en/guides/video-advertising-guide"
   }
  ]
 }

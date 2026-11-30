@@ -1,22 +1,22 @@
-读者只看画面读到的：
-  前三秒看到什么：檐廊上一个女孩抱膝坐着看天，天色正在变暗。
-  看完前三秒最想知道什么：她为什么坐在那里看天，以及天气会不会马上下雨。
-  局面在哪里翻过来（不止一次就都写，并说哪一次最要紧）：8秒暴雨突然落下是第一次翻转，25秒外婆端西瓜出来是第二次翻转；最要紧的是暴雨落下，因为它把前面的等待变成了具体事件。
-  哪里最快、哪里停下来：8至25秒从下雨、收被单、闪电炸雷到女孩追看蜻蜓，信息最快；45至60秒两人并排吃西瓜时停下来。
-  结尾停在什么画面、交代了什么：结尾停在雨帘下女孩和外婆并排吃西瓜、湿透的院子踏脚石旁，交代雨还没停而两人留在檐廊里。
-  一句话讲这个故事：一个女孩在檐廊等雨、看蜻蜓，暴雨中外婆收被单，随后两人一起在雨里吃西瓜。
-  看完是什么感觉：潮湿、安静，有一点被雷声打断后的松缓。
+What the reader read from the pictures alone:
+  What it shows in the first three seconds: A girl sits on a porch hugging her knees and looking at a darkening sky while sheets in the yard lift in the wind and thunder rumbles far off.
+  What the reader most wants to know after the first three seconds: Is a storm coming, and what is the girl waiting for or worried about as she watches the sky?
+  Where the situation reverses (and which reversal matters most): The first turn is at about 8 s when the rain pours down and the grandmother rushes to save the sheets, and the second is at about 25 s when the grandmother brings out watermelon; the second matters most because it changes the mood from alarm to calm.
+  Where it moves fastest, where it stops: It moves fastest from 8 to 25 s with the downpour, the grandmother running, the lightning and the thunder crack, and it slows down from 25 s on and comes almost to a stop in the last 15 s as the two sit eating watermelon.
+  What picture it ends on, what it settles: It ends on the girl and grandmother sitting side by side eating watermelon while rain still curtains off the eaves, settling that the storm has stopped being a threat even though it has not stopped falling.
+  The story in one sentence: A girl on a porch is caught by a sudden thunderstorm, and her grandmother turns the scare into a quiet shared moment over watermelon while the rain keeps falling.
+  How it feels after watching: It leaves a calm, cozy summer feeling, with a small trace of something unfinished about the girl's attention elsewhere.
 
-和作者的意图逐项对：
-  对不上　开头的钩子：读者没有读到女孩想捉蜻蜓、雨会不会阻碍她捉成这件事。
-  对不上　翻转：读者认为最要紧的翻转是暴雨落下，不是外婆端出西瓜。
-  对不上　结尾：读者读到雨仍在下、两人留在檐廊吃西瓜；作者要还的是雨停后女孩不再捉蜻蜓。
-  对不上　整个故事：读者没有读到蜻蜓飞到女孩身边、女孩因此放弃捕捉的核心变化。
-  对得上　感觉
+Checked against the author's intent, item by item:
+  no match  hook: The author wants the audience left asking whether she will catch the dragonfly (net in hand, reaching for it); the reader only asked whether a storm is coming and what the girl is waiting for or worried about. No dragonfly or net registered in the opening.
+  matches   reversal
+  no match  ending: The author's ending: the rain stops and she runs barefoot into the yard after the dragonfly, leaving the net on the porch, and does not catch it. The reader's ending: girl and grandmother sit eating watermelon while rain still falls. The rain has not stopped, there is no run after the dragonfly, and the dragonfly question is left unresolved.
+  no match  whole story: The author's idea is a girl trapped by a storm while wanting to catch a dragonfly, which then comes to her by itself and she lets it be. The reader saw a grandmother turning a storm scare into a quiet moment over watermelon; the dragonfly arc and her letting it go are missing.
+  matches   feeling
 
-读者另外挑出 3 处看不懂或接不上（不拦；逐条看，影响主线的才改）：
-  · 8至25秒外婆冒雨出去收被单，25秒却立刻从屋里端着切好的西瓜出来，未交代她何时收完被单、何时进屋切西瓜。
-  · 女孩一直盯着蜻蜓飞走的方向，但后面没有交代蜻蜓或捕虫网这件事和吃西瓜有什么关系。
-  · 暴雨正在下时外婆端西瓜到檐廊，西瓜汁滴在木地板上，这个动作本身可以发生，但画面没有说明为何此时要端出来吃。
+The reader also picked out 3 place(s) that were unclear or did not connect (these do not block; read each, and fix only those that affect the main line):
+  · The girl is suddenly hugging a net at 8 s, but no net was shown in the first part, so I do not know where it came from or what it is for.
+  · Her eyes stay on where the dragonfly flew, but no dragonfly has appeared anywhere before, so this detail refers to something the film never showed.
+  · The dragonfly and the net are never mentioned again after 25 s, so it is unclear whether her concern about it was resolved or simply dropped once the watermelon arrives.
 
-4 项对不上。改画面（不是改意图那几格去凑）；要是读者读出来的才是你真想讲的，或者开头欠的问题结尾本来就还不上，就改意图或钩子。改完重跑体检和盲读；最多改两轮，两轮还对不上就把对不上的项原样告诉用户。
+3 item(s) do not match. Change the pictures (do not bend the intent fields to fit). If what the reader read is what you really mean to say, or if the ending can never answer the question the opening raises, change the intent or the hook instead. After changing, rerun check.py and the blind read; at most two rounds, and if items still do not match after two rounds, tell the user exactly which ones.

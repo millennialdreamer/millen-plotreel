@@ -1,62 +1,62 @@
 {
- "编号": "D11",
- "名": "散文电影",
- "别名": [
-  "散文式电影",
-  "抒情散文式叙事"
+ "id": "D11",
+ "name": "Prose Film (sanwen dianying)",
+ "aliases": [
+  "Prose-style film (sanwen shi dianying)",
+  "Lyrical prose narrative (shuqing sanwen shi xushi)"
  ],
- "种类": "原型",
- "一句话": "围绕一种内心变化，把日常行动与意象串成抒情段落。",
- "提出者": "通行说法",
- "推动": [
-  "节奏情绪",
-  "母题"
+ "kind": "archetype",
+ "summary": "Around one inner change, string everyday actions and images into lyrical passages.",
+ "originator": "Common usage",
+ "drivers": [
+  "rhythm-mood",
+  "motif"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   9000
  ],
- "类型标签": [
-  "口播",
-  "意识流",
-  "纪录"
+ "type_tags": [
+  "voiceover",
+  "stream",
+  "documentary"
  ],
- "类型已校": true,
- "适合类型": [
-  "抒情故事片",
-  "人物肖像",
-  "个人记忆",
-  "地方观察"
+ "types_reviewed": true,
+ "suits": [
+  "lyrical feature",
+  "portrait",
+  "personal memory",
+  "place observation"
  ],
- "不适合": "影片承担精确解释复杂案情或操作过程的任务，观众首先需要清晰的因果与步骤。",
- "短片怎么压": "60秒选一个生活动作贯穿，把背景交代并入主观观察，用一两处意象呼应转出新的情绪。15秒留一个人所见的两幅画面和一个声响变化。可删交代来历的旁白和风景铺陈，绝不能删观众能感到情绪发生变化的那个声画连接。",
- "常见用错": [
-  "有风景和抒情旁白，却没有贯穿全段的观察者或注意对象",
-  "给每场戏同一个情绪和速度，观众感受不到起伏",
-  "把中文抒情散文风格与所有电影随笔直接画等号"
+ "not_for": "Films that must explain a complicated case or a procedure precisely, where viewers first need clear causes and steps.",
+ "how_to_compress": "60 seconds: pick one everyday action to run through the piece, fold the background into subjective observation, and use one or two image echoes to turn into a new emotion. 15 seconds: keep two images of what one person sees and one change in sound. Narration that explains origins and scenery set-up can go; the sound-image connection through which the viewer feels the emotion change must never be cut.",
+ "common_mistakes": [
+  "Scenery and lyrical narration, but no observer or object of attention running through the whole piece",
+  "Giving every scene the same mood and speed, so the viewer feels no rise and fall",
+  "Equating the Chinese lyrical-prose style directly with all film essays"
  ],
- "AI视频要注意": "最容易在情绪转折时把素材拼成互不相关的美景。先从稳定的观察视角出发，用同一环境声串联空间，给关键动作或物件复用同一参考，少依赖容易变形的连续人物表演。",
- "和谁像": "D9 是镜头如何并置的操作，D11 是全片重心落在感受和观察上的创作方向。汉斯·里希特（Hans Richter）1940年讨论的电影随笔（Filmessay）重在让观念可见，与中文抒情散文电影有交集。",
- "出处": [
+ "ai_video_notes": "Most prone, at emotional turns, to stitching footage into unrelated pretty scenery. Start from a stable observing viewpoint, link spaces with the same ambient sound, reuse the same reference for key actions or objects, and rely less on continuous character performance, which easily warps.",
+ "related": "D9 is the operation of how shots are juxtaposed; D11 is a creative direction in which the whole film's centre of gravity rests on feeling and observation. Hans Richter's 1940 discussion of the film essay (Filmessay) is about making ideas visible, which overlaps with Chinese lyrical prose film.",
+ "sources": [
   {
-   "标题": "《中国电影艺术史》教学资料中的〈散文风格的艺术电影《小城之春》〉",
-   "网址": "https://fztr.file.gkfz.net/pdf/e61724e3750c67ec266e5fc6770ea498.pdf",
-   "核对过": true
+   "title": "Teaching materials for History of Chinese Film Art (《中国电影艺术史》): \"Spring in a Small Town (1948), an art film in prose style\"",
+   "url": "https://fztr.file.gkfz.net/pdf/e61724e3750c67ec266e5fc6770ea498.pdf",
+   "checked": true
   },
   {
-   "标题": "《中国电影民族化的诗意叙事——以〈小城之春〉〈枯木逢春〉和〈春江水暖〉为例》研究介绍",
-   "网址": "https://cb.qust.edu.cn/info/1090/5758.htm",
-   "核对过": true
+   "title": "Research introduction to \"The Poetic Narrative of the Nationalisation of Chinese Cinema: Spring in a Small Town (1948), Spring Comes to the Withered Tree (《枯木逢春》) and Spring River Warms (《春江水暖》) as Examples\"",
+   "url": "https://cb.qust.edu.cn/info/1090/5758.htm",
+   "checked": true
   },
   {
-   "标题": "瑞士电影资料馆《汉斯·里希特与约1940年瑞士纪录片语境中的电影随笔》（Hans Richter und der «Filmessay» im Kontext des dokumentarischen Filmschaffens in der Schweiz um 1940）",
-   "网址": "https://publications.cinematheque.ch/reperages-revue.cinematheque.ch/issues/issue-2/hans-richter-und-der-filmessay-im-kontext-des-dokumentarischen-filmschaffens-in-der-schweiz-um-1940/",
-   "核对过": true
+   "title": "Cinémathèque suisse: Hans Richter und der «Filmessay» im Kontext des dokumentarischen Filmschaffens in der Schweiz um 1940 (Hans Richter and the \"Filmessay\" in the context of documentary filmmaking in Switzerland around 1940)",
+   "url": "https://publications.cinematheque.ch/reperages-revue.cinematheque.ch/issues/issue-2/hans-richter-und-der-filmessay-im-kontext-des-dokumentarischen-filmschaffens-in-der-schweiz-um-1940/",
+   "checked": true
   },
   {
-   "标题": "雅典娜法语文化中心《克里斯·马克作品解说》（クリス・マルケル・セレクション 作品解説）",
-   "网址": "https://athenee.net/culturalcenter/program/mar/markers.html",
-   "核对过": true
+   "title": "Athénée Français Cultural Center: Chris Marker, notes on the works (クリス・マルケル・セレクション 作品解説)",
+   "url": "https://athenee.net/culturalcenter/program/mar/markers.html",
+   "checked": true
   }
  ]
 }

@@ -1,0 +1,166 @@
+{
+ "id": "F7",
+ "name": "并且—但是—因此",
+ "aliases": [
+  "ABT",
+  "并列背景—阻碍—后果（And–But–Therefore）"
+ ],
+ "kind": "skeleton",
+ "summary": "用背景、阻碍、后果把主题压成一条因果线",
+ "originator": "兰迪·奥尔森（Randy Olson）2011年起整理，2015年在《休斯敦，我们有一个叙事》（Houston, We Have a Narrative）中系统化；其网站追溯至弗兰克·丹尼尔（Frank Daniel）1986年的讲述",
+ "drivers": [
+  "conflict",
+  "desire"
+ ],
+ "length_range_seconds": [
+  15,
+  180
+ ],
+ "type_tags": [
+  "voiceover"
+ ],
+ "types_reviewed": true,
+ "common_uses": true,
+ "suits": [
+  "短片提案",
+  "科普短视频",
+  "公益传播",
+  "单场戏",
+  "短广告"
+ ],
+ "not_for": "多线叙事或需要保留多重歧义的作品；硬压成一条“因此”会丢失重要分支。",
+ "must_keep": [
+  "但是"
+ ],
+ "rhythm_trend": "long-then-short",
+ "first_shot_max_seconds": 3,
+ "beats": [
+  {
+   "name": "并且",
+   "position": null,
+   "function": "交代主角或议题的已有状态与目标，让观众知道在乎什么。",
+   "example": {
+    "film": "《大白鲨》（Jaws，1975）",
+    "what_happens": "海滨小镇阿米蒂依赖海滩生活，警长布罗迪负责居民安全。",
+    "source_url": "https://en.wikipedia.org/wiki/Jaws_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "full"
+    ],
+    "camera": "track",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "环境底噪",
+    "ai_failure": "场景细节漂移，人物脸不稳定",
+    "ai_workaround": "单条5秒；同定妆图；单人匀速移拍",
+    "why": "给观众一眼读懂目标的空间和动作，随后阻碍才有分量。",
+    "basis": "Trey Parker and Matt Stone: 'This happened, and then this happened, and then this happens -- that’s not a movie, that’s not a story', NYU writing seminar - 2014"
+   }
+  },
+  {
+   "name": "但是",
+   "position": null,
+   "function": "引入打断常态的冲突，使前述目标面临阻碍。",
+   "example": {
+    "film": "《大白鲨》（Jaws，1975）",
+    "what_happens": "大白鲨袭击海滨居民，使小镇的安全受到威胁。",
+    "source_url": "https://en.wikipedia.org/wiki/Jaws_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "whip-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "警报短鸣",
+    "ai_failure": "多人关系错乱，运动方向反转",
+    "ai_workaround": "单条5秒；同定妆图；阻碍物另拍静物镜头",
+    "why": "冲突出现就切近并抽掉音乐，让目标受阻瞬间变硬。",
+    "basis": "Trey Parker and Matt Stone: 'This happened, and then this happened, and then this happens -- that’s not a movie, that’s not a story', NYU writing seminar - 2014"
+   }
+  },
+  {
+   "name": "因此",
+   "position": null,
+   "function": "呈现由冲突促成的行动或后果，让故事向前走。",
+   "example": {
+    "film": "《大白鲨》（Jaws，1975）",
+    "what_happens": "布罗迪与海洋生物学家胡珀、捕鲨人昆特出海追杀鲨鱼。",
+    "source_url": "https://en.wikipedia.org/wiki/Jaws_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "follow",
+    "cut_in": "sound-leads",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "门锁咔哒",
+    "ai_failure": "长镜头中段切断，动作接不上",
+    "ai_workaround": "单条5秒续写；同定妆图；单人转身到门边",
+    "why": "让行动直接由阻碍触发，用连续动作把因果拍出来。",
+    "basis": "Technique of Film Editing, Reissue of 2nd Edition, Second Edition"
+   }
+  }
+ ],
+ "how_to_compress": "60秒：并且用一个人物目标加一个现状， 但是只留一个阻碍，因此让角色采取可见行动。15秒：并且可压成画面前提，字幕或动作给但是，末镜必须出现因此；绝不能删阻碍，否则只剩事件罗列。",
+ "common_mistakes": [
+  "并且段堆背景资料，迟迟没有冲突",
+  "但是只是换话题，与前提不相撞",
+  "因此只作总结口号，没有行动或后果"
+ ],
+ "ai_video_notes": "最容易在因此拍只剩旁白，画面没有可见行动。把前提和阻碍做成清楚的单人或单物镜头，因此拍给动作结果；用字幕连接因果。",
+ "related": "像F3但是／因此；ABT要求先给“并且”的共同前提，再落一个“但是”和一个“因此”，F3可在任何相邻情节间反复检查因果。",
+ "sources": [
+  {
+   "title": "ABT叙事训练计划（ABT Narrative Training Program）",
+   "url": "https://abtnarrative.com/",
+   "checked": true
+  },
+  {
+   "title": "兰迪·奥尔森：ABT叙事模板（The ABT Narrative Template）",
+   "url": "https://static1.squarespace.com/static/602d656a3d9bab5833f9a23b/t/63f51392f689e94cdc31cb78/1677005721574/Randy%2BOlson.pdf",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "Trey Parker and Matt Stone: 'This happened, and then this happened, and then this happens -- that’s not a movie, that’s not a story', NYU writing seminar - 2014",
+   "url": "https://speakola.com/arts/matt-stone-trey-parker-nyu-writing-class-2014"
+  },
+  {
+   "title": "Technique of Film Editing, Reissue of 2nd Edition, Second Edition",
+   "url": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf"
+  },
+  {
+   "title": "David Bordwell: Precise Tools in Film Studies - Cinemetrics",
+   "url": "https://cinemetrics.uchicago.edu/article/5dcb488e-0f5c-4a5c-824b-a052518861ba"
+  }
+ ]
+}

@@ -1,144 +1,266 @@
-"""共用：读结构库、词表、本机配置、高危清单、调外部模型、量视频。零依赖（量视频要 ffmpeg）。"""
+"""Shared code: language, the structure library, vocabularies, local config, the risk list, calling an outside model, measuring video.
+Standard library only; measuring video needs ffmpeg and ffprobe.
+
+Language: English by default. Chinese with `--lang zh`, the environment variable PLOTREEL_LANG=zh, or "language": "zh" in local/local.json.
+Inside the programs every field name and fixed value is English (scripts/terms.json). Files people write may use the
+English or the Chinese names; `to_en` turns them into English on the way in, `to_lang` turns them back on the way out in
+Chinese mode. Every sentence the programs print lives in scripts/messages.json in both languages."""
 import json, os, pathlib, re, subprocess, sys
-for _流 in (sys.stdout, sys.stderr):      # Windows 控制台默认不是 UTF-8，打印中文会崩：统一按 UTF-8 输出
-    try: _流.reconfigure(encoding="utf-8", errors="replace")
+for _stream in (sys.stdout, sys.stderr):      # Windows consoles are not UTF-8 by default; printing Chinese would crash
+    try: _stream.reconfigure(encoding="utf-8", errors="replace")
     except (AttributeError, ValueError): pass
-根 = pathlib.Path(__file__).resolve().parent.parent
-库目录 = 根 / "data" / "structures"
-类型词表 = ["戏", "口播", "无台词", "意识流", "喜剧", "广告", "悬疑", "短剧", "MV", "纪录"]
-限制词表 = ["写实", "AIGC", "一个景", "无演员", "无台词", "单人"]
-推动词表 = ["冲突", "意外", "欲望", "节奏情绪", "母题"]
-景别词 = ["大远景", "远景", "全景", "中景", "近景", "特写", "大特写"]
-运镜词 = ["固定", "推", "拉", "摇", "移", "跟", "升降", "环绕", "手持", "甩"]
-切法词 = ["开场", "硬切", "匹配剪辑", "叠化", "跳切", "不切", "声音先入", "黑场", "甩切"]
-音乐词 = ["无", "进", "铺", "推高", "骤停", "收"]
-走势词 = ["越来越短", "越来越长", "先长后短", "先短后长", "中间最短", "均匀", "无固定"]
-首帧词 = ["新出主图", "从主图派生", "从上一条真帧派生", "上一条末帧", "视频续写"]
-种类词 = ["骨架", "加料", "原型"]
-def 序键(编号): return (编号[0], int("".join(c for c in 编号 if c.isdigit()) or 0))
-def 读库():
-    列 = [json.loads(f.read_text(encoding="utf-8")) for f in 库目录.glob("*.json")]
-    if not 列: sys.exit(f"结构库是空的：{库目录}")
-    return sorted(列, key=lambda s: 序键(s["编号"]))
-def 主推动(s): return (s.get("推动") or ["?"])[0]
-def 靠节奏(s):
-    """靠节奏情绪或母题推进的骨架：不讲「但是/所以」、不讲翻转、开头可以慢。"""
-    return 主推动(s) in ("节奏情绪", "母题")
-def 短名(名): return re.split(r"[（(]", 名)[0]
-def 拆(列):
-    """--类型 戏 短剧 / 戏,短剧 / 多次写 都认。"""
-    return [y for x in 列 or [] for y in re.split(r"[,，、\s]+", x) if y]
-def 本机():
-    """本机私有配置（不随仓库发布）：local/local.json，可被环境变量盖掉。
-    键：模型命令（PLOTREEL_LLM_CMD）、高危档案（PLOTREEL_RISKS）。"""
-    f = 根 / "local" / "local.json"; 配 = {}
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+HERE = pathlib.Path(__file__).resolve().parent
+LANGS = ("en", "zh")
+TERMS = json.loads((HERE / "terms.json").read_text(encoding="utf-8"))
+MESSAGES = json.loads((HERE / "messages.json").read_text(encoding="utf-8"))
+KEY_TO_EN = TERMS["keys"]
+KEY_TO_ZH = {}
+for _zh, _en in KEY_TO_EN.items(): KEY_TO_ZH.setdefault(_en, _zh)
+VALUE_TO_EN = TERMS["values"]
+VALUE_TO_ZH = {v: {en: zh for zh, en in m.items()} for v, m in VALUE_TO_EN.items()}
+# Which vocabulary the value of a field comes from. A field not listed here holds free text and is never translated.
+VOCAB_OF = {"types": "types", "type_tags": "types", "limits": "limits", "conflicts_with": "limits", "drivers": "drivers", "kind": "kind",
+            "shot_size": "shot_size", "camera": "camera", "cut_in": "cut_in", "music": "music", "rhythm_trend": "rhythm_trend",
+            "first_frame": "first_frame", "method": "method", "ai_join": "ai_join", "join": "ai_join", "link": "link", "origin": "origin"}
+# Fields whose value is a dict keyed by beat names or other free text: their keys are data, not field names.
+FREE_KEYS = {"reference_shots"}
+TYPES, LIMITS, DRIVERS, KINDS = (list(VALUE_TO_EN[v].values()) for v in ("types", "limits", "drivers", "kind"))
+SHOT_SIZES, CAMERA_MOVES, CUT_INS, MUSIC_CUES = (list(VALUE_TO_EN[v].values()) for v in ("shot_size", "camera", "cut_in", "music"))
+RHYTHM_TRENDS, FIRST_FRAMES, AI_JOINS, LINKS = (list(VALUE_TO_EN[v].values()) for v in ("rhythm_trend", "first_frame", "ai_join", "link"))
+
+def local_config():
+    """This machine's private config (not published): local/local.json, overridden by environment variables.
+    Keys: model_command (PLOTREEL_LLM_CMD), risk_file (PLOTREEL_RISKS), language (PLOTREEL_LANG). Chinese key names work too."""
+    f = ROOT / "local" / "local.json"; conf = {}
     if f.exists() and not os.environ.get("PLOTREEL_NO_LOCAL"):
-        try: 配 = json.loads(f.read_text(encoding="utf-8"))
-        except ValueError: print(f"local/local.json 不是合法 JSON，当它不存在", file=sys.stderr)
-    if os.environ.get("PLOTREEL_LLM_CMD"): 配["模型命令"] = os.environ["PLOTREEL_LLM_CMD"]
-    if os.environ.get("PLOTREEL_RISKS"): 配["高危档案"] = os.environ["PLOTREEL_RISKS"]
-    return 配
-def 读高危():
-    """AI 生成视频容易出错的画面：data/risks.json，加上本机自己攒的（高危档案，同样格式或 {"条":[…]}）。返回 [(正则, 说明)]。"""
-    出 = [(x["认"], f"{x['类']}：{x['说']}") for x in json.loads((根 / "data" / "risks.json").read_text(encoding="utf-8"))]
-    外 = 本机().get("高危档案")
-    if 外:
+        try: conf = {KEY_TO_EN.get(k, k): v for k, v in json.loads(f.read_text(encoding="utf-8")).items()}      # runs before to_en exists: top-level names only
+        except ValueError: print("local/local.json is not valid JSON; ignoring it", file=sys.stderr)
+    if os.environ.get("PLOTREEL_LLM_CMD"): conf["model_command"] = os.environ["PLOTREEL_LLM_CMD"]
+    if os.environ.get("PLOTREEL_RISKS"): conf["risk_file"] = os.environ["PLOTREEL_RISKS"]
+    return conf
+
+def _pick_lang():
+    a = sys.argv
+    for i, x in enumerate(a):
+        if x == "--lang" and i + 1 < len(a): return a[i + 1]
+        if x.startswith("--lang="): return x.split("=", 1)[1]
+    return os.environ.get("PLOTREEL_LANG") or local_config().get("language") or "en"
+LANG = _pick_lang()
+if LANG not in LANGS: LANG = "en"
+
+def add_lang_arg(parser):
+    parser.add_argument("--lang", choices=LANGS, default=LANG, help="language of messages and of the files written (default: en; or set PLOTREEL_LANG)")
+
+def t(msg_id, **kw):
+    """A sentence in the current language, with {placeholders} filled in."""
+    m = MESSAGES.get(msg_id)
+    if m is None: raise KeyError(f"message id not in scripts/messages.json: {msg_id}")
+    s = m.get(LANG) or m["en"]
+    return s.format(**kw) if kw else s
+
+def join(items, sep=None):
+    """Join a list the way the current language does: 、 in Chinese, a comma in English."""
+    return (sep if sep is not None else ("、" if LANG == "zh" else ", ")).join(str(x) for x in items)
+
+def label(vocab, code):
+    """How a fixed value is shown in the current language."""
+    if LANG == "zh": return VALUE_TO_ZH.get(vocab, {}).get(code, code)
+    return code
+
+def labels(vocab, codes): return [label(vocab, c) for c in codes or []]
+
+def to_code(vocab, word):
+    """A fixed value written in either language -> its English code. Unknown words come back unchanged."""
+    if word in VALUE_TO_EN.get(vocab, {}): return VALUE_TO_EN[vocab][word]
+    return word
+
+def to_en(obj, _parent=None):
+    """Field names and fixed values written in Chinese -> English. Anything already English, or unknown, is kept."""
+    if isinstance(obj, list): return [to_en(x, _parent) for x in obj]
+    if not isinstance(obj, dict): return _value_en(_parent, obj)
+    out = {}
+    for k, v in obj.items():
+        ek = KEY_TO_EN.get(k, k)
+        if ek in FREE_KEYS: out[ek] = {kk: vv for kk, vv in v.items()} if isinstance(v, dict) else v
+        else: out[ek] = to_en(v, ek)
+    return out
+
+def _value_en(field, v):
+    vocab = VOCAB_OF.get(field)
+    if vocab and isinstance(v, str): return to_code(vocab, v)
+    return v
+
+def to_lang(obj, lang=None, _parent=None):
+    """English field names and codes -> the language files are written in (unchanged in English mode)."""
+    if (lang or LANG) != "zh": return obj
+    if isinstance(obj, list): return [to_lang(x, "zh", _parent) for x in obj]
+    if not isinstance(obj, dict):
+        vocab = VOCAB_OF.get(_parent)
+        return VALUE_TO_ZH[vocab].get(obj, obj) if vocab and isinstance(obj, str) else obj
+    out = {}
+    for k, v in obj.items():
+        zk = KEY_TO_ZH.get(k, k)
+        out[zk] = v if k in FREE_KEYS else to_lang(v, "zh", k)
+    return out
+
+def dump_json(obj, **kw):
+    """JSON text of an object, in the language files are written in."""
+    return json.dumps(to_lang(obj), ensure_ascii=False, **kw)
+
+def lib_dir(lang=None):
+    return ROOT / "data" / "structures" if (lang or LANG) == "en" else ROOT / "data" / "zh" / "structures"
+
+def sort_key(sid): return (sid[0], int("".join(c for c in sid if c.isdigit()) or 0))
+
+def load_library(lang=None):
+    d = lib_dir(lang)
+    entries = [json.loads(f.read_text(encoding="utf-8")) for f in d.glob("*.json")]
+    if not entries: sys.exit(t("common.library_empty", dir=d))
+    return sorted(entries, key=lambda s: sort_key(s["id"]))
+
+def beat_names_other_lang(sid):
+    """The same skeleton's beat names in the other language, in order (so a beat sheet written in one language can be checked in the other)."""
+    other = "zh" if LANG == "en" else "en"
+    f = lib_dir(other) / f"{sid}.json"
+    try: return [b["name"] for b in json.loads(f.read_text(encoding="utf-8")).get("beats") or []]
+    except (OSError, ValueError): return []
+
+def main_driver(s): return (s.get("drivers") or ["?"])[0]
+
+def rhythm_driven(s):
+    """Skeletons driven by rhythm and mood, or by a motif: no but/therefore, no reversal required, the opening may be slow."""
+    return main_driver(s) in ("rhythm-mood", "motif")
+
+def short_name(name): return re.split(r"[（(]", name)[0].strip()
+
+def split_list(items):
+    """--type drama voiceover / drama,voiceover / repeated flags: all accepted."""
+    return [y for x in items or [] for y in re.split(r"[,，、\s]+", x) if y]
+
+def parse_vocab(vocab, words, msg_id="common.unknown_type"):
+    """Words from the command line, in either language -> codes; exits with the allowed list if one is unknown."""
+    codes = [to_code(vocab, w) for w in split_list(words)]
+    bad = [w for w, c in zip(split_list(words), codes) if c not in VALUE_TO_EN[vocab].values()]
+    if bad: sys.exit(t(msg_id, bad=join(bad), allowed=join(labels(vocab, VALUE_TO_EN[vocab].values()))))
+    return codes
+
+def load_risks():
+    """Shots AI video tends to get wrong: data/risks.json (data/zh/risks.json in Chinese), plus this machine's own list (risk_file, same format or {"items": […]}). Returns [(regex, note)]."""
+    f = ROOT / "data" / ("risks.json" if LANG == "en" else "zh/risks.json")
+    out = [(x["pattern_match"], t("common.risk_line", category=x["category"], note=x["note"])) for x in to_en(json.loads(f.read_text(encoding="utf-8")))]
+    extra = local_config().get("risk_file")
+    if extra:
         try:
-            d = json.loads(pathlib.Path(外).expanduser().read_text(encoding="utf-8")); d = d.get("条", d) if isinstance(d, dict) else d
-            出 += [(x.get("认") or x.get("做法"), f"{x.get('类','')}：{x.get('说','')}（本机档案）") for x in d if (x.get("认") or x.get("做法")) and x.get("说")]
-        except (OSError, ValueError) as e: print(f"本机高危档案读不了（{e}），只用内置的", file=sys.stderr)
-    return 出
-def 取json(文, 型=None):
-    """从模型的回答里取出 JSON：外面包了代码框、前后有说明文字、文字里夹着方括号都认。
-    型给 dict 或 list 时只要这一种；不给时先找对象、再找数组。"""
-    文 = re.sub(r"```(?:json)?", "", 文 or "")
+            d = to_en(json.loads(pathlib.Path(extra).expanduser().read_text(encoding="utf-8")))
+            d = (d.get("items") or d.get("clip") or []) if isinstance(d, dict) else d
+            out += [(x.get("pattern_match") or x.get("pattern"), t("common.risk_line_local", category=x.get("category", ""), note=x.get("note", "")))
+                    for x in d if (x.get("pattern_match") or x.get("pattern")) and x.get("note")]
+        except (OSError, ValueError) as e: print(t("common.risk_file_unreadable", err=e), file=sys.stderr)
+    return out
+
+def extract_json(text, kind=None):
+    """Pull the JSON out of a model's answer: code fences, words before and after, and stray brackets are all tolerated.
+    kind = dict or list to accept only that; otherwise an object is looked for first, then an array."""
+    text = re.sub(r"```(?:json)?", "", text or "")
     try:
-        d = json.loads(文)
-        if 型 is None or isinstance(d, 型): return d
+        d = json.loads(text)
+        if kind is None or isinstance(d, kind): return d
     except ValueError: pass
-    解 = json.JSONDecoder()
-    for 型们 in ([型] if 型 else [dict, list]):
-        开 = "{" if 型们 is dict else "["
-        for m in re.finditer(re.escape(开), 文):
-            try: d, _ = 解.raw_decode(文, m.start())
+    dec = json.JSONDecoder()
+    for k in ([kind] if kind else [dict, list]):
+        opener = "{" if k is dict else "["
+        for m in re.finditer(re.escape(opener), text):
+            try: d, _ = dec.raw_decode(text, m.start())
             except ValueError: continue
-            if isinstance(d, 型们): return d
+            if isinstance(d, k): return d
     return None
-def 读json(文件, 名="文件"):
-    """读用户给的稿、制作单、拆片：读不到或不是合法 JSON 时用人话说，不甩报错堆栈。"""
-    try: d = json.loads(pathlib.Path(文件).read_text(encoding="utf-8-sig"))
-    except OSError: sys.exit(f"读不到{名} {文件}：看看路径对不对")
-    except ValueError as e: sys.exit(f"{名} {文件} 不是合法的 JSON（第 {getattr(e, 'lineno', '?')} 行附近）：多半是手改时漏了逗号、引号或括号")
-    if not isinstance(d, dict): sys.exit(f"{名} {文件} 里应该是一个 JSON 对象（{{…}}），现在是 {type(d).__name__}")
+
+def read_json(path, what_id="common.what_file"):
+    """Read a beat sheet, plan or teardown a person gave: say in plain words if it is missing or broken, no stack trace. Returns it with English names."""
+    what = t(what_id)
+    try: d = json.loads(pathlib.Path(path).read_text(encoding="utf-8-sig"))
+    except OSError: sys.exit(t("common.cannot_read", what=what, path=path))
+    except ValueError as e: sys.exit(t("common.bad_json", what=what, path=path, line=getattr(e, "lineno", "?")))
+    if not isinstance(d, dict): sys.exit(t("common.not_object", what=what, path=path, kind=type(d).__name__))
+    return to_en(d)
+
+def read_answer(path, kind, required=()):
+    """Read the answer file a sub-agent saved: code fences and chatter around it are fine; say what is wrong if not. Returns it with English names."""
+    try: text = pathlib.Path(path).read_text(encoding="utf-8")
+    except OSError: sys.exit(t("common.cannot_read_answer", path=path))
+    d = extract_json(text, kind)
+    if not isinstance(d, kind): sys.exit(t("common.answer_no_object" if kind is dict else "common.answer_no_array", path=path))
+    d = to_en(d)
+    missing = [k for k in required if k not in d]
+    if missing: sys.exit(t("common.answer_missing", path=path, missing=join([KEY_TO_ZH.get(k, k) for k in missing] if LANG == "zh" else missing)))
     return d
-def 读答(文件, 型, 要键=()):
-    """读子代理存下来的答案文件：外面包了代码框、前后有废话都认；不对就用人话说哪里不对。"""
-    try: 文 = pathlib.Path(文件).read_text(encoding="utf-8")
-    except OSError: sys.exit(f"读不到 {文件}")
-    d = 取json(文, 型)
-    if not isinstance(d, 型): sys.exit(f"{文件} 里没找到{'一个 JSON 对象' if 型 is dict else '一个 JSON 数组'}。让子代理只把 JSON 本体写进文件，不要加说明文字。")
-    缺 = [k for k in 要键 if k not in d]
-    if 缺: sys.exit(f"{文件} 里缺这几项：{'、'.join(缺)}。让子代理照题目把每一项都答上。")
-    return d
-def 问模型(提示, 图=()):
-    """有配「模型命令」就调它：提示从标准输入进，图片路径放在环境变量 PLOTREEL_IMAGES（一行一个），答案从标准输出取。没配返回 None。"""
-    令 = 本机().get("模型命令")
-    if not 令: return None
+
+def ask_model(prompt, images=()):
+    """If a model command is configured, run it: the prompt goes in on standard input, image paths in PLOTREEL_IMAGES (one per line), the answer comes from standard output. Returns None if none is configured."""
+    cmd = local_config().get("model_command")
+    if not cmd: return None
     try:
-        r = subprocess.run(令, shell=True, input=提示, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=1500, env={**os.environ, "PLOTREEL_IMAGES": "\n".join(map(str, 图))})
-        if r.returncode != 0: print(f"模型命令出错：{r.stderr[-300:]}", file=sys.stderr); return None
+        r = subprocess.run(cmd, shell=True, input=prompt, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=1500, env={**os.environ, "PLOTREEL_IMAGES": "\n".join(map(str, images))})
+        if r.returncode != 0: print(t("common.model_failed", err=r.stderr[-300:]), file=sys.stderr); return None
         return r.stdout
     except Exception as e:
-        print(f"模型命令跑不起来（{type(e).__name__}: {e}）", file=sys.stderr); return None
-# ---- 量视频（要 ffmpeg） ----
-def 要ffmpeg():
+        print(t("common.model_wont_run", kind=type(e).__name__, err=e), file=sys.stderr); return None
+
+# ---- measuring video (needs ffmpeg) ----
+def require_ffmpeg():
     import shutil
-    if not shutil.which("ffmpeg") or not shutil.which("ffprobe"): sys.exit("这一步要 ffmpeg 和 ffprobe：先装上（macOS: brew install ffmpeg；Ubuntu: apt install ffmpeg）")
-def 片长(视频):
-    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(视频)], capture_output=True, text=True, encoding="utf-8", errors="replace")
+    if not shutil.which("ffmpeg") or not shutil.which("ffprobe"): sys.exit(t("common.need_ffmpeg"))
+
+def duration(video):
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(video)], capture_output=True, text=True, encoding="utf-8", errors="replace")
     try: return float(r.stdout.strip())
     except ValueError: return 0.0
-def 帧差(视频):
-    """每一帧和前一帧差多少（ffmpeg 的 scene 分数），返回 [(秒, 分数)]。"""
-    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(视频), "-vf", "scale=320:-2,select='gte(scene,0)',metadata=print:file=-", "-an", "-f", "null", "-"], capture_output=True, text=True, encoding="utf-8", errors="replace")
-    if r.returncode != 0: sys.exit(f"ffmpeg 读不了 {视频}：{r.stderr.strip()[-300:]}")
-    出, 刻 = [], None      # 逐帧配对：先看到这一帧的时间，再看到它的分数（时间可能是负的）
-    for 行 in r.stdout.splitlines():
-        m = re.search(r"pts_time:(-?[\d.]+)", 行)
-        if m: 刻 = float(m[1]); continue
-        m = re.search(r"lavfi\.scene_score=(-?[\d.]+)", 行)
-        if m and 刻 is not None: 出.append((刻, float(m[1]))); 刻 = None
-    return 出
-def 找切点(视频, 阈值=0.08, 最短=0.4, 倍=3.0):
-    """找硬切，返回切点秒数（不含 0 和结尾）。
-    不用固定门槛（偏暗、同色调的片里硬切的帧差也很小，固定门槛会大量漏）：一帧算切点，要同时满足
-    帧差 ≥ 阈值、比前后半秒的平常水平高出「倍」倍、是前后「最短」秒里最大的。叠化这类慢转场仍然会漏。"""
-    列 = 帧差(视频); 出 = []; 尾 = 列[-1][0] if 列 else 0
-    for i, (t, s) in enumerate(列):
-        if s < 阈值 or t <= 最短 or t >= 尾 - 最短 - 0.3: continue      # 片头片尾的淡入淡出不算切点
-        邻 = [v for u, v in 列[max(0, i - 40):i + 41] if u != t and abs(u - t) <= 0.5]
-        近 = [v for u, v in 列[max(0, i - 60):i + 61] if abs(u - t) <= 最短]
-        平常 = sorted(邻)[len(邻) // 2] if 邻 else 0      # 用中位数：旁边另有一刀也不会把它抬高
-        if s >= 倍 * max(平常, 0.01) and s >= max(近): 出.append(round(t, 2))
-    净 = []
-    for t in 出:
-        if not 净 or t - 净[-1] >= 最短: 净.append(t)
-    return 净
-def 找静音(视频, 分贝=-45, 最短=0.4):
-    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(视频), "-af", f"silencedetect=noise={分贝}dB:d={最短}", "-vn", "-f", "null", "-"], capture_output=True, text=True, encoding="utf-8", errors="replace")
+
+def frame_diffs(video):
+    """How much each frame differs from the one before (ffmpeg's scene score): [(seconds, score)]."""
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(video), "-vf", "scale=320:-2,select='gte(scene,0)',metadata=print:file=-", "-an", "-f", "null", "-"], capture_output=True, text=True, encoding="utf-8", errors="replace")
+    if r.returncode != 0: sys.exit(t("common.ffmpeg_cannot_read", video=video, err=r.stderr.strip()[-300:]))
+    out, stamp = [], None      # pair frame by frame: the frame's time comes first, then its score (times can be negative)
+    for line in r.stdout.splitlines():
+        m = re.search(r"pts_time:(-?[\d.]+)", line)
+        if m: stamp = float(m[1]); continue
+        m = re.search(r"lavfi\.scene_score=(-?[\d.]+)", line)
+        if m and stamp is not None: out.append((stamp, float(m[1]))); stamp = None
+    return out
+
+def find_cuts(video, threshold=0.08, min_gap=0.4, factor=3.0):
+    """Hard cuts, in seconds (not counting 0 and the end).
+    No fixed threshold (in dark or low-contrast footage a hard cut barely changes the frame): a frame is a cut when its score is
+    at least `threshold`, at least `factor` times the usual level in the half second around it, and the largest within `min_gap`
+    seconds. Slow transitions such as dissolves are still missed."""
+    diffs = frame_diffs(video); out = []; last = diffs[-1][0] if diffs else 0
+    for i, (ts, s) in enumerate(diffs):
+        if s < threshold or ts <= min_gap or ts >= last - min_gap - 0.3: continue      # fades at the head and tail are not cuts
+        around = [v for u, v in diffs[max(0, i - 40):i + 41] if u != ts and abs(u - ts) <= 0.5]
+        near = [v for u, v in diffs[max(0, i - 60):i + 61] if abs(u - ts) <= min_gap]
+        usual = sorted(around)[len(around) // 2] if around else 0      # the median: another cut nearby does not raise it
+        if s >= factor * max(usual, 0.01) and s >= max(near): out.append(round(ts, 2))
+    kept = []
+    for ts in out:
+        if not kept or ts - kept[-1] >= min_gap: kept.append(ts)
+    return kept
+
+def find_silences(video, db=-45, min_len=0.4):
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(video), "-af", f"silencedetect=noise={db}dB:d={min_len}", "-vn", "-f", "null", "-"], capture_output=True, text=True, encoding="utf-8", errors="replace")
     if "Audio:" not in r.stderr: return None
-    出, 起 = [], None      # 逐条配对：一段静音先报开始、再报结束（开头可能是负的）
-    for 行 in r.stderr.splitlines():
-        m = re.search(r"silence_start: (-?[\d.]+)", 行)
-        if m: 起 = max(0.0, float(m[1])); continue
-        m = re.search(r"silence_end: (-?[\d.]+)", 行)
-        if m and 起 is not None: 出.append((round(起, 2), round(float(m[1]), 2))); 起 = None
-    return 出
-def 走势判(均长列, 走势):
-    """均长列：按拍顺序每拍的平均单镜秒。返回 (合不合, 说明)。"""
-    x = [v for v in 均长列 if v]
-    if len(x) < 2 or 走势 in (None, "无固定"): return True, ""
-    话 = "、".join(f"{v:.1f}" for v in x)
-    好 = {"越来越短": x[-1] < x[0], "越来越长": x[-1] > x[0], "先长后短": x[0] > x[-1], "先短后长": x[0] < x[-1],
-         "中间最短": len(x) >= 3 and min(x[1:-1]) <= min(x[0], x[-1]), "均匀": max(x) / min(x) <= 2}.get(走势, True)
-    return 好, f"这个骨架的镜头长度该「{走势}」，现在各拍平均单镜秒是 {话}"
+    out, start = [], None      # pair them up: each silence reports its start, then its end (the start can be negative)
+    for line in r.stderr.splitlines():
+        m = re.search(r"silence_start: (-?[\d.]+)", line)
+        if m: start = max(0.0, float(m[1])); continue
+        m = re.search(r"silence_end: (-?[\d.]+)", line)
+        if m and start is not None: out.append((round(start, 2), round(float(m[1]), 2))); start = None
+    return out
+
+def trend_ok(avgs, trend):
+    """avgs: the average shot length of each beat, in order. Returns (ok, explanation)."""
+    x = [v for v in avgs if v]
+    if len(x) < 2 or trend in (None, "free"): return True, ""
+    ok = {"shortening": x[-1] < x[0], "lengthening": x[-1] > x[0], "long-then-short": x[0] > x[-1], "short-then-long": x[0] < x[-1],
+          "shortest-in-middle": len(x) >= 3 and min(x[1:-1]) <= min(x[0], x[-1]), "even": max(x) / min(x) <= 2}.get(trend, True)
+    return ok, t("common.trend_explain", trend=label("rhythm_trend", trend), lengths=join((f"{v:.1f}" for v in x)))

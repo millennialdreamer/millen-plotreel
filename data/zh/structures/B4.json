@@ -1,0 +1,47 @@
+{
+ "id": "B4",
+ "name": "幽灵与伤口（Ghost and Wound）",
+ "aliases": [
+  "幽灵（Ghost）",
+  "人物伤口（Wound）",
+  "创伤性背景催化剂"
+ ],
+ "kind": "addon",
+ "summary": "用过去仍在困扰人物的事件，解释其为何相信当下的谎言。",
+ "originator": "约翰·特鲁比（John Truby，术语 Ghost）；K·M·韦兰德（K.M. Weiland，2016）用于人物弧线",
+ "drivers": [
+  "desire",
+  "motif"
+ ],
+ "length_range_seconds": [
+  15,
+  72000
+ ],
+ "type_tags": [
+  "drama",
+  "suspense"
+ ],
+ "suits": [
+  "心理剧情",
+  "惊悚",
+  "爱情",
+  "家庭",
+  "犯罪"
+ ],
+ "not_for": "人物动机本可由当下处境清楚建立的极短片；硬塞创伤回忆会抢走现在线。",
+ "how_to_compress": "60秒只用一个当下触发物暗示幽灵，再让它造成一次错误选择；15秒让触发物与结尾选择同框。绝不能删幽灵如何影响现在的因果。",
+ "common_mistakes": [
+  "把幽灵当完整回忆史而非仍起作用的事件",
+  "用创伤替人物免除责任",
+  "为了煽情突兀插入无后果闪回"
+ ],
+ "ai_video_notes": "闪回最易造成角色年龄、服装和地点不一致。优先用一个旧照片、伤痕、录音或条件反射的近景提示幽灵，再在当前场景完成行动。",
+ "related": "最像人物背景设定；区别是幽灵必须是持续驱动谎言、恐惧或选择的未处理过去，而非履历信息。",
+ "sources": [
+  {
+   "title": "Learn 5 Types of Character Arc at a Glance",
+   "url": "https://www.helpingwritersbecomeauthors.com/learn-5-types-of-character-arc-at-a-glance/",
+   "checked": true
+  }
+ ]
+}

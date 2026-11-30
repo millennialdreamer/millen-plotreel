@@ -1,43 +1,43 @@
 {
- "编号": "N49",
- "名": "时间压力式剪辑",
- "别名": [
-  "雕刻时光的镜头节奏"
+ "id": "N49",
+ "name": "Time-Pressure Editing",
+ "aliases": [
+  "Shot rhythm of “sculpting in time”"
  ],
- "种类": "加料",
- "一句话": "依镜头内部时间的强度衔接，而非只数镜头长度",
- "提出者": "安德烈·塔可夫斯基（Andrei Tarkovsky）；1986年《雕刻时光》英译本集中论述，写作形成更早",
- "推动": [
-  "节奏情绪",
-  "母题"
+ "kind": "addon",
+ "summary": "Join shots by the intensity of the time inside them, not just by counting shot lengths.",
+ "originator": "Andrei Tarkovsky; discussed at length in the 1986 English edition of Sculpting in Time, though the writing took shape earlier",
+ "drivers": [
+  "rhythm-mood",
+  "motif"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   30,
   21600
  ],
- "类型标签": [
-  "戏",
-  "意识流"
+ "type_tags": [
+  "drama",
+  "stream"
  ],
- "适合类型": [
-  "诗性电影",
-  "记忆片",
-  "感知实验"
+ "suits": [
+  "poetic cinema",
+  "memory film",
+  "perception experiment"
  ],
- "不适合": "只想延长空镜、却无可感知状态变化时，不宜借理论掩饰内容贫乏。",
- "短片怎么压": "60秒：三种内部时间强度相容的观察，保留一次细小变化；15秒：只做一段可感到时间流动的行动或环境。绝不能删时间感本身；不能强塞三幕反转。",
- "常见用错": [
-  "把长镜头等同时间压力",
-  "机械慢放素材",
-  "为了象征而取消镜头中实际发生的生活"
+ "not_for": "When the aim is only to stretch out empty shots with no perceivable change of state, do not borrow the theory to disguise thin content.",
+ "how_to_compress": "60 seconds: three observations with compatible inner-time intensity, keeping one small change. 15 seconds: just one action or environment segment in which the flow of time can be felt. Never cut the sense of time itself; do not force in a three-act reversal.",
+ "common_mistakes": [
+  "Equating a long take with time pressure",
+  "Mechanically slowing down footage",
+  "Removing the life actually happening in the shot for the sake of symbolism"
  ],
- "AI视频要注意": "长镜头中段最易变形。选水、风、火或简单等待的稳定局部动作，生成5—10秒后以相容节奏衔接，别插帧拉长来冒充持续时间。",
- "和谁像": "像一镜到底／实时，但时间压力讨论镜头内部流动及镜头间相容性，可以剪辑，也不必与现实钟表等速。",
- "出处": [
+ "ai_video_notes": "The middle of a long take is the most likely to deform. Choose a stable, localised action such as water, wind, fire or simple waiting, generate 5–10 seconds, then join the clips at a compatible rhythm; do not interpolate frames to stretch the clip and pass it off as duration.",
+ "related": "Like one-take / real time, but time pressure concerns the flow inside a shot and the compatibility between shots; it may be edited and need not run at the speed of a real clock.",
+ "sources": [
   {
-   "标题": "《雕刻时光：电影的反思》（Sculpting in Time: Reflections on the Cinema），第五章“电影形象／时间、节奏与剪辑”",
-   "网址": "https://refikanadol.com/wp-content/uploads/2018/01/Tarkovsky_Andrey_Sculpting_in_Time_Reflections_on_the_Cinema.pdf",
-   "核对过": true
+   "title": "Sculpting in Time: Reflections on the Cinema, Chapter 5, “The Film Image / Time, Rhythm and Editing”",
+   "url": "https://refikanadol.com/wp-content/uploads/2018/01/Tarkovsky_Andrey_Sculpting_in_Time_Reflections_on_the_Cinema.pdf",
+   "checked": true
   }
  ]
 }

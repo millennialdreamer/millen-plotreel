@@ -1,30 +1,33 @@
-# 示例：檐廊上等雷阵雨
+# Example: waiting out a thunderstorm on the porch
 
-一句想法：*夏天，小女孩在外婆家的檐廊等雷阵雨过去。* 60 秒，无台词，用 AI 生成。
+One-line idea: *Summer. A little girl waits out a thunderstorm on the porch of her grandmother's house.* 60 seconds, no dialogue, to be made with AI video.
 
-这个目录里是照技能从头走一遍留下的东西，输出都是程序真跑出来的，没有改动。
+Every file here is real program output in English mode, unedited. The sub-agents (the one that fitted the idea, the blind readers and the judges) were separate model sessions with no context; their answers are in [`answers/`](answers) (`fit.json` is the answer to `fit/prompt.txt`). The same story run in Chinese is in [`../zh/veranda-rain`](../zh/veranda-rain).
 
-| 步骤 | 文件 | 看什么 |
+| Step | Files | What to look at |
 |---|---|---|
-| 0 适配 | [`0_fit.txt`](0_fit.txt) | 只给一句想法，它展开成三种讲法（起承转合、序破急、母题变奏），每拍给了画面建议 |
-| 1 手动选型（可跳过） | [`1_pick.txt`](1_pick.txt) | 只按片长和类型看有哪些骨架合适 |
-| 2 改稿、体检 | [`beats.json`](beats.json)、[`2_check.txt`](2_check.txt) | 在起承转合那一版上改成了自己的故事（想捉蜻蜓的女孩）；埋下的捕虫网和红蜻蜓在「转」里用上 |
-| 3 盲读 | [`3_blindread.txt`](3_blindread.txt) | 不知情的读者读到的故事，五项都对得上 |
-| 3′ 一份写偏的稿 | [`beats_off.json`](beats_off.json)、[`3_blindread_off.txt`](3_blindread_off.txt) | 意图一样、画面写偏：形式体检全过，盲读抓出 4 项对不上 |
-| 4 落成制作单 | [`plan_draft.json`](plan_draft.json)、[`4_plan_draft_check.txt`](4_plan_draft_check.txt) | 程序先摆的草稿：画面还没写，检查不过 |
-| 5 写完制作单 | [`plan.json`](plan.json)、[`5_plan_check.txt`](5_plan_check.txt) | 10 个镜头、6 条生成片，每条写了首帧从哪来、落幅、易错和绕法 |
-| 6 对片 | [`6_verify_demo.txt`](6_verify_demo.txt) | 见下面的说明 |
+| 0 Fit | [`0_fit.txt`](0_fit.txt), [`fit/`](fit) | From one line, three ways to tell it (Jo-ha-kyū, motif and variation, circular), with a picture suggested for every beat |
+| 1 Pick by hand (optional) | [`1_pick.txt`](1_pick.txt) | Which skeletons suit 60 s, no dialogue, by length and type only |
+| 2 Write the sheet, check | [`beats_round1.json`](beats_round1.json), [`2_check.txt`](2_check.txt) | The author took the story further with Qi-cheng-zhuan-he (C1, first in step 1) and made it their own: a girl who wants to catch a dragonfly. The net and the red dragonfly planted in Qi pay off in Zhuan |
+| 3 Blind read, round 1 | [`3_blindread_round1.txt`](3_blindread_round1.txt) | Four items match; the ending does not: the reader never saw her run after the dragonfly |
+| 3 Blind read, round 2 | [`beats.json`](beats.json), [`3_blindread.txt`](3_blindread.txt) | Only the last picture was changed (she now runs barefoot after it). A new reader and a new judge: all five items match |
+| 3′ A sheet that drifted | [`beats_off.json`](beats_off.json), [`3_blindread_off.txt`](3_blindread_off.txt) | Same intent, pictures that drifted into waiting and eating watermelon: the form check passes everything; the blind read finds 3 items that do not match |
+| 4 Plan draft | [`plan_draft.json`](plan_draft.json), [`4_plan_draft_check.txt`](4_plan_draft_check.txt) | The program's draft: no pictures written yet, so the check fails |
+| 5 Finished plan | [`plan.json`](plan.json), [`5_plan_check.txt`](5_plan_check.txt) | 10 shots, 6 clips to generate, each with where its first frame comes from, its end frame, its likely failure and the workaround |
+| 6 Verify | [`6_verify_demo.txt`](6_verify_demo.txt) | See below |
 
-## 关于第 3 步
+## About step 3
 
-`beats_off.json` 是故意留下的反例。作者的意图没变（想捉蜻蜓的女孩，蜻蜓自己飞到身边，她不捉了），画面却写成了等雨和吃西瓜。秒数连着、四拍都在、没有空话，形式检查挑不出毛病；只有让一个不知道作者想法的读者照字面读一遍，才看得出「写出来的」和「想拍的」不是一条片。
+`beats_off.json` is a deliberate counter-example. The author's intent is unchanged (a girl who wants to catch a dragonfly; it comes to her by itself; she lets it be), but the pictures drifted into waiting for the rain and eating watermelon. The seconds run on, all four beats are there, nothing invisible is written: the form check finds nothing wrong. Only a reader who does not know the intent, reading the pictures literally, shows that what was written is not the film that was meant.
 
-读者是一个模型，同一份稿跑两次，读法会有出入。它说对不上的地方值得回头看；它说对得上，不等于观众一定看得懂。
+Round 1 of the good sheet shows the other use: a small gap. The reader got the hook, the turn and the feeling, but the last picture had her only watching the dragonfly, so the ending the author meant (she runs after it and leaves the net) was not on screen. One picture changed; round 2 matched.
 
-## 关于第 4、5 步
+The readers are models; the same sheet read twice can be read differently. A mismatch is worth a second look; a match does not prove an audience will follow.
 
-程序草稿里的景别、运镜、切法是照起承转合每一拍的通行做法摆的。写完的制作单把草稿的镜头改成了 10 个，景别和切法也大多换了。草稿是个起点，真正帮上忙的是检查：它会拦住没写落幅的条、接法和切法对不上的条、排在前一条之前拍的条。
+## About steps 4 and 5
 
-## 关于第 6 步
+Shot sizes, camera moves and cuts in the draft are the usual practice for each beat of Qi-cheng-zhuan-he. The finished plan cut the draft's 16 shots to 10 and changed most sizes and cuts. The draft is a starting point; the checks are what help: they stop a clip with no end frame, a join that does not match its cut, a clip scheduled before the clip it depends on.
 
-这条片没有真的生成出来。`6_verify_demo.txt` 是拿一条**测试图案视频**跑出来的：它照制作单的切点切，但故意漏了 39 秒那一刀、在 56 秒多切了一刀、在 50 秒断了一秒声音。对片把这三处都报了出来，24.5 秒那段计划内的停顿则放行。
+## About step 6
+
+This film was not actually generated. `6_verify_demo.txt` comes from a **test-pattern video** cut to the plan's timings, but deliberately missing the cut at 39 s, with an extra cut at 56 s and one second of sound dropped at 50 s. Verify reports all three.

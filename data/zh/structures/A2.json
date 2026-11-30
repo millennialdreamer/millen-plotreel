@@ -1,0 +1,554 @@
+{
+ "id": "A2",
+ "name": "救猫咪15拍",
+ "aliases": [
+  "布莱克·斯奈德节拍表（Blake Snyder Beat Sheet）",
+  "Save the Cat! Beat Sheet"
+ ],
+ "kind": "skeleton",
+ "summary": "以15个定时节拍管理商业故事的转折与情绪。",
+ "originator": "布莱克·斯奈德（Blake Snyder，1957—2009），2005",
+ "drivers": [
+  "conflict",
+  "desire"
+ ],
+ "length_range_seconds": [
+  1200,
+  9000
+ ],
+ "type_tags": [
+  "drama"
+ ],
+ "types_reviewed": true,
+ "common_uses": true,
+ "suits": [
+  "喜剧",
+  "爱情",
+  "冒险",
+  "商业类型片"
+ ],
+ "not_for": "不追求单主角转变、故意留白或非线性拼贴的作品；固定节拍会显得机械。",
+ "rhythm_trend": "shortest-in-middle",
+ "first_shot_max_seconds": 2,
+ "beats": [
+  {
+   "name": "开场画面（Opening Image）",
+   "position": [
+    0,
+    1
+   ],
+   "function": "给出故事世界和人物缺口的视觉快照。",
+   "example": {
+    "film": "《星球大战：新希望》（Star Wars，1977）",
+    "what_happens": "帝国歼星舰截获莉娅的飞船，建立银河战争的压迫感。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "full"
+    ],
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "滴答一声",
+    "ai_failure": "5-15秒；起始画面信息太散",
+    "ai_workaround": "锁定妆图；一帧只留一个反常物件或动作",
+    "why": "第一眼给出鲜明缺口，观众立即有问题要追。",
+    "basis": "TikTok SMB Creative Playbook 2025：前三至六秒钩子"
+   }
+  },
+  {
+   "name": "主题陈述（Theme Stated）",
+   "position": null,
+   "function": "让人物说出主角尚未理解的命题。",
+   "example": {
+    "film": "《星球大战：新希望》（Star Wars，1977）",
+    "what_happens": "欧比旺告诉卢克：原力是连接所有生命的能量场。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "杯子轻放",
+    "ai_failure": "5-15秒；口型和台词对不上",
+    "ai_workaround": "锁定妆图；生成无对白反应镜头，台词后配",
+    "why": "让主题像一句随口提醒进入，不抢开场悬念。",
+    "basis": "Save the Cat 官方 15 拍说明"
+   }
+  },
+  {
+   "name": "铺垫（Set-Up）",
+   "position": [
+    1,
+    10
+   ],
+   "function": "展示主角、缺陷、关系及待兑现的伏笔。",
+   "example": {
+    "film": "《星球大战：新希望》（Star Wars，1977）",
+    "what_happens": "卢克在农场抱怨不能离开，显出他渴望更大世界。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "full"
+    ],
+    "camera": "track",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "日常环境声",
+    "ai_failure": "5-15秒；背景道具和人物造型不一致",
+    "ai_workaround": "锁定妆图；定妆图固定人物，场景道具拆镜生成",
+    "why": "用短小细节预埋关系和伏笔，避免说明性停顿。",
+    "basis": "Save the Cat 官方 15 拍说明"
+   }
+  },
+  {
+   "name": "催化剂（Catalyst）",
+   "position": null,
+   "function": "用一件事打破旧常态。",
+   "example": {
+    "film": "《星球大战：新希望》（Star Wars，1977）",
+    "what_happens": "R2-D2投出莉娅请求欧比旺援助的录像。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "whip",
+    "cut_in": "whip-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "玻璃碎裂",
+    "ai_failure": "5-15秒；复杂破碎形态不可信",
+    "ai_workaround": "锁定妆图；只拍人物反应和地面碎片，避开碎裂过程",
+    "why": "用突发声画打断日常，让变化无可忽略。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "犹豫（Debate）",
+   "position": [
+    10,
+    20
+   ],
+   "function": "让观众看见接受挑战的代价与选择。",
+   "example": {
+    "film": "《星球大战：新希望》（Star Wars，1977）",
+    "what_happens": "卢克说不能丢下叔叔婶婶，未立刻答应跟欧比旺走。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "pull-out",
+    "cut_in": "hard-cut",
+    "music": "none",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": true,
+    "sfx": "窗外风声",
+    "ai_failure": "5-15秒；犹豫被演成夸张表情",
+    "ai_workaround": "锁定妆图；只要眼神移开、坐下等微动作",
+    "why": "留一拍给观众权衡风险，主动选择才有重量。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "进入第二幕（Break into Two）",
+   "position": null,
+   "function": "主角主动进入新世界或新策略。",
+   "example": {
+    "film": "《星球大战：新希望》（Star Wars，1977）",
+    "what_happens": "农场被毁后，卢克加入欧比旺，动身前往奥德朗。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
+    ],
+    "camera": "follow",
+    "cut_in": "match-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "脚步跨门槛",
+    "ai_failure": "5-15秒；门口跨步导致肢体错位",
+    "ai_workaround": "锁定妆图；用跟拍续写，保持人物朝向和速度",
+    "why": "跨越动作做匹配剪辑，把决定变成不可逆行动。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "B故事（B Story）",
+   "position": null,
+   "function": "用关系线承载主题并映照主线。",
+   "example": {
+    "film": "《星球大战：新希望》（Star Wars，1977）",
+    "what_happens": "卢克结识逐利的走私者韩·索洛，二人价值观形成对照。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "对方轻笑",
+    "ai_failure": "5-15秒；多人同框脸部串位",
+    "ai_workaround": "锁定妆图；分别生成单人过肩反应，剪成对话",
+    "why": "以反应镜头建立关系线，让主题有具体的人承接。",
+    "basis": "Save the Cat 官方 15 拍说明"
+   }
+  },
+  {
+   "name": "好玩和游戏（Fun and Games）",
+   "position": [
+    20,
+    50
+   ],
+   "function": "兑现类型承诺，展示这个点子最好玩的部分。",
+   "example": {
+    "film": "《星球大战：新希望》（Star Wars，1977）",
+    "what_happens": "千年隼逃离塔图因，随后被死星牵引光束捕获。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "改了：删去本片不存在的“小行星带”情节"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
+    ],
+    "camera": "follow",
+    "cut_in": "jump-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     3
+    ],
+    "pause": false,
+    "sfx": "道具弹响",
+    "ai_failure": "5-15秒；连续动作或道具位置漂移",
+    "ai_workaround": "锁定妆图；每条只生成一个结果瞬间，靠跳切组蒙太奇",
+    "why": "快速兑现设定中的新鲜玩法，形成节拍性乐趣。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "中点（Midpoint）",
+   "position": null,
+   "function": "给出假胜或假败，提高赌注并改变玩法。",
+   "example": {
+    "film": "《星球大战：新希望》（Star Wars，1977）",
+    "what_happens": "卢克说服韩和丘巴卡救出将被处决的莉娅。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "改了：将“得知被囚”改为实际发生的说服营救"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": true,
+    "sfx": "心跳重音",
+    "ai_failure": "5-15秒；人物脸部接帧漂移",
+    "ai_workaround": "锁定妆图；末帧和首帧都用同一定妆图与静止姿势",
+    "why": "压缩镜头并骤停音乐，标出假胜假败后的玩法改变。",
+    "basis": "Save the Cat 官方 15 拍说明"
+   }
+  },
+  {
+   "name": "坏人逼近（Bad Guys Close In）",
+   "position": [
+    50,
+    75
+   ],
+   "function": "外部对手与内部缺陷同时收紧。",
+   "example": {
+    "film": "《星球大战：新希望》（Star Wars，1977）",
+    "what_happens": "逃离死星后，帝国的追踪器让死星直扑反抗军基地。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     3
+    ],
+    "pause": false,
+    "sfx": "门外敲击",
+    "ai_failure": "5-15秒；反派与主角同框变形",
+    "ai_workaround": "锁定妆图；分开拍压迫物、主角反应和空镜",
+    "why": "切得更紧并叠加逼近声，令外压与内慌同时收紧。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "一无所有（All Is Lost）",
+   "position": null,
+   "function": "制造象征性死亡或最低谷。",
+   "example": {
+    "film": "《星球大战：新希望》（Star Wars，1977）",
+    "what_happens": "维达在卢克眼前杀死欧比旺，导师消失。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "extreme-close-up"
+    ],
+    "camera": "static",
+    "cut_in": "black",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": true,
+    "sfx": "物件落地",
+    "ai_failure": "5-15秒；象征物形状不稳定",
+    "ai_workaround": "锁定妆图；单独生成物件静物镜头，后期配落地声",
+    "why": "黑场后只留失去的证据，给最低谷清晰句号。",
+    "basis": "Save the Cat 官方 15 拍说明"
+   }
+  },
+  {
+   "name": "灵魂黑夜（Dark Night of the Soul）",
+   "position": [
+    75,
+    80
+   ],
+   "function": "让主角消化失去并重组信念。",
+   "example": {
+    "film": "《星球大战：新希望》（Star Wars，1977）",
+    "what_happens": "失去欧比旺后，卢克随反抗军准备迎战逼近的死星。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "改了：去除“得知死星将攻击雅文”的不确切归因"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "dissolve",
+    "music": "none",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": true,
+    "sfx": "雨打玻璃",
+    "ai_failure": "5-15秒；暗部脸部变化和闪烁",
+    "ai_workaround": "锁定妆图；用静止末帧续出微弱光线变化",
+    "why": "放慢并留环境声，让失落沉淀成新的认知。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "进入第三幕（Break into Three）",
+   "position": null,
+   "function": "主线行动和主题领悟合成最终方案。",
+   "example": {
+    "film": "《星球大战：新希望》（Star Wars，1977）",
+    "what_happens": "反抗军发现排热口弱点，卢克加入X翼中队攻击死星。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "改了：改为出击决定；关闭瞄准电脑发生在高潮"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "push-in",
+    "cut_in": "sound-leads",
+    "music": "in",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     1,
+     3
+    ],
+    "pause": false,
+    "sfx": "吸气后起身",
+    "ai_failure": "5-15秒；起身动作中段被切断",
+    "ai_workaround": "锁定妆图；沿同一动作视频续写，必要时只取起身尾段",
+    "why": "让新方案先以声音出现，再由身体动作确认决心。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "结局（Finale）",
+   "position": [
+    80,
+    99
+   ],
+   "function": "让主角用已改变的自己解决主冲突。",
+   "example": {
+    "film": "《星球大战：新希望》（Star Wars，1977）",
+    "what_happens": "卢克关闭瞄准电脑，听从欧比旺之声摧毁死星。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "full"
+    ],
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "关键动作撞击",
+    "ai_failure": "5-15秒；多人行动和交接容易错",
+    "ai_workaround": "锁定妆图；化整为零，只拍主角单人动作与结果反应",
+    "why": "用清楚的因果动作兑现主角改变后的解决方式。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "终场画面（Final Image）",
+   "position": [
+    99,
+    100
+   ],
+   "function": "以反差或呼应证明改变已发生。",
+   "example": {
+    "film": "《星球大战：新希望》（Star Wars，1977）",
+    "what_happens": "卢克和韩在庆功仪式上获莉娅授勋。",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
+    ],
+    "camera": "pull-out",
+    "cut_in": "match-cut",
+    "music": "out",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "同一滴答声",
+    "ai_failure": "5-15秒；首尾构图无法对应",
+    "ai_workaround": "锁定妆图；复用开场构图与定妆图，保持静止落幅",
+    "why": "重现开场构图但改变人物状态，让弧光一眼可见。",
+    "basis": "Save the Cat 官方 15 拍说明"
+   }
+  }
+ ],
+ "how_to_compress": "60秒合并开场/铺垫、催化/犹豫、B故事/好玩、中点/逼近、一无所有/黑夜；15秒保留开场缺口、催化、行动、代价、终场反差。绝不能删催化剂与终场画面对照。",
+ "common_mistakes": [
+  "把“救猫”误当必须救真猫",
+  "逐格填表却没有人物变化",
+  "中点之后重复前半段的玩法"
+ ],
+ "ai_video_notes": "“好玩和游戏”最容易变成无因果炫技蒙太奇；每条短镜头注明主角目标、失败代价与承接物，关系用双人反打呈现。",
+ "related": "最像三幕式；它是在三幕比例上加密为15个商业节拍，并额外规定情绪呼吸点。",
+ "sources": [
+  {
+   "title": "《救猫咪！：你将需要的最后一本编剧书》（Save the Cat!: The Last Book on Screenwriting You’ll Ever Need）",
+   "url": "https://savethecat.com/get-started",
+   "checked": true
+  },
+  {
+   "title": "THE 15 BEATS",
+   "url": "https://savethecat.com/wp-content/uploads/2019/08/INSERT-4-STC_BeatSheet.pdf",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "Save the Cat 官方 15 拍说明",
+   "url": "https://savethecat.com/get-started"
+  },
+  {
+   "title": "TikTok SMB Creative Playbook 2025：前三至六秒钩子",
+   "url": "https://ads.tiktok.com/business/library/TikTok_SMB_Creative_Playbook_2025.pdf"
+  }
+ ]
+}

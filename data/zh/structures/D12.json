@@ -1,0 +1,53 @@
+{
+ "id": "D12",
+ "name": "一镜到底 / 实时",
+ "aliases": [
+  "单镜头电影",
+  "连续长镜头",
+  "实时叙事"
+ ],
+ "kind": "addon",
+ "summary": "让一个行动段落连续呈现，让压力随观众观看时间累积。",
+ "originator": "通行说法",
+ "drivers": [
+  "conflict",
+  "rhythm-mood"
+ ],
+ "length_range_seconds": [
+  5,
+  8400
+ ],
+ "type_tags": [
+  "drama",
+  "no-dialogue"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "密室",
+  "倒计时惊悚",
+  "舞蹈",
+  "现场观察",
+  "连续动作喜剧"
+ ],
+ "not_for": "要展示相隔很久的因果，或连续行动中有大量无法承担悬念的等待，强行保留时长会拖慢叙事。",
+ "how_to_compress": "60秒从压力已建立之处切入，合并路程与信息交代，让同一段行动在一分钟内完成。15秒一个角色完成一次动作，目标、阻碍和结果尽量在同一空间内出现。可删进场和离场，绝不能删观众亲眼看见压力改变行动的时刻。",
+ "common_mistakes": [
+  "以为切换机位必然破坏实时叙事",
+  "靠走廊绕行撑长镜头，中段没有动作进展",
+  "把观感连续的隐藏剪接标作真正的一次连续拍摄"
+ ],
+ "ai_video_notes": "中段转向、遮挡和多人交接最容易漂移。15秒内优先用一次短生成完成一个动作。60秒可用走过门框、经过暗处或贴近道具做遮挡拼接，锁定每段首尾参考和移动方向，后期铺连续的环境声。需要真正的单镜头时，选能一次拍完的实拍或连续渲染方案。",
+ "related": "D10 处理段落边界，D12 控制一段动作如何连续呈现。一镜到底说的是画面是否切断，实时说的是故事时间与放映时间怎样对应。塞巴斯蒂安·席佩尔（Sebastian Schipper）的《维多利亚》（Victoria，2015）同时采用这两项约束。",
+ "sources": [
+  {
+   "title": "英国电影协会《用十一次尝试回顾单镜头电影》（Hot Takes: A Short History of the One-Shot Movie in 11 Attempts）",
+   "url": "https://www.bfi.org.uk/lists/single-take-films",
+   "checked": true
+  },
+  {
+   "title": "《塞巴斯蒂安·席佩尔如何拍成一镜到底的惊悚片》（How Sebastian Schipper Created a One Take Thriller That Surpassed Hitchcock）访谈",
+   "url": "https://www.theguardian.com/film/2016/mar/24/sebastian-schipper-thriller-victoria--interview",
+   "checked": true
+  }
+ ]
+}

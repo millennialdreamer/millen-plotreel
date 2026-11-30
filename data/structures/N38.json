@@ -1,39 +1,39 @@
 {
- "编号": "N38",
- "名": "参与式纪录片组织",
- "别名": [
-  "导演参与的探寻"
+ "id": "N38",
+ "name": "Participatory Documentary Organization",
+ "aliases": [
+  "Director-involved quest"
  ],
- "种类": "原型",
- "一句话": "让拍摄者的提问、介入与受阻成为材料关系",
- "提出者": "比尔·尼科尔斯；二十世纪末系统分类；原先常称互动模式",
- "推动": [
-  "欲望",
-  "冲突"
+ "kind": "archetype",
+ "summary": "Make the filmmaker's questions, interventions and obstacles part of the relationship with the material.",
+ "originator": "Bill Nichols; systematic classification in the late twentieth century; formerly often called the interactive mode",
+ "drivers": [
+  "desire",
+  "conflict"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   60,
   14400
  ],
- "适合类型": [
-  "访问调查",
-  "寻人",
-  "社会体验"
+ "suits": [
+  "interview investigation",
+  "search for a person",
+  "social experience"
  ],
- "不适合": "拍摄者的出现没有改变信息取得方式时，不必强行把自己加成主角。",
- "短片怎么压": "60秒：一次提问、一次受阻、一次新接触即可；15秒：只留提问与对象回应。绝不能删对方真实回答的语境；可以删导演自我介绍。",
- "常见用错": [
-  "把导演露脸等同参与式",
-  "只收支持自己观点的回答",
-  "把受访者当预写台词的演员"
+ "not_for": "When the filmmaker's presence does not change how information is obtained, there is no need to force oneself in as the protagonist.",
+ "how_to_compress": "For 60 s: one question, one obstacle and one new contact are enough; for 15 s: keep only the question and the subject's response. Never cut the context of the subject's real answer; the director's self-introduction can go.",
+ "common_mistakes": [
+  "Equating the director's appearing on camera with participatory mode",
+  "Collecting only the answers that support one's own view",
+  "Treating interviewees as actors with pre-written lines"
  ],
- "AI视频要注意": "提问与回应的双人同框难保持。真实访谈保留原声与语境，生成图像只作标明的辅助；虚构演示时用正反打分拍。",
- "和谁像": "像调查片，但参与式是人与摄制者的互动模式，可拍音乐或家庭，不必查案；调查也可完全由档案与证据推进。",
- "出处": [
+ "ai_video_notes": "A two-shot of question and response is hard to keep consistent. For real interviews keep the original sound and context, and use generated images only as labeled supplements; for a fictional demonstration, shoot in shot/reverse shot.",
+ "related": "Resembles the investigative film, but participatory is a mode of interaction between people and the filmmaker, and can film music or family without investigating a case; an investigation can also be driven entirely by archive and evidence.",
+ "sources": [
   {
-   "标题": "比尔·尼科尔斯的六种纪录片模式（Bill Nichols’ Six Modes of Documentary），开放教材中的分类说明",
-   "网址": "https://workforce.libretexts.org/Workbench/Fim_Production_P8fgsGtaYP/10:_Documentary_styles_and_approaches/10.01:_Bill_Nichols_six_modes_of_documentary",
-   "核对过": true
+   "title": "Bill Nichols' Six Modes of Documentary, classification explained in an open textbook",
+   "url": "https://workforce.libretexts.org/Workbench/Fim_Production_P8fgsGtaYP/10:_Documentary_styles_and_approaches/10.01:_Bill_Nichols_six_modes_of_documentary",
+   "checked": true
   }
  ]
 }

@@ -1,62 +1,62 @@
 {
- "编号": "C8",
- "名": "四大奇书式串珠",
- "别名": [
-  "游踪串联",
-  "目标贯穿的单元故事",
-  "章回串珠"
+ "id": "C8",
+ "name": "Four Marvelous Books Bead-String (Si da qi shu)",
+ "aliases": [
+  "Wandering-journey linkage",
+  "Goal-threaded episodic stories",
+  "Zhang-hui bead-string (chapter-novel beads)"
  ],
- "种类": "原型",
- "一句话": "选一个贯穿目标，把若干能独立成立的单元接到同一旅程上。",
- "提出者": "‘四大奇书’为明末清初通行书目，李渔（1611—1680）称冯梦龙（1574—1646）已有此目；‘四大奇书式串珠’未见古典统一命名，是现代创作概括",
- "推动": [
-  "欲望",
-  "母题"
+ "kind": "archetype",
+ "summary": "Pick one through-goal and string several self-contained units onto the same journey.",
+ "originator": "The “Four Marvelous Books” (Si da qi shu) is a booklist current in the late Ming and early Qing; Li Yu (1611–1680) says Feng Menglong (1574–1646) already had this list. “Bead-string in the manner of the Four Marvelous Books” has no unified classical name and is a modern summary",
+ "drivers": [
+  "desire",
+  "motif"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   60,
   7200
  ],
- "类型标签": [
-  "短剧",
-  "戏"
+ "type_tags": [
+  "short-drama",
+  "drama"
  ],
- "类型已校": true,
- "适合类型": [
-  "公路片",
-  "历险连载",
-  "群像单元剧",
-  "任务型短剧系列"
+ "types_reviewed": true,
+ "suits": [
+  "road movie",
+  "adventure serial",
+  "ensemble episodic drama",
+  "mission-driven short-drama series"
  ],
- "不适合": "只有单次事件且没有持续目标的微短片；硬加多颗‘珠’会稀释因果。",
- "短片怎么压": "60秒只展示一个单元及它与总目标的联系；15秒只留障碍、应对和继续前行的同一标志。可删其他单元，不可删把各单元串起来的共同目标。四大奇书包括《三国演义》《水浒传》《西游记》《金瓶梅》，四书结构并不相同；此用法主要借鉴《西游记》的取经贯线。",
- "常见用错": [
-  "误称四大奇书共享一套固定串珠节拍。",
-  "单元之间只有相同主角，没有目标或母题联系。",
-  "每颗珠子都重复同样的障碍与解决，缺少递进。"
+ "not_for": "Micro shorts with a single event and no sustained goal; forcing in several “beads” dilutes causality.",
+ "how_to_compress": "60 seconds: show only one unit and its link to the overall goal. 15 seconds: keep only the obstacle, the response and the same marker of moving on. Other units can be cut, but never the shared goal that strings the units together. The Four Marvelous Books are Romance of the Three Kingdoms, Water Margin, Journey to the West and Jin Ping Mei, and the four books are not structured alike; this usage mainly borrows the scripture-seeking through-line of Journey to the West.",
+ "common_mistakes": [
+  "Wrongly claiming that the Four Marvelous Books share one fixed bead-string beat pattern.",
+  "Units share only the same lead, with no link of goal or motif.",
+  "Every bead repeats the same obstacle and resolution, with no progression."
  ],
- "AI视频要注意": "最容易在跨单元时人物、服装和地理方向不一致。用同一目标物或地图镜头连接各单元；单元内控制一至两名角色，每条5至15秒各拍一件事，用过场卡与音效实现换场。",
- "和谁像": "与章回钩都适于连载；串珠决定多个单元怎样被一个目标连起来，章回钩只处理单元尾与下一单元开头的衔接。",
- "出处": [
+ "ai_video_notes": "Characters, costumes and geographic direction most easily go inconsistent when crossing from one unit to the next. Link the units with the same goal object or a map shot; inside a unit keep one or two characters and give each 5–15 second shot one thing to show; use transition cards and sound effects for scene changes.",
+ "related": "Like the chapter hook, it suits serials; the bead-string decides how several units are connected by one goal, while the chapter hook handles only the join between the end of one unit and the start of the next.",
+ "sources": [
   {
-   "标题": "〈论明人对‘四大奇书’的文本阐释〉，复旦大学",
-   "网址": "https://www.gdwx.fudan.edu.cn/7a/6c/c4123a31340/page.htm",
-   "核对过": true
+   "title": "On Ming Readers' Textual Interpretation of the “Four Marvelous Books” (〈论明人对‘四大奇书’的文本阐释〉), Fudan University",
+   "url": "https://www.gdwx.fudan.edu.cn/7a/6c/c4123a31340/page.htm",
+   "checked": true
   },
   {
-   "标题": "〈明清长篇小说的结构与功能性物象〉，《文学遗产》2011年第五期",
-   "网址": "https://fh.pku.edu.cn/docs/2018-11/20181107103017300115.pdf",
-   "核对过": true
+   "title": "Structure and Functional Imagery in Ming–Qing Long Novels (〈明清长篇小说的结构与功能性物象〉), Literary Heritage (Wenxue yichan), 2011, no. 5",
+   "url": "https://fh.pku.edu.cn/docs/2018-11/20181107103017300115.pdf",
+   "checked": true
   },
   {
-   "标题": "《西游记》第十六回",
-   "网址": "https://zh.wikisource.org/wiki/西遊記/第016回",
-   "核对过": true
+   "title": "Journey to the West, Chapter 16 (《西游记》第十六回)",
+   "url": "https://zh.wikisource.org/wiki/西遊記/第016回",
+   "checked": true
   },
   {
-   "标题": "〈七十年来明清小说戏剧研究的成就与启示〉，四书差异",
-   "网址": "https://www.aisixiang.com/data/120283.html",
-   "核对过": true
+   "title": "Achievements and Lessons of Seventy Years of Ming–Qing Fiction and Drama Studies (〈七十年来明清小说戏剧研究的成就与启示〉), on differences among the four books",
+   "url": "https://www.aisixiang.com/data/120283.html",
+   "checked": true
   }
  ]
 }

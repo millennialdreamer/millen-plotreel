@@ -1,43 +1,43 @@
 {
- "编号": "N24",
- "名": "突转与发现的复杂情节",
- "别名": [
-  "亚里士多德复杂行动"
+ "id": "N24",
+ "name": "Complex Plot of Reversal and Recognition",
+ "aliases": [
+  "Aristotle's complex action"
  ],
- "种类": "加料",
- "一句话": "让行动逆转与身份认识共同改写人物命运",
- "提出者": "亚里士多德（Aristotle）；约公元前四世纪《诗学》",
- "推动": [
-  "意外",
-  "冲突"
+ "kind": "addon",
+ "summary": "Let a reversal of action and a recognition of identity together rewrite a character's fortune.",
+ "originator": "Aristotle; Poetics, c. fourth century BCE",
+ "drivers": [
+  "surprise",
+  "conflict"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   10800
  ],
- "类型标签": [
-  "戏",
-  "悬疑"
+ "type_tags": [
+  "drama",
+  "suspense"
  ],
- "适合类型": [
-  "悲剧",
-  "身份悬疑",
-  "伦理戏"
+ "suits": [
+  "tragedy",
+  "identity mystery",
+  "ethical drama"
  ],
- "不适合": "只有随机惊吓、没有必然或可能的因果联系时，不符合其复杂情节原则。",
- "短片怎么压": "60秒：一次为解困而采取的行动同时暴露身份并招致相反后果；15秒：一件证明材料改变人物关系即可。绝不能删认识变化与命运变化的联系。",
- "常见用错": [
-  "把任何惊讶都叫突转",
-  "揭秘不改变行动",
-  "把《诗学》误称现代三幕页数表"
+ "not_for": "Random shocks with no necessary or probable causal link do not fit its complex-plot principle.",
+ "how_to_compress": "For 60 s: one action taken to escape a predicament exposes an identity and at the same time brings the opposite consequence; for 15 s: one piece of proof that changes the relationship between characters is enough. Never cut the link between the change in knowledge and the change in fortune.",
+ "common_mistakes": [
+  "Calling any surprise a reversal",
+  "A revelation that changes no action",
+  "Mistaking the Poetics for a modern three-act page chart"
  ],
- "AI视频要注意": "发现身份的一拍最易靠相似面孔造成歧义。用可读物证、固定饰物与人物反应分镜表达，文字后期制作。",
- "和谁像": "像价值翻转，但复杂情节强调突转与从不知到知的发现及其因果关系，不只是正负价值符号互换。",
- "出处": [
+ "ai_video_notes": "The beat of recognizing an identity most easily becomes ambiguous through look-alike faces. Express it in separate shots of a readable piece of physical evidence, a fixed ornament and the characters' reactions, with text added in post.",
+ "related": "Resembles Value Reversal, but the complex plot stresses reversal and the discovery from ignorance to knowledge and their causal link, not merely swapping positive and negative value signs.",
+ "sources": [
   {
-   "标题": "《诗学》（Poetics），第十一、十八章，原典英译",
-   "网址": "https://classics.mit.edu/Aristotle/poetics.2.2.html",
-   "核对过": true
+   "title": "Poetics, chapters 11 and 18, original text in English translation",
+   "url": "https://classics.mit.edu/Aristotle/poetics.2.2.html",
+   "checked": true
   }
  ]
 }

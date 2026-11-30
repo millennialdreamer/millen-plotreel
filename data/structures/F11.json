@@ -1,44 +1,44 @@
 {
- "编号": "F11",
- "名": "黄金三秒加小钩",
- "别名": [
-  "前三秒钩子加后续悬念",
-  "短视频钩子法"
+ "id": "F11",
+ "name": "Golden Three Seconds plus Small Hooks",
+ "aliases": [
+  "First-three-seconds hook plus follow-up suspense",
+  "Short-video hook method"
  ],
- "种类": "加料",
- "一句话": "开头迅速抛出吸引点，过程中反复留小问题，把观众带到兑现处。",
- "提出者": "通行说法",
- "推动": [
-  "意外",
-  "节奏情绪"
+ "kind": "addon",
+ "summary": "Throw out an attraction point quickly at the opening, keep leaving small questions along the way, and carry the audience to the payoff.",
+ "originator": "Common account",
+ "drivers": [
+  "surprise",
+  "rhythm-mood"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   5,
   180
  ],
- "类型标签": [
-  "口播"
+ "type_tags": [
+  "voiceover"
  ],
- "适合类型": [
-  "短视频",
-  "教程",
-  "悬念故事",
-  "商品演示"
+ "suits": [
+  "short video",
+  "tutorial",
+  "suspense story",
+  "product demo"
  ],
- "不适合": "需要安静建立氛围或开场信息依赖语境的作品；过度钩子会显得夸张、欺骗。",
- "短片怎么压": "60秒开头给主钩，中段只留一到两个与主问题有关的小钩并兑现；15秒通常只保留一个钩子和一次兑现，不另设多层悬念。",
- "常见用错": [
-  "开头承诺与结尾兑现无关",
-  "每几秒都硬塞悬念造成疲劳",
-  "把夸张标题当成内容钩子"
+ "not_for": "Works that need quiet atmosphere building or whose opening information depends on context; over-hooking looks exaggerated and deceptive.",
+ "how_to_compress": "For 60 s, give the main hook at the opening; in the middle keep only one or two small hooks tied to the main question, and pay them off. For 15 s, usually keep only one hook and one payoff, with no additional layers of suspense.",
+ "common_mistakes": [
+  "The promise at the opening is unrelated to the payoff at the end",
+  "Forcing suspense every few seconds causes fatigue",
+  "Treating an exaggerated title as a content hook"
  ],
- "AI视频要注意": "首镜难以稳定呈现复杂动作，钩子用单一清晰视觉异常或结果画面；小钩用物件特写、切镜和字幕，避免多人连续互动。",
- "和谁像": "像冷开场，但冷开场是叙事进入方式；黄金三秒加小钩是注意力与信息释放手法，可叠加在多种骨架上。",
- "出处": [
+ "ai_video_notes": "The first shot struggles to show complex action stably, so make the hook a single clear visual anomaly or result image; small hooks use object close-ups, cuts and subtitles, avoiding continuous multi-person interaction.",
+ "related": "Similar to the Cold Open, but a cold open is a way of entering the narrative; Golden Three Seconds plus Small Hooks is a technique for attention and information release, and can be layered on many skeletons.",
+ "sources": [
   {
-   "标题": "短视频内容创作中的故事叙事结构及要素研究",
-   "网址": "https://www.fx361.com/page/2024/1213/25266458.shtml",
-   "核对过": false
+   "title": "Research on the narrative structure and elements of stories in short-video content creation",
+   "url": "https://www.fx361.com/page/2024/1213/25266458.shtml",
+   "checked": false
   }
  ]
 }

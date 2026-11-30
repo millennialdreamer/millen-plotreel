@@ -1,0 +1,166 @@
+{
+ "id": "G1",
+ "name": "铺垫—笑点",
+ "aliases": [
+  "setup—punchline",
+  "设定—包袱"
+ ],
+ "kind": "skeleton",
+ "summary": "先建立预期，再用意外信息打破它。",
+ "originator": "通行说法",
+ "drivers": [
+  "surprise",
+  "rhythm-mood"
+ ],
+ "length_range_seconds": [
+  3,
+  30
+ ],
+ "type_tags": [
+  "comedy"
+ ],
+ "types_reviewed": true,
+ "common_uses": true,
+ "suits": [
+  "短喜剧",
+  "漫才",
+  "脱口秀",
+  "喜剧场景"
+ ],
+ "not_for": "信息尚未被观众理解的复杂剧情；预期未建立就无法翻转。",
+ "must_keep": [
+  "笑点"
+ ],
+ "rhythm_trend": "long-then-short",
+ "first_shot_max_seconds": 3,
+ "beats": [
+  {
+   "name": "铺垫",
+   "position": [
+    0,
+    65
+   ],
+   "function": "让观众往一个方向想",
+   "example": {
+    "film": "《鸟！鸟！鸟！》（For the Birds，2000）",
+    "what_happens": "两只小鸟啄倒挂在电线上的大鸟脚趾，想把它赶下去。",
+    "source_url": "https://en.wikipedia.org/wiki/For_the_Birds_(film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "轻微衣料摩擦",
+    "ai_failure": "铺垫信息过满，表演不自然",
+    "ai_workaround": "同定妆图拍5–15秒单人动作，留剪辑点",
+    "why": "给足观众预测方向的线索，反转才有落差。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "笑点",
+   "position": [
+    65,
+    90
+   ],
+   "function": "把预期拧到另一边",
+   "example": {
+    "film": "《鸟！鸟！鸟！》（For the Birds，2000）",
+    "what_happens": "大鸟松脚，电线反把小鸟们弹上天，它们掉光羽毛落地。",
+    "source_url": "https://en.wikipedia.org/wiki/For_the_Birds_(film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "物件轻响",
+    "ai_failure": "关键包袱物体变形或多出文字",
+    "ai_workaround": "拍5–15秒单个物件，静止落幅末帧续接",
+    "why": "突然给出相反信息，用短促反差兑现笑点。",
+    "basis": "IN THE BLINK OF AN EYE — THE RULE OF SIX"
+   }
+  },
+  {
+   "name": "反应",
+   "position": [
+    90,
+    100
+   ],
+   "function": "留一拍给人物或观众反应",
+   "example": {
+    "film": "《鸟！鸟！鸟！》（For the Birds，2000）",
+    "what_happens": "大鸟看着光秃秃的小鸟哈哈笑，小鸟们赶紧躲到它身后。",
+    "source_url": "https://en.wikipedia.org/wiki/For_the_Birds_(film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "none",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": true,
+    "sfx": "憋笑气声",
+    "ai_failure": "笑容过度或表情跳变",
+    "ai_workaround": "同定妆图拍5–15秒单人静止反应",
+    "why": "留出反应空隙，让观众自己补完并笑出来。",
+    "basis": "Technique of Film Editing, Reissue of 2nd Edition"
+   }
+  }
+ ],
+ "beats_source": "人工归纳",
+ "how_to_compress": "60秒：一条清楚前提、一次误导、一次包袱；15秒：合并前提和误导为一个镜头，包袱留到最后一词或最后一画面。绝不能删的是可被观众接住的预期。",
+ "common_mistakes": [
+  "铺垫塞进无关信息",
+  "包袱只是随机怪话而非改写前提",
+  "太早泄露关键反转"
+ ],
+ "ai_video_notes": "最易栽在包袱镜头：模型提前露出反转线索。将铺垫与揭示拆成两条生成，前段提示明确排除该线索，到剪辑点才揭示。",
+ "related": "G2；G1是单次“预期—打破”的笑话单位，G2是连续加压后的剧情反向。",
+ "sources": [
+  {
+   "title": "Stand-Up Comedy Glossary: Terms Every Comic Uses",
+   "url": "https://stand.app/en/glossary",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "IN THE BLINK OF AN EYE — THE RULE OF SIX",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+  },
+  {
+   "title": "Technique of Film Editing, Reissue of 2nd Edition",
+   "url": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf"
+  }
+ ]
+}

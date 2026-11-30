@@ -1,0 +1,193 @@
+{
+ "id": "F13",
+ "name": "前后对比",
+ "aliases": [
+  "前后变化结构",
+  "Before–After"
+ ],
+ "kind": "skeleton",
+ "summary": "先呈现问题状态，再呈现改变后的结果，让差异直接承载信息。",
+ "originator": "通行说法",
+ "drivers": [
+  "surprise",
+  "desire"
+ ],
+ "length_range_seconds": [
+  5,
+  90
+ ],
+ "type_tags": [
+  "ad",
+  "voiceover"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "改造展示",
+  "清洁过程",
+  "教程效果",
+  "产品演示"
+ ],
+ "not_for": "变化不可视、结果有争议或需要交代长期过程的主题；单纯并置容易让观众误以为因果已被证明。",
+ "must_keep": [
+  "之后"
+ ],
+ "rhythm_trend": "short-then-long",
+ "first_shot_max_seconds": 3,
+ "beats": [
+  {
+   "name": "先给结果一眼",
+   "position": [
+    0,
+    8
+   ],
+   "function": "头两三秒先闪一下改完的样子当钩子",
+   "example": {
+    "film": "《米色时代结束了》（BEIGE ERA IS OVER，2026）",
+    "what_happens": "开头闪现布置好的客厅，棋盘格茶几和暖色软装已经摆齐。",
+    "source_url": "https://viralhooks.org/database/48829-decorating-an-empty-room-sequentially/",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "full"
+    ],
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     3
+    ],
+    "pause": false,
+    "sfx": "清脆提示音",
+    "ai_failure": "变化结果细节自己漂移",
+    "ai_workaround": "同定妆图拍5–15秒静止结果，短取稳帧",
+    "why": "先亮出变化承诺，让观众立刻想知道之前有多糟。",
+    "basis": "Video Advertising Guide for Small Businesses | TikTok for Business"
+   }
+  },
+  {
+   "name": "之前",
+   "position": [
+    8,
+    30
+   ],
+   "function": "原来有多糟，给细节",
+   "example": {
+    "film": "《米色时代结束了》（BEIGE ERA IS OVER，2026）",
+    "what_happens": "画面切回空荡荡的米色房间，只剩墙面和地板。",
+    "source_url": "https://viralhooks.org/database/48829-decorating-an-empty-room-sequentially/",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "水滴回响",
+    "ai_failure": "同一空间结构前后不一致",
+    "ai_workaround": "同定妆图锁机位，生成5–15秒静止末帧",
+    "why": "用同角度和问题细节建立可信的对照基准。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "过程",
+   "position": [
+    30,
+    80
+   ],
+   "function": "怎么变的，挑最有变化感的几步",
+   "example": {
+    "film": "《米色时代结束了》（BEIGE ERA IS OVER，2026）",
+    "what_happens": "画面依次添上沙发、茶几、地毯、灯具和墙面装饰。",
+    "source_url": "https://viralhooks.org/database/48829-decorating-an-empty-room-sequentially/",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "follow",
+    "cut_in": "jump-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "工具擦刮声",
+    "ai_failure": "手部操作和连续动作变形",
+    "ai_workaround": "同定妆图单动作拍5–15秒，运动用续写",
+    "why": "只留最有变化的动作节点，让过程既可信又不拖沓。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "之后",
+   "position": [
+    80,
+    100
+   ],
+   "function": "同一个角度看改完的样子",
+   "example": {
+    "film": "《米色时代结束了》（BEIGE ERA IS OVER，2026）",
+    "what_happens": "镜头回到同一视角，完整展示家具、灯具和挂画到位的客厅。",
+    "source_url": "https://viralhooks.org/database/48829-decorating-an-empty-room-sequentially/",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "out",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     4,
+     7
+    ],
+    "pause": true,
+    "sfx": "空间清亮回声",
+    "ai_failure": "前后景物位置对不上",
+    "ai_workaround": "同定妆图锁机位拍5–15秒，静止落幅续接",
+    "why": "把前后画面对齐并停留，让差异成为结论。",
+    "basis": "IN THE BLINK OF AN EYE — THE RULE OF SIX"
+   }
+  }
+ ],
+ "beats_source": "人工归纳",
+ "how_to_compress": "60秒保留前态、关键改变、后态；15秒可删过程展示但不能删前后两态，最好用同机位匹配剪辑。",
+ "common_mistakes": [
+  "前后镜头机位和光线不同造成假差异",
+  "结果没有解释由什么行动造成",
+  "只展示结果不让观众看见对照基准"
+ ],
+ "ai_video_notes": "AI易改变场景细节，前后对比必须锁定机位、构图和物件位置；用分屏或固定参考帧，避免生成过程镜头伪造连续变化。",
+ "related": "像问题—解决结构，前后对比突出状态差异；问题—解决还需交代行动或机制。",
+ "craft_sources": [
+  {
+   "title": "Video Advertising Guide for Small Businesses | TikTok for Business",
+   "url": "https://ads.tiktok.com/business/en/guides/video-advertising-guide?redirected=1"
+  },
+  {
+   "title": "IN THE BLINK OF AN EYE — THE RULE OF SIX",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+  }
+ ]
+}

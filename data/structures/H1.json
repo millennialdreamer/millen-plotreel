@@ -1,48 +1,48 @@
 {
- "编号": "H1",
- "名": "救猫咪十种类型",
- "别名": [
-  "Save the Cat! 十类型",
-  "十种故事类型"
+ "id": "H1",
+ "name": "Save the Cat! Ten Story Genres",
+ "aliases": [
+  "Save the Cat! Ten Genres",
+  "Ten story types"
  ],
- "种类": "原型",
- "一句话": "用十种转变承诺选择故事方向，再套入节拍表。",
- "提出者": "布莱克·斯奈德（Blake Snyder，2005）",
- "推动": [
-  "母题",
-  "冲突"
+ "kind": "archetype",
+ "summary": "Chooses a story's direction through ten promises of change, then fits it into the beat sheet.",
+ "originator": "Blake Snyder (2005)",
+ "drivers": [
+  "motif",
+  "conflict"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   60,
   10800
  ],
- "类型标签": [
-  "戏",
-  "短剧"
+ "type_tags": [
+  "drama",
+  "short-drama"
  ],
- "适合类型": [
-  "商业电影",
-  "类型长短片",
-  "系列开发"
+ "suits": [
+  "commercial film",
+  "genre features and shorts",
+  "series development"
  ],
- "不适合": "想用它替代具体人物欲望或场景因果时；它是类型选择而不是完整剧本。",
- "短片怎么压": "60秒只选一种类型的“三要素”做可见版本；15秒仅兑现核心承诺。绝不能删的是该类型区别于其他类型的三要素关系。",
- "常见用错": [
-  "把十类当题材标签",
-  "同时承诺三种类型却不选主导",
-  "误把类型要素当固定情节"
+ "not_for": "Using it to replace a specific character desire or scene causality; it is a genre choice, not a complete script.",
+ "how_to_compress": "60 s: take the \"three ingredients\" of just one genre and make a visible version. 15 s: deliver only the core promise. What must never be cut is the relationship among the three ingredients that sets the genre apart from the others.",
+ "common_mistakes": [
+  "Treating the ten genres as subject labels",
+  "Promising three genres at once without choosing a dominant one",
+  "Mistaking genre ingredients for a fixed plot"
  ],
- "AI视频要注意": "AI短片篇幅不足以展示所有类型要素。先让首镜给出类型承诺（如密闭空间+怪物），再用单一危机兑现，别试图压入完整长片节拍。",
- "和谁像": "H2；H1是斯奈德的创作型十类及各自三要素，H2是布克的七种宏观情节分类。",
- "出处": [
+ "ai_video_notes": "An AI short is too short to show every genre ingredient. Let the first shot give the genre promise (such as enclosed space + monster), then deliver it with a single crisis; do not try to squeeze in the beats of a full feature.",
+ "related": "H2; H1 is Snyder's ten working genres, each with its three ingredients, while H2 is Christopher Booker's seven macro plot types.",
+ "sources": [
   {
-   "标题": "《救猫咪！最后一本电影剧本写作书》（Save the Cat!）第十章“电影类型”",
-   "核对过": false
+   "title": "Save the Cat! The Last Book on Screenwriting You'll Ever Need, chapter 10, \"Film Genres\"",
+   "checked": false
   },
   {
-   "标题": "SAVE THE CAT!® GENRE LOGLINES",
-   "网址": "https://savethecat.com/wp-content/uploads/2016/06/GenreLoglines.pdf",
-   "核对过": true
+   "title": "SAVE THE CAT!® GENRE LOGLINES",
+   "url": "https://savethecat.com/wp-content/uploads/2016/06/GenreLoglines.pdf",
+   "checked": true
   }
  ]
 }

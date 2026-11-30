@@ -1,0 +1,42 @@
+{
+ "id": "N34",
+ "name": "首尾无缝循环接缝",
+ "aliases": [
+  "平台循环结尾"
+ ],
+ "kind": "addon",
+ "summary": "让末尾动作或语句直接接回开头形成重播接缝",
+ "originator": "通行说法；循环影像早已有之，短视频平台把自动重播接缝用于留存设计",
+ "drivers": [
+  "rhythm-mood",
+  "surprise"
+ ],
+ "length_range_seconds": [
+  5,
+  60
+ ],
+ "type_tags": [
+  "drama"
+ ],
+ "suits": [
+  "短视频",
+  "视觉机关",
+  "微型笑话"
+ ],
+ "not_for": "完整表达已经结束、重复只会拖延时，不必为循环牺牲清晰结局。",
+ "how_to_compress": "60秒：先完成局部意义，再用末尾动作引向首镜；15秒：同一动作首尾分切，开头声音在结尾先起。绝不能删末帧与首帧的运动方向或语义连接；中间铺垫可缩。",
+ "common_mistakes": [
+  "回到同一构图就以为无缝",
+  "循环掩盖没有内容",
+  "末帧多出人或道具"
+ ],
+ "ai_video_notes": "接缝对人物位置最敏感。用同一原始镜头截出首尾，或复用同一静帧；避免分别生成两个理论上相同的端点。",
+ "related": "像环形叙事，但本项处理自动重播的剪辑接缝，故事可以没有循环世界，也不必用结局解释开头。",
+ "sources": [
+  {
+   "title": "无缝循环视频：连续性技巧（Seamless Loop Videos: Continuity Techniques），剪映国际版官方",
+   "url": "https://www.capcut.com/create/seamless-loop-videos-continuity-techniques",
+   "checked": true
+  }
+ ]
+}

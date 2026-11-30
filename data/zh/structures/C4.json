@@ -1,0 +1,57 @@
+{
+ "id": "C4",
+ "name": "草蛇灰线",
+ "aliases": [
+  "伏脉千里",
+  "伏笔照应",
+  "草蛇灰线法"
+ ],
+ "kind": "addon",
+ "summary": "在前段藏可重认的细节，后段让它改变事件意义。",
+ "originator": "金圣叹在《读第五才子书法》（17 世纪）里列为「草蛇灰线法」；脂砚斋等《红楼梦》评点者沿用（18 世纪）",
+ "drivers": [
+  "motif",
+  "surprise"
+ ],
+ "length_range_seconds": [
+  30,
+  7200
+ ],
+ "type_tags": [
+  "drama",
+  "suspense",
+  "short-drama"
+ ],
+ "suits": [
+  "悬疑",
+  "人物命运片",
+  "重看有新意的短片",
+  "多集连续剧"
+ ],
+ "not_for": "无后段回收机会的一次性信息片；线索不能兑现便成无意义装饰。",
+ "how_to_compress": "60秒早段给物件一眼，后段让同物件承担新作用；15秒只留一处可辨认的前置细节和一次回收。可删次要伏笔，不可删识别线索与回收之间的因果。",
+ "common_mistakes": [
+  "把线索拍得像答案公告，失去隐伏。",
+  "结尾临时拿出此前没出现的物件冒充伏笔。",
+  "只重复视觉符号，却不改变观众对事件的理解。"
+ ],
+ "ai_video_notes": "最容易在回收物件时生成出不同外形。先制作物件定帧，前段与后段复用同一图像或局部裁切；用剪辑改变语境，不依赖模型长镜头自动保持一致。",
+ "related": "与章回钩都跨段工作；草蛇灰线先埋后应，章回钩先悬后续。",
+ "sources": [
+  {
+   "title": "《脂砚斋重评石头记》甲戌本第一回批语影印",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/SSID-12479659_脂硯齋重砰石頭記_1.pdf",
+   "checked": true
+  },
+  {
+   "title": "《红楼梦》庚辰本第二十六回侧批转载",
+   "url": "https://www.sohu.com/a/124281322_117406",
+   "checked": false
+  },
+  {
+   "title": "〈草蛇灰线，伏脉千里〉，大连图书馆讲述",
+   "url": "https://www.dl-library.net.cn/publication/pub_content.php?flag=3&id=107",
+   "checked": true
+  }
+ ]
+}

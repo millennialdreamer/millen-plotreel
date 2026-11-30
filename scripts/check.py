@@ -1,113 +1,134 @@
 #!/usr/bin/env python3
-"""检查一份填好的节拍稿。不过的项不许往下走，改到过为止。
-用法：check.py 节拍稿.json [--aigc]   退出码 0=全过，1=有不过的"""
-import argparse, json, pathlib, re, sys
-from common import 读库, 读高危, 读json, 靠节奏 as 是靠节奏
-空话 = ["他心里", "她心里", "心里想", "心里明白", "心里五味", "心里很", "心里一", "想起", "觉得", "回忆起", "后悔", "五味杂陈", "点点滴滴", "释然", "顿悟", "下定决心", "成长", "蜕变", "意识到", "感受到", "明白了", "内心", "升华", "命运", "经历了", "陷入沉思", "百感交集", "复杂的情绪", "若有所思"]
-硬接 = {"但是", "所以"}
-软接 = 硬接 | {"变奏", "加快", "放慢", "停"}
-def 去台词(画): return re.sub(r"[「『“\"][^」』”\"]*[」』”\"]", "", 画)
-def 找空话(画):
-    净 = 去台词(画); return [w for w in 空话 if w in 净]
+"""Check a filled-in beat sheet. Anything that fails must be fixed before going further; rerun until everything passes.
+Usage: check.py beat_sheet.json [--aigc]   exit code 0 = all passed, 1 = something failed"""
+import argparse, re, sys
+from common import add_lang_arg, join, label, labels, load_library, load_risks, read_json, rhythm_driven, t, beat_names_other_lang
+# Words for what the audience cannot see (thoughts, feelings, abstractions). Both lists apply to every picture, whatever the language.
+INVISIBLE_ZH = ["他心里", "她心里", "心里想", "心里明白", "心里五味", "心里很", "心里一", "想起", "觉得", "回忆起", "后悔", "五味杂陈", "点点滴滴", "释然", "顿悟", "下定决心", "成长", "蜕变", "意识到", "感受到", "明白了", "内心", "升华", "命运", "经历了", "陷入沉思", "百感交集", "复杂的情绪", "若有所思"]
+INVISIBLE_EN = ["realizes", "realises", "realized", "realised", "remembers", "remembered", "recalls", "feels", "felt", "decides", "decided", "makes up her mind", "makes up his mind",
+                "inner", "deep down", "finally understands", "grows", "transformation", "regrets", "epiphany", "lost in thought",
+                "mixed feelings", "mixed emotions", "bittersweet memories", "destiny", "fate", "comes to terms"]
+# Whole words, any case; letters only count as word characters, so an English word inside Chinese text is still found
+INVISIBLE_EN_RE = [(w, re.compile(r"(?<![A-Za-z])" + r"\s+".join(map(re.escape, w.split())) + r"(?![A-Za-z])", re.I)) for w in INVISIBLE_EN]
+# The placeholder beats.py leaves in "opening_question" (Chinese and English templates)
+OPENING_PLACEHOLDERS = ("前三秒观众欠着", "what question is the audience left with")
+HARD_LINKS = {"but", "therefore"}
+SOFT_LINKS = HARD_LINKS | {"variation", "faster", "slower", "pause"}
+def strip_dialogue(picture): return re.sub(r"[「『“\"][^」』”\"]*[」』”\"]", "", picture)
+def invisible_words(picture):
+    clean = strip_dialogue(picture)
+    return [w for w in INVISIBLE_ZH if w in clean] + [w for w, rx in INVISIBLE_EN_RE if rx.search(clean)]
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("稿"); p.add_argument("--aigc", action="store_true")
+    p.add_argument("beat_sheet"); p.add_argument("--aigc", action="store_true")
+    add_lang_arg(p)
     a = p.parse_args()
-    稿 = 读json(a.稿, "节拍稿")
-    库 = {x["编号"]: x for x in 读库()}
-    s = 库.get(稿.get("骨架"))
-    不过, 提醒, 过 = [], [], []
-    def 记(好, 名, 话=""):
-        (过 if 好 else 不过).append(名 + ("" if 好 else f"：{话}"))
-    if not s: sys.exit(f"稿里的骨架 {稿.get('骨架')} 库里没有")
-    拍 = 稿.get("节拍") or []
-    总 = 稿.get("秒")
-    # 1 秒数
-    坏 = []
-    if not 拍: 坏.append("没有节拍")
+    sheet = read_json(a.beat_sheet, "check.what_beat_sheet")
+    lib = {x["id"]: x for x in load_library()}
+    s = lib.get(sheet.get("skeleton"))
+    failed, notes, passed = [], [], []
+    sep = t("check.sep")
+    def record(ok, name, detail=""):
+        (passed if ok else failed).append(name if ok else t("check.fail_detail", name=name, detail=detail))
+    if not s: sys.exit(t("check.no_skeleton", sid=sheet.get("skeleton")))
+    beats = sheet.get("beats") or []
+    total = sheet.get("seconds")
+    # 1 seconds
+    bad = []
+    if not beats: bad.append(t("check.no_beats"))
     else:
-        if 拍[0].get("起") != 0: 坏.append("第一拍不是从 0 秒开始")
-        if 拍[-1].get("止") != 总: 坏.append(f"最后一拍停在 {拍[-1].get('止')} 秒，总长是 {总} 秒")
-        for x, y in zip(拍, 拍[1:]):
-            if x.get("止") != y.get("起"): 坏.append(f"「{x['名']}」到「{y['名']}」秒数没接上")
-        for x in 拍:
-            if not isinstance(x.get("起"), int) or not isinstance(x.get("止"), int) or x["止"] <= x["起"]: 坏.append(f"「{x['名']}」秒数不对")
-    记(not 坏, "秒数连着、加起来等于总长", "；".join(坏))
-    # 2 骨架的拍都在
-    稿里 = " ".join((x.get("名") or "") for x in 拍)
-    删 = {(d.get("拍") or ""): (d.get("理由") or "") for d in 稿.get("合并或删掉") or []}
-    def 在删里(名): return any(名 in k or k in 名 for k in 删 if k)
-    稿名 = [(x.get("名") or "") for x in 拍]
-    骨名 = [b["名"] for b in s.get("节拍") or []]
-    def 短(名): return re.split(r"[（(]", 名)[0]
-    缺 = [n for n in 骨名 if not any(短(n) in m for m in 稿名) and not 在删里(短(n)) and not 在删里(n)]
-    并 = [m for m in 稿名 if sum(短(n) in m for n in 骨名) > 1 and not any(在删里(短(n)) for n in 骨名 if 短(n) in m)]
-    没理由 = [k for k, v in 删.items() if len(v) < 6]
-    硬删 = [n for n in s.get("不能删") or [] if 在删里(n) or not any(n in m for m in 稿名)]
-    话 = []
-    if 缺: 话.append(f"少了：{'、'.join(缺)}")
-    if 并: 话.append(f"「{'、'.join(并)}」把两拍并成了一拍，要在「合并或删掉」里登记")
-    if 没理由: 话.append(f"删了没写理由：{'、'.join(没理由)}")
-    if 硬删: 话.append(f"这个骨架不能删的拍被删了或没了：{'、'.join(硬删)}（没有它这个骨架就不成立，换骨架或把它排回来）")
-    记(not 话, "骨架的每一拍都在，合并删掉的都登记了，不能删的没删", "；".join(话))
-    # 3 画面具体
-    坏 = []
-    for x in 拍:
-        画 = 去台词((x.get("画面") or ""))
-        if len((x.get("画面") or "")) < 12: 坏.append(f"「{x['名']}」画面太短或没写")
-        中 = [w for w in 空话 if w in 画]
-        if 中: 坏.append(f"「{x['名']}」写了看不见的东西（{'、'.join(中)}），改成观众能看到的动作或画面")
-    记(not 坏, "每一拍都是看得见的画面", "；".join(坏))
-    # 4 开头钩子
-    坏 = []
-    欠 = (稿.get("开头欠着") or "")
-    if len(欠) < 6 or "前三秒观众欠着" in 欠: 坏.append("没写开头欠着什么")
-    if 拍 and isinstance(拍[0].get("止"), int) and 总 and 总 <= 180 and 拍[0]["止"] > max(10, 总 * 0.25):
-        提醒.append(f"第一拍有 {拍[0]['止']} 秒，前三秒具体放什么要在画面里写在最前面")
-    记(not 坏, "开头有钩子", "；".join(坏))
-    # 5 拍与拍之间
-    靠节奏 = 是靠节奏(s)
-    许 = 软接 if 靠节奏 else 硬接
-    坏 = [f"「{x['名']}」接上一拍写的是「{x.get('接上一拍','')}」" for x in 拍[1:] if x.get("接上一拍") not in 许]
-    记(not 坏, "拍与拍之间是" + ("变化（变奏、加快、放慢、停）或但是、所以" if 靠节奏 else "但是或所以，没有「然后」"),
-      "；".join(坏) + f"。只能填：{'、'.join(sorted(许))}")
-    # 6 种与收
-    for x in 拍:
-        for k in ("种", "收"):
-            if isinstance(x.get(k), str): x[k] = [x[k]] if x[k].strip() else []      # 写成了一个字符串：当成一样东西，别逐字拆开
-    种过, 坏 = [], []
-    for x in 拍:
-        for 物 in x.get("收") or []:
-            if 物 not in 种过: 坏.append(f"「{x['名']}」用上了「{物}」，前面没埋过")
-        种过 += x.get("种") or []
-    全收 = [物 for x in 拍 for 物 in x.get("收") or []]
-    留 = 稿.get("留给下一集") or []
-    没收 = [物 for 物 in 种过 if 物 not in 全收 and 物 not in 留]
-    if 留 and not s.get("连载") and "短剧" not in (稿.get("类型") or []): 提醒.append(f"写了留给下一集的东西（{'、'.join(留)}），但这不是连载骨架，确认真有下一集")
-    if 没收: 坏.append(f"埋了没用上：{'、'.join(没收)}")
-    记(not 坏, "埋下的都用上了，用上的都埋过", "；".join(坏))
-    # 7 结尾
-    记(len((稿.get("结尾还了") or "")) >= 6, "结尾还了开头欠的", "没写结尾怎么还开头欠的那个问题")
-    # 加料
-    料 = [k for k in 稿.get("加料") or [] if 库.get(k, {}).get("种类") != "加料"]
-    if 料: 不过.append(f"「加料」里的 {'、'.join(料)} 不是库里的加料编号")
-    # 8 偏离
-    记(bool(稿.get("偏离原想法")), "写明了偏没偏离原想法", "填「没有」或写偏在哪")
+        if beats[0].get("start") != 0: bad.append(t("check.first_not_zero"))
+        if beats[-1].get("end") != total: bad.append(t("check.last_end", end=beats[-1].get("end"), total=total))
+        for x, y in zip(beats, beats[1:]):
+            if x.get("end") != y.get("start"): bad.append(t("check.gap", a=x["name"], b=y["name"]))
+        for x in beats:
+            if not isinstance(x.get("start"), int) or not isinstance(x.get("end"), int) or x["end"] <= x["start"]: bad.append(t("check.bad_seconds", name=x["name"]))
+    record(not bad, t("check.seconds_ok"), sep.join(bad))
+    # 2 every beat of the skeleton is there
+    dropped = {(d.get("beat") or ""): (d.get("reason") or "") for d in sheet.get("merged_or_dropped") or []}
+    def in_dropped(name): return any(name in k or k in name for k in dropped if k)
+    sheet_names = [(x.get("name") or "") for x in beats]
+    lib_names = [b["name"] for b in s.get("beats") or []]
+    def short(name): return re.split(r"[（(]", name)[0].strip()
+    # A sheet written in the other language: match it against the same beats' names in that language (same order)
+    ref_names = lib_names
+    other = beat_names_other_lang(s["id"])
+    if (len(other) == len(lib_names) and not any(short(n) in m for n in lib_names for m in sheet_names)
+            and any(short(n) and short(n) in m for n in other for m in sheet_names)):
+        ref_names = other
+    missing = [n for n, r in zip(lib_names, ref_names) if not any(short(r) in m for m in sheet_names) and not in_dropped(short(r)) and not in_dropped(r)]
+    merged = [m for m in sheet_names if sum(short(r) in m for r in ref_names) > 1 and not any(in_dropped(short(r)) for r in ref_names if short(r) in m)]
+    no_reason = [k for k, v in dropped.items() if len(v) < 6]
+    def keep_ref(n):
+        """A must-keep beat's name as it is written in the language being matched."""
+        if ref_names is lib_names: return n
+        i = next((i for i, b in enumerate(lib_names) if n == short(b) or n in b), None)
+        return short(ref_names[i]) if i is not None else n
+    gone = [n for n in s.get("must_keep") or [] if in_dropped(keep_ref(n)) or not any(keep_ref(n) in m for m in sheet_names)]
+    said = []
+    if missing: said.append(t("check.missing", names=join(missing)))
+    if merged: said.append(t("check.merged", names=join(merged)))
+    if no_reason: said.append(t("check.no_reason", names=join(no_reason)))
+    if gone: said.append(t("check.must_keep_gone", names=join(gone)))
+    record(not said, t("check.beats_ok"), sep.join(said))
+    # 3 pictures are concrete
+    bad = []
+    for x in beats:
+        if len((x.get("picture") or "")) < 12: bad.append(t("check.short_picture", name=x["name"]))
+        hits = invisible_words((x.get("picture") or ""))
+        if hits: bad.append(t("check.invisible", name=x["name"], words=join(hits)))
+    record(not bad, t("check.pictures_ok"), sep.join(bad))
+    # 4 opening hook
+    bad = []
+    owed = (sheet.get("opening_question") or "")
+    if len(owed) < 6 or any(ph in (owed.lower() if isinstance(owed, str) else owed) for ph in OPENING_PLACEHOLDERS): bad.append(t("check.no_hook"))
+    if beats and isinstance(beats[0].get("end"), int) and total and total <= 180 and beats[0]["end"] > max(10, total * 0.25):
+        notes.append(t("check.first_beat_long", sec=beats[0]["end"]))
+    record(not bad, t("check.hook_ok"), sep.join(bad))
+    # 5 between beats
+    by_rhythm = rhythm_driven(s)
+    allowed = SOFT_LINKS if by_rhythm else HARD_LINKS
+    def shown(v): return label("link", v) if isinstance(v, str) else v
+    bad = [t("check.link_bad", name=x["name"], value=shown(x.get("link", ""))) for x in beats[1:] if x.get("link") not in allowed]
+    record(not bad, t("check.links_ok_rhythm" if by_rhythm else "check.links_ok"),
+           t("check.links_allowed", bad=sep.join(bad), allowed=join(sorted(labels("link", allowed)))))
+    # 6 setups and payoffs
+    for x in beats:
+        for k in ("setups", "payoffs"):
+            if isinstance(x.get(k), str): x[k] = [x[k]] if x[k].strip() else []      # written as one string: one thing, do not split it into characters
+    planted, bad = [], []
+    for x in beats:
+        for item in x.get("payoffs") or []:
+            if item not in planted: bad.append(t("check.payoff_unplanted", name=x["name"], item=item))
+        planted += x.get("setups") or []
+    paid = [item for x in beats for item in x.get("payoffs") or []]
+    left = sheet.get("left_for_next_episode") or []
+    unpaid = [item for item in planted if item not in paid and item not in left]
+    if left and not s.get("serial") and "short-drama" not in (sheet.get("types") or []): notes.append(t("check.not_serial", items=join(left)))
+    if unpaid: bad.append(t("check.unpaid", items=join(unpaid)))
+    record(not bad, t("check.setups_ok"), sep.join(bad))
+    # 7 ending
+    record(len((sheet.get("ending_answer") or "")) >= 6, t("check.ending_ok"), t("check.ending_missing"))
+    # addons
+    addons = [k for k in sheet.get("addons") or [] if lib.get(k, {}).get("kind") != "addon"]
+    if addons: failed.append(t("check.bad_addons", ids=join(addons)))
+    # 8 departure from the idea
+    record(bool(sheet.get("departs_from_idea")), t("check.departs_ok"), t("check.departs_missing"))
     # AIGC
     if a.aigc:
-        高 = 读高危()
-        for x in 拍:
-            if isinstance(x.get("止"), int) and x["止"] - x["起"] > 15:
-                提醒.append(f"「{x['名']}」有 {x['止']-x['起']} 秒：一条生成片通常最长 15 秒，这一拍要拆成几条，接头怎么接要先想好")
-            for 式, 话 in 高:
-                if re.search(式, (x.get("画面") or "")): 提醒.append(f"「{x['名']}」—{话}")
-        if s.get("AI视频要注意"): 提醒.append(f"这个骨架本身（里面提到的片是调研时举的例子，不是你这条）：{s['AI视频要注意']}")
-    print(f"骨架：{s['编号']} {s['名']} · {总} 秒\n")
-    for x in 过: print(f"  过　{x}")
-    for x in 不过: print(f"  不过　{x}")
-    if 提醒:
-        print("\n提醒（不拦，自己看）：")
-        for x in 提醒: print(f"  · {x}")
-    print(f"\n{'全过' if not 不过 else f'有 {len(不过)} 项不过，改完重跑'}（程序只查得了形式；好不好看还要人看）")
-    sys.exit(1 if 不过 else 0)
+        risks = load_risks()
+        for x in beats:
+            if isinstance(x.get("end"), int) and x["end"] - x["start"] > 15:
+                notes.append(t("check.ai_long_beat", name=x["name"], sec=x["end"] - x["start"]))
+            for pattern, note in risks:
+                if re.search(pattern, (x.get("picture") or "")): notes.append(t("check.ai_risk", name=x["name"], note=note))
+        if s.get("ai_video_notes"): notes.append(t("check.ai_skeleton_notes", notes=s["ai_video_notes"]))
+    print(t("check.header", sid=s["id"], name=s["name"], total=total)); print()
+    for x in passed: print(t("check.pass_line", item=x))
+    for x in failed: print(t("check.fail_line", item=x))
+    if notes:
+        print("\n" + t("check.notes_head"))
+        for x in notes: print(f"  · {x}")
+    print("\n" + t("check.footer", verdict=t("check.all_passed") if not failed else t("check.some_failed", n=len(failed))))
+    sys.exit(1 if failed else 0)
 if __name__ == "__main__": main()

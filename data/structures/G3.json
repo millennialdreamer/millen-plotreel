@@ -1,240 +1,240 @@
 {
- "编号": "G3",
- "名": "荒诞加码",
- "别名": [
-  "高度化",
+ "id": "G3",
+ "name": "Absurd Heightening",
+ "aliases": [
+  "Heightening (gaodu hua)",
   "heightening",
-  "游戏加码"
+  "Raising the game"
  ],
- "种类": "骨架",
- "一句话": "锁定场景的怪规则，每次以同逻辑更荒诞地执行。",
- "提出者": "即兴喜剧通行说法；UCB 手册（2013）",
- "推动": [
-  "节奏情绪",
-  "意外"
+ "kind": "skeleton",
+ "summary": "Lock in the scene's odd rule, and carry it out each time with the same logic but more absurdly.",
+ "originator": "Common improv-comedy usage; UCB manual (2013)",
+ "drivers": [
+  "rhythm-mood",
+  "surprise"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   300
  ],
- "类型标签": [
-  "喜剧"
+ "type_tags": [
+  "comedy"
  ],
- "类型已校": true,
- "常用": true,
- "适合类型": [
-  "即兴喜剧",
-  "素描喜剧",
-  "漫才",
-  "荒诞短视频"
+ "types_reviewed": true,
+ "common_uses": true,
+ "suits": [
+  "improv comedy",
+  "sketch comedy",
+  "manzai",
+  "absurd short video"
  ],
- "不适合": "人物或世界尚未落地的开场；没有“游戏规则”的随机发疯不会累积笑点。",
- "节奏走势": "越来越短",
- "首镜最长秒": 2.5,
- "节拍": [
+ "not_for": "An opening where the character or world has not yet landed; random craziness without a \"game rule\" accumulates no laughs.",
+ "rhythm_trend": "shortening",
+ "first_shot_max_seconds": 2.5,
+ "beats": [
   {
-   "名": "正常世界",
-   "位置": [
+   "name": "Normal World",
+   "position": [
     0,
     15
    ],
-   "作用": "先立一个正常的场面",
-   "例子": {
-    "片": "《鸟！鸟！鸟！》（For the Birds，2000）",
-    "发生了什么": "一只小鸟落在电线上，其他小鸟陆续挤来争位置。",
-    "出处网址": "https://en.wikipedia.org/wiki/For_the_Birds_(film)",
-    "核对": "新补"
+   "function": "Establish a normal scene first.",
+   "example": {
+    "film": "For the Birds (2000)",
+    "what_happens": "A small bird lands on a power line; other small birds crowd in one after another to fight for position.",
+    "source_url": "https://en.wikipedia.org/wiki/For_the_Birds_(film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "中景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
     ],
-    "运镜": "固定",
-    "进切法": "开场",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2.0,
      2.5
     ],
-    "停顿": false,
-    "音效": "日常环境声",
-    "AI易错": "背景细节无故怪异",
-    "AI绕法": "生5秒源片裁切；简化场景只留正常动作",
-    "为什么": "用可识别的日常动作立基准。",
-    "依据": "TikTok for Business：前三秒抓住观众"
+    "pause": false,
+    "sfx": "everyday ambient sound",
+    "ai_failure": "background details turn strange for no reason",
+    "ai_workaround": "generate a 5-second source clip and trim it; simplify the scene to normal action only",
+    "why": "A recognisable everyday action sets the baseline.",
+    "basis": "TikTok for Business: hook the viewer in the first three seconds"
    }
   },
   {
-   "名": "发现怪点",
-   "位置": [
+   "name": "First Anomaly",
+   "position": [
     15,
     30
    ],
-   "作用": "出现第一件不正常的事，有人认真对待它",
-   "例子": {
-    "片": "《鸟！鸟！鸟！》（For the Birds，2000）",
-    "发生了什么": "大鸟挥翅打招呼，小鸟们模仿它的叫声和羽毛取笑它。",
-    "出处网址": "https://en.wikipedia.org/wiki/For_the_Birds_(film)",
-    "核对": "新补"
+   "function": "The first abnormal thing appears, and someone takes it seriously.",
+   "example": {
+    "film": "For the Birds (2000)",
+    "what_happens": "The big bird waves a wing in greeting; the small birds mimic its call and feathers to mock it.",
+    "source_url": "https://en.wikipedia.org/wiki/For_the_Birds_(film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "推",
-    "进切法": "声音先入",
-    "音乐": "收",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "sound-leads",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.8,
      2.6
     ],
-    "停顿": false,
-    "音效": "首次怪声",
-    "AI易错": "怪点一闪而过",
-    "AI绕法": "生5秒源片裁切；怪物件单独生成",
-    "为什么": "让异常先被听到再被看见。",
-    "依据": "Adobe：J cut与L cut"
+    "pause": false,
+    "sfx": "first odd sound",
+    "ai_failure": "the anomaly flashes past",
+    "ai_workaround": "generate a 5-second source clip and trim it; generate the odd object separately",
+    "why": "Let the anomaly be heard before it is seen.",
+    "basis": "Adobe: J-cuts and L-cuts"
    }
   },
   {
-   "名": "同一逻辑再来",
-   "位置": [
+   "name": "Same Logic Again",
+   "position": [
     30,
     55
    ],
-   "作用": "按同一个怪逻辑再来一次，更过分",
-   "例子": {
-    "片": "《鸟！鸟！鸟！》（For the Birds，2000）",
-    "发生了什么": "大鸟挤上电线压弯电线，小鸟们仍对它叽喳抱怨。",
-    "出处网址": "https://en.wikipedia.org/wiki/For_the_Birds_(film)",
-    "核对": "新补"
+   "function": "Run the same odd logic once more, more excessively.",
+   "example": {
+    "film": "For the Birds (2000)",
+    "what_happens": "The big bird squeezes onto the line and bends it; the small birds still chatter complaints at it.",
+    "source_url": "https://en.wikipedia.org/wiki/For_the_Birds_(film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
     ],
-    "运镜": "固定",
-    "进切法": "匹配剪辑",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.4,
      2.1
     ],
-    "停顿": false,
-    "音效": "相同提示音",
-    "AI易错": "规则每次长得不一样",
-    "AI绕法": "生5秒源片裁切；锁同机位与单物件形状",
-    "为什么": "重复音画句式让观众学会怪规则。",
-    "依据": "Adobe：匹配剪辑"
+    "pause": false,
+    "sfx": "same cue sound",
+    "ai_failure": "the rule looks different each time",
+    "ai_workaround": "generate a 5-second source clip and trim it; lock the same camera position and the shape of the single object",
+    "why": "A repeated sound-image phrase teaches the audience the odd rule.",
+    "basis": "Adobe: match cuts"
    }
   },
   {
-   "名": "推到极端",
-   "位置": [
+   "name": "Push to the Extreme",
+   "position": [
     55,
     90
    ],
-   "作用": "推到这个逻辑能到的最远处",
-   "例子": {
-    "片": "《鸟！鸟！鸟！》（For the Birds，2000）",
-    "发生了什么": "小鸟们啄开大鸟抓线的脚趾，电线反弹把自己全弹飞。",
-    "出处网址": "https://en.wikipedia.org/wiki/For_the_Birds_(film)",
-    "核对": "新补"
+   "function": "Push the logic to the furthest point it can reach.",
+   "example": {
+    "film": "For the Birds (2000)",
+    "what_happens": "The small birds peck open the toes of the big bird gripping the line; the line snaps back and flings them all off.",
+    "source_url": "https://en.wikipedia.org/wiki/For_the_Birds_(film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "远景",
-     "全景"
+   "craft": {
+    "shot_size": [
+     "wide",
+     "full"
     ],
-    "运镜": "拉",
-    "进切法": "硬切",
-    "音乐": "推高",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "pull-out",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.0,
      1.7
     ],
-    "停顿": false,
-    "音效": "夸张机械轰鸣",
-    "AI易错": "人群和多人同框乱变",
-    "AI绕法": "生5秒源片裁切；用空场巨物替代群演",
-    "为什么": "把尺度推到超出人物控制。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "exaggerated mechanical roar",
+    "ai_failure": "crowds and multiple people in one frame morph chaotically",
+    "ai_workaround": "generate a 5-second source clip and trim it; use a huge object in an empty scene instead of extras",
+    "why": "Push the scale beyond the characters' control.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "收",
-   "位置": [
+   "name": "Close",
+   "position": [
     90,
     100
    ],
-   "作用": "打破或接受这个怪逻辑",
-   "例子": {
-    "片": "《鸟！鸟！鸟！》（For the Birds，2000）",
-    "发生了什么": "小鸟光着身子落地，大鸟笑着递叶子给其中一只遮羞。",
-    "出处网址": "https://en.wikipedia.org/wiki/For_the_Birds_(film)",
-    "核对": "新补"
+   "function": "Break or accept the odd logic.",
+   "example": {
+    "film": "For the Birds (2000)",
+    "what_happens": "The small birds land bare-bodied; the big bird laughs and hands a leaf to one of them to cover up.",
+    "source_url": "https://en.wikipedia.org/wiki/For_the_Birds_(film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium-close"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "骤停",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      0.8,
      1.4
     ],
-    "停顿": true,
-    "音效": "一声轻咳",
-    "AI易错": "反应脸不连贯",
-    "AI绕法": "生5秒源片裁切；定妆图截定格",
-    "为什么": "突然恢复平静，笑点落在认真接受上。",
-    "依据": "经验"
+    "pause": true,
+    "sfx": "a soft cough",
+    "ai_failure": "reaction faces are inconsistent",
+    "ai_workaround": "generate a 5-second source clip and trim it; take a freeze frame from the character reference image",
+    "why": "A sudden return to calm makes the laugh land on earnest acceptance.",
+    "basis": "rule of thumb"
    }
   }
  ],
- "节拍来源": "人工归纳",
- "短片怎么压": "60秒：正常世界、第一异常、两次同规则加码、最高点停；15秒：第一异常后直接给同逻辑的最大版本。绝不能删的是第一异常所定义的规则。",
- "常见用错": [
-  "每一拍另起炉灶",
-  "只加数量不加关系或后果",
-  "角色突然意识到荒诞而取消既定反应"
+ "beats_source": "manual synthesis",
+ "how_to_compress": "60 seconds: Normal World, First Anomaly, two rounds of heightening under the same rule, stop at the highest point; 15 seconds: right after the First Anomaly, go straight to the biggest version of the same logic. What must never be cut is the rule defined by the First Anomaly.",
+ "common_mistakes": [
+  "Starting a new game on every beat",
+  "Adding only quantity, not relations or consequences",
+  "A character suddenly realises the absurdity and drops the established reaction"
  ],
- "AI视频要注意": "多人同框的群体反应最易漂移。用单人反应镜头与关键物特写交替，保持环境与角色态度一致，靠剪辑实现递增。",
- "和谁像": "G2；G3的每一拍必须是同一喜剧游戏的变体，G2不必荒诞。",
- "出处": [
+ "ai_video_notes": "Group reactions with many people in one frame drift most easily. Alternate single-person reaction shots with close-ups of the key object, keep the environment and the characters' attitudes consistent, and build the escalation through editing.",
+ "related": "G2; every beat of G3 must be a variation of the same comedy game, while G2 need not be absurd.",
+ "sources": [
   {
-   "标题": "UCB Comedy Improvisation Manual (2013)",
-   "网址": "https://www.physicsofconnection.com/library/ucb-manual",
-   "核对过": true
+   "title": "UCB Comedy Improvisation Manual (2013)",
+   "url": "https://www.physicsofconnection.com/library/ucb-manual",
+   "checked": true
   },
   {
-   "标题": "Heightening | Concepts",
-   "网址": "https://improvarchive.org/learn-improv/concepts/heightening",
-   "核对过": true
+   "title": "Heightening | Concepts",
+   "url": "https://improvarchive.org/learn-improv/concepts/heightening",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "TikTok for Business：前三秒抓住观众",
-   "网址": "https://ads.tiktok.com/business/en/guides/video-advertising-guide"
+   "title": "TikTok for Business: hook the viewer in the first three seconds",
+   "url": "https://ads.tiktok.com/business/en/guides/video-advertising-guide"
   },
   {
-   "标题": "Adobe：J cut与L cut",
-   "网址": "https://helpx.adobe.com/premiere/desktop/edit-projects/trim-clips/perform-j-cuts-and-l-cuts.html"
+   "title": "Adobe: J-cuts and L-cuts",
+   "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/trim-clips/perform-j-cuts-and-l-cuts.html"
   },
   {
-   "标题": "Adobe：匹配剪辑",
-   "网址": "https://www.adobe.com/creativecloud/video/post-production/cuts-in-film.html"
+   "title": "Adobe: match cuts",
+   "url": "https://www.adobe.com/creativecloud/video/post-production/cuts-in-film.html"
   }
  ]
 }

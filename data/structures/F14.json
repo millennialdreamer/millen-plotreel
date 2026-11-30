@@ -1,175 +1,175 @@
 {
- "编号": "F14",
- "名": "清单体",
- "别名": [
-  "列表式结构",
+ "id": "F14",
+ "name": "Listicle",
+ "aliases": [
+  "List-style structure",
   "Listicle"
  ],
- "种类": "骨架",
- "一句话": "以明确数量或类别作目录，逐项给出信息，并用排序或总结形成收束。",
- "提出者": "通行说法",
- "推动": [
-  "节奏情绪",
-  "欲望"
+ "kind": "skeleton",
+ "summary": "Use a stated number or category as a table of contents, deliver information item by item, and close with a ranking or summary.",
+ "originator": "common usage",
+ "drivers": [
+  "rhythm-mood",
+  "desire"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   300
  ],
- "类型标签": [
-  "口播"
+ "type_tags": [
+  "voiceover"
  ],
- "类型已校": true,
- "适合类型": [
-  "技巧讲解",
-  "盘点推荐",
-  "步骤说明",
-  "避坑内容"
+ "types_reviewed": true,
+ "suits": [
+  "technique explainer",
+  "roundup and recommendations",
+  "step-by-step guide",
+  "pitfall-avoidance content"
  ],
- "不适合": "需要连续因果、人物弧光或沉浸情绪的剧情；分项会打断行动连续性。",
- "节奏走势": "均匀",
- "首镜最长秒": 3,
- "节拍": [
+ "not_for": "Stories that need continuous causality, a character arc or immersive emotion; itemising interrupts the continuity of action.",
+ "rhythm_trend": "even",
+ "first_shot_max_seconds": 3,
+ "beats": [
   {
-   "名": "提出清单主题与数量",
-   "位置": null,
-   "作用": "告诉观众将获得什么以及内容边界。",
-   "例子": {
-    "片": "《更好倾听的五种方法》（5 ways to listen better，2011）",
-    "发生了什么": "朱利安在台上宣布，要分享五个练习，帮助大家有意识地倾听。",
-    "出处网址": "https://rosetta.to/u/ted/5-ways-to-listen-better-julian-treasure-ted?t=368",
-    "核对": "新补"
+   "name": "State the List Topic and Count",
+   "position": null,
+   "function": "Tell the audience what they will get and where the content ends.",
+   "example": {
+    "film": "5 ways to listen better (2011)",
+    "what_happens": "Julian Treasure announces on stage that he will share five exercises to help people listen consciously.",
+    "source_url": "https://rosetta.to/u/ted/5-ways-to-listen-better-julian-treasure-ted?t=368",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium-close"
     ],
-    "运镜": "推",
-    "进切法": "开场",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": false,
-    "音效": "指节敲桌声",
-    "AI易错": "画面中文字数字出错",
-    "AI绕法": "同定妆图生成5–15秒干净口播，标题后期加",
-    "为什么": "开头报清收益和项数，观众马上知道观看回报。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "knuckles rapping on a table",
+    "ai_failure": "text and numbers in the frame come out wrong",
+    "ai_workaround": "same character reference image, generate a clean 5–15 s talking-to-camera clip; add titles in post",
+    "why": "State the benefit and the number of items at the start, so the audience knows the payoff at once.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "逐项展开",
-   "位置": null,
-   "作用": "每项提供一个独立信息或行动建议。",
-   "例子": {
-    "片": "《更好倾听的五种方法》（5 ways to listen better，2011）",
-    "发生了什么": "他依次讲静听三分钟、分辨各路声音，再播放烘干机声作示范。",
-    "出处网址": "https://rosetta.to/u/ted/5-ways-to-listen-better-julian-treasure-ted?t=368",
-    "核对": "新补"
+   "name": "Item by Item",
+   "position": null,
+   "function": "Each item supplies one independent piece of information or action tip.",
+   "example": {
+    "film": "5 ways to listen better (2011)",
+    "what_happens": "He goes through three minutes of silent listening and separating the different channels of sound, then plays the sound of a tumble dryer as a demonstration.",
+    "source_url": "https://rosetta.to/u/ted/5-ways-to-listen-better-julian-treasure-ted?t=368",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "铺",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": false,
-    "音效": "翻卡片声",
-    "AI易错": "多张卡片或文字结构变形",
-    "AI绕法": "同定妆图分项单拍5–15秒，文字后期加",
-    "为什么": "每项一镜一结论，方便快速吸收也方便剪辑替换。",
-    "依据": "Precise Tools in Film Studies"
+    "pause": false,
+    "sfx": "flipping cards",
+    "ai_failure": "multiple cards or the text structure warp",
+    "ai_workaround": "same character reference image, shoot each item as a separate 5–15 s clip; add text in post",
+    "why": "One shot and one conclusion per item: easy to absorb and easy to swap in editing.",
+    "basis": "Precise Tools in Film Studies"
    }
   },
   {
-   "名": "排序高点或重点项",
-   "位置": null,
-   "作用": "通过递进、最重要项或反差提高注意力。",
-   "例子": {
-    "片": "《更好倾听的五种方法》（5 ways to listen better，2011）",
-    "发生了什么": "讲到第四项，他点明这项可能最重要，建议主动切换聆听方式。",
-    "出处网址": "https://rosetta.to/u/ted/5-ways-to-listen-better-julian-treasure-ted?t=368",
-    "核对": "新补"
+   "name": "Ranked Peak or Key Item",
+   "position": null,
+   "function": "Raise attention through escalation, the most important item, or contrast.",
+   "example": {
+    "film": "5 ways to listen better (2011)",
+    "what_happens": "At the fourth item, he points out that this one may be the most important, and recommends consciously switching listening modes.",
+    "source_url": "https://rosetta.to/u/ted/5-ways-to-listen-better-julian-treasure-ted?t=368",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
     ],
-    "运镜": "推",
-    "进切法": "跳切",
-    "音乐": "推高",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "jump-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": true,
-    "音效": "低频重击",
-    "AI易错": "冲击动作中段跳切",
-    "AI绕法": "同定妆图拍5–15秒短条，运动连续用视频续写",
-    "为什么": "先稍停再加重重点，制造清单内部的注意力峰值。",
-    "依据": "Technique of Film Editing, Reissue of 2nd Edition"
+    "pause": true,
+    "sfx": "low-frequency thud",
+    "ai_failure": "jump cut in the middle of an impact action",
+    "ai_workaround": "same character reference image, shoot short 5–15 s clips; use video extend for continuous motion",
+    "why": "Pause briefly before stressing the key item, creating an attention peak inside the list.",
+    "basis": "Technique of Film Editing, Reissue of 2nd Edition"
    }
   },
   {
-   "名": "总结或行动提示",
-   "位置": null,
-   "作用": "压缩要点并给出下一步。",
-   "例子": {
-    "片": "《更好倾听的五种方法》（5 ways to listen better，2011）",
-    "发生了什么": "结尾他请观众彼此联系，一起推动学校把倾听当作技能来教。",
-    "出处网址": "https://rosetta.to/u/ted/5-ways-to-listen-better-julian-treasure-ted?t=368",
-    "核对": "新补"
+   "name": "Summary or Call to Action",
+   "position": null,
+   "function": "Compress the key points and give the next step.",
+   "example": {
+    "film": "5 ways to listen better (2011)",
+    "what_happens": "At the end he asks the audience to connect with one another and together push for schools to teach listening as a skill.",
+    "source_url": "https://rosetta.to/u/ted/5-ways-to-listen-better-julian-treasure-ted?t=368",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
     ],
-    "运镜": "拉",
-    "进切法": "声音先入",
-    "音乐": "收",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "pull-out",
+    "cut_in": "sound-leads",
+    "music": "out",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      3,
      6
     ],
-    "停顿": false,
-    "音效": "纸页合拢声",
-    "AI易错": "动作或口型续接不自然",
-    "AI绕法": "同定妆图拍5–15秒静止落幅，末帧续接",
-    "为什么": "把分散信息压成下一步行动，形成清楚收口。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "paper pages closing",
+    "ai_failure": "unnatural continuation of action or lip movement",
+    "ai_workaround": "same character reference image, shoot 5–15 s still end-frame clips; continue from the last frame",
+    "why": "Compress the scattered information into a next action, giving a clear close.",
+    "basis": "rule of thumb"
    }
   }
  ],
- "短片怎么压": "60秒挑三项，每项一句结论加一个例证；15秒只讲一至三项，删掉寒暄和重复解释，必须保留清晰主题。",
- "常见用错": [
-  "数量过多，每项都讲不透",
-  "各项重复或没有统一筛选标准",
-  "标题承诺的数量与实际不符"
+ "how_to_compress": "For 60 s, pick three items, each with a one-line conclusion plus one example. For 15 s, cover only one to three items, drop the pleasantries and repeated explanation, and keep a clear topic.",
+ "common_mistakes": [
+  "Too many items, so none is explained properly",
+  "Items overlap or lack a common selection criterion",
+  "The number promised in the title does not match the actual count"
  ],
- "AI视频要注意": "每项用独立镜头或编号字幕，减少多人同框；保持相同版式和主体锚点，避免生成镜头承担多个步骤。",
- "和谁像": "像教程步骤体，清单体各项可并列，步骤体则通常必须按顺序执行。",
- "制作依据": [
+ "ai_video_notes": "Give each item its own shot or numbered caption and reduce multi-person frames; keep the same layout and subject anchor, and avoid having a generated shot carry several steps.",
+ "related": "Like the tutorial step structure: the items of a listicle can be parallel, while steps usually must be carried out in order.",
+ "craft_sources": [
   {
-   "标题": "Precise Tools in Film Studies",
-   "网址": "https://cinemetrics.uchicago.edu/article/5dcb488e-0f5c-4a5c-824b-a052518861ba"
+   "title": "Precise Tools in Film Studies",
+   "url": "https://cinemetrics.uchicago.edu/article/5dcb488e-0f5c-4a5c-824b-a052518861ba"
   },
   {
-   "标题": "Technique of Film Editing, Reissue of 2nd Edition",
-   "网址": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf"
+   "title": "Technique of Film Editing, Reissue of 2nd Edition",
+   "url": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf"
   }
  ]
 }

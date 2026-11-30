@@ -1,139 +1,139 @@
 {
- "编号": "N20",
- "名": "落语枕—本题—落",
- "别名": [
-  "引谈、故事与收尾"
+ "id": "N20",
+ "name": "Rakugo Makura–Hondai–Ochi (prologue, main story, punchline)",
+ "aliases": [
+  "Introduction, story and closing"
  ],
- "种类": "骨架",
- "一句话": "先调适听众，再讲故事，以落句收束",
- "提出者": "通行说法；日本落语在江户时代形成并持续演变",
- "推动": [
-  "节奏情绪",
-  "意外"
+ "kind": "skeleton",
+ "summary": "First tune the audience, then tell the story, and close with the ochi line.",
+ "originator": "Common usage; Japanese rakugo took shape in the Edo period and has kept evolving",
+ "drivers": [
+  "rhythm-mood",
+  "surprise"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   5400
  ],
- "类型标签": [
-  "戏",
-  "喜剧"
+ "type_tags": [
+  "drama",
+  "comedy"
  ],
- "适合类型": [
-  "口述喜剧",
-  "独角戏",
-  "角色模仿"
+ "suits": [
+  "oral comedy",
+  "solo performance",
+  "character impersonation"
  ],
- "不适合": "复杂事件需要频繁换景时，一人多角的口述形式可能增加理解成本。",
- "节奏走势": "先长后短",
- "首镜最长秒": 3,
- "节拍": [
+ "not_for": "When a complex event needs frequent changes of scene, the one-performer, many-roles oral form may raise the cost of comprehension.",
+ "rhythm_trend": "long-then-short",
+ "first_shot_max_seconds": 3,
+ "beats": [
   {
-   "名": "枕",
-   "位置": null,
-   "作用": "用闲谈或小故事解除距离，试探听众并解释必要语义。",
-   "例子": null,
-   "制作": {
-    "景别": [
-     "中景",
-     "近景"
+   "name": "Makura (prologue)",
+   "position": null,
+   "function": "Use casual chat or a small story to close the distance, probe the audience and explain necessary terms.",
+   "example": null,
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
     ],
-    "运镜": "固定",
-    "进切法": "开场",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      4,
      7
     ],
-    "停顿": false,
-    "音效": "观众轻笑",
-    "AI易错": "口型抖动、扇子形状变化",
-    "AI绕法": "单人对镜讲述；扇子单独入镜，锁定道具形状",
-    "为什么": "先以亲近闲谈建立信任和共同语境。",
-    "依据": "Keio Times：落语的枕—本题—落结构"
+    "pause": false,
+    "sfx": "audience chuckling softly",
+    "ai_failure": "Lip-sync jitter, the fan's shape changes",
+    "ai_workaround": "One person speaking to camera; the fan enters frame on its own, locking the prop's shape",
+    "why": "Build trust and shared context first through friendly chat.",
+    "basis": "Keio Times: the makura–hondai–ochi structure of rakugo"
    }
   },
   {
-   "名": "本题",
-   "位置": null,
-   "作用": "进入正式故事，靠角色言行推进。",
-   "例子": null,
-   "制作": {
-    "景别": [
-     "全景",
-     "近景"
+   "name": "Hondai (main story)",
+   "position": null,
+   "function": "Enter the actual story, advancing through the characters' words and actions.",
+   "example": null,
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
     ],
-    "运镜": "推",
-    "进切法": "声音先入",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "sound-leads",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": false,
-    "音效": "木屐踏地",
-    "AI易错": "一镜多角色导致脸与服饰串换",
-    "AI绕法": "单人定妆图，每角色分独立镜头；用视线剪接",
-    "为什么": "把听众带进故事世界，以言行推动情境变化。",
-    "依据": "剑桥大学出版社《The Comic Storytelling of Western Japan》节选"
+    "pause": false,
+    "sfx": "wooden clogs on the ground",
+    "ai_failure": "Several characters in one shot cause faces and costumes to swap",
+    "ai_workaround": "One costume-reference image per person, each character in separate shots; cut on eyelines",
+    "why": "Bring the audience into the story world and move the situation along through speech and action.",
+    "basis": "Excerpt from The Comic Storytelling of Western Japan, Cambridge University Press"
    }
   },
   {
-   "名": "落／下",
-   "位置": null,
-   "作用": "以巧语或认知转向结束；原传统也存在不依通常落句收尾的例外。",
-   "例子": null,
-   "制作": {
-    "景别": [
-     "特写",
-     "大特写"
+   "name": "Ochi / Sage (punchline)",
+   "position": null,
+   "function": "End with a clever turn of phrase or a shift in understanding; the original tradition also has exceptions that do not close with the usual ochi line.",
+   "example": null,
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "extreme-close-up"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "骤停",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1,
      2
     ],
-    "停顿": true,
-    "音效": "扇骨啪地合拢",
-    "AI易错": "表情夸张失真或落点提前泄露",
-    "AI绕法": "反应只做微表情，落句同期声后置；定格落幅",
-    "为什么": "用认知翻转和短促落句完成笑点或余味。",
-    "依据": "Keio Times：落语的枕—本题—落结构"
+    "pause": true,
+    "sfx": "fan ribs snapping shut",
+    "ai_failure": "Exaggerated expressions distort, or the landing point is given away early",
+    "ai_workaround": "Reaction only as micro-expression, with the ochi line's sync sound added later; freeze the final frame",
+    "why": "Use a cognitive flip and a short ochi line to complete the laugh or the aftertaste.",
+    "basis": "Keio Times: the makura–hondai–ochi structure of rakugo"
    }
   }
  ],
- "短片怎么压": "60秒：枕兼作故事环境说明，本题只留一轮误解；15秒：枕压成半句，本题与落各一动作。绝不能删使落句可理解的语言前提；可删寒暄。",
- "常见用错": [
-  "枕比故事还长",
-  "落句需要事后解释",
-  "误以为所有演目都是同类笑话"
+ "how_to_compress": "60 seconds: let Makura double as the story's setting, and keep only one round of misunderstanding in Hondai; 15 seconds: squeeze Makura to half a sentence, with one action each for Hondai and Ochi. Never cut the linguistic premise that makes the ochi line understandable; the greetings can go.",
+ "common_mistakes": [
+  "The makura is longer than the story",
+  "The ochi line needs explaining afterwards",
+  "Assuming every piece is the same kind of joke"
  ],
- "AI视频要注意": "一人分饰多角时容易换脸。用同一人物的左右视线、声线与稳定标记区分角色，分镜拍摄，配音后期完成。",
- "和谁像": "像铺垫—笑点，但枕承担当场调适听众、解释旧词与导入演目的功能，不只是笑点的因果铺垫。",
- "出处": [
+ "ai_video_notes": "Faces tend to swap when one performer plays several roles. Tell the roles apart by the same person's left/right eyelines, voice and stable markers, shoot in separate shots, and finish the dubbing in post.",
+ "related": "Resembles Setup–Punchline, but the makura serves to tune the audience on the spot, explain old words and lead into the piece, not just to set up the laugh causally.",
+ "sources": [
   {
-   "标题": "落语的特点：枕、本题与收尾（芸の特徴：マクラ＋本題＋サゲで構成），日本艺术文化振兴会",
-   "网址": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/tokucyo1.html",
-   "核对过": true
+   "title": "Characteristics of rakugo: makura, hondai and sage (芸の特徴: マクラ＋本題＋サゲで構成), Japan Arts Council",
+   "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/tokucyo1.html",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "Keio Times：落语的枕—本题—落结构",
-   "网址": "https://www.keio.ac.jp/en/keiotimes/1-2/"
+   "title": "Keio Times: the makura–hondai–ochi structure of rakugo",
+   "url": "https://www.keio.ac.jp/en/keiotimes/1-2/"
   },
   {
-   "标题": "剑桥大学出版社《The Comic Storytelling of Western Japan》节选",
-   "网址": "https://assets.cambridge.org/97811088/31505/excerpt/9781108831505_excerpt.pdf"
+   "title": "Excerpt from The Comic Storytelling of Western Japan, Cambridge University Press",
+   "url": "https://assets.cambridge.org/97811088/31505/excerpt/9781108831505_excerpt.pdf"
   },
   {
-   "标题": "Karel Reisz、Gavin Millar《The Technique of Film Editing》",
-   "网址": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf"
+   "title": "Karel Reisz, Gavin Millar, The Technique of Film Editing",
+   "url": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf"
   }
  ]
 }

@@ -1,43 +1,43 @@
 {
- "编号": "N61",
- "名": "麦基故事三角",
- "别名": [
-  "大情节、小情节与反情节"
+ "id": "N61",
+ "name": "McKee's Story Triangle",
+ "aliases": [
+  "Archplot, Miniplot and Antiplot"
  ],
- "种类": "原型",
- "一句话": "先选因果与闭合程度，再在大、小、反情节间定位",
- "提出者": "罗伯特·麦基（Robert McKee）；1997年《故事》第二章“结构图谱”",
- "推动": [
-  "冲突",
-  "节奏情绪"
+ "kind": "archetype",
+ "summary": "First choose causality and degree of closure, then position between archplot, miniplot and antiplot.",
+ "originator": "Robert McKee; Story (1997), Chapter 2 “The Structure Spectrum”",
+ "drivers": [
+  "conflict",
+  "rhythm-mood"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   21600
  ],
- "类型标签": [
-  "戏",
-  "意识流"
+ "type_tags": [
+  "drama",
+  "stream"
  ],
- "适合类型": [
-  "商业情节片",
-  "极简人物片",
-  "反结构实验"
+ "suits": [
+  "commercial plot film",
+  "minimalist character piece",
+  "anti-structure experiment"
  ],
- "不适合": "三角是连续谱，不能据此断言所有作品只能装进三个互斥盒子。",
- "短片怎么压": "60秒：大情节留完整行动因果，小情节集中一个内在变化，反情节建立后打破一条可辨规则；15秒：只选一个角度。绝不能删所选设计与观看承诺的一致性。",
- "常见用错": [
-  "把小情节当没情节",
-  "把反情节当逻辑错误免责牌",
-  "混同三种设计与人物三种变化弧"
+ "not_for": "The triangle is a continuous spectrum; it cannot be used to claim that every work fits only into three mutually exclusive boxes.",
+ "how_to_compress": "60 seconds: archplot keeps the full causal chain of action, miniplot concentrates on one inner change, antiplot builds and then breaks one recognisable rule; 15 seconds: choose only one angle. Never cut the consistency between the chosen design and the promise made to the viewer.",
+ "common_mistakes": [
+  "Treating miniplot as no plot",
+  "Treating antiplot as a licence for logic errors",
+  "Confusing the three designs with the three character-change arcs"
  ],
- "AI视频要注意": "反情节最易让模型的随机错误冒充艺术破格。先锁定稳定视觉规则，再有意识只破一项；大情节则优先检查动作因果连续。",
- "和谁像": "像三种弧线（B1），但本项分类的是因果、时间、现实一致性、结局与主角配置，不是人物正向、负向或平直变化。",
- "出处": [
+ "ai_video_notes": "Antiplot is the likeliest to let a model's random errors pass as artistic rule-breaking. Lock a stable visual rule first, then deliberately break only one; for archplot, check first that the causality of action stays continuous.",
+ "related": "Like the Three Arcs (B1), but this item classifies causality, time, consistency of reality, ending and protagonist configuration, not positive, negative or flat character change.",
+ "sources": [
   {
-   "标题": "《故事：材质、结构、风格与银幕剧作的原理》（Story: Substance, Structure, Style, and the Principles of Screenwriting），第二章“结构图谱”，1997",
-   "网址": "https://static1.squarespace.com/static/5af1145d697a987d247c2773/t/5f134b8555e4ba6ef215f38a/1595100062763/Story-%2BStyle,%2BStructure,%2BSubstance,%2Band%2Bthe%2BPrinciples%2Bof%2BScreenwriting%2Bby%2BRobert%2BMcKee.pdf",
-   "核对过": true
+   "title": "Story: Substance, Structure, Style, and the Principles of Screenwriting, Chapter 2 “The Structure Spectrum”, 1997",
+   "url": "https://static1.squarespace.com/static/5af1145d697a987d247c2773/t/5f134b8555e4ba6ef215f38a/1595100062763/Story-%2BStyle,%2BStructure,%2BSubstance,%2Band%2Bthe%2BPrinciples%2Bof%2BScreenwriting%2Bby%2BRobert%2BMcKee.pdf",
+   "checked": true
   }
  ]
 }

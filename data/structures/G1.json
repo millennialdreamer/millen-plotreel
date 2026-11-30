@@ -1,166 +1,166 @@
 {
- "编号": "G1",
- "名": "铺垫—笑点",
- "别名": [
+ "id": "G1",
+ "name": "Setup—Punchline",
+ "aliases": [
   "setup—punchline",
-  "设定—包袱"
+  "Setup—baofu (设定—包袱; baofu, 'bundle', is the gag)"
  ],
- "种类": "骨架",
- "一句话": "先建立预期，再用意外信息打破它。",
- "提出者": "通行说法",
- "推动": [
-  "意外",
-  "节奏情绪"
+ "kind": "skeleton",
+ "summary": "First build an expectation, then break it with unexpected information.",
+ "originator": "Common usage",
+ "drivers": [
+  "surprise",
+  "rhythm-mood"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   3,
   30
  ],
- "类型标签": [
-  "喜剧"
+ "type_tags": [
+  "comedy"
  ],
- "类型已校": true,
- "常用": true,
- "适合类型": [
-  "短喜剧",
-  "漫才",
-  "脱口秀",
-  "喜剧场景"
+ "types_reviewed": true,
+ "common_uses": true,
+ "suits": [
+  "short comedy",
+  "manzai",
+  "stand-up comedy",
+  "comedy scene"
  ],
- "不适合": "信息尚未被观众理解的复杂剧情；预期未建立就无法翻转。",
- "不能删": [
-  "笑点"
+ "not_for": "Complex plots whose information the audience has not yet understood; without an established expectation there is nothing to flip.",
+ "must_keep": [
+  "Punchline"
  ],
- "节奏走势": "先长后短",
- "首镜最长秒": 3,
- "节拍": [
+ "rhythm_trend": "long-then-short",
+ "first_shot_max_seconds": 3,
+ "beats": [
   {
-   "名": "铺垫",
-   "位置": [
+   "name": "Setup",
+   "position": [
     0,
     65
    ],
-   "作用": "让观众往一个方向想",
-   "例子": {
-    "片": "《鸟！鸟！鸟！》（For the Birds，2000）",
-    "发生了什么": "两只小鸟啄倒挂在电线上的大鸟脚趾，想把它赶下去。",
-    "出处网址": "https://en.wikipedia.org/wiki/For_the_Birds_(film)",
-    "核对": "新补"
+   "function": "Make the audience think in one direction.",
+   "example": {
+    "film": "For the Birds (2000)",
+    "what_happens": "Two small birds peck at the toes of a big bird hanging from a wire, trying to push it off.",
+    "source_url": "https://en.wikipedia.org/wiki/For_the_Birds_(film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
     ],
-    "运镜": "推",
-    "进切法": "开场",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": false,
-    "音效": "轻微衣料摩擦",
-    "AI易错": "铺垫信息过满，表演不自然",
-    "AI绕法": "同定妆图拍5–15秒单人动作，留剪辑点",
-    "为什么": "给足观众预测方向的线索，反转才有落差。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "faint fabric rustle",
+    "ai_failure": "Setup carries too much information; performance unnatural",
+    "ai_workaround": "Shoot a 5–15 s single-character action with the same character reference image, leaving edit points",
+    "why": "Give the audience enough clues to predict a direction, so the flip has a drop.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "笑点",
-   "位置": [
+   "name": "Punchline",
+   "position": [
     65,
     90
    ],
-   "作用": "把预期拧到另一边",
-   "例子": {
-    "片": "《鸟！鸟！鸟！》（For the Birds，2000）",
-    "发生了什么": "大鸟松脚，电线反把小鸟们弹上天，它们掉光羽毛落地。",
-    "出处网址": "https://en.wikipedia.org/wiki/For_the_Birds_(film)",
-    "核对": "新补"
+   "function": "Twist the expectation to the other side.",
+   "example": {
+    "film": "For the Birds (2000)",
+    "what_happens": "The big bird lets go; the wire instead flings the small birds into the air, and they fall to the ground having lost all their feathers.",
+    "source_url": "https://en.wikipedia.org/wiki/For_the_Birds_(film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "骤停",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      1,
      2
     ],
-    "停顿": false,
-    "音效": "物件轻响",
-    "AI易错": "关键包袱物体变形或多出文字",
-    "AI绕法": "拍5–15秒单个物件，静止落幅末帧续接",
-    "为什么": "突然给出相反信息，用短促反差兑现笑点。",
-    "依据": "IN THE BLINK OF AN EYE — THE RULE OF SIX"
+    "pause": false,
+    "sfx": "soft object sound",
+    "ai_failure": "Key gag object deforms or gains extra text",
+    "ai_workaround": "Shoot a 5–15 s single object; continue from the end frame of a still landing",
+    "why": "Suddenly give the opposite information; deliver the laugh through a brief contrast.",
+    "basis": "In the Blink of an Eye: The Rule of Six"
    }
   },
   {
-   "名": "反应",
-   "位置": [
+   "name": "Reaction",
+   "position": [
     90,
     100
    ],
-   "作用": "留一拍给人物或观众反应",
-   "例子": {
-    "片": "《鸟！鸟！鸟！》（For the Birds，2000）",
-    "发生了什么": "大鸟看着光秃秃的小鸟哈哈笑，小鸟们赶紧躲到它身后。",
-    "出处网址": "https://en.wikipedia.org/wiki/For_the_Birds_(film)",
-    "核对": "新补"
+   "function": "Leave a beat for the character's or the audience's reaction.",
+   "example": {
+    "film": "For the Birds (2000)",
+    "what_happens": "The big bird looks at the bald small birds and laughs; the small birds hurry to hide behind it.",
+    "source_url": "https://en.wikipedia.org/wiki/For_the_Birds_(film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "无",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "none",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": true,
-    "音效": "憋笑气声",
-    "AI易错": "笑容过度或表情跳变",
-    "AI绕法": "同定妆图拍5–15秒单人静止反应",
-    "为什么": "留出反应空隙，让观众自己补完并笑出来。",
-    "依据": "Technique of Film Editing, Reissue of 2nd Edition"
+    "pause": true,
+    "sfx": "suppressed-laugh breath",
+    "ai_failure": "Smile overdone or expression jumps",
+    "ai_workaround": "Shoot a 5–15 s still single-character reaction with the same character reference image",
+    "why": "Leave a gap for the reaction so the audience fills in the rest and laughs.",
+    "basis": "Technique of Film Editing, Reissue of 2nd Edition"
    }
   }
  ],
- "节拍来源": "人工归纳",
- "短片怎么压": "60秒：一条清楚前提、一次误导、一次包袱；15秒：合并前提和误导为一个镜头，包袱留到最后一词或最后一画面。绝不能删的是可被观众接住的预期。",
- "常见用错": [
-  "铺垫塞进无关信息",
-  "包袱只是随机怪话而非改写前提",
-  "太早泄露关键反转"
+ "beats_source": "Compiled by hand",
+ "how_to_compress": "60 s: one clear premise, one misdirection, one punchline; 15 s: merge premise and misdirection into one shot and keep the punchline for the last word or last picture. What must never be cut is the expectation the audience can catch.",
+ "common_mistakes": [
+  "Stuffing the setup with irrelevant information",
+  "The punchline is just a random odd remark rather than a rewriting of the premise",
+  "Giving away the key twist too early"
  ],
- "AI视频要注意": "最易栽在包袱镜头：模型提前露出反转线索。将铺垫与揭示拆成两条生成，前段提示明确排除该线索，到剪辑点才揭示。",
- "和谁像": "G2；G1是单次“预期—打破”的笑话单位，G2是连续加压后的剧情反向。",
- "出处": [
+ "ai_video_notes": "Most likely to fail on the punchline shot: the model shows the twist clue too early. Split the setup and the reveal into two generations, explicitly exclude that clue in the first prompt, and reveal it only at the edit point.",
+ "related": "G2; G1 is a joke unit of a single 'expectation, then break', while G2 is a plot reversal after continuous escalation.",
+ "sources": [
   {
-   "标题": "Stand-Up Comedy Glossary: Terms Every Comic Uses",
-   "网址": "https://stand.app/en/glossary",
-   "核对过": true
+   "title": "Stand-Up Comedy Glossary: Terms Every Comic Uses",
+   "url": "https://stand.app/en/glossary",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "IN THE BLINK OF AN EYE — THE RULE OF SIX",
-   "网址": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+   "title": "In the Blink of an Eye: The Rule of Six",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
   },
   {
-   "标题": "Technique of Film Editing, Reissue of 2nd Edition",
-   "网址": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf"
+   "title": "Technique of Film Editing, Reissue of 2nd Edition",
+   "url": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf"
   }
  ]
 }

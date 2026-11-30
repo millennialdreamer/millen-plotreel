@@ -1,0 +1,152 @@
+{
+ "id": "N35",
+ "name": "预告片三段承诺结构",
+ "aliases": [
+  "人物建立—冲突引入—赌注升级与结局诱饵"
+ ],
+ "kind": "skeleton",
+ "summary": "建立人物、引冲突、升赌注并悬置最终答案",
+ "originator": "通行说法；商业预告剪辑传统；本次核对2020年制片教学站说明",
+ "drivers": [
+  "desire",
+  "rhythm-mood"
+ ],
+ "length_range_seconds": [
+  15,
+  240
+ ],
+ "type_tags": [
+  "drama"
+ ],
+ "suits": [
+  "电影预告",
+  "项目推介"
+ ],
+ "not_for": "需要完整解决故事的独立短片不宜照搬，因为第三段通常只承诺高潮。",
+ "rhythm_trend": "shortening",
+ "first_shot_max_seconds": 3,
+ "beats": [
+  {
+   "name": "建立人物",
+   "position": null,
+   "function": "提供认同对象和可理解世界。",
+   "example": {
+    "film": "《星际穿越》（Interstellar，2014）",
+    "what_happens": "正式预告片以库珀与孩子的相处建立父亲身份。",
+    "source_url": "https://www.cbsnews.com/news/interstellar-debuts-new-trailer/",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "follow",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "主角急促脚步",
+    "ai_failure": "主角跨镜换脸、背景路人或招牌乱生",
+    "ai_workaround": "固定定妆图，各生5秒后裁，禁路人与文字",
+    "why": "0—16秒首镜3秒内显欲望，再跟行动接反应，简短旋律让观众认人。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "引入冲突或复杂化",
+   "position": null,
+   "function": "让观众知道故事值得关注的主要问题。",
+   "example": {
+    "film": "《星际穿越》（Interstellar，2014）",
+    "what_happens": "正式预告片展示沙尘和燃烧的庄稼，揭示地球饥荒危机。",
+    "source_url": "https://time.com/103185/interstellar-trailer/",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": true,
+    "sfx": "门闩撞击",
+    "ai_failure": "冲突双方同框串脸、推门抓握造成坏手",
+    "ai_workaround": "双方各生5秒反打，推门拆成前后态",
+    "why": "16—36秒静半拍、撤乐，威胁声先入0.4秒接受阻末落门框，让问题明确。",
+    "basis": "奥多比《把声音先入和声音延续剪辑加入制作工具箱》"
+   }
+  },
+  {
+   "name": "提高赌注并预示结局",
+   "position": null,
+   "function": "展示更大阻力与高潮片段，留下答案而非完整解答。",
+   "example": {
+    "film": "《星际穿越》（Interstellar，2014）",
+    "what_happens": "正式预告片展示飞船进入土星环，提出拯救人类的远征，未揭成败。",
+    "source_url": "https://www.space.com/25915-interstellar-film-trailer-video.html",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "wide",
+     "close-up"
+    ],
+    "camera": "handheld",
+    "cut_in": "match-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     0.6,
+     1.5
+    ],
+    "pause": false,
+    "sfx": "逼近的撞击",
+    "ai_failure": "随机内切、群众增生、片名题字变乱码",
+    "ai_workaround": "单镜各生5秒后快剪，空城代人群、字后贴",
+    "why": "36—60秒门框同位切危险地，鼓点由弱转强逐密，答案出现前切黑制造悬念。",
+    "basis": "奥多比《掌握匹配剪辑以创造转场》"
+   }
+  }
+ ],
+ "how_to_compress": "60秒：人物设定一句，冲突一次，升级三镜，留问题；15秒：人物与冲突合镜，升赌注后切片名。绝不能删清楚的核心冲突；配角与支线可全删。",
+ "common_mistakes": [
+  "把全片剧情按顺序浓缩",
+  "把真正结局也交代完",
+  "只有快切没有核心问题"
+ ],
+ "ai_video_notes": "升级蒙太奇最易把各段人物生成为不同人。统一参考，再分别生成短动作；通过音轨加速组织，避免每镜都出现多人对抗。",
+ "related": "像三幕式，但第三段的职责是诱发观看、悬置答案，不是解决全片冲突；因此是预告媒介的功能变体。",
+ "sources": [
+  {
+   "title": "如何制作吸引观众的电影预告片（How to Make a Movie Trailer that Grabs Attention）",
+   "url": "https://www.studiobinder.com/blog/how-to-make-a-movie-trailer/",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "斯蒂芬·加勒特《第一印象的艺术：如何剪电影预告片》（原文转载）",
+   "url": "https://lah.elearningontario.ca/CMS/public/exported_courses/ENG2D/exported/ENG2DU03/ENG2DU03/ENG2DU03A04/_teacher/filmmakermagazine.pdf"
+  },
+  {
+   "title": "奥多比《掌握匹配剪辑以创造转场》",
+   "url": "https://www.adobe.com/uk/creativecloud/video/discover/match-cut.html"
+  },
+  {
+   "title": "奥多比《把声音先入和声音延续剪辑加入制作工具箱》",
+   "url": "https://www.adobe.com/uk/creativecloud/video/discover/j-cut-and-l-cut.html"
+  }
+ ]
+}

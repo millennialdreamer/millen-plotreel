@@ -1,0 +1,410 @@
+{
+ "id": "N1",
+ "name": "豪格六阶段与五转折点",
+ "aliases": [
+  "外部目标六阶段"
+ ],
+ "kind": "skeleton",
+ "summary": "用六阶段和五个转折定位可见目标",
+ "originator": "迈克尔·豪格（Michael Hauge）；1988年《卖座电影剧本写作》（Writing Screenplays That Sell）及后续教学",
+ "drivers": [
+  "desire",
+  "conflict"
+ ],
+ "length_range_seconds": [
+  60,
+  10800
+ ],
+ "type_tags": [
+  "drama"
+ ],
+ "suits": [
+  "商业剧情片",
+  "励志",
+  "爱情"
+ ],
+ "not_for": "缺少可见终点的散文作品不宜强套；本文件片长范围、压缩法与AI提示均为本次应用建议，不是出处规定。",
+ "rhythm_trend": "free",
+ "first_shot_max_seconds": 2.5,
+ "beats": [
+  {
+   "name": "铺设",
+   "position": [
+    0,
+    10
+   ],
+   "function": "建立共情与日常处境。",
+   "example": {
+    "film": "《永不妥协》（Erin Brockovich，2000）",
+    "what_happens": "失业的单亲母亲艾琳求职受挫，车祸官司也败诉。",
+    "source_url": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "none",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2.0,
+     2.5
+    ],
+    "pause": false,
+    "sfx": "日常工作声",
+    "ai_failure": "人物初始外貌不稳",
+    "ai_workaround": "生5秒源片裁切；定妆图单人拍熟悉动作",
+    "why": "前两秒用可共情的麻烦抓人。",
+    "basis": "TikTok for Business：前三秒抓住观众"
+   }
+  },
+  {
+   "name": "机会",
+   "position": null,
+   "function": "打开新欲望。",
+   "example": {
+    "film": "《永不妥协》（Erin Brockovich，2000）",
+    "what_happens": "艾琳到律所质问埃德，并要求他给自己一份工作。",
+    "source_url": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "sound-leads",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.8,
+     2.7
+    ],
+    "pause": false,
+    "sfx": "机会提示声",
+    "ai_failure": "机会信息文字乱码",
+    "ai_workaround": "生5秒源片裁切；拍物件反应，字后期加",
+    "why": "在约一成处让新欲望可见。",
+    "basis": "豪格：六阶段与五个转折点"
+   }
+  },
+  {
+   "name": "新情况",
+   "position": [
+    10,
+    25
+   ],
+   "function": "让观众随主人公熟悉新环境。",
+   "example": {
+    "film": "《永不妥协》（Erin Brockovich，2000）",
+    "what_happens": "她查房地产文件，发现欣克利居民档案中夹有医疗材料。",
+    "source_url": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
+    ],
+    "camera": "track",
+    "cut_in": "dissolve",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2.5,
+     4.0
+    ],
+    "pause": false,
+    "sfx": "陌生空间底噪",
+    "ai_failure": "新场景空间漂移",
+    "ai_workaround": "生5秒源片裁切；空景后单人入画",
+    "why": "给观众一口气理解新环境。",
+    "basis": "豪格：六阶段与五个转折点"
+   }
+  },
+  {
+   "name": "改变计划",
+   "position": null,
+   "function": "将欲望变为可判胜负的目标。",
+   "example": {
+    "film": "《永不妥协》（Erin Brockovich，2000）",
+    "what_happens": "她查出六价铬污染，埃德看见证据后让她继续负责案件。",
+    "source_url": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2.0,
+     3.0
+    ],
+    "pause": true,
+    "sfx": "落笔声",
+    "ai_failure": "写下目标时字乱码",
+    "ai_workaround": "生5秒源片裁切；拍目标物，目标字后期加",
+    "why": "约四分之一处明确可判胜负的终点。",
+    "basis": "豪格：六阶段与五个转折点"
+   }
+  },
+  {
+   "name": "进展",
+   "position": [
+    25,
+    50
+   ],
+   "function": "以阶段性成果建立希望。",
+   "example": {
+    "film": "《永不妥协》（Erin Brockovich，2000）",
+    "what_happens": "艾琳逐户走访欣克利居民，取得信任并扩大原告群体。",
+    "source_url": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.5,
+     2.4
+    ],
+    "pause": false,
+    "sfx": "连续完成提示声",
+    "ai_failure": "进度道具每条变样",
+    "ai_workaround": "生5秒源片裁切；固定同道具和同构图分条生成",
+    "why": "一连串可见成果抬高希望。",
+    "basis": "豪格：六阶段与五个转折点"
+   }
+  },
+  {
+   "name": "不归点",
+   "position": null,
+   "function": "让退出的代价骤增。",
+   "example": {
+    "film": "《永不妥协》（Erin Brockovich，2000）",
+    "what_happens": "埃德改为约束性仲裁，艾琳回镇说服634名原告同意。",
+    "source_url": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
+    "check_note": "改了：将“正式提起诉讼”改为片中明确的约束性仲裁与集体同意"
+   },
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2.0,
+     3.0
+    ],
+    "pause": true,
+    "sfx": "门在身后锁响",
+    "ai_failure": "跟拍中段自行跳切",
+    "ai_workaround": "生5秒源片裁切；定妆图新起跟拍并铺连续底噪",
+    "why": "约中点让退路真的消失。",
+    "basis": "豪格：六阶段与五个转折点"
+   }
+  },
+  {
+   "name": "复杂化与提高赌注",
+   "position": [
+    50,
+    75
+   ],
+   "function": "成功变难，损失变大。",
+   "example": {
+    "film": "《永不妥协》（Erin Brockovich，2000）",
+    "what_happens": "案件缺少总部知情证据，PG&E可借拖延和上诉压低赔偿。",
+    "source_url": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close"
+    ],
+    "camera": "handheld",
+    "cut_in": "jump-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.4,
+     2.2
+    ],
+    "pause": false,
+    "sfx": "障碍接连撞击",
+    "ai_failure": "障碍群像和手部乱",
+    "ai_workaround": "生5秒源片裁切；单人反应配独立障碍特写",
+    "why": "把阻碍与损失压到人物身上。",
+    "basis": "豪格：六阶段与五个转折点"
+   }
+  },
+  {
+   "name": "重大挫折",
+   "position": null,
+   "function": "使原胜利方案近乎失效。",
+   "example": {
+    "film": "《永不妥协》（Erin Brockovich，2000）",
+    "what_happens": "若找不到总部知情文件，原告只能获得受限赔偿。",
+    "source_url": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2.2,
+     3.2
+    ],
+    "pause": true,
+    "sfx": "失败一声闷响",
+    "ai_failure": "表情突然反转失真",
+    "ai_workaround": "生5秒源片裁切；定妆图生成失败后的静态脸",
+    "why": "约四分之三处让原方案归零。",
+    "basis": "豪格：六阶段与五个转折点"
+   }
+  },
+  {
+   "name": "最后冲刺",
+   "position": null,
+   "function": "起于75%，结束于90%—99%之间的高潮；终点浮动，位置留空。",
+   "example": {
+    "film": "《永不妥协》（Erin Brockovich，2000）",
+    "what_happens": "查尔斯·恩布里交出销毁文件留下的总部知情备忘录。",
+    "source_url": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "follow",
+    "cut_in": "sound-leads",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.2,
+     2.0
+    ],
+    "pause": false,
+    "sfx": "急促脚步声",
+    "ai_failure": "奔跑镜头中段自切",
+    "ai_workaround": "生5秒源片裁切；定妆图新起跟拍并铺连续底噪",
+    "why": "从挫折后持续推进，给高潮留浮动空间。",
+    "basis": "豪格：六阶段与五个转折点"
+   }
+  },
+  {
+   "name": "高潮",
+   "position": [
+    90,
+    99
+   ],
+   "function": "解决外部目标；位置表示出处允许的落点范围，不是持续时长。",
+   "example": {
+    "film": "《永不妥协》（Erin Brockovich，2000）",
+    "what_happens": "法官判PG&E支付3.33亿美元集体和解金。",
+    "source_url": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2.5,
+     4.0
+    ],
+    "pause": true,
+    "sfx": "目标达成声",
+    "ai_failure": "胜负动作含混",
+    "ai_workaround": "生5秒源片裁切；先拍结果特写再拍主角反应",
+    "why": "在约54至59秒用明确结果解决外部目标。",
+    "basis": "豪格：六阶段与五个转折点"
+   }
+  },
+  {
+   "name": "后果",
+   "position": null,
+   "function": "展示目标解决后的新生活；起点随高潮浮动。",
+   "example": {
+    "film": "《永不妥协》（Erin Brockovich，2000）",
+    "what_happens": "埃德把奖金支票交给艾琳，并把奖金提高到200万美元。",
+    "source_url": "https://en.wikipedia.org/wiki/Erin_Brockovich_(film)",
+    "check_note": "改了：删除剧情梗概未明确支持的“继续在律所工作”"
+   },
+   "craft": {
+    "shot_size": [
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "dissolve",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3.0,
+     5.0
+    ],
+    "pause": true,
+    "sfx": "新日常环境声",
+    "ai_failure": "人物新状态变脸",
+    "ai_workaround": "生5秒源片裁切；同定妆图只换场景与姿态",
+    "why": "高潮后随剩余时长看见新生活。",
+    "basis": "豪格：六阶段与五个转折点"
+   }
+  }
+ ],
+ "how_to_compress": "60秒：将机会、新情况、改计划合并，进展与不归点合并；15秒：保留目标、挫折、最后行动和结果。绝不能删可判胜负的目标；压缩后不再照搬长片比例。",
+ "common_mistakes": [
+  "把机会当成最终目标",
+  "机械卡秒忽略因果",
+  "高潮后没有结果"
+ ],
+ "ai_video_notes": "最后冲刺最容易塞入连续复杂动作。拆成三个5秒以内的独立镜头，用同一线索或服饰承接，结果用稳定特写呈现。",
+ "related": "像三幕式，但额外区分机会与25%目标确立，并给出五个具体转折落点；不是仅将三幕换名。",
+ "sources": [
+  {
+   "title": "故事结构：成功剧本的五个关键转折点（Story Structure: The 5 Key Turning Points of All Successful Screenplays）",
+   "url": "https://storymastery.com/screenplay-structure-five-key-turning-points-successful-scripts/",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "豪格：六阶段与五个转折点",
+   "url": "https://storymastery.com/screenplay-structure-five-key-turning-points-successful-scripts/"
+  },
+  {
+   "title": "默奇《眨眼之间》：剪辑六要素",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+  },
+  {
+   "title": "TikTok for Business：前三秒抓住观众",
+   "url": "https://ads.tiktok.com/business/en/guides/video-advertising-guide"
+  }
+ ]
+}

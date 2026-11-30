@@ -1,0 +1,190 @@
+{
+ "id": "G4",
+ "name": "漫才",
+ "aliases": [
+  "万才（漫才，manzai）",
+  "しゃべくり漫才",
+  "ボケ—ツッコミ"
+ ],
+ "kind": "skeleton",
+ "summary": "二人以偏离常识的发言和指出偏离的回应连续造笑。",
+ "originator": "日本演艺通行形式",
+ "drivers": [
+  "rhythm-mood",
+  "conflict"
+ ],
+ "length_range_seconds": [
+  30,
+  900
+ ],
+ "type_tags": [
+  "comedy"
+ ],
+ "suits": [
+  "双人对话喜剧",
+  "舞台短视频",
+  "配音喜剧"
+ ],
+ "not_for": "需要沉浸式写实或复杂动作调度的故事；形式要求观众迅速听懂两人的关系和语言。",
+ "rhythm_trend": "free",
+ "first_shot_max_seconds": 2.5,
+ "beats": [
+  {
+   "name": "つかみ（抓手）",
+   "position": null,
+   "function": "先给小笑，解除观众戒备并标明二人关系。",
+   "example": {
+    "film": "《玉米片》（コーンフレーク，2019年M-1漫才表演）",
+    "what_happens": "两人上场致谢，内海说收到了贝尔标志，多少都不嫌多。",
+    "source_url": "https://entamerush.jp/6280/",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "none",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.8,
+     2.5
+    ],
+    "pause": false,
+    "sfx": "现场轻笑",
+    "ai_failure": "双人同框脸变",
+    "ai_workaround": "生5秒源片裁切；两人分别拍固定单人机位",
+    "why": "用短反应确定谁偏离谁纠正。",
+    "basis": "《漫才をやさしく整理》：四段结构"
+   }
+  },
+  {
+   "name": "設定の提示（设定提示）",
+   "position": null,
+   "function": "用极短信息规定话题、地点或角色游戏。",
+   "example": {
+    "film": "《玉米片》（コーンフレーク，2019年M-1漫才表演）",
+    "what_happens": "驹场说母亲忘了最爱早餐的名字，内海答应帮忙猜。",
+    "source_url": "https://entamerush.jp/6280/",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "none",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2.4,
+     3.5
+    ],
+    "pause": false,
+    "sfx": "开口吸气声",
+    "ai_failure": "口型台词对不上",
+    "ai_workaround": "生5秒源片裁切；先录台词后拍无长口型镜头",
+    "why": "一句话给出共同话题，马上进入表演。",
+    "basis": "《漫才をやさしく整理》：四段结构"
+   }
+  },
+  {
+   "name": "展開（展开）",
+   "position": null,
+   "function": "让ボケ逐步偏离，ツッコミ替观众命名违和感。",
+   "example": {
+    "film": "《玉米片》（コーンフレーク，2019年M-1漫才表演）",
+    "what_happens": "驹场报出临终也想吃等矛盾线索，内海反复推翻玉米片猜测。",
+    "source_url": "https://entamerush.jp/6280/",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.2,
+     2.3
+    ],
+    "pause": false,
+    "sfx": "接话拍桌声",
+    "ai_failure": "两人接话动作错位",
+    "ai_workaround": "生5秒源片裁切；正反打分人生成后配音",
+    "why": "ボケ越离谱，ツッコミ切得越快。",
+    "basis": "《漫才をやさしく整理》：四段结构"
+   }
+  },
+  {
+   "name": "オチ（收尾包袱）",
+   "position": null,
+   "function": "以总结性或最大偏离的一击结束，不再另开话题。",
+   "example": {
+    "film": "《玉米片》（コーンフレーク，2019年M-1漫才表演）",
+    "what_happens": "父亲猜是烤青花鱼，内海回说绝不可能，随即收场。",
+    "source_url": "https://entamerush.jp/6280/",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "extreme-close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2.0,
+     3.0
+    ],
+    "pause": true,
+    "sfx": "最后一记拍手",
+    "ai_failure": "最后口型或手势穿帮",
+    "ai_workaround": "生5秒源片裁切；先定声音再补单人反应",
+    "why": "停半拍给最后一句落地，然后结束。",
+    "basis": "默奇《眨眼之间》：剪辑六要素"
+   }
+  }
+ ],
+ "how_to_compress": "60秒保留四拍，展开做2—3轮；15秒把抓手与设定合一句，做一轮ボケ—ツッコミ后立刻给オチ。绝不能删的是ツッコミ对“哪里不对”的共同确认。",
+ "common_mistakes": [
+  "把ツッコミ写成讲道理",
+  "设定交代过久",
+  "每轮ボケ没有递进"
+ ],
+ "ai_video_notes": "对口型和双人同框最脆弱。先生成稳定的单人中近景，用反打剪辑承接台词；将笑点落在音频与字幕，而不是复杂嘴部特写。",
+ "related": "G1；漫才会反复使用铺垫—笑点，但其核心是两人角色关系和ボケ—ツッコミ回合。",
+ "sources": [
+  {
+   "title": "漫才をやさしく整理（ボケとツッコミ・1本の組み立て）",
+   "url": "https://puchidemy.com/apps/owarai/text/2/",
+   "checked": true
+  },
+  {
+   "title": "漫才のツッコミに関する一考察",
+   "url": "https://www.tufs.ac.jp/ts/personal/kazama/shigen/1/Shigen1.pdf",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "《漫才をやさしく整理》：四段结构",
+   "url": "https://puchidemy.com/apps/owarai/text/2/"
+  },
+  {
+   "title": "Adobe：J cut与L cut",
+   "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/trim-clips/perform-j-cuts-and-l-cuts.html"
+  },
+  {
+   "title": "默奇《眨眼之间》：剪辑六要素",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+  }
+ ]
+}

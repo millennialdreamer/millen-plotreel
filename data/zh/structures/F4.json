@@ -1,0 +1,48 @@
+{
+ "id": "F4",
+ "name": "欠着—兑现",
+ "aliases": [
+  "伏笔—兑现",
+  "铺设—回收（Setup and Payoff）"
+ ],
+ "kind": "addon",
+ "summary": "先让观众记住未完成之事，再在骨架的关键处兑现",
+ "originator": "通行说法；其伏笔与回收原则可追溯至安东·契诃夫（Anton Chekhov）的戏剧论述，未查到“欠着—兑现”提法的首创者",
+ "drivers": [
+  "desire",
+  "surprise"
+ ],
+ "length_range_seconds": [
+  15,
+  7200
+ ],
+ "type_tags": [
+  "drama",
+  "comedy",
+  "suspense",
+  "short-drama"
+ ],
+ "suits": [
+  "悬疑",
+  "喜剧",
+  "反转短片",
+  "连续短剧",
+  "人物关系剧"
+ ],
+ "not_for": "没有足够时长建立观众记忆，或兑现会打断主线冲突时；悬而不解只会耗损信任。",
+ "how_to_compress": "60秒：开头埋一个可见物件或承诺，结尾用它改变局面。15秒：首镜给欠账，末镜立即兑现；两者可只有一次动作间隔，绝不能删观众能认出的首次铺设。连载可把兑现挪到下集开头。",
+ "common_mistakes": [
+  "伏笔拍得像说明书，观众过早猜中",
+  "集尾只欠不还，下一集跳到无关戏",
+  "兑现时冒出从未出现的道具或能力"
+ ],
+ "ai_video_notes": "最容易在兑现拍丢掉伏笔：同一钥匙、伤痕或纸条前后不同。道具先制作固定图像，分别作为铺设和兑现镜头的参考；让观众看同一特征的近景，避免依赖多人同框的复杂交接。",
+ "related": "像F2短剧爽点循环的尾扣；欠着—兑现是可嵌入任何骨架的单个承诺，F2还规定单集受压、回报和下一轮追看。",
+ "sources": [
+  {
+   "title": "契诃夫之枪：怎样在剧本中铺设和兑现（What is Chekhov’s Gun — How To Setup and Payoff in Screenwriting）",
+   "url": "https://www.studiobinder.com/blog/chekhovs-gun/",
+   "checked": true
+  }
+ ]
+}

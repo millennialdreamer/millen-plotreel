@@ -1,0 +1,43 @@
+{
+ "id": "N52",
+ "name": "结构电影的预设形式",
+ "aliases": [
+  "形式规则统摄全片"
+ ],
+ "kind": "archetype",
+ "summary": "先设重复、机位或序列规则，让形式主导材料展开",
+ "originator": "帕克·亚当斯·西特尼（P. Adams Sitney）；1969年提出“结构电影”分类，非指文学结构主义",
+ "drivers": [
+  "rhythm-mood",
+  "motif"
+ ],
+ "length_range_seconds": [
+  15,
+  21600
+ ],
+ "type_tags": [
+  "drama",
+  "stream"
+ ],
+ "suits": [
+  "实验电影",
+  "装置影像",
+  "形式练习"
+ ],
+ "not_for": "需要观众持续追问人物目标的故事，不宜用纯形式规则替代行动因果。",
+ "how_to_compress": "60秒：制定一条清楚的递换规则，呈现三至五次变化；15秒：两至三次变化即可。绝不能删观众能识别的形式规则；可删人物故事。",
+ "common_mistakes": [
+  "把任何极简电影都归此类",
+  "误认固定机位、闪烁、循环、翻拍四特征必须全有",
+  "规则毫无可感知变化"
+ ],
+ "ai_video_notes": "重复规则最易被每次重新生成的随机细节破坏。固定同一底片、背景或关键帧，变化用可控剪辑和合成实现。",
+ "related": "像母题变奏，但这里全片预设的形式与感知过程优先，内容可从属于规则；母题变奏仍可依人物故事组织。",
+ "sources": [
+  {
+   "title": "结构电影（Structural Film），维基百科，含西特尼定义及参考书目",
+   "url": "https://en.wikipedia.org/wiki/Structural_film",
+   "checked": true
+  }
+ ]
+}

@@ -1,17 +1,17 @@
-读者只看画面读到的：
-  前三秒看到什么：女孩拿着捕虫网，正从檐廊迈出去够草丛上的一只红蜻蜓。
-  看完前三秒最想知道什么：她能不能抓到这只红蜻蜓。
-  局面在哪里翻过来（不止一次就都写，并说哪一次最要紧）：雨滴惊飞蜻蜓时她没抓到；红蜻蜓后来落到网边、她本可罩住却把网挪开时彻底翻过来，其中最要紧的是她主动不抓。
-  哪里最快、哪里停下来：暴雨、闪电和外婆冲出去收被单最快，她把网兜抬到蜻蜓上方又挪开的一下停得最久。
-  结尾停在什么画面、交代了什么：蜻蜓飞起，女孩赤脚踩进水洼追着看，捕虫网靠在柱边、旁边放着西瓜，交代她已经不再打算抓它。
-  一句话讲这个故事：一个原本想抓红蜻蜓的女孩，在雨里有机会抓住它时选择放过了它。
-  看完是什么感觉：安静、潮湿，也有一点松开手后的轻快。
+What the reader read from the pictures alone:
+  What it shows in the first three seconds: A girl gripping a butterfly net steps one foot off the porch and reaches the net toward a red dragonfly resting on the grass.
+  What the reader most wants to know after the first three seconds: Will she catch the red dragonfly?
+  Where the situation reverses (and which reversal matters most): There are three turns: at about 8 s a raindrop hits the net, the dragonfly escapes and rain drives her back onto the porch; at 25-45 s the dragonfly lands right on her net and she raises it to catch it but stops and moves the net away; at 45-60 s the rain stops and she runs after it with the net left behind; the one that matters most is her choosing not to catch it when it is within reach.
+  Where it moves fastest, where it stops: It moves fastest in the downpour and thunder of 8-25 s (grandmother running, lightning, her covering her ears) and slows almost to a stop at 25-45 s when she holds her breath with the net raised over the dragonfly and then pauses.
+  What picture it ends on, what it settles: It ends on the girl running barefoot through puddles after the dragonfly while the untouched net leans against a porch post and grandmother sets watermelon beside it, settling that she now follows the dragonfly instead of trying to catch it.
+  The story in one sentence: A girl out to net a red dragonfly is driven indoors by a sudden storm, and when the soaked dragonfly lands on her net she chooses to let it be, then chases it barefoot after the rain with the net left behind.
+  How it feels after watching: It feels gentle, warm and quietly nostalgic, like a small summer moment of restraint turning into plain joy.
 
-和作者的意图逐项对：
-  对得上　开头的钩子
-  对得上　翻转
-  对得上　结尾
-  对得上　整个故事
-  对得上　感觉
+Checked against the author's intent, item by item:
+  matches   hook
+  matches   reversal
+  matches   ending
+  matches   whole story
+  matches   feeling
 
-都对得上，可以往下走。
+Everything matches; you can go on.

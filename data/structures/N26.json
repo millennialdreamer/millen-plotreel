@@ -1,42 +1,42 @@
 {
- "编号": "N26",
- "名": "立主脑与减头绪",
- "别名": [
-  "李渔一人一事统摄"
+ "id": "N26",
+ "name": "Li zhunao yu jian touxu (Establish the Central Core, Reduce the Threads)",
+ "aliases": [
+  "Li Yu's one-person-one-event principle"
  ],
- "种类": "加料",
- "一句话": "先定一人一件中心事，再删不服务它的支节",
- "提出者": "李渔；1671年前后《闲情偶寄·词曲部·结构第一》",
- "推动": [
-  "欲望",
-  "母题"
+ "kind": "addon",
+ "summary": "First fix one central event for one person, then cut the side branches that do not serve it.",
+ "originator": "Li Yu; around 1671, Xianqing ouji (闲情偶寄), the section on lyrics and drama, \"Structure, Part One\"",
+ "drivers": [
+  "desire",
+  "motif"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   14400
  ],
- "类型标签": [
-  "戏"
+ "type_tags": [
+  "drama"
  ],
- "适合类型": [
-  "人物剧情",
-  "戏曲改编",
-  "短片"
+ "suits": [
+  "character drama",
+  "opera adaptation",
+  "short film"
  ],
- "不适合": "刻意追求去中心社会横截面的作品，不必强行压成一人一事。",
- "短片怎么压": "60秒：只留中心事发生、改变关系、产生结果三个动作；15秒：把中心事凝成一个决定及后果。绝不能删主脑，可删旁见侧出的人物和事件。",
- "常见用错": [
-  "把主脑当主题口号",
-  "认为人物越少越符合理论",
-  "密针线只检查物件伏笔"
+ "not_for": "Works that deliberately seek a decentred cross-section of society need not be forced into one person and one event.",
+ "how_to_compress": "For 60 s: keep only three actions: the central event occurs, it changes the relationships, it produces a result. For 15 s: condense the central event into one decision and its consequence. Never cut the central core; characters and events that appear incidentally on the side can go.",
+ "common_mistakes": [
+  "Treating the central core as a thematic slogan",
+  "Believing the fewer the characters, the closer to the theory",
+  "Treating tight stitching (mi zhenxian) as only a check on foreshadowed objects"
  ],
- "AI视频要注意": "最危险的是为交代头绪一次生成多人关系。先删支线，再用一人一物表现中心事；别让旁白替代可见行动。",
- "和谁像": "像想要与需要，但李渔的主脑是全剧情节的统摄事件和立言本意；和种与收（E5）相近的「密针线」不另列一条。",
- "出处": [
+ "ai_video_notes": "The greatest danger is generating multiple relationships at once to explain the threads. Cut the subplots first, then express the central event through one person and one object; do not let voiceover replace visible action.",
+ "related": "Resembles Want and Need, but Li Yu's central core is the event that governs the whole plot and the author's intended message; tight stitching (mi zhenxian), close to Plant and Payoff (E5), is not listed as a separate entry.",
+ "sources": [
   {
-   "标题": "重读李渔：闲情如何偶寄？，引《闲情偶寄·词曲部·结构第一》",
-   "网址": "https://www.chinawriter.com.cn/n1/2020/0217/c419384-31589822.html",
-   "核对过": true
+   "title": "Rereading Li Yu: How Does Idle Feeling Come Casually Lodged?, quoting Xianqing ouji (闲情偶寄), Lyrics and Drama, \"Structure, Part One\"",
+   "url": "https://www.chinawriter.com.cn/n1/2020/0217/c419384-31589822.html",
+   "checked": true
   }
  ]
 }

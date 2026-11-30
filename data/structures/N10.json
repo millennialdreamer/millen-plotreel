@@ -1,42 +1,42 @@
 {
- "编号": "N10",
- "名": "情景喜剧主、副、跑梗线编织",
- "别名": [
-  "甲乙丙故事线",
-  "主线／副线／轻量跑梗"
+ "id": "N10",
+ "name": "Sitcom A-, B- and Runner-Story Weaving",
+ "aliases": [
+  "A/B/C storylines",
+  "Main line / secondary line / light runner"
  ],
- "种类": "加料",
- "一句话": "主线占重、副线反衬、跑梗穿插并错峰收束",
- "提出者": "通行说法；美国电视写作传统，费里斯对《杰茜驾到》的分析提供具体编排实例",
- "推动": [
-  "冲突",
-  "节奏情绪"
+ "kind": "addon",
+ "summary": "The main line carries the weight, the secondary line sets it off by contrast, running gags are interspersed, and the endings are staggered.",
+ "originator": "Common usage; American television writing tradition; Michael Ferris's analysis of New Girl provides a concrete worked example",
+ "drivers": [
+  "conflict",
+  "rhythm-mood"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   60,
   3600
  ],
- "类型标签": [
-  "喜剧"
+ "type_tags": [
+  "comedy"
  ],
- "适合类型": [
-  "情景喜剧",
-  "固定班底单元剧"
+ "suits": [
+  "sitcom",
+  "fixed-cast episodic series"
  ],
- "不适合": "三个事件没有主题关系、互相挤占结尾时别硬铺三线；不是每集必须三线。",
- "短片怎么压": "60秒：缩成主线与一条跑梗，跑梗先收，主线后收；15秒：把跑梗改成结尾一个反应镜头。绝不能删主线的完整结果，副线可整体删除。",
- "常见用错": [
-  "三线平分时长",
-  "副线没有自身收束",
-  "所有悬念一起揭晓"
+ "not_for": "Do not force three lines when the three events have no thematic relation and crowd each other's endings; not every episode needs three lines.",
+ "how_to_compress": "For 60 s: cut down to the main line and one runner, with the runner resolving first and the main line last; for 15 s: turn the runner into a single reaction shot at the end. Never cut the main line's complete result; the secondary line can be dropped entirely.",
+ "common_mistakes": [
+  "Splitting the running time equally among the three lines",
+  "A secondary line with no resolution of its own",
+  "Revealing all the suspense at once"
  ],
- "AI视频要注意": "三线会增加出场人数。将每线限制在一人一地，靠同一时间提示串接；跑梗优先用物件而非新增角色。",
- "和谁像": "像多线并进，但有明确主次权重与喜剧跑梗职责；出处实例中第三幕按丙、乙、甲顺序收尾，非通行硬规定。",
- "出处": [
+ "ai_video_notes": "Three lines increase the number of people on screen. Limit each line to one person in one place and link them with the same time cue; for runners, prefer objects over new characters.",
+ "related": "Resembles Multi-Strand Narrative, but with a clear main/secondary weighting and the comedic runner's duties; in the source's example the third act closes in the order C, B, A, which is not a commonly accepted hard rule.",
+ "sources": [
   {
-   "标题": "迈克尔·费里斯编剧文章：《杰茜驾到》的情节骨架分析（Screenwriting Tips and Articles；New Girl）",
-   "网址": "https://www.write-bros.com/michael-ferris.html",
-   "核对过": true
+   "title": "Michael Ferris, screenwriting articles: analysis of the plot skeleton of New Girl (Screenwriting Tips and Articles; New Girl)",
+   "url": "https://www.write-bros.com/michael-ferris.html",
+   "checked": true
   }
  ]
 }

@@ -1,42 +1,42 @@
 {
- "编号": "N51",
- "名": "慢电影的滞留与省略",
- "别名": [
-  "等待和日常持续性组织"
+ "id": "N51",
+ "name": "Slow Cinema: Dwelling and Omission",
+ "aliases": [
+  "Organisation by waiting and everyday duration"
  ],
- "种类": "原型",
- "一句话": "延长日常过程并省略显著戏剧因果以改变观看方式",
- "提出者": "通行说法；多国艺术电影传统；乔纳森·罗姆尼（Jonathan Romney）二十一世纪初的评论使“慢电影”称谓流行，具体首次使用年份有文献分歧",
- "推动": [
-  "节奏情绪",
-  "母题"
+ "kind": "archetype",
+ "summary": "Extends everyday processes and omits conspicuous dramatic causality to change the way of watching.",
+ "originator": "Commonly accepted account; arthouse traditions in many countries; Jonathan Romney's criticism in the early 21st century popularised the term “slow cinema”, and sources disagree on the year of first use",
+ "drivers": [
+  "rhythm-mood",
+  "motif"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   60,
   86400
  ],
- "类型标签": [
-  "戏"
+ "type_tags": [
+  "drama"
  ],
- "适合类型": [
-  "疏离经验",
-  "劳动日常",
-  "沉思电影"
+ "suits": [
+  "experience of alienation",
+  "working-life routine",
+  "contemplative cinema"
  ],
- "不适合": "必须在几秒内传达复杂因果的广告不宜照搬；短时模仿只能取得片段感。",
- "短片怎么压": "60秒：只留一个日常过程及细微偏差，不安排大事件回顾；15秒：保留一个具有前后差异的等待片段。绝不能删实际持续体验；可删解释性对白。",
- "常见用错": [
-  "以为什么不发生都成立",
-  "仅降低播放速度",
-  "用长镜头盖住人物与空间缺乏关系"
+ "not_for": "Ads that must convey complex causality in a few seconds should not copy it; short imitation only yields a sense of fragment.",
+ "how_to_compress": "60 s: keep just one everyday process and a subtle deviation, with no major event or recap; 15 s: keep one waiting fragment with a before-and-after difference. Never cut the experience of actual duration; explanatory dialogue can be cut.",
+ "common_mistakes": [
+  "Assuming that anything where nothing happens works",
+  "Merely slowing down playback",
+  "Using long takes to cover a lack of relationship between character and space"
  ],
- "AI视频要注意": "持续日常动作如吃饭、走路易中途错乱。优先单人静态等待和环境声，使用5—15秒稳定段落，避免复杂重复手部操作。",
- "和谁像": "像雕刻时光，但慢电影是更广的美学与叙事倾向，含因果省略、日常和疏离；不以塔可夫斯基的时间压力为唯一原则。",
- "出处": [
+ "ai_video_notes": "Sustained everyday actions such as eating or walking tend to go wrong midway. Prefer a single person waiting still plus ambient sound, use stable 5–15 s segments, and avoid complex repeated hand operations.",
+ "related": "Resembles Sculpting in Time, but slow cinema is a broader aesthetic and narrative tendency that includes causal omission, the everyday and alienation; it does not take Tarkovsky's time-pressure as its sole principle.",
+ "sources": [
   {
-   "标题": "十部优秀慢电影（10 Great Slow Films），英国电影协会，2020",
-   "网址": "https://www.bfi.org.uk/lists/10-great-slow-films",
-   "核对过": true
+   "title": "10 Great Slow Films, British Film Institute (BFI), 2020",
+   "url": "https://www.bfi.org.uk/lists/10-great-slow-films",
+   "checked": true
   }
  ]
 }

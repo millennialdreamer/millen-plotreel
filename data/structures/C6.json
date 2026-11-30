@@ -1,52 +1,52 @@
 {
- "编号": "C6",
- "名": "间与物哀",
- "别名": [
-  "间（間、ま）",
-  "物之哀（もののあはれ）",
-  "留白与物哀"
+ "id": "C6",
+ "name": "Ma and Mono no Aware",
+ "aliases": [
+  "Ma (間, ま)",
+  "Mono no aware (物之哀, もののあはれ)",
+  "Blank Space and Mono no Aware"
  ],
- "种类": "加料",
- "一句话": "在既有情节的失去或变化之后留静默，让观众体会余情。",
- "提出者": "组合名称未见共同古典提出者；‘物哀’由日本本居宣长（本居宣長，1730—1801）系统阐释，‘间’为日本艺术通行概念",
- "推动": [
-  "节奏情绪",
-  "母题"
+ "kind": "addon",
+ "summary": "After a loss or change in the existing plot, leave silence so the audience feels the lingering emotion.",
+ "originator": "No shared classical originator is recorded for the combined name; ‘mono no aware’ was systematically expounded by Motoori Norinaga (本居宣長, 1730–1801), and ‘ma’ is a common concept in Japanese art",
+ "drivers": [
+  "rhythm-mood",
+  "motif"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   7200
  ],
- "适合类型": [
-  "离别",
-  "家庭",
-  "日常观察",
-  "季节与旧物题材"
+ "suits": [
+  "parting",
+  "family",
+  "everyday observation",
+  "seasonal and old-object themes"
  ],
- "不适合": "必须立刻交代大量新事实的高密度说明片；留白会降低信息速度。",
- "短片怎么压": "60秒在关系变化后给一段有可见余痕的静默；15秒将离去动作与空位留白接在一起。可删旁白和解释，不可删让观众感知变化的前后对照。‘间’和‘物哀’分别有来源，合用是当代创作建议。",
- "常见用错": [
-  "把物哀简化为悲伤，忽略对喜悦与短暂之物的感受。",
-  "只拍空镜，没有先建立人与物的关系。",
-  "静默过长却无可感知的变化。"
+ "not_for": "Dense expository pieces that must deliver many new facts at once; blank space lowers the speed of information.",
+ "how_to_compress": "60 seconds: after the relationship changes, give one stretch of silence with a visible trace left behind; 15 seconds: join the act of leaving directly to the empty space left behind. Narration and explanation can go; the before-and-after contrast that lets the audience perceive the change cannot. ‘Ma’ and ‘mono no aware’ each have their own sources; using them together is a contemporary creative suggestion.",
+ "common_mistakes": [
+  "Reducing mono no aware to sadness, ignoring the feeling for joy and for fleeting things.",
+  "Shooting only empty shots without first establishing the relationship between person and object.",
+  "Silence that runs long without any perceptible change."
  ],
- "AI视频要注意": "最容易在细腻表情长镜头中段漂移。用人物离框、空椅、旧物特写与环境声承载余情；一条5至15秒只做一个简单动作，静默交给稳定画面和剪辑。",
- "和谁像": "与冷热相济都调情绪；间与物哀通过静默和易逝感延长余味，冷热相济通过冷暖并置制造反衬。",
- "出处": [
+ "ai_video_notes": "Most likely to drift mid-take in long shots of subtle expression. Carry the lingering emotion with a character leaving frame, an empty chair, close-ups of old objects and ambient sound; make each 5–15 second clip a single simple action, and leave the silence to stable images and editing.",
+ "related": "Like Cold–Warm Interplay (Leng-re xiang-ji), both work on mood; Ma and Mono no Aware extend the aftertaste through silence and transience, while Cold–Warm Interplay creates contrast by juxtaposing cold and warm.",
+ "sources": [
   {
-   "标题": "本居宣长《源氏物语玉小栉》（源氏物語玉の小櫛）‘物哀’论引文与研究",
-   "网址": "https://kokushikan.repo.nii.ac.jp/record/10386/files/kdoc_k_00038_01.pdf",
-   "核对过": true
+   "title": "Motoori Norinaga, Genji Monogatari Tama no Ogushi (源氏物語玉の小櫛): quotations and studies on the ‘mono no aware’ theory",
+   "url": "https://kokushikan.repo.nii.ac.jp/record/10386/files/kdoc_k_00038_01.pdf",
+   "checked": true
   },
   {
-   "标题": "日本国立国会图书馆《现代音乐剧中的‘间’的美学》（現代音楽劇における「間」の美学）摘要",
-   "网址": "https://ndlsearch.ndl.go.jp/books/R000000025-I012760004790679",
-   "核对过": true
+   "title": "National Diet Library, Japan, The Aesthetics of ‘Ma’ in Contemporary Music Theatre (現代音楽劇における「間」の美学), abstract",
+   "url": "https://ndlsearch.ndl.go.jp/books/R000000025-I012760004790679",
+   "checked": true
   },
   {
-   "标题": "日本国立电影资料馆《东京物语》（東京物語）剧情介绍",
-   "网址": "https://www.nfaj.go.jp/FC/yusyueiga/H19/program-A.html",
-   "核对过": true
+   "title": "National Film Archive of Japan, Tokyo Story (東京物語), synopsis",
+   "url": "https://www.nfaj.go.jp/FC/yusyueiga/H19/program-A.html",
+   "checked": true
   }
  ]
 }

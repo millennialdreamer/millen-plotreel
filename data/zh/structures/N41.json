@@ -1,0 +1,43 @@
+{
+ "id": "N41",
+ "name": "人物纪录片的生活转折聚焦",
+ "aliases": [
+  "人物驱动纪录"
+ ],
+ "kind": "archetype",
+ "summary": "围绕真实人物的一段处境变化选择场景",
+ "originator": "通行说法；罗伯特·格林（Robert Greene）2015年《如何塑造纪录片人物》提供实践论述",
+ "drivers": [
+  "desire",
+  "conflict"
+ ],
+ "length_range_seconds": [
+  60,
+  14400
+ ],
+ "type_tags": [
+  "drama",
+  "documentary"
+ ],
+ "suits": [
+  "人物纪录",
+  "职业肖像",
+  "生活阶段"
+ ],
+ "not_for": "按出生到今天罗列履历、却没有可观察当下行动时，人物不容易成为叙事承担者。",
+ "how_to_compress": "60秒：一个当下目标、一种阻力、一次暴露性格的应对；15秒：只拍一个带选择的日常动作。绝不能删人物自己的行动与反应；出生履历可以全删。",
+ "common_mistakes": [
+  "以苦难或怪癖代替人物",
+  "把采访自述当全部事实",
+  "预设必须成功或成长"
+ ],
+ "ai_video_notes": "人物真实性不能用生成脸替代。优先实拍与真实授权材料；AI用在标明的背景示意，虚构练习则保持同一人物参考并用动作呈现内心。",
+ "related": "像传记或英雄之旅，但聚焦可观察生活片段，不预设人生目的、胜利或蜕变；人物也可以没有完成改变。",
+ "sources": [
+  {
+   "title": "如何塑造纪录片人物（How to Create a Documentary Character），罗伯特·格林，《视与听》",
+   "url": "https://www.bfi.org.uk/sight-and-sound/how-create-documentary-character",
+   "checked": true
+  }
+ ]
+}

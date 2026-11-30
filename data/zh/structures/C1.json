@@ -1,0 +1,231 @@
+{
+ "id": "C1",
+ "name": "起承转合",
+ "aliases": [
+  "起承转结",
+  "起承転結（きしょうてんけつ）"
+ ],
+ "kind": "skeleton",
+ "summary": "起事、承接、转出意外，再收束前意。",
+ "originator": "古代诗论通行说法；《诗法家数》旧题元代杨载（1271—1323），该书归属有争议；日本四格漫画沿用此法",
+ "drivers": [
+  "surprise"
+ ],
+ "length_range_seconds": [
+  10,
+  600
+ ],
+ "type_tags": [
+  "no-dialogue",
+  "drama",
+  "comedy",
+  "stream"
+ ],
+ "types_reviewed": true,
+ "common_uses": true,
+ "suits": [
+  "四格改编",
+  "反转喜剧",
+  "单事件动画短片",
+  "微型广告"
+ ],
+ "not_for": "需要多条人物线共同成长的长片；四段单线难承载复杂因果。",
+ "must_keep": [
+  "转"
+ ],
+ "rhythm_trend": "free",
+ "first_shot_max_seconds": 4,
+ "beats": [
+  {
+   "name": "起",
+   "position": [
+    0,
+    13
+   ],
+   "function": "让观众认清人物、场景与最初局面。",
+   "example": {
+    "film": "《鸟！鸟！鸟！》（For the Birds，2000）",
+    "what_happens": "小鸟陆续落在电线上，争吵着挤占位置。",
+    "source_url": "https://en.wikipedia.org/wiki/For_the_Birds_(film)#Plot",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     4
+    ],
+    "pause": false,
+    "sfx": "窗外鸟鸣",
+    "ai_failure": "环境元素无端变化",
+    "ai_workaround": "静态构图，限定单一地点与时段",
+    "why": "用稳定全景交代关系位置，让观众先认清局面。",
+    "basis": "古人作诗的布局章法｜上海市民政局"
+   }
+  },
+  {
+   "name": "承",
+   "position": [
+    13,
+    42
+   ],
+   "function": "沿原局面推进，让观众形成预期。",
+   "example": {
+    "film": "《鸟！鸟！鸟！》（For the Birds，2000）",
+    "what_happens": "小鸟先嘲笑大鸟。大鸟落上电线后，两只小鸟啄它的脚趾。",
+    "source_url": "https://en.wikipedia.org/wiki/For_the_Birds_(film)#Plot",
+    "check_note": "改了：嘲笑发生在大鸟落上电线前，啄脚趾的是两只小鸟"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "track",
+    "cut_in": "match-cut",
+    "music": "bed",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "茶杯落桌",
+    "ai_failure": "移动衔接速度断裂",
+    "ai_workaround": "移动镜头用视频续写，保持速度和环境声",
+    "why": "沿人物视线移到日常细节，延长原有预期而不抢转折。",
+    "basis": "The Technique of Film Editing｜Karel Reisz、Gavin Millar"
+   }
+  },
+  {
+   "name": "转",
+   "position": [
+    42,
+    75
+   ],
+   "function": "用新情况改写前面的预期。",
+   "example": {
+    "film": "《鸟！鸟！鸟！》（For the Birds，2000）",
+    "what_happens": "大鸟最后一根脚趾脱离电线，电线回弹，把小鸟弹上天。",
+    "source_url": "https://en.wikipedia.org/wiki/For_the_Birds_(film)#Plot",
+    "check_note": "改了：电线在大鸟最后一根脚趾松脱时回弹"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "whip",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "杯子裂响",
+    "ai_failure": "裂纹与碎片形态失真",
+    "ai_workaround": "不生成裂变过程，只生成裂后静物",
+    "why": "用突发细节改写平静预期，观众立刻重读前面的关系。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "合",
+   "position": [
+    75,
+    100
+   ],
+   "function": "兑现转折并回扣最初的人物关系。",
+   "example": {
+    "film": "《鸟！鸟！鸟！》（For the Birds，2000）",
+    "what_happens": "小鸟掉回来时羽毛全失，反被大鸟嘲笑。",
+    "source_url": "https://en.wikipedia.org/wiki/For_the_Birds_(film)#Plot",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "full"
+    ],
+    "camera": "pull-out",
+    "cut_in": "dissolve",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": true,
+    "sfx": "轻轻放下杯子",
+    "ai_failure": "回扣物件位置对不上",
+    "ai_workaround": "复用起拍构图与定妆图，单独生成静止落幅",
+    "why": "回到起拍关系构图，让新情况带来的变化落在人物之间。",
+    "basis": "In the Blink of an Eye：The Rule of Six"
+   }
+  }
+ ],
+ "position_source": "经验值",
+ "how_to_compress": "60秒可让起承各占一个动作、转合各占一个画面；15秒把起承合成同一镜头，把转合做成连续动作。转必须保留，否则只剩平铺直叙。四格的一格一拍是画格分配，不等于影片时间各占25%。",
+ "common_mistakes": [
+  "把转写成毫无铺垫的换题，导致结无法回扣。",
+  "把合写成解释台词，替代可见的结果。",
+  "误把四格的画格比例当成影视时长比例。"
+ ],
+ "ai_video_notes": "最容易在转这一拍让角色或关键物突然变样。起承用固定构图建立位置关系；转拆成独立动作或剪辑切换；合用特写和音效兑现结果。",
+ "related": "与序破急都能形成开端、发展、收尾；起承转合强调第三拍改变理解，序破急强调由缓到急的速度组织。",
+ "sources": [
+  {
+   "title": "《诗法家数》〈绝句〉、〈总论〉",
+   "url": "https://zh.wikisource.org/wiki/詩法家數",
+   "checked": true
+  },
+  {
+   "title": "〈古人作诗的布局章法〉，起承转合释义",
+   "url": "https://mzj.sh.gov.cn/lnb-wsws/20200518/MZ_LNB12_16758.html",
+   "checked": true
+  },
+  {
+   "title": "《诗法家数》旧题作者与年代考辨",
+   "url": "https://wuguo.org/zh-cn/novels/shi-fa-jia-shu",
+   "checked": false
+  },
+  {
+   "title": "《四格漫画的画法：基础篇》（4コマまんがの描き方 基本編）",
+   "url": "https://www.kfca.jp/app-def/S-102/wordpress/wp-content/uploads/2016/04/yonkomakakikata.pdf",
+   "checked": true
+  },
+  {
+   "title": "皮克斯《鸟！鸟！鸟！》（For the Birds，2000）作品简介",
+   "url": "https://www.pixar.com/for-the-birds",
+   "checked": true
+  },
+  {
+   "title": "《鸟！鸟！鸟！》剧情梗概",
+   "url": "https://en.wikipedia.org/wiki/For_the_Birds_(film)",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "古人作诗的布局章法｜上海市民政局",
+   "url": "https://mzj.sh.gov.cn/lnb-wsws/20200518/MZ_LNB12_16758.html"
+  },
+  {
+   "title": "The Technique of Film Editing｜Karel Reisz、Gavin Millar",
+   "url": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf"
+  },
+  {
+   "title": "In the Blink of an Eye：The Rule of Six",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+  }
+ ]
+}

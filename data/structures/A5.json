@@ -1,284 +1,284 @@
 {
- "编号": "A5",
- "名": "七步结构",
- "别名": [
-  "丹·威尔斯七点结构（Dan Wells’ Seven-Point Story Structure）"
+ "id": "A5",
+ "name": "Seven-Point Story Structure",
+ "aliases": [
+  "Dan Wells’ Seven-Point Story Structure"
  ],
- "种类": "骨架",
- "一句话": "从结局倒推，把主角的相反起点连到七个关键点。",
- "提出者": "丹·威尔斯（Dan Wells），2010年讲座普及",
- "推动": [
-  "冲突",
-  "欲望"
+ "kind": "skeleton",
+ "summary": "Work backwards from the ending, linking the protagonist's opposite starting state to seven key points.",
+ "originator": "Dan Wells, popularised in a 2010 lecture",
+ "drivers": [
+  "conflict",
+  "desire"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   300,
   9000
  ],
- "类型标签": [
-  "戏"
+ "type_tags": [
+  "drama"
  ],
- "类型已校": true,
- "适合类型": [
-  "悬疑",
-  "冒险",
-  "成长",
-  "系列小说改编"
+ "types_reviewed": true,
+ "suits": [
+  "mystery",
+  "adventure",
+  "coming-of-age",
+  "series fiction adaptation"
  ],
- "不适合": "目标故意模糊或以氛围取胜的作品；倒推会把探索性写作变成结果导向。",
- "节奏走势": "先长后短",
- "首镜最长秒": 2,
- "节拍": [
+ "not_for": "Works whose goal is deliberately vague or which win through atmosphere; working backwards turns exploratory writing into outcome-driven writing.",
+ "rhythm_trend": "long-then-short",
+ "first_shot_max_seconds": 2,
+ "beats": [
   {
-   "名": "钩子（Hook）",
-   "位置": null,
-   "作用": "放置与结局相反的主角起点。",
-   "例子": {
-    "片": "《星球大战：新希望》（Star Wars，1977）",
-    "发生了什么": "卢克困在农场，尚未成为战士。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "原样保留"
+   "name": "Hook",
+   "position": null,
+   "function": "Place the protagonist's starting state, the opposite of the ending.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "Luke is stuck on the farm, not yet a warrior.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "中景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium"
     ],
-    "运镜": "甩",
-    "进切法": "开场",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "whip",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1,
      2
     ],
-    "停顿": false,
-    "音效": "警示音",
-    "AI易错": "5-15秒；开头信息和动作杂乱",
-    "AI绕法": "锁定妆图；只出现一个与结局相反的状态线索",
-    "为什么": "先亮出反差证据，立刻建立观众想追问的差距。",
-    "依据": "TikTok SMB Creative Playbook 2025：前三至六秒钩子"
+    "pause": false,
+    "sfx": "warning tone",
+    "ai_failure": "5-15 seconds; the opening information and action become cluttered",
+    "ai_workaround": "Lock the look reference image; show only one state cue that is the opposite of the ending",
+    "why": "Show the evidence of contrast first, immediately creating a gap the audience wants to probe.",
+    "basis": "TikTok SMB Creative Playbook 2025: hook in the first three to six seconds"
    }
   },
   {
-   "名": "情节转折一（Plot Turn 1）",
-   "位置": null,
-   "作用": "改变世界并发动主冲突。",
-   "例子": {
-    "片": "《星球大战：新希望》（Star Wars，1977）",
-    "发生了什么": "农场被烧毁，卢克决定随欧比旺出发。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "原样保留"
+   "name": "Plot Turn 1",
+   "position": null,
+   "function": "Change the world and set the main conflict in motion.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "The farm is burned down and Luke decides to set out with Obi-Wan.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "推",
-    "进切法": "声音先入",
-    "音乐": "推高",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "sound-leads",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      3
     ],
-    "停顿": false,
-    "音效": "电话铃声",
-    "AI易错": "5-15秒；屏幕字和操作手指变形",
-    "AI绕法": "锁定妆图；用铃声与人物反应替代屏幕操作",
-    "为什么": "声音引出世界改变，再推近主角反应启动主冲突。",
-    "依据": "Dan Wells 七点结构一页摘要"
+    "pause": false,
+    "sfx": "phone ringing",
+    "ai_failure": "5-15 seconds; on-screen text and the fingers operating the device deform",
+    "ai_workaround": "Lock the look reference image; replace screen operation with the ringtone and the character's reaction",
+    "why": "Sound announces the change in the world, then a push-in on the protagonist's reaction launches the main conflict.",
+    "basis": "Dan Wells seven-point structure one-page summary"
    }
   },
   {
-   "名": "压迫点一（Pinch Point 1）",
-   "位置": null,
-   "作用": "施压，常使对手的威胁显形。",
-   "例子": {
-    "片": "《星球大战：新希望》（Star Wars，1977）",
-    "发生了什么": "千年隼自莫斯艾斯利起飞时，遭帝国军追击。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "原样保留"
+   "name": "Pinch Point 1",
+   "position": null,
+   "function": "Apply pressure, often making the opponent's threat visible.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "As the Millennium Falcon takes off from Mos Eisley, Imperial forces pursue it.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
     ],
-    "运镜": "手持",
-    "进切法": "硬切",
-    "音乐": "推高",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "handheld",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1,
      3
     ],
-    "停顿": false,
-    "音效": "重门关上",
-    "AI易错": "5-15秒；对手同框导致人物串脸",
-    "AI绕法": "锁定妆图；只拍威胁象征物和主角受压反应",
-    "为什么": "用单一威胁细节快速施压，不把冲突拍成说明。",
-    "依据": "Dan Wells 七点结构一页摘要"
+    "pause": false,
+    "sfx": "heavy door shutting",
+    "ai_failure": "5-15 seconds; with the opponent in the same frame, characters' faces merge",
+    "ai_workaround": "Lock the look reference image; shoot only a symbol of the threat and the protagonist's reaction under pressure",
+    "why": "Apply pressure through a single threat detail rather than staging the conflict as exposition.",
+    "basis": "Dan Wells seven-point structure one-page summary"
    }
   },
   {
-   "名": "中点（Midpoint）",
-   "位置": null,
-   "作用": "把主角从反应者转为行动者。",
-   "例子": {
-    "片": "《星球大战：新希望》（Star Wars，1977）",
-    "发生了什么": "卢克得知莉娅被囚后，决定营救她。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "原样保留"
+   "name": "Midpoint",
+   "position": null,
+   "function": "Turn the protagonist from reactor into actor.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "After learning that Leia has been imprisoned, Luke decides to rescue her.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "匹配剪辑",
-    "音乐": "骤停",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      2,
      3
     ],
-    "停顿": true,
-    "音效": "笔尖落纸",
-    "AI易错": "5-15秒；主角动作方向接不上",
-    "AI绕法": "锁定妆图；让前镜静止落幅，末帧接决定性动作首帧",
-    "为什么": "停顿后用明确行动转向，把主角从反应者变成行动者。",
-    "依据": "Dan Wells 七点结构一页摘要"
+    "pause": true,
+    "sfx": "pen nib touching paper",
+    "ai_failure": "5-15 seconds; the protagonist's movement direction does not connect",
+    "ai_workaround": "Lock the look reference image; end the previous shot on a still hold and join its last frame to the first frame of the decisive action",
+    "why": "After a pause, turn with a clear action, changing the protagonist from reactor to actor.",
+    "basis": "Dan Wells seven-point structure one-page summary"
    }
   },
   {
-   "名": "压迫点二（Pinch Point 2）",
-   "位置": null,
-   "作用": "将压力推至低谷，使主角几乎失去一切。",
-   "例子": {
-    "片": "《星球大战：新希望》（Star Wars，1977）",
-    "发生了什么": "逃离死星后，众人发现帝国用追踪器锁定雅文基地。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "改了：欧比旺死后众人随即逃离，未继续被困死星"
+   "name": "Pinch Point 2",
+   "position": null,
+   "function": "Push the pressure to its lowest point, so that the protagonist almost loses everything.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "After escaping the Death Star, the group discovers that the Empire has used a tracking device to locate the Yavin base.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "changed: the group escapes right after Obi-Wan's death and is not kept trapped on the Death Star"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "大特写"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "extreme-close-up"
     ],
-    "运镜": "推",
-    "进切法": "跳切",
-    "音乐": "推高",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "jump-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1,
      2
     ],
-    "停顿": false,
-    "音效": "急促心跳",
-    "AI易错": "5-15秒；复杂失败过程被模型改写",
-    "AI绕法": "锁定妆图；只呈现失败结果和主角反应",
-    "为什么": "用更短镜头连续收紧，使局势逼近无路可退。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "rapid heartbeat",
+    "ai_failure": "5-15 seconds; a complex failure sequence is rewritten by the model",
+    "ai_workaround": "Lock the look reference image; show only the result of the failure and the protagonist's reaction",
+    "why": "Tighten continuously with ever shorter shots, so the situation closes in toward no way out.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "情节转折二（Plot Turn 2）",
-   "位置": null,
-   "作用": "给主角最终行动所需的最后信息或条件。",
-   "例子": {
-    "片": "《星球大战：新希望》（Star Wars，1977）",
-    "发生了什么": "反抗军分析死星蓝图，确定排热口是攻击弱点。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "原样保留"
+   "name": "Plot Turn 2",
+   "position": null,
+   "function": "Give the protagonist the last piece of information or the last condition needed for the final action.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "The Rebels analyse the Death Star plans and identify the exhaust port as the point of attack.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
     ],
-    "运镜": "拉",
-    "进切法": "声音先入",
-    "音乐": "进",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "pull-out",
+    "cut_in": "sound-leads",
+    "music": "in",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": false,
-    "音效": "钥匙转动",
-    "AI易错": "5-15秒；关键物件形状与方位改变",
-    "AI绕法": "锁定妆图；以前镜静止末帧接物件特写，锁定参考图",
-    "为什么": "先听到信息或条件到位，再拉开让最终行动方案成立。",
-    "依据": "Dan Wells 七点结构一页摘要"
+    "pause": false,
+    "sfx": "key turning",
+    "ai_failure": "5-15 seconds; the shape and position of the key object change",
+    "ai_workaround": "Lock the look reference image; join the previous shot's still last frame to a close-up of the object, with the reference image locked",
+    "why": "First hear the information or condition fall into place, then pull out so that the plan for the final action holds.",
+    "basis": "Dan Wells seven-point structure one-page summary"
    }
   },
   {
-   "名": "解决（Resolution）",
-   "位置": null,
-   "作用": "兑现主角是否达成中点确立的主动目标。",
-   "例子": {
-    "片": "《星球大战：新希望》（Star Wars，1977）",
-    "发生了什么": "卢克摧毁死星，反抗军获胜。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "原样保留"
+   "name": "Resolution",
+   "position": null,
+   "function": "Pay off whether the protagonist achieves the active goal set at the Midpoint.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "Luke destroys the Death Star and the Rebels win.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "收",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": true,
-    "音效": "环境声回归",
-    "AI易错": "5-15秒；结果画面与起点反差不足",
-    "AI绕法": "锁定妆图；复用开场构图但改人物状态，静止落幅",
-    "为什么": "用起点与终点的构图对照兑现目标及人物变化。",
-    "依据": "经验"
+    "pause": true,
+    "sfx": "ambient sound returns",
+    "ai_failure": "5-15 seconds; the result frame does not contrast enough with the starting state",
+    "ai_workaround": "Lock the look reference image; reuse the opening composition but change the character's state, ending on a still hold",
+    "why": "Use the composition contrast between start and end to pay off the goal and the character's change.",
+    "basis": "rule of thumb"
    }
   }
  ],
- "短片怎么压": "60秒保留钩子、转折一、中点、压迫二、转折二、解决；15秒合并两次转折与两次压迫。绝不能删中点的“由被动转主动”。",
- "常见用错": [
-  "按顺序填七格却不从结局倒推",
-  "两个压迫点都只是打斗加大音量",
-  "钩子和结局不是状态上的对照"
+ "how_to_compress": "60 seconds: keep Hook, Plot Turn 1, Midpoint, Pinch Point 2, Plot Turn 2 and Resolution. 15 seconds: merge the two turns and the two pinch points. Never cut the Midpoint's shift from passive to active.",
+ "common_mistakes": [
+  "Filling in the seven slots in order without working backwards from the ending",
+  "Both pinch points are just a fight with the volume turned up",
+  "The Hook and the ending do not contrast in state"
  ],
- "AI视频要注意": "两个压迫点若各引入新对手或场景，会激增一致性负担；让同一阻碍与核心物在两处以不同优势复现。",
- "和谁像": "最像三幕式；同样有两次大转折和中点，但七步把两次“压迫”明确列为骨架关键点，并主张从结局倒推。",
- "出处": [
+ "ai_video_notes": "If each of the two pinch points introduces a new opponent or scene, the consistency burden multiplies; have the same obstacle and the key object recur at both points with different advantages.",
+ "related": "Closest to the Three-Act Structure: it also has two major turns and a midpoint, but the seven-point structure lists the two pinch points explicitly as key points of the skeleton and advocates working backwards from the ending.",
+ "sources": [
   {
-   "标题": "Dan Wells’ 7 Point Story Structure",
-   "网址": "https://www.jwelliot.com/wp-content/uploads/2024/06/Dan-Wells-7-POINT-STORY-STRUCTURE-HANDOUT.pdf",
-   "核对过": true
+   "title": "Dan Wells’ 7 Point Story Structure",
+   "url": "https://www.jwelliot.com/wp-content/uploads/2024/06/Dan-Wells-7-POINT-STORY-STRUCTURE-HANDOUT.pdf",
+   "checked": true
   },
   {
-   "标题": "Seven-Point Story Structure: Dan Wells's 7 Points, Built Backwards",
-   "网址": "https://deckle.studio/wiki/workflow/organization/seven-point-story-structure/",
-   "核对过": true
+   "title": "Seven-Point Story Structure: Dan Wells's 7 Points, Built Backwards",
+   "url": "https://deckle.studio/wiki/workflow/organization/seven-point-story-structure/",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "Dan Wells 七点结构一页摘要",
-   "网址": "https://gwuwi.com/wp-content/uploads/2016/05/dan-wells-storystructure-one-page-summary.pdf"
+   "title": "Dan Wells seven-point structure one-page summary",
+   "url": "https://gwuwi.com/wp-content/uploads/2016/05/dan-wells-storystructure-one-page-summary.pdf"
   },
   {
-   "标题": "David Bordwell：平均镜头长度与剪辑轮廓",
-   "网址": "https://cinemetrics.uchicago.edu/article/5dcb488e-0f5c-4a5c-824b-a052518861ba"
+   "title": "David Bordwell: average shot length and the profile of editing",
+   "url": "https://cinemetrics.uchicago.edu/article/5dcb488e-0f5c-4a5c-824b-a052518861ba"
   },
   {
-   "标题": "TikTok SMB Creative Playbook 2025：前三至六秒钩子",
-   "网址": "https://ads.tiktok.com/business/library/TikTok_SMB_Creative_Playbook_2025.pdf"
+   "title": "TikTok SMB Creative Playbook 2025: hook in the first three to six seconds",
+   "url": "https://ads.tiktok.com/business/library/TikTok_SMB_Creative_Playbook_2025.pdf"
   }
  ]
 }

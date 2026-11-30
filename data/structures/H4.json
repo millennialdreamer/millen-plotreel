@@ -1,44 +1,44 @@
 {
- "编号": "H4",
- "名": "20种主情节",
- "别名": [
-  "二十个主情节",
+ "id": "H4",
+ "name": "20 Master Plots",
+ "aliases": [
+  "Twenty master plots",
   "20 Master Plots"
  ],
- "种类": "原型",
- "一句话": "以二十种核心行动或命运模式为写作起点。",
- "提出者": "罗纳德·B·托拜厄斯（Ronald B. Tobias，1993）",
- "推动": [
-  "欲望",
-  "冲突"
+ "kind": "archetype",
+ "summary": "Takes twenty core patterns of action or fate as a starting point for writing.",
+ "originator": "Ronald B. Tobias (1993)",
+ "drivers": [
+  "desire",
+  "conflict"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   60,
   10800
  ],
- "适合类型": [
-  "小说改编",
-  "类型片",
-  "长短叙事"
+ "suits": [
+  "novel adaptation",
+  "genre film",
+  "long and short narratives"
  ],
- "不适合": "需要逐分钟节拍表时；目录是分类和原则，不是同一条线性模板。",
- "短片怎么压": "60秒只保留一个主行动（如逃亡、复仇、发现）及其代价；15秒呈现行动目标与一记后果。绝不能删的是主角主动或被迫的核心行动。",
- "常见用错": [
-  "将“上升/下降”漏算为两种，误称19种",
-  "把冒险、任务、追逐混为同义词",
-  "套类别却没有代价"
+ "not_for": "When a minute-by-minute beat sheet is needed; the catalogue is a classification with principles, not one linear template.",
+ "how_to_compress": "At 60 seconds keep only one main action (such as flight, revenge or discovery) and its cost; at 15 seconds show the action's goal and one consequence. What can never be cut is the protagonist's core action, whether chosen or forced.",
+ "common_mistakes": [
+  "Under-counting “ascension/descension” as two types and wrongly calling it 19 plots",
+  "Treating adventure, quest and pursuit as synonyms",
+  "Applying a category with no cost"
  ],
- "AI视频要注意": "用可拍的动词替代抽象标签：逃跑、寻找、救人、拒绝。生成模型比“成长/发现”更能稳定执行具体行动。",
- "和谁像": "H2；H4列出任务、冒险、追逐、救援、逃脱、复仇、谜题、竞争、弱者、诱惑、变形、转变、成熟、爱情、禁忌之爱、牺牲、发现、过度不幸、上升、下降二十类。",
- "出处": [
+ "ai_video_notes": "Replace abstract labels with filmable verbs: flee, search, rescue, refuse. Generation models carry out concrete actions more reliably than “growth/discovery”.",
+ "related": "H2; H4 lists twenty types: quest, adventure, pursuit, rescue, escape, revenge, the riddle, rivalry, underdog, temptation, metamorphosis, transformation, maturation, love, forbidden love, sacrifice, discovery, wretched excess, ascension, descension.",
+ "sources": [
   {
-   "标题": "《二十种主情节及其构建法》（20 Master Plots and How to Build Them）目录与各章",
-   "核对过": false
+   "title": "20 Master Plots and How to Build Them, table of contents and chapters",
+   "checked": false
   },
   {
-   "标题": "20 Master Plots",
-   "网址": "https://schochsite.pbworks.com/f/20masterplots.pdf",
-   "核对过": true
+   "title": "20 Master Plots",
+   "url": "https://schochsite.pbworks.com/f/20masterplots.pdf",
+   "checked": true
   }
  ]
 }

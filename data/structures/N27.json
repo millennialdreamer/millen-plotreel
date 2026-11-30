@@ -1,152 +1,152 @@
 {
- "编号": "N27",
- "名": "复式梦幻能",
- "别名": [
-  "前场—间狂言—后场"
+ "id": "N27",
+ "name": "Fukushiki Mugen Noh (double-structure dream noh)",
+ "aliases": [
+  "Mae-ba – Ai-kyōgen – Nochi-ba (first half – interlude – second half)"
  ],
- "种类": "骨架",
- "一句话": "以化身相遇引出亡魂本体的过去重演",
- "提出者": "观阿弥（原名観阿弥）、世阿弥（原名世阿弥）等形成发展；十四至十五世纪；并非所有能均为复式",
- "推动": [
-  "母题",
-  "欲望"
+ "kind": "skeleton",
+ "summary": "An encounter with a figure in assumed form leads to a re-enactment of the ghost's own past.",
+ "originator": "Developed by Kan'ami (観阿弥), Zeami (世阿弥) and others; 14th–15th century; not every noh play is double-structured",
+ "drivers": [
+  "motif",
+  "desire"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   60,
   10800
  ],
- "类型标签": [
-  "意识流"
+ "type_tags": [
+  "stream"
  ],
- "适合类型": [
-  "幽灵记忆",
-  "悼亡",
-  "诗性传记"
+ "suits": [
+  "ghost memory",
+  "mourning",
+  "poetic biography"
  ],
- "不适合": "现在人物需要持续外部冒险时，旅人作为倾听者的设计可能让其失去主动性。",
- "节奏走势": "越来越长",
- "节拍": [
+ "not_for": "When the present-day character needs sustained external adventure, designing the traveller as a listener can leave them without agency.",
+ "rhythm_trend": "lengthening",
+ "beats": [
   {
-   "名": "前场",
-   "位置": null,
-   "作用": "旅人与人形化身相遇，故事逐渐指向讲述者自身。",
-   "例子": {
-    "片": "《雨月物语》（Ugetsu，1953）",
-    "发生了什么": "陶工源十郎给贵妇若狭送陶器，在宅邸与她相遇并被吸引。",
-    "出处网址": "https://en.wikipedia.org/wiki/Ugetsu",
-    "核对": "新补"
+   "name": "Mae-ba (first half)",
+   "position": null,
+   "function": "The traveller meets a figure in assumed human form, and the story gradually points to the teller themself.",
+   "example": {
+    "film": "Ugetsu (1953)",
+    "what_happens": "The potter Genjūrō delivers pottery to the noblewoman Lady Wakasa, meets her at her mansion and is drawn to her.",
+    "source_url": "https://en.wikipedia.org/wiki/Ugetsu",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
     ],
-    "运镜": "固定",
-    "进切法": "开场",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": false,
-    "音效": "风过枯枝",
-    "AI易错": "两人同框串脸、对视方向互相矛盾",
-    "AI绕法": "每角固定定妆图，各生5秒后剪成正反打",
-    "为什么": "0—22秒旅人反应接化身自述，稀疏笛声让目光与旧事渐指本人。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "wind through withered branches",
+    "ai_failure": "faces merge when two people share a frame, and eyelines contradict each other",
+    "ai_workaround": "Fix a look reference image for each character, generate 5 seconds each, then cut together as shot/reverse shot",
+    "why": "0–22 s: the traveller's reaction cuts to the manifested figure's self-account; sparse flute lets the gaze and the old events point gradually to the figure themself.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "中入及间狂言",
-   "位置": null,
-   "作用": "化身离场，地方人物补述来历并连接后场；间狂言不是每曲必有。",
-   "例子": {
-    "片": "《雨月物语》（Ugetsu，1953）",
-    "发生了什么": "若狭的侍女讲出她们是灭族后的幽灵，连接宅邸与旧事。",
-    "出处网址": "https://en.wikipedia.org/wiki/Ugetsu",
-    "核对": "新补"
+   "name": "Nakairi and Ai-kyōgen (exit and interlude)",
+   "position": null,
+   "function": "The manifested figure leaves; a local person fills in the backstory and links to the second half; the Ai-kyōgen is not present in every play.",
+   "example": {
+    "film": "Ugetsu (1953)",
+    "what_happens": "Lady Wakasa's maid reveals that they are ghosts of a destroyed clan, linking the mansion to the old events.",
+    "source_url": "https://en.wikipedia.org/wiki/Ugetsu",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "声音先入",
-    "音乐": "骤停",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      4,
      6
     ],
-    "停顿": true,
-    "音效": "离去脚步渐远",
-    "AI易错": "离场者重新出现、补述者与化身混脸",
-    "AI绕法": "乡人单拍6秒，旁白后配，信物另拍5秒",
-    "为什么": "22—34秒静半拍，乡人先声0.4秒接补述末落信物，使离场仍有因果。",
-    "依据": "奥多比《把声音先入和声音延续剪辑加入制作工具箱》"
+    "pause": true,
+    "sfx": "departing footsteps fading",
+    "ai_failure": "the departed figure reappears, and the person giving the backstory merges faces with the manifested figure",
+    "ai_workaround": "Shoot the villager alone for 6 seconds, dub the narration afterwards, and shoot the token separately for 5 seconds",
+    "why": "22–34 s: hold a half-beat of silence; the villager's voice enters 0.4 s early and the account ends by landing on the token, so the exit still carries causality.",
+    "basis": "Adobe, “Add J-cuts and L-cuts to your production toolbox”"
    }
   },
   {
-   "名": "后场",
-   "位置": null,
-   "作用": "神灵或亡魂以本体再现，以舞和叙述重演执念。",
-   "例子": {
-    "片": "《雨月物语》（Ugetsu，1953）",
-    "发生了什么": "僧侣揭穿若狭已死并施符；她显出亡魂本相，仍执着挽留源十郎。",
-    "出处网址": "https://en.wikipedia.org/wiki/Ugetsu",
-    "核对": "新补"
+   "name": "Nochi-ba (second half)",
+   "position": null,
+   "function": "The god or ghost reappears in true form and re-enacts the attachment through dance and narration.",
+   "example": {
+    "film": "Ugetsu (1953)",
+    "what_happens": "A priest exposes that Wakasa is dead and applies talismans; she reveals her true ghost form, still clinging to Genjūrō and trying to keep him.",
+    "source_url": "https://en.wikipedia.org/wiki/Ugetsu",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
     ],
-    "运镜": "推",
-    "进切法": "匹配剪辑",
-    "音乐": "推高",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "match-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      6,
      10
     ],
-    "停顿": false,
-    "音效": "衣袖破风",
-    "AI易错": "换装变脸、长舞中途自切成另一机位",
-    "AI绕法": "同定妆图定本体首帧，10秒自切重生",
-    "为什么": "34—60秒信物同位切本体舞姿，鼓点托回演、舞毕收声，让执念落地。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "sleeves cutting the air",
+    "ai_failure": "a costume change brings a face change, and a long dance cuts itself midway to another camera angle",
+    "ai_workaround": "Use the same look reference image to set the true form's first frame; regenerate on a self-cut at 10 seconds",
+    "why": "34–60 s: the token cuts to the true form's dance pose in the same position, drumbeats carry the re-enactment, and the sound drops when the dance ends, so the attachment lands.",
+    "basis": "rule of thumb"
    }
   }
  ],
- "短片怎么压": "60秒：前场一句隐含自述，中入用空景，后场做一次过去动作的重演；15秒：化身与本体两镜加同一动作。绝不能删两次出现之间的身份认识变化。",
- "常见用错": [
-  "把所有能都说成梦幻能",
-  "把间狂言当独立插科打诨",
-  "只拍鬼出现而没有执念"
+ "how_to_compress": "60 seconds: one line of implied self-account in Mae-ba, an empty-scene shot for Nakairi, and one re-enactment of a past action in Nochi-ba; 15 seconds: two shots (the manifested figure and the true form) plus the same action. Never cut the change in recognition of identity between the two appearances.",
+ "common_mistakes": [
+  "Calling every noh play a dream noh",
+  "Treating the Ai-kyōgen as standalone comic relief",
+  "Showing only the ghost appearing, with no attachment"
  ],
- "AI视频要注意": "化身与本体换装易换脸。为同一角色建立两套造型参考，以固定标记连接，使用硬切与声音延续，避免镜头内直接变形。",
- "和谁像": "像倒叙／套层，但两次显现及由他者故事变为自身记忆是具体机制，不等于序破急的普遍速度安排。",
- "出处": [
+ "ai_video_notes": "Costume changes between the manifested figure and the true form easily change the face. Build two look references for the same character, link them with a fixed marker, and use hard cuts and sound continuity, avoiding direct morphing within a shot.",
+ "related": "Like flashback or frame story, but the two appearances and the shift from another's story to the figure's own memory are the specific mechanism; it is not the same as the general speed scheme of Jo-ha-kyū.",
+ "sources": [
   {
-   "标题": "梦幻能的上演流程（舞台の流れ），日本艺术文化振兴会",
-   "网址": "https://www2.ntj.jac.go.jp/unesco/noh/jp/stage/flow1.html",
-   "核对过": true
+   "title": "The flow of a dream noh performance (stage flow), Japan Arts Council",
+   "url": "https://www2.ntj.jac.go.jp/unesco/noh/jp/stage/flow1.html",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "日本艺术文化振兴会《舞台的流程：能的进程》",
-   "网址": "https://www2.ntj.jac.go.jp/unesco/noh/jp/stage/flow1.html"
+   "title": "Japan Arts Council, “Flow of the stage: the progress of a noh play”",
+   "url": "https://www2.ntj.jac.go.jp/unesco/noh/jp/stage/flow1.html"
   },
   {
-   "标题": "沃尔特·默奇《剪辑的六项标准》（《眨眼之间》方法的本人说明）",
-   "网址": "https://www.webofstories.com/play/walter.murch/293"
+   "title": "Walter Murch, “Six Criteria for Editing” (his own account of the method in In the Blink of an Eye)",
+   "url": "https://www.webofstories.com/play/walter.murch/293"
   },
   {
-   "标题": "奥多比《把声音先入和声音延续剪辑加入制作工具箱》",
-   "网址": "https://www.adobe.com/uk/creativecloud/video/discover/j-cut-and-l-cut.html"
+   "title": "Adobe, “Add J-cuts and L-cuts to your production toolbox”",
+   "url": "https://www.adobe.com/uk/creativecloud/video/discover/j-cut-and-l-cut.html"
   }
  ]
 }

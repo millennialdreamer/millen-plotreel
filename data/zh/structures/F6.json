@@ -1,0 +1,189 @@
+{
+ "id": "F6",
+ "name": "注意—兴趣—欲望—行动",
+ "aliases": [
+  "AIDA",
+  "注意—兴趣—欲求—行动（Attention–Interest–Desire–Action）"
+ ],
+ "kind": "skeleton",
+ "summary": "让受众从看到内容走到想要并采取行动",
+ "originator": "归属有争议：传统归于埃利亚斯·圣埃尔莫·刘易斯（Elias St. Elmo Lewis，1898年前后三阶段）；研究指出阿瑟·弗雷德里克·谢尔登（Arthur Frederick Sheldon）等在1903年前后建立四阶段前身，塞思·布朗（Seth Brown）1904年较早明确写出四词顺序",
+ "drivers": [
+  "desire"
+ ],
+ "length_range_seconds": [
+  15,
+  180
+ ],
+ "type_tags": [
+  "ad",
+  "voiceover"
+ ],
+ "types_reviewed": true,
+ "common_uses": true,
+ "suits": [
+  "广告",
+  "品牌短片",
+  "募款视频",
+  "活动招募",
+  "产品演示"
+ ],
+ "not_for": "没有明确行动目标的纯剧情片；把“行动”强塞进故事结尾会破坏戏剧收束。",
+ "rhythm_trend": "short-then-long",
+ "first_shot_max_seconds": 3,
+ "beats": [
+  {
+   "name": "注意",
+   "position": null,
+   "function": "用相关画面或信息让目标受众停下来。",
+   "example": {
+    "film": "《礼物》（The Present，2014）",
+    "what_happens": "母亲放下一个礼物盒，正在打游戏的杰克打开它。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Present_(2014_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "extreme-close-up",
+     "close-up"
+    ],
+    "camera": "whip",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "脆响",
+    "ai_failure": "甩镜糊成一团，主体变形",
+    "ai_workaround": "单条5秒；拍单一产品细节；定格点后期选",
+    "why": "用清晰反常细节抢眼，短促落点适合信息流停留。",
+    "basis": "Best TikTok ad campaign examples and creative ideas"
+   }
+  },
+  {
+   "name": "兴趣",
+   "position": null,
+   "function": "展示与受众有关的特征、问题或情境，维持观看。",
+   "example": {
+    "film": "《礼物》（The Present，2014）",
+    "what_happens": "盒中活泼小狗令他高兴，但他发现它缺少左前腿便嫌弃。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Present_(2014_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "脚步停下",
+    "ai_failure": "背景物体漂移，人物脸变化",
+    "ai_workaround": "单条5秒续写；同定妆图；单人跟拍体验",
+    "why": "跟随一个连续体验动作，把功能放进受众熟悉的情境。",
+    "basis": "The Origin of AIDA: Who Invented and Formulated the AIDA model?"
+   }
+  },
+  {
+   "name": "欲望",
+   "position": null,
+   "function": "把特征转换为受众想得到的具体结果。",
+   "example": {
+    "film": "《礼物》（The Present，2014）",
+    "what_happens": "小狗叼来红球、执意追球，逐渐让杰克想与它一起玩。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Present_(2014_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "match-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "提示音",
+    "ai_failure": "屏幕内容乱字，效果前后不一致",
+    "ai_workaround": "单条5秒静拍；同定妆图；屏幕内容后期叠",
+    "why": "从功能切到可感知的结果，让观众把优势投射到自己身上。",
+    "basis": "The Origin of AIDA: Who Invented and Formulated the AIDA model?"
+   }
+  },
+  {
+   "name": "行动",
+   "position": null,
+   "function": "给清楚、可执行的下一步，例如预约或试用。",
+   "example": {
+    "film": "《礼物》（The Present，2014）",
+    "what_happens": "杰克关掉游戏，拄拐杖带小狗到屋外玩接球。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Present_(2014_film)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "确认提示音",
+    "ai_failure": "按钮文字乱码，手指点击变形",
+    "ai_workaround": "单条5秒静拍；界面与行动文字后期合成",
+    "why": "把下一步拍成唯一明确动作，并留出读清指引的时间。",
+    "basis": "Best TikTok ad campaign examples and creative ideas"
+   }
+  }
+ ],
+ "how_to_compress": "60秒：注意用开场画面，兴趣与欲望可由同一演示连续完成，末尾给行动。15秒：注意与兴趣合在首镜，欲望由结果画面承担，行动用简短字幕；绝不能删明确的行动指令。",
+ "common_mistakes": [
+  "把热闹画面当注意力，却和产品无关",
+  "只列功能，没有转成观众想要的结果",
+  "行动指令含糊或出现得太晚"
+ ],
+ "ai_video_notes": "最容易在欲望拍失真：同一产品功能和结果跨短镜不一致。固定产品实拍或参考图，AI只做情境；用可见结果表达欲望，行动信息后期加字。",
+ "related": "像F5问题—激化—解决；AIDA按受众决策阶段推进，PAS按痛点及其后果推进，二者都可用于广告但切入点不同。",
+ "sources": [
+  {
+   "title": "AIDA模式的起源：谁发明并构建了AIDA？（The Origin of AIDA: Who Invented and Formulated the AIDA model?）",
+   "url": "https://ojs.library.carleton.ca/index.php/pcharm/article/download/4340/3310",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "The Origin of AIDA: Who Invented and Formulated the AIDA model?",
+   "url": "https://ojs.library.carleton.ca/index.php/pcharm/article/download/4340/3310"
+  },
+  {
+   "title": "Best TikTok ad campaign examples and creative ideas",
+   "url": "https://ads.tiktok.com/business/en/guides/best-ad-campaign-ideas?redirected=1"
+  },
+  {
+   "title": "David Bordwell: Precise Tools in Film Studies - Cinemetrics",
+   "url": "https://cinemetrics.uchicago.edu/article/5dcb488e-0f5c-4a5c-824b-a052518861ba"
+  }
+ ]
+}

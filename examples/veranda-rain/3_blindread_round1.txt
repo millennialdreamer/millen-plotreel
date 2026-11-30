@@ -1,0 +1,17 @@
+What the reader read from the pictures alone:
+  What it shows in the first three seconds: A girl gripping a butterfly net steps one foot off the porch and reaches the net toward a red dragonfly resting on the grass.
+  What the reader most wants to know after the first three seconds: Will she catch the red dragonfly?
+  Where the situation reverses (and which reversal matters most): The situation turns three times: a raindrop scares the dragonfly off and the storm drives her back onto the porch (0–8 s), the soaked dragonfly comes back and lands right by her net (25 s), and she raises the net to catch it but stops and moves the net away to just watch it (around 35–45 s), which is the turn that matters most.
+  Where it moves fastest, where it stops: It moves fastest in the storm from 8 to 25 s with the pouring rain, grandmother running and the thunder, and it slows almost to a stop when the dragonfly lands on the net and she holds her breath with the net raised above it.
+  What picture it ends on, what it settles: It ends on the untouched net leaning against a porch post with a plate of watermelon set beside it in the low sun, settling that she chose to let the dragonfly go rather than catch it.
+  The story in one sentence: A girl who wanted to catch a red dragonfly gets her chance when it shelters from the rain on her own net, and instead of catching it she lets it dry off and fly away.
+  How it feels after watching: It feels quiet, warm and gently nostalgic, like a calm summer afternoon after a storm.
+
+Checked against the author's intent, item by item:
+  matches   hook
+  matches   reversal
+  no match  ending: The reader's ending is a still shot of the untouched net against a porch post with watermelon, and the dragonfly flies away. The author's ending has the rain stop and the girl run barefoot into the yard after the dragonfly, leaving the net on the porch. Both settle that she does not catch it, but the reader never saw her chase it barefoot.
+  matches   whole story
+  matches   feeling
+
+1 item(s) do not match. Change the pictures (do not bend the intent fields to fit). If what the reader read is what you really mean to say, or if the ending can never answer the question the opening raises, change the intent or the hook instead. After changing, rerun check.py and the blind read; at most two rounds, and if items still do not match after two rounds, tell the user exactly which ones.

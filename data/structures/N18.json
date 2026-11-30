@@ -1,41 +1,41 @@
 {
- "编号": "N18",
- "名": "付费卡点",
- "别名": [
-  "收费断点前的悬念截断"
+ "id": "N18",
+ "name": "Paywall Break Point",
+ "aliases": [
+  "Cliffhanger cut before the paywall"
  ],
- "种类": "加料",
- "一句话": "把关键信息或行动结果截在收费边界前",
- "提出者": "通行说法；中文付费微短剧与连载平台的商业编排惯例",
- "推动": [
-  "欲望",
-  "意外"
+ "kind": "addon",
+ "summary": "Cut off key information or the result of an action just before the paywall boundary.",
+ "originator": "Common usage; a commercial scheduling convention of Chinese paid micro-dramas and serial platforms",
+ "drivers": [
+  "desire",
+  "surprise"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   14400
  ],
- "类型标签": [
-  "短剧"
+ "type_tags": [
+  "short-drama"
  ],
- "适合类型": [
-  "付费微短剧",
-  "分集连载"
+ "suits": [
+  "paid micro-drama",
+  "serialised episodes"
  ],
- "不适合": "免费完整短片或没有真正后续结果的内容，不应机械截断；收费集数随产品变动。",
- "短片怎么压": "60秒：先兑现一个小结果，再于更大问题前结束；15秒：只做一个可续接的动作中断。绝不能删后续真实兑现；独立发布版应合并卡点与兑现。",
- "常见用错": [
-  "把所有结尾悬念都叫付费卡点",
-  "假揭晓拖延",
-  "把某平台收费集数当理论比例"
+ "not_for": "Free complete shorts, or content with no real follow-up payoff, should not be cut off mechanically; the number of paid episodes varies with the product.",
+ "how_to_compress": "60 seconds: first pay off one small result, then end before the bigger question; 15 seconds: only one interrupted action that can be continued. Never cut the real payoff that follows; a standalone release should merge the break point and the payoff.",
+ "common_mistakes": [
+  "Calling every cliffhanger ending a paywall break point",
+  "Fake reveals that only stall",
+  "Treating one platform's paid-episode number as a theoretical ratio"
  ],
- "AI视频要注意": "截断动作衔接最易跳服饰和手势。把卡点设在来电、门响、证物将揭等可稳定复现的状态，不截复杂打斗中间。",
- "和谁像": "像章回钩或欠着—兑现，但新增的是悬念与实际收费边界的绑定；它是发行层加料，不另造爽点循环骨架。",
- "出处": [
+ "ai_video_notes": "Continuity across the cut most often jumps in costume and gestures. Set the break point at states that can be reproduced reliably, such as an incoming call, a knock at the door, or evidence about to be revealed; do not cut in the middle of a complex fight.",
+ "related": "Resembles the chapter-ending hook or owe-then-pay-off, but adds the binding of suspense to the actual paywall boundary; it is a distribution-layer add-on and not a separate skeleton of payoff-beat loops.",
+ "sources": [
   {
-   "标题": "微短剧“小额高频”消费模式背后暗藏怎样的商业陷阱，法治日报／央视网",
-   "网址": "https://news.cctv.cn/2025/02/22/ARTIEsIazYTCAaXrgY1FKIyu250222.shtml",
-   "核对过": true
+   "title": "What commercial traps lie behind the \"small-amount, high-frequency\" spending model of micro-dramas, Legal Daily / CCTV.com",
+   "url": "https://news.cctv.cn/2025/02/22/ARTIEsIazYTCAaXrgY1FKIyu250222.shtml",
+   "checked": true
   }
  ]
 }

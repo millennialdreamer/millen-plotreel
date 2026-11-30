@@ -1,0 +1,214 @@
+{
+ "id": "N29",
+ "name": "歌舞伎舞蹈五段构成",
+ "aliases": [
+  "置—出端—倾诉—舞地—散收"
+ ],
+ "kind": "skeleton",
+ "summary": "背景、登场、核心抒情、舞蹈、终结依次展开",
+ "originator": "通行说法；江户时代歌舞伎舞蹈的构成传统，日本艺术文化振兴会分项说明",
+ "drivers": [
+  "rhythm-mood",
+  "motif"
+ ],
+ "length_range_seconds": [
+  60,
+  7200
+ ],
+ "type_tags": [
+  "drama",
+  "music-video"
+ ],
+ "suits": [
+  "叙事舞蹈",
+  "音乐短片",
+  "戏曲视觉化"
+ ],
+ "not_for": "不是每曲严格五段；有些段落会省略、重复或变序，不宜作为所有歌舞伎戏剧情节表。",
+ "rhythm_trend": "free",
+ "beats": [
+  {
+   "name": "置",
+   "position": null,
+   "function": "人物未出场，先交代背景与情境。",
+   "example": {
+    "film": "《幻想曲》（Fantasia，1940）",
+    "what_happens": "《时辰之舞》开始前，主持人介绍宫殿场景及昼夜更替。",
+    "source_url": "https://www.filmsite.org/fant3.html",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "wide",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     4,
+     6
+    ],
+    "pause": false,
+    "sfx": "树叶轻响",
+    "ai_failure": "空景擅自生出人物、匾额出现伪文字",
+    "ai_workaround": "空景单条生成8秒，禁止人影和题字",
+    "why": "0—8秒无人环境接花枝，唱词先讲地点季节，让人未出而情境已在。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "出端",
+   "position": null,
+   "function": "人物登场，表现其形象特征。",
+   "example": {
+    "film": "《幻想曲》（Fantasia，1940）",
+    "what_happens": "《时辰之舞》白帘打开，鸵鸟主舞醒来伸展、旋转。",
+    "source_url": "https://www.filmsite.org/fant3.html",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
+    ],
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "衣摆拖地",
+    "ai_failure": "出场服饰变款、帽缘遮挡后换脸",
+    "ai_workaround": "固定定妆图，单人侧身入场生成5秒",
+    "why": "8—18秒唱腔起句切人物入场，跟至回眸，三味线重音亮出性格。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "倾诉（クドキ）",
+   "position": null,
+   "function": "对应原文片假名术语，承载核心心情或勇战表现。",
+   "example": {
+    "film": "《幻想曲》（Fantasia，1940）",
+    "what_happens": "《时辰之舞》夜段，河马与鳄鱼以双人舞表现爱慕。",
+    "source_url": "https://en.wikipedia.org/wiki/List_of_Fantasia_(franchise)_characters",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "sound-leads",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     6,
+     9
+    ],
+    "pause": false,
+    "sfx": "轻轻叹息",
+    "ai_failure": "长段倾诉中途自切、嘴部夸张扭曲",
+    "ai_workaround": "同图生成10秒只演眼神，自切废条重生",
+    "why": "18—36秒唱词先入0.4秒接眼神，压低伴奏，留整句让核心心情成立。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "舞地（踊り地）",
+   "position": null,
+   "function": "对应“踊り地”，转为以舞为重的部分，可暂离故事。",
+   "example": {
+    "film": "《幻想曲》（Fantasia，1940）",
+    "what_happens": "《时辰之舞》追逐升级为群舞，鳄鱼旋转大象，河马甩动鳄鱼。",
+    "source_url": "https://www.filmsite.org/fant3.html",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "track",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     4
+    ],
+    "pause": false,
+    "sfx": "连续踏步",
+    "ai_failure": "复杂手舞肢体扭结、群舞凭空增人",
+    "ai_workaround": "仅单人全身基本步，8秒片剔除自切",
+    "why": "36—52秒句尾切全身横移，三味线提速按步点换镜，让舞暂离情节。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "散收（チラシ）",
+   "position": null,
+   "function": "对应“チラシ”，以终结性的舞段收束。",
+   "example": {
+    "film": "《幻想曲》（Fantasia，1940）",
+    "what_happens": "《时辰之舞》末尾，鳄鱼放倒河马；终音响起，大门合拢崩塌。",
+    "source_url": "https://www.filmsite.org/fant3.html",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
+    ],
+    "camera": "track",
+    "cut_in": "no-cut",
+    "music": "out",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "末步落地",
+    "ai_failure": "移动续段变速、环境声重置或舞者增生",
+    "ai_workaround": "先拍前条再续写5秒，保移速及原声",
+    "why": "52—60秒先续移动舞步再回登场姿态，三味线收句后静留一秒以归题。",
+    "basis": "经验"
+   }
+  }
+ ],
+ "how_to_compress": "60秒：背景与登场合并，核心情绪保留，舞地与散收合并；15秒：人物出现、核心姿态、末式三镜。绝不能删可辨认的核心情绪，背景可用一声唱词。",
+ "common_mistakes": [
+  "把五个功能当五次情节反转",
+  "认为舞地必须推进因果",
+  "所有作品都照抄五段顺序"
+ ],
+ "ai_video_notes": "纯舞段最易出现肢体和服饰漂移。每段只生成一个基本姿态与短动作，用音乐和节奏剪辑完成展开；不要用单个长镜头贯穿全舞。",
+ "related": "像序破急，但这里把登场、核心抒情与纯舞独立分工，是具体五要素；与文乐时代物五段也不是同一分法。",
+ "sources": [
+  {
+   "title": "歌舞伎舞蹈：五段构成与序破急（五段構成と序破急），日本艺术文化振兴会",
+   "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc11/sakuhin/kousei/index.html",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "日本艺术文化振兴会《歌舞伎舞蹈：五段构成与序破急》",
+   "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc11/sakuhin/kousei/index.html"
+  },
+  {
+   "title": "日本艺术文化振兴会《歌舞伎舞蹈：散收》",
+   "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc11/sakuhin/kousei/p5.html"
+  },
+  {
+   "title": "波德维尔《强化连续性：当代美国电影的视觉风格》（平均镜头长度属描述性统计）",
+   "url": "https://cinecdoque.wordpress.com/wp-content/uploads/2015/03/bordwell-intensified-continuity.pdf"
+  }
+ ]
+}

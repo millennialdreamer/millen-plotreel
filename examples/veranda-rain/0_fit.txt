@@ -1,24 +1,27 @@
-一句话故事：小女孩在外婆家檐廊等待雷阵雨过去，并在雨停的一刻感到被夏天轻轻接住。
-片长 60 秒 · 类型 无台词
+Story in one line: A child learns that waiting out something frightening is bearable when someone you love is close by.
+Length 60 s · type no-dialogue
 
-【版A】C1 起承转合（靠意外推动）· 贴合 3/5
-  为什么：原想法已有明确场景、等待和雨过的收束，但意外与人物关系仍需补写。
-    起（0–8 秒）：夏天，小女孩独自坐在外婆家檐廊，望着院里骤起的雷阵雨。
-    承（8–25 秒）：她守着檐下干燥的一小块地，数雨线、听雷声，期待雨快点过去。
-    转（25–45 秒）：一声特别近的雷让她缩起身子；外婆从屋里递来一条干毛巾，却没有催她进屋。
-    合（45–60 秒）：雨忽然变小、停住；小女孩披着毛巾跑到院边，看见外婆站在身后，两人一起望向屋檐滴下最后一串水。
+[Version A] C2 Jo-ha-kyū (introduction, development, rush) (driven by rhythm-mood) · fit 4/5
+  Why: A thunderstorm naturally builds from stillness through rising pressure to a sudden burst and release, so the rhythm is already in the idea.
+    Jo (introduction) (0–23 s): Hot, still summer afternoon at the grandmother's old house; cicadas, a little girl sitting on the porch boards swinging her bare feet, the sky darkening at the edge of the hills.
+    Ha (development) (23–48 s): Wind lifts the wind chime and laundry, first heavy drops spot the dusty yard, distant thunder rolls closer; the girl pulls her knees up and edges toward the wall, glancing back at the house.
+    Kyū (rush) (48–60 s): A crack of thunder and the downpour hits all at once; the girl flinches, the grandmother's hand appears with a blanket and a slice of watermelon, she sits beside her, and the girl leans in as rain roars off the eaves; cut to black on the sound of rain.
+  Beat sheet: fit/version_A.json
 
-【版B】C2 序破急（靠节奏情绪推动）· 贴合 3/5
-  为什么：“等雷阵雨过去”天然适合由安静等待、雨势变化到骤然放晴的情绪节奏。
-    序（0–23 秒）：夏日午后，小女孩坐在外婆家的檐廊，院子被雷阵雨罩住。
-    破（23–48 秒）：雨越下越密，风把雨丝吹进檐下；她挪动脚尖躲水，紧张地望着暗下来的天。
-    急（48–60 秒）：雷声远去，雨帘一下收薄；她冲下台阶踩进浅水洼，外婆在门口替她撑开伞，画面停在雨后亮起来的院子。
+[Version B] D8 Motif and Variation (driven by motif) · fit 3/5
+  Why: The thunder can be the repeated motif whose meaning shifts from distant curiosity to fear to comfort, but the variations must all be invented.
+    Establish the Motif (0–12 s): On the sunny porch the girl hears a faint far-off rumble and looks up at the sky; it is just a sound.
+    First Variation (12–27 s): Rain arrives and the thunder returns louder; she counts on her fingers between flash and boom, half game, half nerves.
+    Second Variation (27–45 s): A huge crack shakes the windows and the lights in the house flicker off; she covers her ears and freezes, alone on the porch.
+    Final Recurrence (45–60 s): Grandmother sits down beside her with a blanket; the next rumble comes as faint as the first, and the girl looks up at the sky again, now calm in her grandmother's lap.
+  Beat sheet: fit/version_B.json
 
-【版C】D8 母题变奏（靠母题推动）· 贴合 2/5
-  为什么：雨声、屋檐水滴和等待动作可以成为母题，但原想法本身没有重复变奏，需补得较多。
-    立母题（0–12 秒）：屋檐落下一滴水，小女孩伸手去接，水滴打在掌心；她在外婆家檐廊等雷阵雨过去。
-    第一次变（12–27 秒）：雨势变大，水滴连成雨线；她收回手，抱住膝盖，雷声令同一个动作带上害怕。
-    第二次变（27–45 秒）：外婆也伸出手接住檐水，再把掌心里的水轻轻甩向她；小女孩重新伸手，变成一场无声游戏。
-    最后一次（45–60 秒）：雨停后，最后一滴水落进她仍张开的掌心；她抬头笑，和开头同一动作已从等待变成告别雨天。
+[Version C] D2 Circular Structure (driven by motif, surprise) · fit 3/5
+  Why: Opening and closing on the same porch image works, but the middle that rewrites its meaning has to be added.
+    Opening Image (0–9 s): A little girl alone on the porch of her grandmother's house, chin on knees, watching the summer storm sky.
+    Departure (9–30 s): The storm takes over: rain sheets across the yard, the garden gate bangs, a cat runs for shelter, a puddle grows; the girl seems to vanish from the frame as the weather fills it.
+    Circling Back (30–51 s): The camera returns along the porch through dripping eaves; we see the grandmother quietly watching from the doorway the whole time, then stepping out with a blanket.
+    Same Image (51–60 s): The same framing as the opening: the girl on the porch watching the sky, but now with her grandmother's arm around her; she was never really alone.
+  Beat sheet: fit/version_C.json
 
-下一步：挑一版，把「要补」的拍定下来、填好「接上一拍」，跑 check.py 和盲读。想比几版的不同讲法，三版都可以往下走。
+Next: pick a version, settle the "to add" beats, fill in "link", then run check.py and the blind read. To compare different ways of telling it, take every version forward.

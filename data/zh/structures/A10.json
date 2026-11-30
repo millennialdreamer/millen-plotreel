@@ -1,0 +1,223 @@
+{
+ "id": "A10",
+ "name": "五幕镜像（Five-Act Mirror Structure）",
+ "aliases": [
+  "约克五幕结构（John Yorke Five-Act Structure）",
+  "镜像对立结构"
+ ],
+ "kind": "skeleton",
+ "summary": "以中点为轴，让前后两半构成相反又呼应的五幕。",
+ "originator": "约翰·约克（John Yorke，2013）",
+ "drivers": [
+  "conflict",
+  "motif"
+ ],
+ "length_range_seconds": [
+  1200,
+  9000
+ ],
+ "type_tags": [
+  "drama"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "剧情",
+  "犯罪",
+  "成长",
+  "剧集单集"
+ ],
+ "not_for": "只有单一事件、无需前后价值翻转的超短笑料；镜像设计会显得过度工整。",
+ "rhythm_trend": "shortest-in-middle",
+ "first_shot_max_seconds": 3,
+ "beats": [
+  {
+   "name": "第一幕：常态与召唤（Act 1）",
+   "position": null,
+   "function": "让观众看见问题、熟悉世界，并令主角离开旧世界。",
+   "example": {
+    "film": "《狮子王》（The Lion King, 1994）",
+    "what_happens": "幼狮辛巴在荣耀国成长；刀疤害死木法沙，并诱使他逃离王国。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Lion_King",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "窗外雨声",
+    "ai_failure": "旧世界信息过密、角色样貌漂移",
+    "ai_workaround": "单条生5–15秒；同定妆图；一个场景线索",
+    "why": "用可辨认的旧常态建立参照，为第五幕回望留同一画面锚点。",
+    "basis": "John Yorke《Into the Woods》五幕镜像：中点为轴的相反映照"
+   }
+  },
+  {
+   "name": "第二幕：进入与试探（Act 2）",
+   "position": null,
+   "function": "扩大探索和承诺，使主角取得有限知识。",
+   "example": {
+    "film": "《狮子王》（The Lion King, 1994）",
+    "what_happens": "辛巴被丁满和彭彭救下，在绿洲长大，以“哈库那玛塔塔”逃避过去。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Lion_King",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "follow",
+    "cut_in": "sound-leads",
+    "music": "bed",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "鞋底踏入水坑",
+    "ai_failure": "进入动作与环境声接不上",
+    "ai_workaround": "同定妆图；单条5–15秒；单向续写",
+    "why": "跟随越界行动，让试探和知识增长成为可见过程。",
+    "basis": "John Yorke《Into the Woods》五幕镜像：中点为轴的相反映照"
+   }
+  },
+  {
+   "name": "第三幕：中点／真相（Act 3）",
+   "position": null,
+   "function": "把认知翻面，令行动的意义改变。",
+   "example": {
+    "film": "《狮子王》（The Lion King, 1994）",
+    "what_happens": "娜娜告知故土遭暴政；木法沙的灵魂要辛巴承担王位责任。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Lion_King",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "extreme-close-up",
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "match-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": true,
+    "sfx": "低频脉冲",
+    "ai_failure": "真相信息靠画面文字时乱码",
+    "ai_workaround": "单条5–15秒；同定妆图；反应演真相",
+    "why": "镜像构图骤然改义，中点以最短镜头突出认知翻面。",
+    "basis": "John Yorke《Into the Woods》五幕镜像：中点为轴的相反映照"
+   }
+  },
+  {
+   "name": "第四幕：代价与反向压力（Act 4）",
+   "position": null,
+   "function": "让中点后的选择承受其后果，并与第二幕形成镜像。",
+   "example": {
+    "film": "《狮子王》（The Lion King, 1994）",
+    "what_happens": "辛巴返乡直面刀疤的羞辱与悬崖威胁，听见其承认杀害木法沙。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Lion_King",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "medium"
+    ],
+    "camera": "handheld",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     1,
+     3
+    ],
+    "pause": false,
+    "sfx": "雨滴砸窗",
+    "ai_failure": "手持运动突然断速、人物细节变化",
+    "ai_workaround": "单条生5–15秒；同定妆图；用视频续写接运动",
+    "why": "回到第二幕相似空间但以不稳运动呈现知识带来的代价。",
+    "basis": "默奇《眨眼之间》：剪辑六要素"
+   }
+  },
+  {
+   "name": "第五幕：解决与新常态（Act 5）",
+   "position": null,
+   "function": "完成冲突，并以改变后的状态回应开场。",
+   "example": {
+    "film": "《狮子王》（The Lion King, 1994）",
+    "what_happens": "辛巴击败刀疤继承王位；荣耀国复苏，拉飞奇展示辛巴与娜娜的幼崽。",
+    "source_url": "https://en.wikipedia.org/wiki/The_Lion_King",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
+    ],
+    "camera": "pull-out",
+    "cut_in": "match-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": true,
+    "sfx": "雨停滴水",
+    "ai_failure": "开场与结尾机位构图难对齐",
+    "ai_workaround": "单条5–15秒；同定妆图；静止落幅接",
+    "why": "以第一幕的空间作镜像回声，让观众直接比较改变前后。",
+    "basis": "John Yorke《Into the Woods》五幕镜像：中点为轴的相反映照"
+   }
+  }
+ ],
+ "how_to_compress": "60秒：第一、二幕合成“被召唤后试一次”，第三幕保留为信息或价值反转，第四、五幕合成“付代价完成”。15秒：开场状态→反转真相→反向选择的新状态；绝不能删中点反转。",
+ "common_mistakes": [
+  "误把五幕当五等份",
+  "只有情节镜像，没有价值或认知镜像",
+  "把中点误写成普通打斗或信息补课"
+ ],
+ "ai_video_notes": "中点前后要让同一场景或关键物呈现相反意义；全换景会削弱镜像。先锁定一个视觉锚点，前后复用。",
+ "related": "最像弗赖塔格五幕；约克强调中点为轴的镜像、认知和人物变化，不只是“起承转合”的五段曲线。",
+ "sources": [
+  {
+   "title": "《走进森林：故事的五幕之旅》（Into the Woods: A Five-Act Journey into Story），五幕结构章节",
+   "url": "https://books.google.com/books/about/Into_the_Woods.html?id=8RKEDwAAQBAJ",
+   "checked": true
+  },
+  {
+   "title": "Principles of Five-Act Structure and Change Paradigm Summary",
+   "url": "https://www.jwelliot.com/wp-content/uploads/2024/06/Principles-of-Five-Act-Structure-and-Change-Paradigm-Summary-Final-Handout.pdf",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "John Yorke《Into the Woods》五幕镜像：中点为轴的相反映照",
+   "url": "https://www.jwelliot.com/wp-content/uploads/2024/06/Principles-of-Five-Act-Structure-and-Change-Paradigm-Summary-Final-Handout.pdf"
+  },
+  {
+   "title": "默奇《眨眼之间》：剪辑六要素",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+  },
+  {
+   "title": "Bordwell：平均镜头长度与切速变化",
+   "url": "https://cinemetrics.uchicago.edu/article/5dcb488e-0f5c-4a5c-824b-a052518861ba"
+  }
+ ]
+}

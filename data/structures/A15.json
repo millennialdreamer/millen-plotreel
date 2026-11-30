@@ -1,45 +1,45 @@
 {
- "编号": "A15",
- "名": "雪花法（Snowflake Method）",
- "别名": [
-  "十步雪花法",
-  "渐进细化法"
+ "id": "A15",
+ "name": "Snowflake Method",
+ "aliases": [
+  "Ten-Step Snowflake Method",
+  "Progressive refinement method"
  ],
- "种类": "加料",
- "一句话": "从一句话梗概逐层扩展到人物、场景和初稿的规划法。",
- "提出者": "兰迪·英格曼森（Randy Ingermanson，2002年前后）",
- "推动": [
-  "母题",
-  "欲望"
+ "kind": "addon",
+ "summary": "A planning method that expands from a one-sentence summary through characters and scenes to a first draft.",
+ "originator": "Randy Ingermanson, around 2002",
+ "drivers": [
+  "motif",
+  "desire"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   60,
   72000
  ],
- "类型标签": [
-  "戏",
-  "短剧"
+ "type_tags": [
+  "drama",
+  "short-drama"
  ],
- "适合类型": [
-  "长片",
-  "剧集",
-  "小说改编",
-  "世界观复杂作品"
+ "suits": [
+  "feature film",
+  "series",
+  "novel adaptation",
+  "complex-world works"
  ],
- "不适合": "依赖即兴发现、纪录观察或必须先拍后写的项目；过早细化会扼杀现场发现。",
- "短片怎么压": "60秒只用一句话梗概→一段梗概→主角目标与三场列表；15秒只写“谁想要什么、遇到什么、怎样变了”。绝不能删一句话中因果相连的冲突。",
- "常见用错": [
-  "把十步当剧本内的十个节拍",
-  "无限扩写设定却不回查一句话核心",
-  "把人物表写成履历而非会逼出选择的欲望与冲突"
+ "not_for": "Projects that rely on improvised discovery, observational documentary, or must be shot before they are written; refining too early kills discovery on location.",
+ "how_to_compress": "At 60 s use only one-sentence summary → one-paragraph summary → protagonist goal and a three-scene list; at 15 s write only “who wants what, what they meet, how they change”. Never cut the causally linked conflict in the one sentence.",
+ "common_mistakes": [
+  "Treating the ten steps as ten beats inside the script",
+  "Endlessly expanding the setting without checking back against the one-sentence core",
+  "Writing the character sheet as a résumé rather than as desire and conflict that force choices"
  ],
- "AI视频要注意": "雪花法适合先产出镜头圣经：角色外观、场景、道具逐层锁定。最易栽在先生成大量漂亮素材、后发现它们无法接戏；每扩一层先生成一张角色与场景定妆参考。",
- "和谁像": "最像大纲法；区别是它规定由小到大、反复扩展的工作流程，而不是故事播放时的节拍表。",
- "出处": [
+ "ai_video_notes": "The Snowflake Method suits producing a shot bible first: character look, scenes and props locked layer by layer. The commonest failure is generating many attractive assets first and then finding they cannot be cut together; at each expansion layer, first generate one character and scene reference image.",
+ "related": "Closest to the outline method; the difference is that it prescribes a small-to-large, repeatedly expanding workflow rather than a beat sheet for how the story plays.",
+ "sources": [
   {
-   "标题": "The Snowflake Method - An Interview with Randy Ingermanson",
-   "网址": "https://www.creative-writing-now.com/the-snowflake-method.html",
-   "核对过": true
+   "title": "The Snowflake Method - An Interview with Randy Ingermanson",
+   "url": "https://www.creative-writing-now.com/the-snowflake-method.html",
+   "checked": true
   }
  ]
 }

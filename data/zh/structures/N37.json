@@ -1,0 +1,43 @@
+{
+ "id": "N37",
+ "name": "观察式纪录片组织",
+ "aliases": [
+  "不介入式现场观察"
+ ],
+ "kind": "archetype",
+ "summary": "以现场行动、等待和关系变化组织材料",
+ "originator": "比尔·尼科尔斯（Bill Nichols）；1991年《再现现实》（Representing Reality）等著作系统分类；实践源自二十世纪六十年代直接电影",
+ "drivers": [
+  "desire",
+  "rhythm-mood"
+ ],
+ "length_range_seconds": [
+  60,
+  21600
+ ],
+ "type_tags": [
+  "drama",
+  "documentary"
+ ],
+ "suits": [
+  "过程纪录",
+  "机构日常",
+  "人物跟拍"
+ ],
+ "not_for": "关键事实不能从可见现场推断时，应补证据或说明，不能以沉默掩饰信息缺失。",
+ "how_to_compress": "60秒：只跟一个小任务从准备到结果；15秒：保留一个真实行动及完整回应，改称观察片段。绝不能删观察对象的自主反应；采访可不出现。",
+ "common_mistakes": [
+  "不加旁白就宣称客观",
+  "用无意义空镜冒充观察",
+  "不交代足以理解行动的背景"
+ ],
+ "ai_video_notes": "AI不应冒充真实观察。真实行动用实拍；生成部分仅做明确标识的示意。若做虚构观察风格短片，以5秒稳定局部动作拼接，避免人物状态突变。",
+ "related": "像实时或慢电影，但观察式按拍摄者与真实对象的关系组织，不要求实时、长镜头或缓慢速度。",
+ "sources": [
+  {
+   "title": "比尔·尼科尔斯的六种纪录片模式（Bill Nichols’ Six Modes of Documentary），开放教材中的分类说明",
+   "url": "https://workforce.libretexts.org/Workbench/Fim_Production_P8fgsGtaYP/10:_Documentary_styles_and_approaches/10.01:_Bill_Nichols_six_modes_of_documentary",
+   "checked": true
+  }
+ ]
+}

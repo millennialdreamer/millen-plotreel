@@ -1,0 +1,212 @@
+{
+ "id": "D2",
+ "name": "环形",
+ "aliases": [
+  "环形叙事",
+  "首尾回环",
+  "圆形叙事"
+ ],
+ "kind": "skeleton",
+ "summary": "让结尾回到开场事件，以补足的信息改写其意义。",
+ "originator": "通行说法",
+ "drivers": [
+  "motif",
+  "surprise"
+ ],
+ "length_range_seconds": [
+  15,
+  900
+ ],
+ "type_tags": [
+  "stream",
+  "no-dialogue",
+  "drama"
+ ],
+ "types_reviewed": true,
+ "common_uses": true,
+ "suits": [
+  "犯罪",
+  "黑色喜剧",
+  "命运寓言",
+  "悬疑"
+ ],
+ "not_for": "结尾回到开场仍无新视角、因果或选择，回返会显得只是重复镜头。",
+ "must_keep": [
+  "同一画面"
+ ],
+ "rhythm_trend": "long-then-short",
+ "first_shot_max_seconds": 3,
+ "beats": [
+  {
+   "name": "开头画面",
+   "position": [
+    0,
+    15
+   ],
+   "function": "给一个记得住的画面和处境",
+   "example": {
+    "film": "《低俗小说》（Pulp Fiction，1994）",
+    "what_happens": "餐馆卡座里，南瓜和蜜兔商量抢劫，两人起身亮枪。",
+    "source_url": "https://cinecensura.com/wp-content/uploads/1994/05/Pulp-Fiction-Dialoghi-Originali.pdf",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     3
+    ],
+    "pause": false,
+    "sfx": "滴水声",
+    "ai_failure": "脸与道具细节漂移",
+    "ai_workaround": "定妆图锁脸，单条5-15秒",
+    "why": "先用可辨认的异常细节抓住注意，再交代它属于谁。",
+    "basis": "Video Advertising Guide for Small Businesses | TikTok for Business"
+   }
+  },
+  {
+   "name": "离开",
+   "position": [
+    15,
+    50
+   ],
+   "function": "事情往外走，看似和开头无关",
+   "example": {
+    "film": "《低俗小说》（Pulp Fiction，1994）",
+    "what_happens": "片头字幕后，转到文森特和朱尔斯驱车去公寓取手提箱。",
+    "source_url": "https://catalog.afi.com/Film/55207-PULP-FICTION",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "full"
+    ],
+    "camera": "follow",
+    "cut_in": "sound-leads",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     4,
+     7
+    ],
+    "pause": false,
+    "sfx": "门轴吱呀",
+    "ai_failure": "行走时背景和衣服变形",
+    "ai_workaround": "背影固定机位，单条5-15秒",
+    "why": "声音先带出离开动作，让空间展开而开场疑问暂时悬置。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "绕回",
+   "position": [
+    50,
+    85
+   ],
+   "function": "一步步回到开头的地方或时刻",
+   "example": {
+    "film": "《低俗小说》（Pulp Fiction，1994）",
+    "what_happens": "清理完血迹，朱尔斯和文森特到开场的餐馆吃早餐，朱尔斯说要退出黑道。",
+    "source_url": "https://catalog.afi.com/Film/55207-PULP-FICTION",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "wide",
+     "medium"
+    ],
+    "camera": "track",
+    "cut_in": "match-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "脚步渐近",
+    "ai_failure": "移动速度或场景轴线突变",
+    "ai_workaround": "沿前镜运动续写，单条5-15秒",
+    "why": "重复空间线索并加快切点，令观众预感回环正在闭合。",
+    "basis": "Technique of Film Editing, Reissue of 2nd Edition, Second Edition"
+   }
+  },
+  {
+   "name": "同一画面",
+   "position": [
+    85,
+    100
+   ],
+   "function": "开头的画面再出现，观众知道的已经不一样了",
+   "example": {
+    "film": "《低俗小说》（Pulp Fiction，1994）",
+    "what_happens": "南瓜起身举枪喊抢劫的画面重现，这次朱尔斯制住他，又放两人离开。",
+    "source_url": "https://cinecensura.com/wp-content/uploads/1994/05/Pulp-Fiction-Dialoghi-Originali.pdf",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     3,
+     6
+    ],
+    "pause": true,
+    "sfx": "钥匙落地",
+    "ai_failure": "复现画面构图与道具位置不准",
+    "ai_workaround": "复用开场原片；静止末帧接",
+    "why": "一帧不变而信息改变，使观众自行完成意义反转。",
+    "basis": "IN THE BLINK OF AN EYE — THE RULE OF SIX"
+   }
+  }
+ ],
+ "beats_source": "人工改名，原调研用的是《低俗小说》的具体场景名",
+ "how_to_compress": "60秒保留开场中断、一个改变理解的场面和回返后的新决定，删其余支线。15秒把中段压成一个证据特写，回返时让开场动作继续半步。绝不能删回到开场事件时增加的新信息。",
+ "common_mistakes": [
+  "首尾只复用构图，人物的选择或观众的理解毫无变化",
+  "回到相同地点就当成回到同一事件，导致叙事扣合失效",
+  "把一个未说明的时间重置硬塞进尾声"
+ ],
+ "ai_video_notes": "最难的是回返镜头和开场对上。先选定同一机位与环境声，可复用素材直接复用；另生成反打或关键物特写补新信息，避免重生成整组站位。",
+ "related": "D6 时间循环。本条采用回到同一事件的情节环形，另有仅回到开场情境的用法。D2 的回返发生在讲述层面，D6 让事件在故事世界里实际再发生。",
+ "sources": [
+  {
+   "title": "《环形叙事：九十年代流行电影选论》（Circular Narratives: Highlights of Popular Cinema in the ’90s）",
+   "url": "https://www.sensesofcinema.com/2000/feature-articles/circular/",
+   "checked": true
+  },
+  {
+   "title": "美国电影学会《低俗小说》（Pulp Fiction）影片梗概",
+   "url": "https://catalog.afi.com/Film/55207-PULP-FICTION",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "Video Advertising Guide for Small Businesses | TikTok for Business",
+   "url": "https://ads.tiktok.com/business/en/guides/video-advertising-guide?redirected=1"
+  },
+  {
+   "title": "Technique of Film Editing, Reissue of 2nd Edition, Second Edition",
+   "url": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editing.pdf"
+  },
+  {
+   "title": "IN THE BLINK OF AN EYE — THE RULE OF SIX",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+  }
+ ]
+}

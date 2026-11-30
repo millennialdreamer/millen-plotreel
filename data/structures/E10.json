@@ -1,47 +1,47 @@
 {
- "编号": "E10",
- "名": "滴答钟",
- "别名": [
-  "倒计时",
-  "期限压力"
+ "id": "E10",
+ "name": "Ticking Clock",
+ "aliases": [
+  "Countdown",
+  "Deadline pressure"
  ],
- "种类": "加料",
- "一句话": "给当前目标设明确期限，时间逼近时迫使角色取舍。",
- "提出者": "通行说法",
- "推动": [
-  "节奏情绪",
-  "冲突"
+ "kind": "addon",
+ "summary": "Set a clear deadline on the current goal, so that as time closes in the character is forced to make trade-offs.",
+ "originator": "common usage",
+ "drivers": [
+  "rhythm-mood",
+  "conflict"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   8,
   10800
  ],
- "类型标签": [
-  "戏",
-  "喜剧",
-  "悬疑"
+ "type_tags": [
+  "drama",
+  "comedy",
+  "suspense"
  ],
- "适合类型": [
-  "惊悚",
-  "救援动作",
-  "劫案",
-  "比赛",
-  "限时喜剧"
+ "suits": [
+  "thriller",
+  "rescue action",
+  "heist",
+  "competition",
+  "timed comedy"
  ],
- "不适合": "作品需要体现角色主动等待或迟疑，且时间流逝没有可预见后果时，外加倒数会制造虚假的紧张。",
- "短片怎么压": "60秒在同一动作里建立期限与失败后果，途中给一次有意义的时间提醒，结尾交代是否赶上。15秒把到期后果压入开场的画面或短音，把逼近与最后尝试并在一起，删逐秒报告。务必保住期限到来时结果如何落地。",
- "常见用错": [
-  "只放数字，观众不知道归零意味着什么",
-  "倒数反复露面，但时间缩短从未改变角色的选择",
-  "期限随意延后，削弱前面的压力"
+ "not_for": "When the work needs to show a character actively waiting or hesitating, and the passing of time has no foreseeable consequence, an added countdown creates false tension.",
+ "how_to_compress": "For 60 s, establish the deadline and the consequence of failure within one action, give one meaningful time reminder along the way, and show at the end whether the character makes it. For 15 s, compress the consequence of the deadline into an opening image or a short sound, merge the approach and the last attempt, and drop second-by-second reports. Always keep how the result lands when the deadline arrives.",
+ "common_mistakes": [
+  "Showing only a number, so the audience does not know what zero means",
+  "The countdown shows up again and again, but the shrinking time never changes the character's choices",
+  "The deadline is pushed back arbitrarily, weakening the pressure built earlier"
  ],
- "AI视频要注意": "最易翻车的是生成的数字跳错或持续变形。所有数值和提示音都在后期统一加，生成素材只拍动作与环境信号。分别拍初始状态、临界动作、到期结果，剪辑时对齐时间方向。",
- "和谁像": "最像E1的冲突。E10用期限给既有行动加约束，E1还需要处理受挫后的反应、两难与决定。",
- "出处": [
+ "ai_video_notes": "The likeliest failure is generated numbers jumping to wrong values or continually warping. Add all numerals and alert tones in post; the generated footage shows only action and environmental signals. Shoot the initial state, the critical action and the outcome at the deadline separately, and align the direction of time in the edit.",
+ "related": "Closest to E1 Conflict. E10 uses a deadline to constrain action already under way, while E1 also has to handle the reaction to frustration, the dilemma and the decision.",
+ "sources": [
   {
-   "标题": "《期限法》（The Deadline Approach）",
-   "网址": "https://www.thestorydepartment.com/the-deadline-approach/",
-   "核对过": true
+   "title": "The Deadline Approach",
+   "url": "https://www.thestorydepartment.com/the-deadline-approach/",
+   "checked": true
   }
  ]
 }

@@ -1,223 +1,223 @@
 {
- "编号": "F2",
- "名": "短剧爽点循环",
- "别名": [
-  "受压—反击循环",
-  "单集钩子—回报—留扣"
+ "id": "F2",
+ "name": "Short-Drama Payoff Loop (shuangdian cycle)",
+ "aliases": [
+  "Pressure–counterstrike loop",
+  "Per-episode hook–payoff–cliffhanger"
  ],
- "种类": "骨架",
- "一句话": "每集先压后扬给回报，再以新悬念续接下集",
- "提出者": "通行说法；未查到单一首创者",
- "推动": [
-  "欲望",
-  "节奏情绪"
+ "kind": "skeleton",
+ "summary": "Each episode applies pressure first, then lifts with a payoff, then hands off to the next episode with a new suspense.",
+ "originator": "Common attribution; no single originator found",
+ "drivers": [
+  "desire",
+  "rhythm-mood"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   45,
   180
  ],
- "类型标签": [
-  "短剧"
+ "type_tags": [
+  "short-drama"
  ],
- "类型已校": true,
- "常用": true,
- "适合类型": [
-  "竖屏付费短剧",
-  "逆袭",
-  "复仇",
-  "甜宠",
-  "家庭伦理"
+ "types_reviewed": true,
+ "common_uses": true,
+ "suits": [
+  "vertical-screen paid short drama",
+  "underdog comeback",
+  "revenge",
+  "sweet romance",
+  "family drama"
  ],
- "不适合": "单集需要完整闭合的作品或以沉默、观察和复杂心理为主的题材；每集强行打脸会使人物与因果失真。",
- "连载": true,
- "不能删": [
-  "情绪回报",
-  "集尾留扣"
+ "not_for": "Works where each episode must close completely, or subjects built on silence, observation and complex psychology; forcing a face-slap into every episode distorts character and causality.",
+ "serial": true,
+ "must_keep": [
+  "Emotional Payoff",
+  "Episode-End Hook"
  ],
- "节奏走势": "无固定",
- "首镜最长秒": 3,
- "节拍": [
+ "rhythm_trend": "free",
+ "first_shot_max_seconds": 3,
+ "beats": [
   {
-   "名": "开场钩子",
-   "位置": [
+   "name": "Opening Hook",
+   "position": [
     0,
     6
    ],
-   "作用": "按所引中文分集资料，开头0—5秒给冲突、危机或悬念，立刻让观众站队。",
-   "例子": {
-    "片": "《黑洞》（The Black Hole，2008）",
-    "发生了什么": "疲惫职员踢复印机，吐出一张中央漆黑的纸。",
-    "出处网址": "https://www.youtube.com/watch?v=qqdnqCaqbZw",
-    "核对": "新补"
+   "function": "Following the cited Chinese source on episode structure, show conflict, crisis or suspense in the first 0–5 s so the audience immediately takes a side.",
+   "example": {
+    "film": "The Black Hole (2008)",
+    "what_happens": "A tired office worker kicks the copier, which spits out a sheet of paper with a black hole in the middle.",
+    "source_url": "https://www.youtube.com/watch?v=qqdnqCaqbZw",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
     ],
-    "运镜": "推",
-    "进切法": "开场",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1,
      2
     ],
-    "停顿": false,
-    "音效": "急促敲门",
-    "AI易错": "表情夸张失真，门牌文字乱码",
-    "AI绕法": "单条5秒；同定妆图锁脸；门牌后期加字",
-    "为什么": "先给危机动作和表情，让观众立刻判断站谁。",
-    "依据": "短剧脚本怎么写？竖屏微短剧的分集节奏设计"
+    "pause": false,
+    "sfx": "urgent knocking at the door",
+    "ai_failure": "Exaggerated expressions distort; door-plate text garbled",
+    "ai_workaround": "One 5 s clip; same character reference image locks the face; add door-plate text in post",
+    "why": "Show the crisis action and expression first so the audience instantly judges whom to side with.",
+    "basis": "How to write a short-drama script? Episode rhythm design for vertical micro-dramas"
    }
   },
   {
-   "名": "冲突推进",
-   "位置": [
+   "name": "Conflict Escalation",
+   "position": [
     6,
     44
    ],
-   "作用": "资料给出的5—40秒让对立方步步施压，明确主角的损失与反击目标。",
-   "例子": {
-    "片": "《黑洞》（The Black Hole，2008）",
-    "发生了什么": "他发现黑纸能穿透固体，继而用它偷自动贩卖机糖果。",
-    "出处网址": "https://www.filta.org.uk/filta_resources/EFL/StudyPack_BlackHole.pdf",
-    "核对": "新补"
+   "function": "Within the 5–40 s window the source suggests, the opposing side presses step by step, making clear the protagonist's loss and counterstrike goal.",
+   "example": {
+    "film": "The Black Hole (2008)",
+    "what_happens": "He finds the black paper passes through solid objects, then uses it to steal candy from a vending machine.",
+    "source_url": "https://www.filta.org.uk/filta_resources/EFL/StudyPack_BlackHole.pdf",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
     ],
-    "运镜": "手持",
-    "进切法": "硬切",
-    "音乐": "推高",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "handheld",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      1,
      2
     ],
-    "停顿": false,
-    "音效": "纸张拍桌",
-    "AI易错": "对手同框变形，长镜头中段乱切",
-    "AI绕法": "单条5秒续写；同定妆图；分拍压迫反应",
-    "为什么": "反应镜头和逐次加重的动作压迫主角，切快但保留情绪。",
-    "依据": "IN THE BLINK OF AN EYE — THE RULE OF SIX"
+    "pause": false,
+    "sfx": "paper slapped on a table",
+    "ai_failure": "Opponent in the same frame warps; long take cuts randomly in the middle",
+    "ai_workaround": "5 s clips extended in sequence; same character reference image; shoot the pressured reactions separately",
+    "why": "Reaction shots and progressively heavier actions press on the protagonist; cut fast but keep the emotion.",
+    "basis": "In the Blink of an Eye: The Rule of Six"
    }
   },
   {
-   "名": "情绪回报",
-   "位置": [
+   "name": "Emotional Payoff",
+   "position": [
     44,
     83
    ],
-   "作用": "资料给出的40—75秒至少兑现一个小结果，例如反击、打脸或真相的一角，让观众先得到回报。",
-   "例子": {
-    "片": "《黑洞》（The Black Hole，2008）",
-    "发生了什么": "尝到小偷成功后，他把黑纸贴上保险库门，取得钞票。",
-    "出处网址": "https://miemagazine.com/sample/PoliticsSociology/PS1201-1300/PS1254/sample%EF%BC%8DVoice%20and%20Vision%20A%20Creative%20Approach%20to%20Narrative%20Filmmaking%203rd%203E.pdf",
-    "核对": "新补"
+   "function": "Within the 40–75 s window the source suggests, deliver at least one small result, such as a counterstrike, a face-slap or a corner of the truth, so the audience gets a payoff first.",
+   "example": {
+    "film": "The Black Hole (2008)",
+    "what_happens": "Having tasted a thief's success, he sticks the black paper on a vault door and takes the cash.",
+    "source_url": "https://miemagazine.com/sample/PoliticsSociology/PS1201-1300/PS1254/sample%EF%BC%8DVoice%20and%20Vision%20A%20Creative%20Approach%20to%20Narrative%20Filmmaking%203rd%203E.pdf",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "推",
-    "进切法": "匹配剪辑",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "match-cut",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      3
     ],
-    "停顿": false,
-    "音效": "印章落纸",
-    "AI易错": "手部盖章畸形，纸上文字乱写",
-    "AI绕法": "单条5秒；同定妆图；文件字后期合成",
-    "为什么": "用反击结果而非解释兑现小爽点，给情绪一个落点。",
-    "依据": "短剧脚本怎么写？竖屏微短剧的分集节奏设计"
+    "pause": false,
+    "sfx": "stamp landing on paper",
+    "ai_failure": "Hand stamping deformed; text on the paper scrambled",
+    "ai_workaround": "One 5 s clip; same character reference image; composite document text in post",
+    "why": "Deliver the small payoff through the result of the counterstrike, not through explanation, giving the emotion a landing point.",
+    "basis": "How to write a short-drama script? Episode rhythm design for vertical micro-dramas"
    }
   },
   {
-   "名": "集尾留扣",
-   "位置": [
+   "name": "Episode-End Hook",
+   "position": [
     83,
     100
    ],
-   "作用": "最后5—10秒引出新障碍或未揭答案，付费集可卡在反击将发生的临界点；下一集要接上结果。",
-   "例子": {
-    "片": "《黑洞》（The Black Hole，2008）",
-    "发生了什么": "他钻入保险库抓最后的钞票，黑纸掉落，自己被困库内。",
-    "出处网址": "https://miemagazine.com/sample/PoliticsSociology/PS1201-1300/PS1254/sample%EF%BC%8DVoice%20and%20Vision%20A%20Creative%20Approach%20to%20Narrative%20Filmmaking%203rd%203E.pdf",
-    "核对": "新补"
+   "function": "In the last 5–10 s, bring in a new obstacle or an unrevealed answer; a paid episode may stop at the brink of the counterstrike; the next episode must pick up the result.",
+   "example": {
+    "film": "The Black Hole (2008)",
+    "what_happens": "He crawls into the vault for the last bills, the black paper falls, and he is trapped inside.",
+    "source_url": "https://miemagazine.com/sample/PoliticsSociology/PS1201-1300/PS1254/sample%EF%BC%8DVoice%20and%20Vision%20A%20Creative%20Approach%20to%20Narrative%20Filmmaking%203rd%203E.pdf",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "大特写"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "extreme-close-up"
     ],
-    "运镜": "固定",
-    "进切法": "声音先入",
-    "音乐": "骤停",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "stop",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      1,
      2
     ],
-    "停顿": true,
-    "音效": "手机震动",
-    "AI易错": "屏幕文字乱码，静止脸部漂移",
-    "AI绕法": "单条5秒静拍；同定妆图；真实末帧续下集",
-    "为什么": "短停顿后只露出新威胁的一角，把答案留给下一集。",
-    "依据": "短剧脚本怎么写？竖屏微短剧的分集节奏设计"
+    "pause": true,
+    "sfx": "phone vibrating",
+    "ai_failure": "Screen text garbled; still face drifts",
+    "ai_workaround": "One 5 s static shot; same character reference image; continue the next episode from the real last frame",
+    "why": "After a short pause, reveal only a corner of the new threat and leave the answer to the next episode.",
+    "basis": "How to write a short-drama script? Episode rhythm design for vertical micro-dramas"
    }
   }
  ],
- "位置来源": "经验值",
- "短片怎么压": "60秒：开场钩子兼受压，20—45秒把施压和一次反击连起来，最后5秒留新问题；非连载则以反击结果收束。15秒：只保留一处受压、一处可见反击和一个尾扣，钩子与受压合并；不能删情绪回报，否则只剩骗点下一集。",
- "全剧怎么排": "按传统小程序付费剧的80—100集体量，前1—3集把主角受压、目标和反击能力摆明；免费段持续累积委屈，同时给小回报。央视网2024年调查的10部剧多为前10—15集免费，收费前一集卡在反杀、身份或真相将揭未揭处；《证券时报》2024年采访的内容负责人把第10、30、50集称为常见的三处付费点。这是受访者口径，不是所有平台的硬规定。单集依照征稿方的1—2分钟要求，在开头3秒给可见冲突，每20—30秒安排小转折或爽点，先受压再反击，结尾留下一件具体未完成的事；下一集尽快兑现，再立新障碍。出处：央视网《微短剧“爽”点多套路深 行业监管和自律要加强》https://news.cctv.cn/2024/03/27/ARTIJmpOhrbS9MgH7hRLlZUj240327.shtml；《证券时报》2024年9月4日特别报道 https://epaper.stcn.com/att/202409/04/5ddc699f-b0a1-4038-ad4e-166fc5ada0d3.pdf；抖几句《视频号的仿真人竖屏ai短剧下沉剧剧本》https://www.shenmaio.com/home/requirement_page/n62rxff5d57e。",
- "常见用错": [
-  "整集只有受辱，付费前毫无小回报",
-  "打脸后把答案讲尽，集尾没有新的具体问题",
-  "每集换人换事，反派压力没有沿主线升级"
+ "position_source": "rule of thumb",
+ "how_to_compress": "60 s: the Opening Hook doubles as the pressure; in 20–45 s link the pressure and one counterstrike; leave a new question in the last 5 s; for non-serial work, close on the counterstrike result. 15 s: keep only one moment of pressure, one visible counterstrike and one episode-end hook, merging the hook and the pressure; do not cut the Emotional Payoff, or all that remains is baiting viewers into the next episode.",
+ "full_length_layout": "For a traditional mini-program paid series of 80–100 episodes, the first 1–3 episodes set out the protagonist's pressure, goal and ability to strike back; the free section keeps accumulating grievance while giving small payoffs. Of the 10 series surveyed by CCTV.com in 2024, most were free for the first 10–15 episodes, and the last episode before the paywall stopped at the moment a kill-shot counterstrike, identity or truth was about to be revealed but was not; the content head interviewed by Securities Times in 2024 called episodes 10, 30 and 50 the three common paywall points. This is the interviewees' account, not a hard rule on every platform. For a single episode, following the 1–2 minute requirement of the commissioning party, show visible conflict in the first 3 s, place a small turn or payoff every 20–30 s, apply pressure before the counterstrike, and end on one specific unfinished matter; the next episode pays it off quickly, then sets a new obstacle. Sources: CCTV.com, 'Micro-dramas have many payoff beats and deep tricks; industry regulation and self-discipline need strengthening' https://news.cctv.cn/2024/03/27/ARTIJmpOhrbS9MgH7hRLlZUj240327.shtml; Securities Times special report, 4 September 2024 https://epaper.stcn.com/att/202409/04/5ddc699f-b0a1-4038-ad4e-166fc5ada0d3.pdf; Doujiju, 'Script for a down-market vertical AI short drama with lifelike human actors on WeChat Channels' https://www.shenmaio.com/home/requirement_page/n62rxff5d57e.",
+ "common_mistakes": [
+  "An entire episode of nothing but humiliation, with no small payoff before the paywall",
+  "After the face-slap the answer is explained in full, and the episode end has no new, specific question",
+  "Changing people and events every episode, so the villain's pressure does not escalate along the main line"
  ],
- "AI视频要注意": "最容易在情绪回报拍失效：多人同框时外形和站位不稳。用主角动作特写、对手单人反应、结果物证三镜剪出胜负；跨集保留服装与身份标记。",
- "和谁像": "像F1钩子—升级—反转—余味；F2的核心是小回报接新欠账的连续付费节奏，不要求每集都有重新解释前事的反转或完整余味。",
- "出处": [
+ "ai_video_notes": "Most likely to fail in the Emotional Payoff: with several people in frame, appearance and positions are unstable. Cut the win or loss from three shots: a close-up of the protagonist's action, a single-person reaction from the opponent, and physical evidence of the result; keep costume and identity markers across episodes.",
+ "related": "Like F1 (Hook–Escalation–Reversal–Aftertaste); the core of F2 is a continuous paid rhythm in which a small payoff leads into a new debt; it does not require every episode to have a reversal that reinterprets earlier events, or a full aftertaste.",
+ "sources": [
   {
-   "标题": "短剧脚本怎么写？竖屏微短剧的分集节奏设计",
-   "网址": "https://hailuoshe.com/blog/short-drama-script-writing",
-   "核对过": true
+   "title": "How to write a short-drama script? Episode rhythm design for vertical micro-dramas",
+   "url": "https://hailuoshe.com/blog/short-drama-script-writing",
+   "checked": true
   },
   {
-   "标题": "视频号的仿真人竖屏ai短剧下沉剧剧本",
-   "网址": "https://www.shenmaio.com/home/requirement_page/n62rxff5d57e",
-   "核对过": true
+   "title": "Script for a down-market vertical AI short drama with lifelike human actors on WeChat Channels",
+   "url": "https://www.shenmaio.com/home/requirement_page/n62rxff5d57e",
+   "checked": true
   },
   {
-   "标题": "微短剧“爽”点多套路深 行业监管和自律要加强",
-   "网址": "https://news.cctv.cn/2024/03/27/ARTIJmpOhrbS9MgH7hRLlZUj240327.shtml",
-   "核对过": true
+   "title": "Micro-dramas have many payoff beats and deep tricks; industry regulation and self-discipline need strengthening",
+   "url": "https://news.cctv.cn/2024/03/27/ARTIJmpOhrbS9MgH7hRLlZUj240327.shtml",
+   "checked": true
   },
   {
-   "标题": "资本风口上的短剧：流量争夺越来越“卷”玩家探寻变现新模式",
-   "网址": "https://epaper.stcn.com/att/202409/04/5ddc699f-b0a1-4038-ad4e-166fc5ada0d3.pdf",
-   "核对过": true
+   "title": "Short dramas ride a capital tailwind: traffic competition intensifies as players seek new monetisation models",
+   "url": "https://epaper.stcn.com/att/202409/04/5ddc699f-b0a1-4038-ad4e-166fc5ada0d3.pdf",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "短剧脚本怎么写？竖屏微短剧的分集节奏设计",
-   "网址": "https://hailuoshe.com/blog/short-drama-script-writing"
+   "title": "How to write a short-drama script? Episode rhythm design for vertical micro-dramas",
+   "url": "https://hailuoshe.com/blog/short-drama-script-writing"
   },
   {
-   "标题": "Video Advertising Guide for Small Businesses | TikTok for Business",
-   "网址": "https://ads.tiktok.com/business/en/guides/video-advertising-guide?redirected=1"
+   "title": "Video Advertising Guide for Small Businesses | TikTok for Business",
+   "url": "https://ads.tiktok.com/business/en/guides/video-advertising-guide?redirected=1"
   },
   {
-   "标题": "IN THE BLINK OF AN EYE — THE RULE OF SIX",
-   "网址": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+   "title": "In the Blink of an Eye: The Rule of Six",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
   }
  ]
 }

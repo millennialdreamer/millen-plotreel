@@ -1,42 +1,42 @@
 {
- "编号": "N45",
- "名": "时间洞穴式分支",
- "别名": [
-  "不汇流的选择树"
+ "id": "N45",
+ "name": "Time Cave Branching",
+ "aliases": [
+  "Non-converging choice tree"
  ],
- "种类": "原型",
- "一句话": "每次选择继续分岔，路线很少重合并产生多终点",
- "提出者": "萨姆·卡博·阿什韦尔；2015年分类，所指模式早见于选择冒险读物",
- "推动": [
-  "欲望",
-  "意外"
+ "kind": "archetype",
+ "summary": "Each choice forks again; routes rarely rejoin, producing many endings.",
+ "originator": "Sam Kabo Ashwell; 2015 classification, though the pattern it names appears earlier in choice-based adventure books",
+ "drivers": [
+  "desire",
+  "surprise"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   7200
  ],
- "类型标签": [
-  "戏"
+ "type_tags": [
+  "drama"
  ],
- "适合类型": [
-  "短互动冒险",
-  "荒诞选择",
-  "重玩型体验"
+ "suits": [
+  "short interactive adventure",
+  "absurd choices",
+  "replayable experience"
  ],
- "不适合": "篇幅很长而预算有限时，路线指数增长会造成大量观众看不到的素材。",
- "短片怎么压": "60秒：最多两层选择、四个结局；15秒：一层选择、两个短结果。绝不能删真实分歧；应删层数，别靠假汇流掩盖。单线短片只能演示其中一条路线。",
- "常见用错": [
-  "没有算完整树就开写",
-  "宣称每路独特却偷换成同一结局",
-  "分支不是由选择产生"
+ "not_for": "At long length and with a limited budget, exponential route growth produces a lot of footage most viewers never see.",
+ "how_to_compress": "60 s: at most two layers of choice and four endings; 15 s: one layer of choice and two short outcomes. Never cut real divergence; cut layers instead, and do not hide the loss with fake convergence. A single-line short film can only demonstrate one of the routes.",
+ "common_mistakes": [
+  "Starting to write before counting the complete tree",
+  "Claiming every route is unique but swapping in the same ending",
+  "Branches that are not produced by choices"
  ],
- "AI视频要注意": "每个分支都重新生成同一角色成本很高。共享分岔前素材，各结局只改一个动作；不要为每条路线另建人物外观。",
- "和谁像": "名字像时间循环，但时间洞穴是空间般展开的选择树，通常不重复同一天，也不要求回到早先节点。",
- "出处": [
+ "ai_video_notes": "Regenerating the same character for every branch is expensive. Share the footage before the fork and change only one action per ending; do not build a separate character look for each route.",
+ "related": "The name resembles time loop, but Time Cave is a choice tree that unfolds like space, usually does not repeat the same day, and does not require a return to an earlier node.",
+ "sources": [
   {
-   "标题": "选择类游戏的标准模式（Standard Patterns in Choice-Based Games），萨姆·卡博·阿什韦尔，2015年1月26日",
-   "网址": "https://heterogenoustasks.wordpress.com/2015/01/26/standard-patterns-in-choice-based-games/",
-   "核对过": true
+   "title": "Standard Patterns in Choice-Based Games, Sam Kabo Ashwell, 26 January 2015",
+   "url": "https://heterogenoustasks.wordpress.com/2015/01/26/standard-patterns-in-choice-based-games/",
+   "checked": true
   }
  ]
 }

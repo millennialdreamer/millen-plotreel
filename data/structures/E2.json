@@ -1,44 +1,44 @@
 {
- "编号": "E2",
- "名": "晚进早出",
- "别名": [
-  "场景晚入早退",
-  "迟入早出"
+ "id": "E2",
+ "name": "Late In, Early Out",
+ "aliases": [
+  "Late entry, early exit",
+  "Enter late, leave early"
  ],
- "种类": "加料",
- "一句话": "从仍能看懂的最晚一刻切入，关键变化落地即切走。",
- "提出者": "通行说法",
- "推动": [
-  "节奏情绪"
+ "kind": "addon",
+ "summary": "Cut in at the latest moment at which the scene is still understandable, and cut away as soon as the key change lands.",
+ "originator": "Common usage",
+ "drivers": [
+  "rhythm-mood"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   5,
   10800
  ],
- "类型标签": [
-  "戏",
-  "喜剧",
-  "短剧"
+ "type_tags": [
+  "drama",
+  "comedy",
+  "short-drama"
  ],
- "适合类型": [
-  "对话短剧",
-  "情景喜剧",
-  "动作冒险"
+ "suits": [
+  "dialogue short drama",
+  "sitcom",
+  "action-adventure"
  ],
- "不适合": "当抵达本身建立空间、悬念或关系，以及离开本身坐实决裂时，省略这些动作会丢掉戏。",
- "短片怎么压": "60秒把寒暄、落座和背景说明压进第一句关键话或第一个动作，关键反应落地就切下一场。15秒首镜切进已在进行的行动，尾镜停在结果或决定。删例行进出，务必保住观众首次能看懂局面的信息和场景的变化。",
- "常见用错": [
-  "把晚进误用成省掉观看所需的信息",
-  "关键反应尚未读清就切走",
-  "每场都在同一个节奏点切走"
+ "not_for": "When the arrival itself establishes space, suspense or relationship, or the departure itself confirms a break, omitting those actions loses the drama.",
+ "how_to_compress": "60 seconds: compress greetings, sitting down and background explanation into the first key line or first action, and cut to the next scene as soon as the key reaction lands. 15 seconds: the first shot cuts into action already in progress and the last shot rests on the result or decision. Cut routine entrances and exits, but protect the information the audience needs to read the situation for the first time and the change in the scene.",
+ "common_mistakes": [
+  "Misusing late entry to drop information the viewer needs",
+  "Cutting away before the key reaction has been read",
+  "Cutting out at the same rhythmic point in every scene"
  ],
- "AI视频要注意": "最易翻车的是开场动作已在进行时的承接。用关键道具或动作后的状态建立局面，再接单人半身镜头。尾部把决定或反应另做成短镜头，剪辑保留读懂它的时间。",
- "和谁像": "最像E9价值翻转。E2选取观众从哪一刻看到哪一刻，E9决定观众在这段里看到哪项处境发生变化。",
- "出处": [
+ "ai_video_notes": "The riskiest point is picking up from an action already under way at the opening. Establish the situation through a key prop or the state after an action, then cut to a single-person half-body shot. At the end make the decision or reaction a separate short shot, and leave the edit enough time to read it.",
+ "related": "Closest to E9 Value Reversal. E2 chooses from which moment to which moment the audience watches; E9 decides which change of situation the audience sees within that stretch.",
+ "sources": [
   {
-   "标题": "《剧本笔记》（Scriptnotes）第550集《入场与退场》（Entrances and Exits）逐字稿",
-   "网址": "https://johnaugust.com/2022/scriptnotes-episode-550-entrances-and-exits-transcript",
-   "核对过": true
+   "title": "Scriptnotes, Episode 550: Entrances and Exits (transcript)",
+   "url": "https://johnaugust.com/2022/scriptnotes-episode-550-entrances-and-exits-transcript",
+   "checked": true
   }
  ]
 }

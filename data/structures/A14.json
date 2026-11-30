@@ -1,107 +1,107 @@
 {
- "编号": "A14",
- "名": "女英雄之旅（The Heroine's Journey）",
- "别名": [
-  "莫琳·默多克女英雄之旅（Maureen Murdock's Heroine's Journey）"
+ "id": "A14",
+ "name": "The Heroine's Journey",
+ "aliases": [
+  "Maureen Murdock's Heroine's Journey"
  ],
- "种类": "原型",
- "一句话": "从认同父性成功到整合受伤的阴阳两面的人格旅程。",
- "提出者": "莫琳·默多克（Maureen Murdock，1990）",
- "推动": [
-  "母题",
-  "欲望"
+ "kind": "archetype",
+ "summary": "A personal journey from identifying with the father's success to integrating the wounded masculine and feminine sides.",
+ "originator": "Maureen Murdock (1990)",
+ "drivers": [
+  "motif",
+  "desire"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   600,
   9000
  ],
- "类型标签": [
-  "戏"
+ "type_tags": [
+  "drama"
  ],
- "类型已校": true,
- "适合类型": [
-  "成长",
-  "女性叙事",
-  "家庭",
-  "心理剧情",
-  "奇幻"
+ "types_reviewed": true,
+ "suits": [
+  "coming of age",
+  "women's stories",
+  "family",
+  "psychological drama",
+  "fantasy"
  ],
- "不适合": "主角核心不是身份、关系与内在整合的纯任务片；强套“女性/男性性”二分会遮蔽人物的具体处境。",
- "节拍": [
+ "not_for": "Pure mission films whose protagonist's core is not identity, relationships and inner integration; forcing a \"feminine/masculine\" binary onto the story hides the character's specific situation.",
+ "beats": [
   {
-   "名": "与女性性的分离（Separation from the Feminine）",
-   "位置": null,
-   "作用": "确立主角拒绝被贬低或受限的旧女性角色。",
-   "例子": null
+   "name": "Separation from the Feminine",
+   "position": null,
+   "function": "Establishes that the protagonist rejects the old feminine role that is belittled or restricted.",
+   "example": null
   },
   {
-   "名": "认同男性性并聚集盟友（Identification with the Masculine and Gathering of Allies）",
-   "位置": null,
-   "作用": "让她以既有成功规则出发。",
-   "例子": null
+   "name": "Identification with the Masculine and Gathering of Allies",
+   "position": null,
+   "function": "Sets her out by the existing rules of success.",
+   "example": null
   },
   {
-   "名": "试炼之路（Road of Trials）",
-   "位置": null,
-   "作用": "检验她以竞争、成就为中心的生存方式。",
-   "例子": null
+   "name": "Road of Trials",
+   "position": null,
+   "function": "Tests her way of surviving, which centres on competition and achievement.",
+   "example": null
   },
   {
-   "名": "成功的幻觉（Finding the Boon of Success）",
-   "位置": null,
-   "作用": "先给予外在成功，暴露其空缺。",
-   "例子": null
+   "name": "Finding the Boon of Success",
+   "position": null,
+   "function": "Gives outer success first, exposing its emptiness.",
+   "example": null
   },
   {
-   "名": "精神干涸／死亡（Spiritual Aridity/Death）",
-   "位置": null,
-   "作用": "令旧策略失效，逼她承认丧失。",
-   "例子": null
+   "name": "Spiritual Aridity/Death",
+   "position": null,
+   "function": "Makes the old strategy fail and forces her to admit loss.",
+   "example": null
   },
   {
-   "名": "下降至女神处（Descent to the Goddess）",
-   "位置": null,
-   "作用": "下潜到被拒绝的情感、身体与女性根源。",
-   "例子": null
+   "name": "Descent to the Goddess",
+   "position": null,
+   "function": "Dives into the rejected emotions, body and feminine roots.",
+   "example": null
   },
   {
-   "名": "强烈渴望重新连接女性性（Yearning to Reconnect with the Feminine）",
-   "位置": null,
-   "作用": "使修复从概念变成迫切需要。",
-   "例子": null
+   "name": "Yearning to Reconnect with the Feminine",
+   "position": null,
+   "function": "Turns repair from a concept into an urgent need.",
+   "example": null
   },
   {
-   "名": "疗愈受伤的男性性（Healing the Wounded Masculine）",
-   "位置": null,
-   "作用": "收回对男性的投射，修复内在的强硬部分。",
-   "例子": null
+   "name": "Healing the Wounded Masculine",
+   "position": null,
+   "function": "Withdraws the projection onto men and repairs the hardened part within.",
+   "example": null
   },
   {
-   "名": "疗愈受伤的女性性（Healing the Wounded Feminine）",
-   "位置": null,
-   "作用": "与母亲意象、身体和情感能力和解。",
-   "例子": null
+   "name": "Healing the Wounded Feminine",
+   "position": null,
+   "function": "Reconciles with the mother image, the body and emotional capacity.",
+   "example": null
   },
   {
-   "名": "整合男性与女性性（Integration of Masculine and Feminine）",
-   "位置": null,
-   "作用": "让主角以完整而非二选一的自我行动。",
-   "例子": null
+   "name": "Integration of Masculine and Feminine",
+   "position": null,
+   "function": "Lets the protagonist act as a whole self rather than choosing one side.",
+   "example": null
   }
  ],
- "短片怎么压": "60秒保留“分离／外在成功／崩塌／整合”四站；15秒以一个旧成功动作失败、再以反向的关系选择收尾。绝不能删外在成功为何不能解决内在缺口。",
- "常见用错": [
-  "把它简化成“主角换成女人”的英雄之旅",
-  "把男性性、女性性当作生理性别刻板印象",
-  "只写创伤下降、不写最终整合"
+ "how_to_compress": "60 s: keep four stops: separation, outer success, collapse, integration. 15 s: one old successful action fails, then the piece ends on a relationship choice in the opposite direction. Never cut why outer success cannot fill the inner gap.",
+ "common_mistakes": [
+  "Reducing it to a Hero's Journey with a woman swapped in",
+  "Treating the masculine and the feminine as biological sex stereotypes",
+  "Writing the descent into trauma but not the final integration"
  ],
- "AI视频要注意": "“内在整合”难靠抽象变形镜头表达，且多角色家庭回忆易漂。用一个可重复道具或姿势呈现前后态度变化，减少闪回人物。",
- "和谁像": "最像坎贝尔英雄之旅；区别是它的核心转折是从外在成就的单边认同，走向与受伤女性性、男性性的整合。",
- "出处": [
+ "ai_video_notes": "\"Inner integration\" is hard to express with abstract morphing shots, and multi-character family memories tend to drift. Use one repeatable prop or posture to show the change in attitude between before and after, and use fewer flashback characters.",
+ "related": "Closest to Campbell's Hero's Journey; the difference is that its core turn runs from one-sided identification with outer achievement to integration with the wounded feminine and masculine.",
+ "sources": [
   {
-   "标题": "《女英雄之旅》（The Heroine's Journey），十阶段",
-   "网址": "https://en.wikipedia.org/wiki/Heroine%27s_journey",
-   "核对过": true
+   "title": "The Heroine's Journey, ten stages",
+   "url": "https://en.wikipedia.org/wiki/Heroine%27s_journey",
+   "checked": true
   }
  ]
 }

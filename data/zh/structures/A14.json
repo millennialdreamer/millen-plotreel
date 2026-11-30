@@ -1,0 +1,107 @@
+{
+ "id": "A14",
+ "name": "女英雄之旅（The Heroine's Journey）",
+ "aliases": [
+  "莫琳·默多克女英雄之旅（Maureen Murdock's Heroine's Journey）"
+ ],
+ "kind": "archetype",
+ "summary": "从认同父性成功到整合受伤的阴阳两面的人格旅程。",
+ "originator": "莫琳·默多克（Maureen Murdock，1990）",
+ "drivers": [
+  "motif",
+  "desire"
+ ],
+ "length_range_seconds": [
+  600,
+  9000
+ ],
+ "type_tags": [
+  "drama"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "成长",
+  "女性叙事",
+  "家庭",
+  "心理剧情",
+  "奇幻"
+ ],
+ "not_for": "主角核心不是身份、关系与内在整合的纯任务片；强套“女性/男性性”二分会遮蔽人物的具体处境。",
+ "beats": [
+  {
+   "name": "与女性性的分离（Separation from the Feminine）",
+   "position": null,
+   "function": "确立主角拒绝被贬低或受限的旧女性角色。",
+   "example": null
+  },
+  {
+   "name": "认同男性性并聚集盟友（Identification with the Masculine and Gathering of Allies）",
+   "position": null,
+   "function": "让她以既有成功规则出发。",
+   "example": null
+  },
+  {
+   "name": "试炼之路（Road of Trials）",
+   "position": null,
+   "function": "检验她以竞争、成就为中心的生存方式。",
+   "example": null
+  },
+  {
+   "name": "成功的幻觉（Finding the Boon of Success）",
+   "position": null,
+   "function": "先给予外在成功，暴露其空缺。",
+   "example": null
+  },
+  {
+   "name": "精神干涸／死亡（Spiritual Aridity/Death）",
+   "position": null,
+   "function": "令旧策略失效，逼她承认丧失。",
+   "example": null
+  },
+  {
+   "name": "下降至女神处（Descent to the Goddess）",
+   "position": null,
+   "function": "下潜到被拒绝的情感、身体与女性根源。",
+   "example": null
+  },
+  {
+   "name": "强烈渴望重新连接女性性（Yearning to Reconnect with the Feminine）",
+   "position": null,
+   "function": "使修复从概念变成迫切需要。",
+   "example": null
+  },
+  {
+   "name": "疗愈受伤的男性性（Healing the Wounded Masculine）",
+   "position": null,
+   "function": "收回对男性的投射，修复内在的强硬部分。",
+   "example": null
+  },
+  {
+   "name": "疗愈受伤的女性性（Healing the Wounded Feminine）",
+   "position": null,
+   "function": "与母亲意象、身体和情感能力和解。",
+   "example": null
+  },
+  {
+   "name": "整合男性与女性性（Integration of Masculine and Feminine）",
+   "position": null,
+   "function": "让主角以完整而非二选一的自我行动。",
+   "example": null
+  }
+ ],
+ "how_to_compress": "60秒保留“分离／外在成功／崩塌／整合”四站；15秒以一个旧成功动作失败、再以反向的关系选择收尾。绝不能删外在成功为何不能解决内在缺口。",
+ "common_mistakes": [
+  "把它简化成“主角换成女人”的英雄之旅",
+  "把男性性、女性性当作生理性别刻板印象",
+  "只写创伤下降、不写最终整合"
+ ],
+ "ai_video_notes": "“内在整合”难靠抽象变形镜头表达，且多角色家庭回忆易漂。用一个可重复道具或姿势呈现前后态度变化，减少闪回人物。",
+ "related": "最像坎贝尔英雄之旅；区别是它的核心转折是从外在成就的单边认同，走向与受伤女性性、男性性的整合。",
+ "sources": [
+  {
+   "title": "《女英雄之旅》（The Heroine's Journey），十阶段",
+   "url": "https://en.wikipedia.org/wiki/Heroine%27s_journey",
+   "checked": true
+  }
+ ]
+}

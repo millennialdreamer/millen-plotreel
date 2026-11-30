@@ -1,42 +1,42 @@
 {
- "编号": "N25",
- "名": "史诗剧的分节与间离",
- "别名": [
-  "布莱希特式分节论证"
+ "id": "N25",
+ "name": "Epic Theatre Episodes and Alienation Effect",
+ "aliases": [
+  "Brechtian episodic argument"
  ],
- "种类": "加料",
- "一句话": "以独立场景、揭示结果和评论打断沉浸",
- "提出者": "贝托尔特·布莱希特（Bertolt Brecht）；二十世纪二十至三十年代形成，1930年前后《马哈哥尼城的兴衰》（Aufstieg und Fall der Stadt Mahagonny）相关论述",
- "推动": [
-  "母题",
-  "节奏情绪"
+ "kind": "addon",
+ "summary": "Break immersion with independent scenes, announced outcomes and commentary.",
+ "originator": "Bertolt Brecht; developed in the 1920s and 1930s, with the writings around Rise and Fall of the City of Mahagonny (Aufstieg und Fall der Stadt Mahagonny) c. 1930",
+ "drivers": [
+  "motif",
+  "rhythm-mood"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   60,
   14400
  ],
- "类型标签": [
-  "口播"
+ "type_tags": [
+  "voiceover"
  ],
- "适合类型": [
-  "社会议题",
-  "政治讽刺",
-  "寓言"
+ "suits": [
+  "social issues",
+  "political satire",
+  "fable"
  ],
- "不适合": "若全部吸引力依靠未知结局，频繁预告结果会削弱悬疑；间离也不等于没有情感。",
- "短片怎么压": "60秒：两个同主题场景之间插一句结果预告或歌评；15秒：一个行动加一个直接揭露其社会条件的字幕。绝不能删场景与评论的矛盾；可删第二场。",
- "常见用错": [
-  "演员冷漠就算间离",
-  "只用字幕替代戏",
-  "把分节理解成完全无关联"
+ "not_for": "If all the appeal rests on an unknown ending, announcing outcomes often weakens suspense; alienation also does not mean an absence of feeling.",
+ "how_to_compress": "60 seconds: insert one line announcing the outcome, or a song commenting on it, between two scenes on the same theme; 15 seconds: one action plus one caption that directly exposes its social conditions. Never cut the contradiction between scene and commentary; the second scene can be cut.",
+ "common_mistakes": [
+  "Counting cold acting as alienation",
+  "Using captions in place of drama",
+  "Taking episodes to mean completely unconnected scenes"
  ],
- "AI视频要注意": "直接向观众说话的长口播容易口型漂移。用静态字幕、旁白和5秒单人动作分开承担评论与事件，不生成长歌唱段。",
- "和谁像": "像分章或戏剧反讽，但这里有意暴露表演与社会关系，引导判断；不是仅把情节分块或多给观众信息。",
- "出处": [
+ "ai_video_notes": "Long pieces to camera addressed straight at the audience tend to drift out of lip-sync. Let static captions, narration and 5-second single-character actions carry the commentary and the events separately, and do not generate long sung passages.",
+ "related": "Similar to chaptering or Dramatic Irony, but here the performance and social relations are deliberately exposed to guide judgement; it is not just dividing the plot into blocks or giving the audience more information.",
+ "sources": [
   {
-   "标题": "布莱希特的分节技法（Episodic Techniques），收录《马哈哥尼城的兴衰》戏剧／史诗剧对照表",
-   "网址": "https://biomechanics.vtheatre.net/episodic.html",
-   "核对过": true
+   "title": "Brecht’s Episodic Techniques, including the dramatic/epic theatre comparison table for Rise and Fall of the City of Mahagonny",
+   "url": "https://biomechanics.vtheatre.net/episodic.html",
+   "checked": true
   }
  ]
 }

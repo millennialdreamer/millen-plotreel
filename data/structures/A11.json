@@ -1,228 +1,228 @@
 {
- "编号": "A11",
- "名": "连续危机",
- "别名": [
-  "危机递进",
-  "连续加压"
+ "id": "A11",
+ "name": "Escalating Crises",
+ "aliases": [
+  "Crisis Progression",
+  "Continuous Pressure"
  ],
- "种类": "骨架",
- "一句话": "让每次应对引出更迫近、代价更高的新危机。",
- "提出者": "通行说法",
- "推动": [
-  "冲突",
-  "节奏情绪"
+ "kind": "skeleton",
+ "summary": "Make each response lead to a newer, closer, costlier crisis.",
+ "originator": "Common usage",
+ "drivers": [
+  "conflict",
+  "rhythm-mood"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   900
  ],
- "类型标签": [
-  "悬疑",
-  "戏"
+ "type_tags": [
+  "suspense",
+  "drama"
  ],
- "类型已校": true,
- "适合类型": [
-  "惊悚",
-  "灾难",
-  "动作",
-  "短剧",
-  "逃亡"
+ "types_reviewed": true,
+ "suits": [
+  "thriller",
+  "disaster",
+  "action",
+  "short drama",
+  "escape"
  ],
- "不适合": "需要停顿、回味或日常质感的故事；持续加码会造成疲劳并压扁人物。",
- "节奏走势": "越来越短",
- "首镜最长秒": 2,
- "节拍": [
+ "not_for": "Stories that need pauses, reflection or everyday texture; constant escalation causes fatigue and flattens characters.",
+ "rhythm_trend": "shortening",
+ "first_shot_max_seconds": 2,
+ "beats": [
   {
-   "名": "开门就是危机",
-   "位置": [
+   "name": "Crisis Opening",
+   "position": [
     0,
     15
    ],
-   "作用": "不铺垫，第一个画面就是麻烦",
-   "例子": {
-    "片": "《魔术师和兔子》（Presto，2008）",
-    "发生了什么": "饿兔在笼里拼命伸爪，够不到笼外的胡萝卜。",
-    "出处网址": "https://en.wikipedia.org/wiki/Presto_(film)#Plot",
-    "核对": "新补"
+   "function": "No setup; the first image is the trouble.",
+   "example": {
+    "film": "Presto (2008)",
+    "what_happens": "The hungry rabbit strains its paw through the cage but cannot reach the carrot outside.",
+    "source_url": "https://en.wikipedia.org/wiki/Presto_(film)#Plot",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
     ],
-    "运镜": "手持",
-    "进切法": "开场",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "handheld",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1,
      2
     ],
-    "停顿": false,
-    "音效": "玻璃碎裂声",
-    "AI易错": "危机动作糊成一团",
-    "AI绕法": "单人单动作，生成5秒后截最清楚一秒",
-    "为什么": "先让危险占满画面，观众立刻追问人物能否脱身。",
-    "依据": "TikTok SMB Creative Playbook：The Hook"
+    "pause": false,
+    "sfx": "glass shattering",
+    "ai_failure": "Crisis action blurs into a mass",
+    "ai_workaround": "One person, one action; generate 5 seconds and keep the clearest second",
+    "why": "Let the danger fill the frame first, so the audience at once asks whether the character can get out.",
+    "basis": "TikTok SMB Creative Playbook: The Hook"
    }
   },
   {
-   "名": "危机二",
-   "位置": [
+   "name": "Crisis 2",
+   "position": [
     15,
     40
    ],
-   "作用": "应付第一个麻烦的办法引来更大的麻烦，顺手交代背景",
-   "例子": {
-    "片": "《魔术师和兔子》（Presto，2008）",
-    "发生了什么": "魔术师没喂兔子就登台，兔子借魔法帽让鼠夹夹住他的手指。",
-    "出处网址": "https://en.wikipedia.org/wiki/Presto_(film)#Plot",
-    "核对": "新补"
+   "function": "The way of handling the first trouble brings a bigger one, and the background is explained in passing.",
+   "example": {
+    "film": "Presto (2008)",
+    "what_happens": "The magician goes on stage without feeding the rabbit; the rabbit uses the magic hat to make a mousetrap snap on his fingers.",
+    "source_url": "https://en.wikipedia.org/wiki/Presto_(film)#Plot",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
     ],
-    "运镜": "跟",
-    "进切法": "声音先入",
-    "音乐": "推高",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "sound-leads",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      2,
      3
     ],
-    "停顿": false,
-    "音效": "警报骤响",
-    "AI易错": "动作接续时位置跳变",
-    "AI绕法": "从上一条运动中续写，固定人物定妆图",
-    "为什么": "先听到新威胁再看见后果，让应对看似有效却立刻失控。",
-    "依据": "In the Blink of an Eye：The Rule of Six"
+    "pause": false,
+    "sfx": "alarm suddenly sounding",
+    "ai_failure": "Position jumps when the action continues",
+    "ai_workaround": "Continue from the previous clip's motion; lock the character with a fixed costume reference image",
+    "why": "Hear the new threat before seeing the consequence, so the response seems to work but immediately slips out of control.",
+    "basis": "In the Blink of an Eye: The Rule of Six"
    }
   },
   {
-   "名": "危机三",
-   "位置": [
+   "name": "Crisis 3",
+   "position": [
     40,
     70
    ],
-   "作用": "代价再升一级，退路没了",
-   "例子": {
-    "片": "《魔术师和兔子》（Presto，2008）",
-    "发生了什么": "魔术师追兔子到后台，脚被绳索缠住，猛地被吊到舞台上方。",
-    "出处网址": "https://en.wikipedia.org/wiki/Presto_(film)#Plot",
-    "核对": "新补"
+   "function": "The cost rises another level and the way out is gone.",
+   "example": {
+    "film": "Presto (2008)",
+    "what_happens": "The magician chases the rabbit backstage, his foot is caught in a rope, and he is yanked up above the stage.",
+    "source_url": "https://en.wikipedia.org/wiki/Presto_(film)#Plot",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "大特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "extreme-close-up"
     ],
-    "运镜": "推",
-    "进切法": "匹配剪辑",
-    "音乐": "推高",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "match-cut",
+    "music": "lift",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      1,
      2
     ],
-    "停顿": false,
-    "音效": "门锁咔哒",
-    "AI易错": "手和门锁形状变异",
-    "AI绕法": "上一条静止落幅对准锁孔，后条沿用真实末帧",
-    "为什么": "以同一视线落点揭示退路封死，把空间压力变成切身压力。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "door lock clicking",
+    "ai_failure": "Hands and lock shapes mutate",
+    "ai_workaround": "End the previous clip on a still frame aimed at the keyhole; the next clip starts from its actual last frame",
+    "why": "A shared eyeline target reveals the closed exit, turning spatial pressure into personal pressure.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "高潮",
-   "位置": [
+   "name": "Climax",
+   "position": [
     70,
     92
    ],
-   "作用": "最大的一次，必须当场解决",
-   "例子": {
-    "片": "《魔术师和兔子》（Presto，2008）",
-    "发生了什么": "魔术师与钢琴一同坠落，兔子用魔法帽救下魔术师。",
-    "出处网址": "https://en.wikipedia.org/wiki/Presto_(film)#Plot",
-    "核对": "新补"
+   "function": "The biggest one, which must be resolved on the spot.",
+   "example": {
+    "film": "Presto (2008)",
+    "what_happens": "The magician falls together with the piano; the rabbit saves him with the magic hat.",
+    "source_url": "https://en.wikipedia.org/wiki/Presto_(film)#Plot",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
     ],
-    "运镜": "甩",
-    "进切法": "硬切",
-    "音乐": "骤停",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "whip",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1,
      2
     ],
-    "停顿": false,
-    "音效": "重物撞击声",
-    "AI易错": "复杂对抗动作肢体错乱",
-    "AI绕法": "拆成单人反应、物件结果两个独立5秒镜头",
-    "为什么": "在最大威胁出现时断乐，动作声让解决方式更有冲击。",
-    "依据": "In the Blink of an Eye：The Rule of Six"
+    "pause": false,
+    "sfx": "heavy impact",
+    "ai_failure": "Complex confrontation action scrambles limbs",
+    "ai_workaround": "Split into two separate 5-second shots: a single-person reaction and an object result",
+    "why": "Cut the music at the biggest threat so the action sound makes the resolution hit harder.",
+    "basis": "In the Blink of an Eye: The Rule of Six"
    }
   },
   {
-   "名": "很短的收尾",
-   "位置": [
+   "name": "Brief Resolution",
+   "position": [
     92,
     100
    ],
-   "作用": "只给一个画面交代结果",
-   "例子": {
-    "片": "《魔术师和兔子》（Presto，2008）",
-    "发生了什么": "镜头切到新海报，兔子和魔术师一起署名。",
-    "出处网址": "https://en.wikipedia.org/wiki/Presto_(film)#Plot",
-    "核对": "新补"
+   "function": "Only one image to give the outcome.",
+   "example": {
+    "film": "Presto (2008)",
+    "what_happens": "The shot cuts to a new poster with the rabbit and the magician billed together.",
+    "source_url": "https://en.wikipedia.org/wiki/Presto_(film)#Plot",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "特写"
+   "craft": {
+    "shot_size": [
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "收",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1,
      2
     ],
-    "停顿": false,
-    "音效": "警报停止",
-    "AI易错": "结果信息被模型改写",
-    "AI绕法": "只拍一个静物结果，字卡后期叠加",
-    "为什么": "用一个明确结果关掉悬念，不再追加解释。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "alarm stopping",
+    "ai_failure": "The model rewrites the outcome information",
+    "ai_workaround": "Shoot only one still-object result; overlay title cards in post",
+    "why": "One clear result closes the suspense; no further explanation is added.",
+    "basis": "rule of thumb"
    }
   }
  ],
- "节拍来源": "人工归纳，位置是经验值",
- "短片怎么压": "60秒只做“危机—临时解法—更大危机—选择”；15秒让临时解法本身成为反转。绝不能删前一轮解法为何反而生出后一轮危机的因果。",
- "常见用错": [
-  "把音量、剪辑变快误当升级",
-  "上一危机没有被解决就另起一件事",
-  "只加敌人数目，不加代价或选择难度"
+ "beats_source": "Compiled by hand; positions are rules of thumb",
+ "how_to_compress": "For 60 seconds, do only “crisis, stopgap, bigger crisis, choice”; for 15 seconds, make the stopgap itself the reversal. Never cut the causal link showing why the previous solution produced the next crisis.",
+ "common_mistakes": [
+  "Mistaking louder volume or faster cutting for escalation",
+  "Starting a new event before the previous crisis is resolved",
+  "Adding only more enemies, not more cost or harder choices"
  ],
- "AI视频要注意": "连续危机最易因每轮新增角色和场景而失控。保持同一场景、同一目标，用单一可见变量逐级升级。",
- "和谁像": "最像七点法的两个压力点；区别是它没有固定全片节拍，只规定相邻危机的因果与加码。",
- "制作依据": [
+ "ai_video_notes": "Escalating Crises most easily goes out of control because each round adds characters and scenes. Keep the same scene and the same goal, and escalate step by step with a single visible variable.",
+ "related": "Closest to the two pressure points of Seven-Point Structure; the difference is that it has no fixed whole-film beats and only specifies the cause and escalation between adjacent crises.",
+ "craft_sources": [
   {
-   "标题": "TikTok SMB Creative Playbook：The Hook",
-   "网址": "https://ads.tiktok.com/business/library/SMB_Creative_Playbook_External.pdf"
+   "title": "TikTok SMB Creative Playbook: The Hook",
+   "url": "https://ads.tiktok.com/business/library/SMB_Creative_Playbook_External.pdf"
   },
   {
-   "标题": "In the Blink of an Eye：The Rule of Six",
-   "网址": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+   "title": "In the Blink of an Eye: The Rule of Six",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
   },
   {
-   "标题": "David Bordwell《The Way Hollywood Tells It》：Picking Up the Pace",
-   "网址": "https://imagesociale.fr/wp-content/uploads/Bordwell-_TheWayHollywoodTellsIt.pdf"
+   "title": "David Bordwell, The Way Hollywood Tells It: Picking Up the Pace",
+   "url": "https://imagesociale.fr/wp-content/uploads/Bordwell-_TheWayHollywoodTellsIt.pdf"
   }
  ]
 }

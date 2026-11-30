@@ -1,0 +1,569 @@
+{
+ "id": "N23",
+ "name": "拉美肥皂剧一百二十集教学分段",
+ "aliases": [
+  "情节剧结构概要"
+ ],
+ "kind": "skeleton",
+ "summary": "把长篇情节剧分为十五个连载功能阶段",
+ "originator": "赫苏斯·卡尔萨迪利亚（Jesús Calzadilla）的教学用法；阿利·龙东（Alí Rondón）2010年文章记述，耶西卡·冈萨雷斯·卡斯特罗（Yessika Gonzalez Castro）2023年论文转引；原始首创年代未核实",
+ "drivers": [
+  "desire",
+  "rhythm-mood"
+ ],
+ "length_range_seconds": [
+  7200,
+  432000
+ ],
+ "type_tags": [
+  "drama"
+ ],
+ "suits": [
+  "长篇肥皂剧",
+  "家族爱情连载"
+ ],
+ "not_for": "只核到论文转引的教学样表，未核到电视网内部原件；不能作为全部拉美肥皂剧的统一定律。",
+ "rhythm_trend": "free",
+ "first_shot_max_seconds": 3,
+ "beats": [
+  {
+   "name": "铺设",
+   "position": [
+    0,
+    2.5
+   ],
+   "function": "确立人物与处境。原表第1—3集；位置按（起始集序−1）÷120与结束集序÷120换算，不代表实测银幕时长，原表边界重叠照录。",
+   "example": {
+    "film": "《红宝石》（Rubí，2004）",
+    "what_happens": "贫困大学生鲁比与母亲、妹妹生活，靠半额奖学金读书。",
+    "source_url": "https://en.wikipedia.org/wiki/Rub%C3%AD_(2004_TV_series)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
+    ],
+    "camera": "pull-out",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     6
+    ],
+    "pause": false,
+    "sfx": "清晨街声",
+    "ai_failure": "多个角色同框脸漂移",
+    "ai_workaround": "先拍单人环境走位，角色分别定妆锁脸",
+    "why": "用空间与人物状态先给观众落脚点。",
+    "basis": "Telenovela Studies：What is a telenovela?"
+   }
+  },
+  {
+   "name": "核心疑问",
+   "position": [
+    2.5,
+    4.1667
+   ],
+   "function": "形成贯穿全剧的期待。原表第4—5集；位置按（起始集序−1）÷120与结束集序÷120换算，不代表实测银幕时长，原表边界重叠照录。",
+   "example": {
+    "film": "《红宝石》（Rubí，2004）",
+    "what_happens": "鲁比看到玛丽贝尔的豪宅，决心嫁给有钱人改变命运。",
+    "source_url": "https://en.wikipedia.org/wiki/Rub%C3%AD_(2004_TV_series)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "push-in",
+    "cut_in": "sound-leads",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     3
+    ],
+    "pause": false,
+    "sfx": "未读提示音",
+    "ai_failure": "屏幕信息乱码",
+    "ai_workaround": "屏幕留白，疑问用后期字幕呈现",
+    "why": "把长线期待化为一个清楚、可追踪的问题。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "戏剧触发",
+   "position": [
+    3.3333,
+    8.3333
+   ],
+   "function": "启动关键事件。原表第5—10集；位置按（起始集序−1）÷120与结束集序÷120换算，不代表实测银幕时长，原表边界重叠照录。",
+   "example": {
+    "film": "《红宝石》（Rubí，2004）",
+    "what_happens": "她结识玛丽贝尔和亚历杭德罗，爱情与阶层欲望同时启动。",
+    "source_url": "https://en.wikipedia.org/wiki/Rub%C3%AD_(2004_TV_series)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "whip",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "门猛地撞墙",
+    "ai_failure": "快速动作变形或画面乱闪",
+    "ai_workaround": "触发物单独入镜，动作拆成起点与反应",
+    "why": "迅速点燃主线，让此前的日常失衡。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "选择方向",
+   "position": [
+    7.5,
+    29.1667
+   ],
+   "function": "推动长程追求与关系。原表第10—35集；位置按（起始集序−1）÷120与结束集序÷120换算，不代表实测银幕时长，原表边界重叠照录。",
+   "example": {
+    "film": "《红宝石》（Rubí，2004）",
+    "what_happens": "得知亚历杭德罗并不富有，鲁比放弃真爱，转向赫克托。",
+    "source_url": "https://en.wikipedia.org/wiki/Rub%C3%AD_(2004_TV_series)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "follow",
+    "cut_in": "match-cut",
+    "music": "bed",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "脚步转向",
+    "ai_failure": "人物方向和走位不连续",
+    "ai_workaround": "同定妆图；运动段视频续写保速和环境声",
+    "why": "把触发转成主动追求，稳住连续追看的动力。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "改变计划／枢纽点",
+   "position": [
+    28.3333,
+    33.3333
+   ],
+   "function": "改写现有路线。原表第35—40集；位置按（起始集序−1）÷120与结束集序÷120换算，不代表实测银幕时长，原表边界重叠照录。",
+   "example": {
+    "film": "《红宝石》（Rubí，2004）",
+    "what_happens": "鲁比插入玛丽贝尔与赫克托之间，诱使赫克托带她私奔。",
+    "source_url": "https://en.wikipedia.org/wiki/Rub%C3%AD_(2004_TV_series)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": true,
+    "sfx": "电话挂断声",
+    "ai_failure": "纸面文字扭曲，连续运动断速",
+    "ai_workaround": "改用无字物件和演员反应；运动段视频续写",
+    "why": "用新信息改道，让观众感到路线已经改变。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "进展",
+   "position": [
+    32.5,
+    50
+   ],
+   "function": "累积希望。原表第40—60集；位置按（起始集序−1）÷120与结束集序÷120换算，不代表实测银幕时长，原表边界重叠照录。",
+   "example": {
+    "film": "《红宝石》（Rubí，2004）",
+    "what_happens": "她嫁给赫克托，得到豪宅、珠宝和向往的富裕生活。",
+    "source_url": "https://en.wikipedia.org/wiki/Rub%C3%AD_(2004_TV_series)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
+    ],
+    "camera": "track",
+    "cut_in": "dissolve",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     6
+    ],
+    "pause": false,
+    "sfx": "车轮驶过",
+    "ai_failure": "场景叠化融化人物轮廓",
+    "ai_workaround": "叠化在剪辑后加，不让模型做转场",
+    "why": "连续提供小胜利，使希望逐步累积。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "进展的隐喻",
+   "position": [
+    49.1667,
+    54.1667
+   ],
+   "function": "以象征性表现强化进程感。原表第60—65集；位置按（起始集序−1）÷120与结束集序÷120换算，不代表实测银幕时长，原表边界重叠照录。",
+   "example": {
+    "film": "《红宝石》（Rubí，2004）",
+    "what_happens": "鲁比用外貌和婚姻不断换取财富，生活表面越发奢华。",
+    "source_url": "https://en.wikipedia.org/wiki/Rub%C3%AD_(2004_TV_series)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "extreme-close-up",
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "match-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "心跳低频",
+    "ai_failure": "象征物每条外形不一致",
+    "ai_workaround": "用可控单物特写，首尾构图匹配",
+    "why": "把抽象进展变成可记忆的视觉意象。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "不归点",
+   "position": [
+    53.3333,
+    62.5
+   ],
+   "function": "提高退出代价。原表第65—75集；位置按（起始集序−1）÷120与结束集序÷120换算，不代表实测银幕时长，原表边界重叠照录。",
+   "example": {
+    "film": "《红宝石》（Rubí，2004）",
+    "what_happens": "母亲因鲁比的恶行与她决裂，随后因心脏病发作去世。",
+    "source_url": "https://en.wikipedia.org/wiki/Rub%C3%AD_(2004_TV_series)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": true,
+    "sfx": "门闩落锁",
+    "ai_failure": "复杂关门动作或手部畸变",
+    "ai_workaround": "避开手部特写，拍门已锁和人物反应",
+    "why": "让退出代价清晰可见，提高后续行动压力。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "休息段",
+   "position": [
+    61.6667,
+    66.6667
+   ],
+   "function": "调节持续的情绪压力。原表第75—80集；位置按（起始集序−1）÷120与结束集序÷120换算，不代表实测银幕时长，原表边界重叠照录。",
+   "example": {
+    "film": "《红宝石》（Rubí，2004）",
+    "what_happens": "婚后三年，鲁比表面仍享受富贵，婚姻却被嫉妒和疾病侵蚀。",
+    "source_url": "https://en.wikipedia.org/wiki/Rub%C3%AD_(2004_TV_series)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "wide"
+    ],
+    "camera": "pull-out",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     4,
+     7
+    ],
+    "pause": false,
+    "sfx": "雨声延续",
+    "ai_failure": "静止场景微动导致续帧抽搐",
+    "ai_workaround": "仅取前条真实末帧；静止落幅续接",
+    "why": "放松张力，让下一轮升级有空间。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "复杂化与风险增加",
+   "position": [
+    65.8333,
+    75
+   ],
+   "function": "扩大可能失去的东西。原表第80—90集；位置按（起始集序−1）÷120与结束集序÷120换算，不代表实测银幕时长，原表边界重叠照录。",
+   "example": {
+    "film": "《红宝石》（Rubí，2004）",
+    "what_happens": "亚历杭德罗成为名医，鲁比旧情复燃并怀上他的孩子。",
+    "source_url": "https://en.wikipedia.org/wiki/Rub%C3%AD_(2004_TV_series)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
+    ],
+    "camera": "handheld",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     3
+    ],
+    "pause": false,
+    "sfx": "玻璃碎裂",
+    "ai_failure": "手持运动抖动与脸部漂移",
+    "ai_workaround": "短单动作，不要求模型手持晃动；后期加微抖",
+    "why": "把风险逐项变成可见损失，压缩安全感。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "希望破灭／第二枢纽点",
+   "position": [
+    74.1667,
+    83.3333
+   ],
+   "function": "破坏原成功预期。原表第90—100集；位置按（起始集序−1）÷120与结束集序÷120换算，不代表实测银幕时长，原表边界重叠照录。",
+   "example": {
+    "film": "《红宝石》（Rubí，2004）",
+    "what_happens": "赫克托发现背叛，鲁比失去孩子，亚历杭德罗也识破她的谎言。",
+    "source_url": "https://en.wikipedia.org/wiki/Rub%C3%AD_(2004_TV_series)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "whip-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     3
+    ],
+    "pause": true,
+    "sfx": "音乐戛然而止",
+    "ai_failure": "哭脸失真或多信息文字崩坏",
+    "ai_workaround": "拍克制反应；关键事实后期字幕；定妆图",
+    "why": "在旧方案失效处骤停，让观众重新判断胜算。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "认知与最后推动",
+   "position": [
+    82.5,
+    91.6667
+   ],
+   "function": "将认识转为最终行动。原表第100—110集；位置按（起始集序−1）÷120与结束集序÷120换算，不代表实测银幕时长，原表边界重叠照录。",
+   "example": {
+    "film": "《红宝石》（Rubí，2004）",
+    "what_happens": "鲁比为挽回亚历杭德罗，追到他家并逼他重新选择。",
+    "source_url": "https://en.wikipedia.org/wiki/Rub%C3%AD_(2004_TV_series)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "吸气后吐息",
+    "ai_failure": "角色动作重复、视线不对",
+    "ai_workaround": "以静止脸部反应起镜，再切明确行动",
+    "why": "让新认识转为可见决定，重新发动最后一程。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "高潮",
+   "position": [
+    90.8333,
+    95.8333
+   ],
+   "function": "回答主要冲突。原表第110—115集；位置按（起始集序−1）÷120与结束集序÷120换算，不代表实测银幕时长，原表边界重叠照录。",
+   "example": {
+    "film": "《红宝石》（Rubí，2004）",
+    "what_happens": "鲁比从栏杆摔下，撞上玻璃桌，面容毁容并失去一条腿。",
+    "source_url": "https://en.wikipedia.org/wiki/Rub%C3%AD_(2004_TV_series)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
+    ],
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     1,
+     3
+    ],
+    "pause": false,
+    "sfx": "撞击声",
+    "ai_failure": "多人动作与长镜头中段自切",
+    "ai_workaround": "同定妆图；运动段视频续写保速和环境声",
+    "why": "把主要冲突压到一个可读的行动结果上。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "解结",
+   "position": [
+    95,
+    98.3333
+   ],
+   "function": "处理行动后果。原表第115—118集；位置按（起始集序−1）÷120与结束集序÷120换算，不代表实测银幕时长，原表边界重叠照录。",
+   "example": {
+    "film": "《红宝石》（Rubí，2004）",
+    "what_happens": "玛丽贝尔与亚历杭德罗结婚并移居纽约，鲁比独自留下。",
+    "source_url": "https://en.wikipedia.org/wiki/Rub%C3%AD_(2004_TV_series)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     2,
+     5
+    ],
+    "pause": false,
+    "sfx": "呼吸恢复",
+    "ai_failure": "面部渐变或背景细节跳变",
+    "ai_workaround": "仅取前条真实末帧；静止落幅续接",
+    "why": "兑现高潮选择的代价，交代人物关系变化。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "结束／胜利的慷慨",
+   "position": [
+    98.3333,
+    100
+   ],
+   "function": "展示终局秩序与胜利的分配。原表第119—120集；位置按（起始集序−1）÷120与结束集序÷120换算，不代表实测银幕时长，原表边界重叠照录。",
+   "example": {
+    "film": "《红宝石》（Rubí，2004）",
+    "what_happens": "十八年后鲁比教侄女复仇，故事以侄女亲吻亚历杭德罗收尾。",
+    "source_url": "https://en.wikipedia.org/wiki/Rub%C3%AD_(2004_TV_series)",
+    "check_note": "新补"
+   },
+   "craft": {
+    "shot_size": [
+     "wide",
+     "full"
+    ],
+    "camera": "pull-out",
+    "cut_in": "dissolve",
+    "music": "out",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     3,
+     6
+    ],
+    "pause": false,
+    "sfx": "街声回归",
+    "ai_failure": "多人庆祝和手部互动崩坏",
+    "ai_workaround": "仅取前条真实末帧；静止落幅续接",
+    "why": "以新的日常秩序收束长篇，并展示胜利归属。",
+    "basis": "经验"
+   }
+  }
+ ],
+ "how_to_compress": "60秒：合并铺设、核心疑问与触发，进展压成一件事，保留一次失去希望和一次最终行动；15秒：只取其中一对欲望与阻碍，不称完整十五阶段。绝不能删核心疑问的终局回应。",
+ "common_mistakes": [
+  "把一百二十集当行业强制长度",
+  "忽略休息段的调节作用",
+  "将集序百分比当镜头时间"
+ ],
+ "ai_video_notes": "长篇跨年龄、跨场景最易丢角色。按阶段建立固定人物参考，用单人线索镜头替代多人相认大场面；各阶段单独生成。",
+ "related": "与豪格六阶段有明显同源式相似，但此教学表另列核心疑问、休息段、认知和胜利分配等连载功能；它不是新的普世理论。",
+ "sources": [
+  {
+   "title": "《委内瑞拉肥皂剧：亲密与社会生活图谱（1970—1992）》（La telenovela vénézuélienne: Cartographie de la vie intime et sociale），2023年博士论文，正文第212页表3及脚注565",
+   "url": "https://pepite-depot.univ-lille.fr/LIBRE/EDSHS/2023/2023ULILH039.pdf",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "Telenovela Studies：What is a telenovela?",
+   "url": "https://telenovelastudies.wordpress.com/what-is-a-telenovela/"
+  },
+  {
+   "title": "Justia：telenovela有限集数与终局说明（诉状摘要）",
+   "url": "https://docs.justia.com/cases/federal/district-courts/florida/flsdce/1%3A2012cv22539/403536/26"
+  },
+  {
+   "title": "TikTok for Business：Video Advertising Guide",
+   "url": "https://ads.tiktok.com/business/en/guides/video-advertising-guide"
+  }
+ ]
+}

@@ -1,155 +1,165 @@
 ---
 name: millen-plotreel
-description: 故事结构工具链：给它一句想法、一份剧本或一堆拍好的素材，自动对上最贴的叙事骨架（库里 137 种），把内容排进每一拍，再落成镜头表和 AI 分条、照素材剪出粗剪、对照成片量切点和静音；还能把参考视频拆出骨架来套用。用户说「这个想法/剧本怎么排」「这些素材怎么剪」「搭骨架/排节拍/出分镜」「AI 怎么拍这个故事」「照这条片的节奏做一条」「片子剪出来节奏对不对」「故事太平了」时使用。不写对白、不生成视频。
+description: Story-structure toolchain. Give it a one-line idea, a script, or a folder of footage; it fits the material to the closest narrative skeleton (137 structures in the library), lays the content into every beat, then turns the chosen version into a shot list and an AI clip plan, assembles a rough cut from footage, and measures a finished cut's real cuts and silences against the plan. It can also take a reference video apart into a skeleton to borrow. Use when the user asks how to structure an idea or script, what this footage can be cut into, for a beat sheet or shot list, how to make a story with AI video, to pace a film like a reference video, whether a cut's rhythm matches the plan, or says the story feels flat. Also in Chinese — 这个想法/剧本怎么排、这些素材怎么剪、搭骨架、排节拍、出分镜、AI 怎么拍这个故事、照这条片的节奏做一条、片子剪出来节奏对不对、故事太平了. It does not write dialogue or generate video.
 license: MIT
-compatibility: 需要 Python 3.9 以上（只用标准库）；拆片、对片、粗剪和素材适配要 ffmpeg 与 ffprobe。默认不联网、不调外部模型。
+compatibility: Needs Python 3.9+ (standard library only). Footage fitting, rough cuts, verify and teardown need ffmpeg and ffprobe. No network and no outside model unless the user configures one.
 ---
 
-# millen-plotreel：故事结构工具链
+# millen-plotreel: a story-structure toolchain
 
-一句想法进来，一路做到能开拍、能剪、能验。该挑什么、排得合不合规矩由程序定和查；写出来读不读得懂由不知情的读者把关；画面写什么由你写。
+From a one-line idea to a plan you can shoot, cut and verify. Programs choose and check what can be checked (structure, timing, rules); a reader who does not know the intent checks whether the writing reads as meant; what is on screen is yours to write.
 
-程序都在技能目录的 `scripts/` 下，先 `cd` 进去再跑。稿子和制作单放到用户自己的项目目录或临时目录，不要放进技能目录。参数有中文和英文两种写法（`--秒` / `--seconds`），`-h` 可看。程序的输出是中文；用户说别的语言时，你照常跑，用他的语言转述。
+Language: this English file is authoritative; [`zh/SKILL.zh.md`](zh/SKILL.zh.md) says the same in Chinese. The programs print English by default. If the user works in Chinese, add `--lang zh` to every command (or set `PLOTREEL_LANG=zh`): messages, questions for sub-agents and the files written are then Chinese. Field names and fixed values are accepted in either language on input. For any other language, run in English and relay the results in the user's language.
 
-如果技能目录里有 `local/本机.md`，先读它：那是这台机器的私有接法。
+The programs are in the skill's `scripts/` folder: `cd` there first. Put beat sheets and plans in the user's own project folder or a temporary folder, never inside the skill folder. Every program has `-h`.
 
-## 一条链
+If the skill folder has a `local/` folder with a notes file in it, read that first: it is this machine's private setup.
 
-| 要回答的问题 | 程序 | 给什么 | 出什么 |
+## The chain
+
+| Question | Program | Input | Output |
 |---|---|---|---|
-| 手里这点东西，最贴哪个结构 | `fit.py` | 一句想法、一份剧本，或一堆拍好的素材 | 最贴的两三个骨架，内容已经对进每一拍的节拍稿；素材另出带入出点的制作单 |
-| 排得合不合规矩 | `check.py` | 节拍稿 | 秒数、缺拍、空话、「然后」、埋的东西用没用上 |
-| 写出来的是不是我想拍的 | `blindread.py` | 过了体检的稿 | 不知情的读者读到了什么，逐项对作者的意图 |
-| 怎么拍、怎么剪、AI 怎么拍 | `plan.py` | 过了体检的稿 | 制作单：镜头表、切法节奏、声音音乐、AI 分条和接法 |
-| 素材先剪出来看看 | `roughcut.py` | 带素材入出点的制作单 | 一条只有硬切的粗剪 |
-| 成片和计划对不对得上 | `verify.py` | 成片或粗剪、制作单 | 真实切点和静音；该切没切、接头露了、声音断在哪 |
-| 别人的片好在哪、能不能借 | `teardown.py` | 参考视频 | 它的骨架、每拍秒数、镜头长短、钩子 |
+| Which structure fits what I have? | `fit.py` | an idea, a script, or a folder of footage | the two or three closest skeletons, with the content already laid into each beat; for footage, also a plan with in and out points |
+| Does the beat sheet follow the rules? | `check.py` | a beat sheet | timing, missing beats, invisible writing, "and then" joins, setups that never pay off |
+| Does it read the way I meant? | `blindread.py` | a beat sheet that passes the check | what a reader without context got, compared item by item with the intent |
+| How to shoot it, cut it, make it with AI? | `plan.py` | a beat sheet that passes the check | a plan: shot list, cuts and rhythm, sound and music, AI clips and how they join |
+| What does the footage look like cut? | `roughcut.py` | a plan with footage in points | a hard-cut rough cut |
+| Does the cut match the plan? | `verify.py` | a cut or rough cut, and its plan | real cuts and silences; missed cuts, exposed seams, sound dropouts |
+| Why does that video work; can I borrow it? | `teardown.py` | a reference video | its skeleton, beat timings, shot lengths, hook |
 
-另有两个手动用的：`pick.py`（只知道片长和类型、还没有内容时，先看看有哪些骨架合适）、`beats.py`（指定一个骨架，出带秒数的空稿）。
+Two more for manual use: `pick.py` (only a length and a type, no content yet: see which skeletons suit) and `beats.py` (one named skeleton → an empty beat sheet with timings).
 
-结构库在 `data/structures/`，一条一个文件。要看某一条，直接读 `data/structures/<编号>.json`；不要整本读 `docs/STRUCTURES.md`（那是给人浏览的，几千行）。库里分三种：骨架（能从头排到尾）、加料（只能叠在骨架上的手法）、原型（挑方向用）。一版 = 一个骨架 + 零到两样加料（建议，程序不拦）。
+The library is `data/structures/`, one file per entry (Chinese: `data/zh/structures/`). To look at one, read `data/structures/<id>.json`; do not read `docs/STRUCTURES.md` whole (it is for people to browse, thousands of lines). Three kinds: **skeletons** (carry a film from start to end), **add-ons** (techniques layered on a skeleton), **archetypes** (for choosing a direction). One version = one skeleton + zero to two add-ons (a recommendation; nothing enforces it).
 
-## 从手里有的东西做起
+Fixed values are English codes (Chinese words are accepted too):
+- types: `drama`, `voiceover`, `no-dialogue`, `stream` (stream of consciousness), `comedy`, `ad`, `suspense`, `short-drama`, `music-video`, `documentary`
+- link between beats: `but`, `therefore`; for rhythm- or motif-driven skeletons also `variation`, `faster`, `slower`, `pause`; the first beat is `opening`
+- cut in: `opening`, `hard-cut`, `match-cut`, `dissolve`, `jump-cut`, `no-cut`, `sound-leads`, `black`, `whip-cut`
+- music: `none`, `in`, `bed`, `lift`, `stop`, `out`
+- AI clip first frame: `new-key-image`, `from-key-image`, `from-previous-real-frame`, `previous-last-frame`, `video-extend`
 
-1. **看用户给了什么**，对话里已有的不再问：
-   - 只有一句想法 → `--想法`
-   - 有剧本、分场、口播稿（哪怕很粗）→ 存成文本，`--剧本`
-   - 有拍好的或生成好的片段 → 放进一个目录，`--素材`
-   片长、类型用户说了就带上（`--秒`、`--类型`），没说就不带，让它按内容定。类型只能用：戏、口播、无台词、意识流、喜剧、广告、悬疑、短剧、MV、纪录。
+## Start from what the user has
 
-2. **适配**
+1. **See what the user gave you**; do not ask for what is already in the conversation:
+   - only an idea → `--idea`
+   - a script, scene list or voiceover text (however rough) → save it as a text file, `--script`
+   - clips shot or generated → put them in one folder, `--footage`
+
+   Pass length and type if the user said them (`--seconds`, `--type`); otherwise leave them out and let the content decide.
+
+2. **Fit**
    ```
-   python3 fit.py --想法 "夏天，小女孩在外婆家的檐廊等雷阵雨过去" --秒 60 --出 /某处/适配
-   python3 fit.py --剧本 /某处/剧本.txt --出 /某处/适配
-   python3 fit.py --素材 /某处/片段目录 --出 /某处/适配          # 要 ffmpeg
+   python3 fit.py --idea "Summer. A girl waits out a thunderstorm on her grandmother's porch." --seconds 60 --out /somewhere/fit
+   python3 fit.py --script /somewhere/script.txt --out /somewhere/fit
+   python3 fit.py --footage /somewhere/clips --out /somewhere/fit          # needs ffmpeg
    ```
-   没配外部模型时，它在输出目录里写好 `题.txt`（素材还会抽帧到 `frames/`）。把题交给一个没有上下文的子代理作答（素材要能看图的），让它只把 JSON 本体存成 `答.json`，再把同一条命令加上 `--答 答.json` 重跑。
-   它会报：每个骨架贴不贴、对上了几拍、哪几拍原来没有要补、哪些原内容用不上；并写好 `版A.json`、`版B.json`…
-   - **想法**：每拍的画面是建议，不是定稿，照用户的意思改。
-   - **剧本**：标了「要补」的拍是原文里没有的。最要紧的那一拍都要补，说明这个骨架其实不贴，换下一版。
-   - **素材**：另出 `制作单A.json`，每个镜头写着用哪条素材的第几秒到第几秒。没有素材撑的拍要补拍，或换骨架。
-   - 有参考片的拆片结果时加 `--照 拆片.json`：只按参考片的骨架对，秒数和镜头节奏照它排。只用于想法和剧本，不能和 `--素材` 一起用。
-   - 素材一次最多 40 条，只认常见视频格式（mp4、mov、mkv、webm 等）；剧本一次最多三万字，更长的按集或按场拆开。
+   With no outside model configured, it writes `prompt.txt` into the output folder (for footage it also extracts frames into `frames/`) and exits with code 2. Give the question to a sub-agent with no context (one that can see images, for footage), have it save only the JSON as `answer.json`, and run the same command again with `--answer answer.json`.
+   It then reports how well each skeleton fits, how many beats matched, which beats the material lacks, and what in the material went unused, and writes `version_A.json`, `version_B.json` …
+   - **Idea**: the picture in each beat is a suggestion, not a decision. Change it to what the user means.
+   - **Script**: beats marked `to-add` are not in the original. If the key beat itself has to be added, the skeleton does not really fit; move to the next version.
+   - **Footage**: also writes `plan_A.json`, with the clip and the seconds used for every shot. Beats no footage covers need a reshoot, or another skeleton.
+   - With a teardown of a reference video, add `--like teardown.json`: it fits only that skeleton and takes beat proportions and shot rhythm from the reference. For ideas and scripts only, not with `--footage`.
+   - At most 40 clips at a time, common video formats only (mp4, mov, mkv, webm …); a script of at most 30,000 characters; split longer ones by episode or scene.
 
-3. **读资料**：把要往下走的每个骨架的 `data/structures/<编号>.json` 读完——每拍该做到什么、真片例子、怎么压短、常见用错。不读就排等于凭印象。
+3. **Read the entries**: read `data/structures/<id>.json` for every skeleton you take further — what each beat must do, the film examples, how to compress, common mistakes. Laying out beats without reading them is guessing.
 
-4. **把稿填完**：适配出来的稿里，「接上一拍」还空着，「要补」的拍要定下来。
-   - `画面`：观众真能看到、听到的。不写「意识到」「成长」这类看不见的。
-   - `接上一拍`：只填「但是」或「所以」。靠节奏情绪或母题的骨架可以填「变奏、加快、放慢、停」。
-   - `种` / `收`：这一拍埋下的东西、用上的前面埋的东西；留到下一集的写进 `留给下一集`。
-   - 合并或删掉的拍登记在 `合并或删掉`，带理由。空稿 `提醒` 里的「不能删的拍」「秒数是平分的」要照办。
-   - `想法`、`类型`、`感觉`、`开头欠着`、`结尾还了`、`偏离原想法` 都要填，盲读拿它们对。
+4. **Finish the beat sheet.** In a fitted version, `link` is still empty and beats marked `to-add` need deciding.
+   - `picture`: what the audience can actually see and hear. Not "realises", "grows" or other things no camera can film.
+   - `link`: only `but` or `therefore`. Rhythm- or motif-driven skeletons may use `variation`, `faster`, `slower`, `pause`.
+   - `setups` / `payoffs`: what this beat plants, what it uses that was planted earlier; anything kept for the next episode goes in `left_for_next_episode`.
+   - Beats merged or dropped go in `merged_or_dropped`, with a reason. Follow the `notes` of an empty sheet ("Beats that must not be dropped", "the seconds below are an equal split").
+   - Fill `idea`, `types`, `feeling`, `opening_question`, `ending_answer`, `departs_from_idea`: the blind read compares against them.
 
-5. **体检，再盲读**：体检改到全过；盲读逐项对得上就往下走（四项：开头的钩子、翻转、结尾、整个故事；稿里填了「感觉」再加一项）。
+5. **Check, then blind read.** Fix until the check passes; move on when the blind read matches item by item (four items: hook, reversal — rhythm, for rhythm- and mood-driven skeletons — ending, whole story; a fifth, feeling, if the sheet fills `feeling`).
    ```
-   python3 check.py /某处/版一.json            # AI 生成的片加 --aigc
-   python3 blindread.py /某处/版一.json --题    # 把打印出来的题交给一个没有上下文的子代理，答案存成 答.json
-   python3 blindread.py /某处/版一.json --答 答.json            # 打印给判官的题，交给另一个子代理，存成 判.json
-   python3 blindread.py /某处/版一.json --答 答.json --判 判.json
+   python3 check.py /somewhere/version_A.json            # add --aigc for AI-generated films
+   python3 blindread.py /somewhere/version_A.json --question     # give the printed question to a sub-agent with no context; save its answer as answer.json
+   python3 blindread.py /somewhere/version_A.json --answer answer.json       # prints the judge's question; give it to another sub-agent, save as verdict.json
+   python3 blindread.py /somewhere/version_A.json --answer answer.json --judge verdict.json
    ```
-   - 读者和判官必须是不知道作者想法的子代理，你自己不能当。让它们只把 JSON 本体写进文件。
-   - 对不上的项，改**画面**让它读得出来，不要改意图那几格去凑；但如果读者读出来的才是你真想讲的故事，或者开头欠的问题结尾本来就还不上，那就改意图或钩子。
-   - 读者另外挑出的「看不懂或接不上」不拦：逐条看，影响主线的才改。最多改两轮；两轮还对不上，把对不上的项原样告诉用户。
-   - 派不了子代理时：把 `--题` 打印的题原样交给用户，请他开一个新对话或换一个模型作答；或者配外部模型命令（见 README）。都不行就跳过这一步，并在交付时写明「没做盲读」。不要自己答。
+   - Reader and judge must be sub-agents that do not know the intent. You may not be either. Have them write only the JSON into the file.
+   - For an item that does not match, change the **picture** until it reads; do not bend the intent fields to fit. But if what the reader got is the story you really want, or the ending cannot answer the opening question anyway, change the intent or the hook.
+   - Things the reader found confusing do not block: read each, fix those that affect the main line. At most two rounds; if items still do not match after two, tell the user exactly which.
+   - If you cannot start sub-agents: give the user the printed question to answer in a new conversation or another model, or configure an outside model (see README). If neither works, skip this step and say "no blind read" when you deliver. Do not answer it yourself.
 
-6. **给人选**：每版说四样——最抓人的一拍、最可能塌的一拍、这个骨架为什么配这个想法、偏没偏离原想法。给推荐和理由；可以混搭，写明借了什么。
+6. **Let the user choose.** For each version say four things: the most gripping beat, the beat most likely to collapse, why this skeleton suits this idea, and whether it departs from the idea. Recommend one, with the reason; versions can be mixed, saying what was borrowed.
 
-## 选定以后：落成制作单
-
-```
-python3 plan.py /某处/版一.json --出 /某处/制作单.json     # AI 生成的片加 --aigc；模型一条不是 5–15 秒的加 --条秒 4,10
-python3 plan.py /某处/制作单.json --重分条                 # --aigc 的制作单：镜头改过以后跑
-python3 plan.py /某处/制作单.json --查                     # 同样加 --aigc
-```
-
-草稿里的景别、运镜、单镜秒数、切法、音乐进出，是照这个骨架每一拍的通行做法先摆的，只是起点，不合这个故事的全部改掉。真正省工夫的是后面的检查。你要做的：
-
-- **逐镜写画面和音效**：一个镜头一件事；音效写这条片里真有的声音。
-- **改**：景别、运镜、切法、镜头数都可以改，秒数要连着。单镜超过 8 秒写 `长镜理由`；第一个镜头超过上限写 `首镜理由`；镜头长度不照 `节奏走势` 走写 `节奏理由`。
-- **声音**：每条是音乐的进、铺、推高、骤停、收，秒数挪到真正该进、该停的那一刻。
-
-**AI 生成的片另外要填的**（`--查 --aigc` 会拦）：
-
-- `主图`：要出哪几张图，全片的人、地方、光以哪张为准。先出最全的那张，特写和局部从它派生。
-- `方位`：写死左右和光从哪来。
-- 镜头改完跑 `--重分条`：程序把镜头并成一条条生成片，`不切` 的镜头另起一条去接。每条的 `首帧类别` 只能是：
-  - `新出主图` / `从主图派生`：全片第一条，或真换了地方、时间、光。
-  - `从上一条真帧派生`：剪了一刀进来、还在同一个地方——等上一条生成出来，从它的真帧派生，不凭空另出。
-  - `上一条末帧`：不切，上一条落幅是静的。
-  - `视频续写`：不切，上一条镜头在动（保住镜头速度和环境声）。
-- 每条写 `落幅`（这条结束时画面停成什么样，下一条靠它接）、`易错`、`绕法`。
-- 只能顺着拍：要用上一条拍出来的东西的条，不能排在它前面。
-
-制作单是计划，不是提示词。照它去写每条的提示词、出图、生成，是你或用户接下来的事。
-
-## 有素材：先剪个粗剪（要 ffmpeg）
+## After choosing: the plan
 
 ```
-python3 roughcut.py /某处/适配/制作单A.json --出 /某处/粗剪A.mp4
+python3 plan.py /somewhere/version_A.json --out /somewhere/plan.json     # --aigc for AI-generated films; --clip-seconds 4,10 if one generation is not 5–15 s
+python3 plan.py /somewhere/plan.json --resplit                            # --aigc plans: run after changing shots
+python3 plan.py /somewhere/plan.json --check                             # with --aigc as well
 ```
 
-照制作单里每个镜头的素材和入出点剪成一条片，只有硬切，不加转场、不调色、不配乐——它是用来看结构和节奏对不对的。每个镜头从「入点」开始剪，剪多长看它的「起」「止」；「出点」只是记录，粗剪不读它。想调就改镜头的顺序、入点和起止秒（秒数要连着），`plan.py --查` 过了再剪。素材从入点往后不够长时，末尾用最后一帧定格补齐，并会提醒。
+Shot sizes, camera moves, shot lengths, cuts and music in the draft are the usual practice for each beat of that skeleton: a starting point. Change whatever does not suit this story. The checks afterwards are where the time is saved. Your part:
 
-## 片子剪出来以后：对片（要 ffmpeg）
+- **Write picture and sound shot by shot**: one thing per shot; `sfx` lists sounds that are really in this film.
+- **Change** sizes, moves, cuts, the number of shots; seconds must stay continuous. A shot over 8 seconds needs `long_shot_reason`; a first shot over the skeleton's limit needs `first_shot_reason`; shot lengths that do not follow `rhythm_trend` need `rhythm_reason`.
+- **Sound**: each entry is music `in`, `bed`, `lift`, `stop` or `out`; move its second to the moment it really enters or stops.
+
+**For AI-generated films, also** (`--check --aigc` blocks without them):
+
+- `key_images`: which images to make, and which one is the reference for people, place and light across the film. Make the fullest one first; derive close-ups and details from it.
+- `geography`: fix left and right, and where the light comes from.
+- After changing shots, run `--resplit`: shots are grouped into generation clips, and a `no-cut` shot starts its own clip that joins the previous one. Each clip's `first_frame` is one of:
+  - `new-key-image` / `from-key-image`: the film's first clip, or a real change of place, time or light.
+  - `from-previous-real-frame`: a cut, but still the same place — wait until the previous clip is generated and derive from a real frame of it, rather than inventing a new one.
+  - `previous-last-frame`: no cut, and the previous clip ends still.
+  - `video-extend`: no cut, and the previous shot is moving (keeps camera speed and ambient sound).
+- Each clip gets `end_frame` (what the picture settles on, which the next clip joins from), `likely_failure` and `workaround`.
+- Shoot in order: a clip that uses what an earlier clip produced cannot come before it.
+
+The plan is a plan, not prompts. Writing each clip's prompt, making images and generating is the next step, yours or the user's.
+
+## With footage: a rough cut first (needs ffmpeg)
 
 ```
-python3 verify.py 成片.mp4 /某处/制作单.json
+python3 roughcut.py /somewhere/fit/plan_A.json --out /somewhere/rough_A.mp4
 ```
 
-量真实的切点、每拍实际几个镜头多长、第一次切在几秒、最长一段不切有多久、哪里没声音，对照制作单报：计划要切没切到的、接头露了（计划不切的地方片里有一刀）、片里多出来的切点、计划外的静音、计划停的地方没停、节奏走势反了，以及总长和计划差 1 秒以上。它只量得了这些；画面里拍没拍出要的东西，仍要整条看。
+Cuts the footage named in each shot into one film, hard cuts only — no transitions, grading or music. It is for judging structure and rhythm. Each shot starts at its `in_point` and lasts from its `start` to its `end`; `out_point` is a record only and the rough cut does not read it. To adjust, change the shot order, in points and start/end seconds (seconds stay continuous), pass `plan.py --check`, then cut again. If the footage after an in point is too short, the last frame is held to fill, with a note.
 
-## 借别人的片：拆片（要 ffmpeg）
-
-```
-python3 teardown.py 参考.mp4 --出 /某处/拆片.json
-```
-
-它量切点、抽出按时间取的画面、写好题目。把图和题交给能看图的子代理作答（你自己能看图也可以答），存成 `答.json`，再 `teardown.py 参考.mp4 --出 /某处/拆片.json --答 答.json`。
-
-- 先核镜头数：抽出来的图里看到的镜头明显多于程序量到的，加 `--阈值 0.04` 重拆（偏暗、同色调的片容易漏）；多报了就调高。
-- 靠台词推进的片加 `--字幕 片.srt`；认的骨架不对用 `--骨架 C2` 指定重拆。
-
-然后：
+## After the cut: verify (needs ffmpeg)
 
 ```
-python3 fit.py --想法 "……" --秒 60 --照 /某处/拆片.json --出 /某处/适配
+python3 verify.py final.mp4 /somewhere/plan.json
 ```
 
-`--照` 只按参考片的骨架来对，并把每拍的占比和每个镜头的长短按比例搬到你的片长上，落成制作单时镜头就照它切。借的是骨架和节奏，画面和故事必须是用户自己的；不要用它逐镜复刻某个创作者的片。
+Measures the real cuts, how many shots each beat really has and how long, where the first cut falls, the longest uncut stretch, and where sound drops out; then reports against the plan: planned cuts that are missing, exposed seams (a cut where the plan joins without one), extra cuts, unplanned silences, planned stops that did not stop, rhythm trends reversed, and a total length more than 1 second off. That is all it can measure; whether the picture shows what it should still needs a person to watch the whole film.
 
-## 故事已经有了，或者嫌它平
+## Borrowing from a reference: teardown (needs ffmpeg)
 
-照最接近的骨架填成节拍稿，跑体检和盲读。再问三句：一句话说得清吗；中间有没有一拍让局面翻过来；最低点是主角自己走出来的吗。靠情绪的片改问：情绪有没有起伏；反复出现的那个东西每次意思变没变。
+```
+python3 teardown.py reference.mp4 --out /somewhere/teardown.json
+```
 
-太平的三种救法：把「然后」全换成「但是 / 所以」（F3）；加一个观众知道、角色不知道的东西（E6）；把最好看的画面挪到最前面，再倒回去讲（D1）。
+It measures cuts, extracts frames over time, and writes a question (`<out>.prompt.txt` next to the output file). Give the frames and the question to a sub-agent that can see images (or answer yourself if you can see images), save the answer as `answer.json`, then run `teardown.py reference.mp4 --out /somewhere/teardown.json --answer answer.json`.
 
-## 边界，照实说
+- Check the shot count first: if the frames clearly show more shots than were measured, re-run with `--threshold 0.04` (dark, low-contrast footage hides cuts); raise it if there are too many.
+- For films driven by dialogue add `--subs film.srt`; if the skeleton it chose is wrong, re-run with `--skeleton C2`.
 
-- 程序查得了的只有：形式（体检）、读不读得出意图（盲读）、排得合不合规矩（落成制作单）、切点长度静音（对片）。好不好看它不知道，仍要人看。所有「不过」都能用写理由的方式越过去——规矩是用来提醒的，不是用来把片子做成一个样的。
-- 每拍预填的镜头、切法、声音是整理出来的通行做法，多数标的是「经验」。把它当提醒，别当答案。
-- 找切点用的是画面突变：叠化、藏切这类软转场会漏，偏暗、同色调的片可能漏硬切，快速甩镜可能多报。拆片和对片的结果先对着画面核一下镜头数。
-- 盲读的读者和判官都是模型，会看走眼：它说对不上的地方值得回头看，它说对得上不等于观众一定看得懂。它是多一双眼睛，不是一道稳过的关。
-- 库里的归纳是对原作者方法的转述，真片例子没有人逐条看过片；对外引用前去查原书、原片。
-- 编号 N 开头的条目是后补的，类型标签没人校过：`fit.py` 和 `teardown.py` 不会自动选它们，`pick.py` 里排名压低；要用就 `beats.py <编号>` 直接排，拆片时用 `--骨架 <编号>` 指定。长片结构压到几分钟以内不合适，选型不会推。
+Then:
 
-本机可选配置（外部模型命令、自己攒的 AI 高危清单）见 `README.md` 的「可选配置」。改了程序或数据后跑 `python3 selftest.py` 和 `python3 build.py`。
+```
+python3 fit.py --idea "…" --seconds 60 --like /somewhere/teardown.json --out /somewhere/fit
+```
+
+`--like` fits only the reference's skeleton and rescales each beat's share and each shot's length to your length; the plan then cuts the same way. What is borrowed is the skeleton and the rhythm; picture and story must be the user's own. Do not use it to copy a creator's video shot by shot.
+
+## The story already exists, or it feels flat
+
+Lay it into the closest skeleton as a beat sheet, run the check and the blind read. Then ask three questions: can it be said in one sentence; is there a beat in the middle where the situation turns; does the protagonist get out of the lowest point by their own action. For mood-driven films ask instead: does the feeling rise and fall; does the recurring thing mean something different each time it returns.
+
+Three remedies for flatness: replace every "and then" with "but" or "therefore" (F3); add something the audience knows and a character does not (E6); move the best image to the front and tell the rest as a flashback (D1).
+
+## Limits, honestly
+
+- The programs can check only form (check), whether the intent can be read (blind read), whether the plan follows the rules (plan), and cuts, lengths and silences (verify). They cannot tell whether the film is good; a person still has to watch. Every failure can be overridden by writing a reason: the rules are reminders, not a mould.
+- The shots, cuts and sound pre-filled for each beat are the usual practice, mostly marked as rules of thumb. Treat them as reminders, not answers.
+- Cut detection looks for sudden picture change: dissolves and hidden cuts are missed, dark low-contrast footage can hide hard cuts, fast whip pans can add false ones. Check teardown and verify shot counts against the frames.
+- The blind reader and judge are models and can misread. A mismatch is worth a second look; a match does not prove an audience will follow. It is a second pair of eyes, not a gate.
+- The library paraphrases each original author's method; nobody has watched every film example. Check the book or the film before quoting it.
+- Entries numbered `N…` were added later and their type tags are unreviewed: `fit.py` and `teardown.py` do not pick them on their own and `pick.py` ranks them lower; to use one, run `beats.py <id>`, or `teardown.py --skeleton <id>`. Feature-length structures do not compress to a few minutes, and selection will not suggest them for short films.
+
+Optional setup (an outside model command, your own list of shots AI gets wrong) is in `README.md` under "How a run goes". After changing programs or data, run `python3 selftest.py` and `python3 build.py`.

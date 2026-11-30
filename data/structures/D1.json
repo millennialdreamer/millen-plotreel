@@ -1,178 +1,178 @@
 {
- "编号": "D1",
- "名": "倒叙 / 从中间开始",
- "别名": [
-  "先果后因",
-  "回溯式开场",
-  "从行动中开场"
+ "id": "D1",
+ "name": "Flashback / In Medias Res",
+ "aliases": [
+  "Effect before cause",
+  "Retrospective opening",
+  "Opening in the action"
  ],
- "种类": "骨架",
- "一句话": "先给中途危机或结果，再补交理解它所需的前因。",
- "提出者": "通行说法。贺拉斯（Horatius）于公元前1世纪在《诗艺》（Ars Poetica）论及从行动中开场。",
- "推动": [
-  "意外",
-  "冲突"
+ "kind": "skeleton",
+ "summary": "Gives a mid-story crisis or the outcome first, then supplies the causes needed to understand it.",
+ "originator": "Common usage. Horace, in the Ars Poetica (1st century BCE), discusses opening in the midst of the action.",
+ "drivers": [
+  "surprise",
+  "conflict"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   10800
  ],
- "类型标签": [
-  "悬疑",
-  "戏",
-  "口播"
+ "type_tags": [
+  "suspense",
+  "drama",
+  "voiceover"
  ],
- "类型已校": true,
- "适合类型": [
-  "悬疑",
-  "犯罪",
-  "命运悲剧",
-  "人物回忆"
+ "types_reviewed": true,
+ "suits": [
+  "suspense",
+  "crime",
+  "tragedy of fate",
+  "character recollection"
  ],
- "不适合": "故事最有力的悬念是结果会不会发生，提前揭晓又无法换来对原因或人物选择的追问。",
- "节奏走势": "先长后短",
- "首镜最长秒": 3,
- "节拍": [
+ "not_for": "Stories whose strongest suspense is whether the outcome will happen, where revealing it early does not buy questions about cause or the character's choices.",
+ "rhythm_trend": "long-then-short",
+ "first_shot_max_seconds": 3,
+ "beats": [
   {
-   "名": "从叙述当下开始",
-   "位置": null,
-   "作用": "抛出一个已发生的结果，让观众追问它的来由。下列三拍沿用历时叙事学条目描述的回溯顺序，《日落大道》采用近结局开场的变体。",
-   "例子": {
-    "片": "《日落大道》（Sunset Boulevard，1950）",
-    "发生了什么": "警察赶到豪宅，泳池里漂着编剧乔·吉利斯的尸体，旁白由乔自己讲述。",
-    "出处网址": "https://en.wikipedia.org/wiki/Sunset_Boulevard_(film)#Plot",
-    "核对": "改了：压缩描述至40字以内，保留警察、尸体和旁白"
+   "name": "Start at the narrating present",
+   "position": null,
+   "function": "Throws out an outcome that has already happened, so the audience asks where it came from. The three beats below follow the order of recall described in the diachronic narratology entry; Sunset Boulevard uses the variant that opens near the ending.",
+   "example": {
+    "film": "Sunset Boulevard (1950)",
+    "what_happens": "Police rush to the mansion; the body of screenwriter Joe Gillis floats in the swimming pool, and Joe himself narrates.",
+    "source_url": "https://en.wikipedia.org/wiki/Sunset_Boulevard_(film)#Plot",
+    "check_note": "changed: description compressed to within 40 characters, keeping the police, the body and the narration"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
     ],
-    "运镜": "推",
-    "进切法": "开场",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1,
      3
     ],
-    "停顿": false,
-    "音效": "远处警笛",
-    "AI易错": "灾后细节生成成随机奇观",
-    "AI绕法": "只拍一个可读结果与人物反应，定妆图锁人",
-    "为什么": "先给结局证据但扣住过程，用视觉缺口建立追问。",
-    "依据": "AFI Catalog：Sunset Blvd."
+    "pause": false,
+    "sfx": "distant police siren",
+    "ai_failure": "Aftermath details are generated as random spectacle",
+    "ai_workaround": "Shoot only one readable result and the character's reaction; lock the character with a look-reference image",
+    "why": "Gives evidence of the ending but withholds the process, using a visual gap to build the question.",
+    "basis": "AFI Catalog: Sunset Blvd."
    }
   },
   {
-   "名": "返回过去",
-   "位置": null,
-   "作用": "交代结果发生前的人物处境和因果起点。",
-   "例子": {
-    "片": "《日落大道》（Sunset Boulevard，1950）",
-    "发生了什么": "回到六个月前，失意的编剧乔为躲避收车人，误驶进默片明星诺玛的宅邸。",
-    "出处网址": "https://en.wikipedia.org/wiki/Sunset_Boulevard_(film)#Plot",
-    "核对": "改了：补原片名，压缩描述并明确对方来收车"
+   "name": "Return to the past",
+   "position": null,
+   "function": "Shows the characters' situation and the causal starting point before the outcome.",
+   "example": {
+    "film": "Sunset Boulevard (1950)",
+    "what_happens": "Back to six months earlier: Joe, a down-on-his-luck screenwriter dodging the men who have come to repossess his car, drives by mistake into the mansion of silent-film star Norma.",
+    "source_url": "https://en.wikipedia.org/wiki/Sunset_Boulevard_(film)#Plot",
+    "check_note": "changed: added the original film title; description compressed, and made clear the other party is there to repossess the car"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "中景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
     ],
-    "运镜": "拉",
-    "进切法": "叠化",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "pull-out",
+    "cut_in": "dissolve",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      4,
      6
     ],
-    "停顿": true,
-    "音效": "旧钟滴答",
-    "AI易错": "回忆场景时代元素漂移",
-    "AI绕法": "用单场景定妆与道具参考，文字后期添加",
-    "为什么": "用较长镜头建立因果起点，叠化明确时间退回。",
-    "依据": "Allegorizing cinema: word, image, and motion in Billy Wilder’s Sunset Boulevard"
+    "pause": true,
+    "sfx": "old clock ticking",
+    "ai_failure": "Period elements drift in the flashback scene",
+    "ai_workaround": "Use a single-scene look reference and prop references; add text in post",
+    "why": "A longer shot establishes the causal starting point; the dissolve makes the step back in time explicit.",
+    "basis": "Allegorizing cinema: word, image, and motion in Billy Wilder’s Sunset Boulevard"
    }
   },
   {
-   "名": "按时序推进至叙述当下",
-   "位置": null,
-   "作用": "让前因追上已知的结果，回答开场留下的问题。",
-   "例子": {
-    "片": "《日落大道》（Sunset Boulevard，1950）",
-    "发生了什么": "乔决定离开宅邸，诺玛开枪，乔倒进开场所见的游泳池。",
-    "出处网址": "https://en.wikipedia.org/wiki/Sunset_Boulevard_(film)#Plot",
-    "核对": "改了：补原片名"
+   "name": "Advance chronologically to the narrating present",
+   "position": null,
+   "function": "Lets the causes catch up with the known outcome, answering the question the opening left.",
+   "example": {
+    "film": "Sunset Boulevard (1950)",
+    "what_happens": "Joe decides to leave the mansion, Norma fires, and Joe falls into the swimming pool seen in the opening.",
+    "source_url": "https://en.wikipedia.org/wiki/Sunset_Boulevard_(film)#Plot",
+    "check_note": "changed: added the original film title"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
     ],
-    "运镜": "跟",
-    "进切法": "声音先入",
-    "音乐": "推高",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "sound-leads",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": false,
-    "音效": "同一警笛渐近",
-    "AI易错": "连续推进中途自动切镜",
-    "AI绕法": "先续写动态镜头，剪掉中段模型断切并保持环境声",
-    "为什么": "用警笛作声桥带回开场空间，让观众亲眼追上已知结果。",
-    "依据": "In medias res"
+    "pause": false,
+    "sfx": "the same siren, drawing closer",
+    "ai_failure": "The model cuts automatically in the middle of a continuous advance",
+    "ai_workaround": "Extend the moving shot first, cut out the model's mid-shot break and keep the ambient sound",
+    "why": "The siren acts as a sound bridge back to the opening space, so the audience sees for itself the known outcome being caught up with.",
+    "basis": "In medias res"
    }
   }
  ],
- "短片怎么压": "60秒用结果开场，回到唯一一次关键选择，再让行动追上开场。15秒用结果特写切到一个前因动作，再切回结果。可删旁白和回溯中的支线，绝不能删足以解释结果的前因。若从中途开场后继续向前，只补当下行动所需的前情。",
- "常见用错": [
-  "用无关的高能片段开场，随后交不回同一个叙事问题",
-  "回到过去以后重讲所有人物背景",
-  "把从中间开始当成必然倒序，误以为每场戏都得往前跳"
+ "how_to_compress": "60 s: open on the outcome, go back to the one key choice, then let the action catch up with the opening. 15 s: cut from a close-up of the outcome to one causal action, then back to the outcome. The narration and the side threads in the flashback can go; never cut the cause that is enough to explain the outcome. If you open mid-story and then keep moving forward, supply only the backstory the present action needs.",
+ "common_mistakes": [
+  "Opening with an unrelated high-energy fragment, then failing to hand back the same narrative question",
+  "Retelling all the characters' backgrounds after returning to the past",
+  "Treating starting in the middle as necessarily reverse order, as if every scene had to jump forward"
  ],
- "AI视频要注意": "最容易栽在回溯追上开场时。先把开场结果镜头做成母版，回返时复用或裁切，并用辨识度高的关键物接上前因后果；不同时期分别锁定角色参考。",
- "和谁像": "D5 倒着讲。D1 可以只回跳一次，随后顺叙，也可以直接从中途向前讲。D5 让较晚到较早的分段次序成为主规则。",
- "出处": [
+ "ai_video_notes": "Most likely to fail where the flashback catches up with the opening. Make the opening outcome shot a master, reuse or crop it on the return, and join cause to effect with a highly recognisable key object; lock separate character references for each period.",
+ "related": "D5 tells the story backwards. D1 may jump back only once and then run in order, or start mid-way and go forward. D5 makes the order of segments from later to earlier the governing rule.",
+ "sources": [
   {
-   "标题": "《诗艺》（Ars Poetica）第136–152行",
-   "核对过": true
+   "title": "Ars Poetica, lines 136–152",
+   "checked": true
   },
   {
-   "标题": "《古希腊叙事个案中的历时叙事学》（Diachronic Narratology. (The Example of Ancient Greek Narrative)）",
-   "网址": "https://www-archiv.fdm.uni-hamburg.de/lhn/node/95.html",
-   "核对过": true
+   "title": "Diachronic Narratology. (The Example of Ancient Greek Narrative)",
+   "url": "https://www-archiv.fdm.uni-hamburg.de/lhn/node/95.html",
+   "checked": true
   },
   {
-   "标题": "《看，光影中的时光流转》",
-   "网址": "https://www.chinawriter.com.cn/n1/2019/0404/c419388-31012975.html",
-   "核对过": true
+   "title": "Look: Time Passing in Light and Shadow (看, 光影中的时光流转)",
+   "url": "https://www.chinawriter.com.cn/n1/2019/0404/c419388-31012975.html",
+   "checked": true
   },
   {
-   "标题": "《日落大道》（Sunset Boulevard）教学指南",
-   "网址": "https://www.acmi.net.au/education/school-program-and-resources/sunset-boulevard-study-guide/",
-   "核对过": true
+   "title": "Sunset Boulevard study guide",
+   "url": "https://www.acmi.net.au/education/school-program-and-resources/sunset-boulevard-study-guide/",
+   "checked": true
   },
   {
-   "标题": "美国电影学会《日落大道》（Sunset Boulevard）影片梗概",
-   "网址": "https://www.afi.com/afis-100-years-100-movies/?id=1402296",
-   "核对过": true
+   "title": "American Film Institute synopsis of Sunset Boulevard",
+   "url": "https://www.afi.com/afis-100-years-100-movies/?id=1402296",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "In medias res",
-   "网址": "https://en.wikipedia.org/wiki/In_medias_res"
+   "title": "In medias res",
+   "url": "https://en.wikipedia.org/wiki/In_medias_res"
   },
   {
-   "标题": "AFI Catalog：Sunset Blvd.",
-   "网址": "https://catalog.afi.com/Film/26513-SUNSET-BLVD?cp=1&pos=0&sid=cdf5d7b8-9326-4679-a3d7-aa7edfe9d6ef&sr=8.748963"
+   "title": "AFI Catalog: Sunset Blvd.",
+   "url": "https://catalog.afi.com/Film/26513-SUNSET-BLVD?cp=1&pos=0&sid=cdf5d7b8-9326-4679-a3d7-aa7edfe9d6ef&sr=8.748963"
   },
   {
-   "标题": "Allegorizing cinema: word, image, and motion in Billy Wilder’s Sunset Boulevard",
-   "网址": "https://people.southwestern.edu/~bednarb/filmstudies/articles/klarer.pdf"
+   "title": "Allegorizing cinema: word, image, and motion in Billy Wilder’s Sunset Boulevard",
+   "url": "https://people.southwestern.edu/~bednarb/filmstudies/articles/klarer.pdf"
   }
  ]
 }

@@ -1,0 +1,224 @@
+{
+ "id": "A8",
+ "name": "五幕式",
+ "aliases": [
+  "五幕结构（Five-act structure）",
+  "莎士比亚五幕式（Shakespearean five-act structure）"
+ ],
+ "kind": "skeleton",
+ "summary": "用五个幕次分段组织戏剧，幕内功能随作品而变。",
+ "originator": "贺拉斯（Horace），约公元前19年《诗艺》（Ars Poetica）提出五幕规范；莎士比亚（William Shakespeare）作品使其成为通行舞台惯例",
+ "drivers": [
+  "conflict",
+  "rhythm-mood"
+ ],
+ "length_range_seconds": [
+  1200,
+  3600
+ ],
+ "type_tags": [
+  "drama",
+  "short-drama"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "戏剧",
+  "历史剧",
+  "犯罪",
+  "电视单集"
+ ],
+ "not_for": "极短片或没有幕间转折的连续观察；五次分段会制造不必要的停顿。",
+ "rhythm_trend": "shortening",
+ "first_shot_max_seconds": 3,
+ "beats": [
+  {
+   "name": "第一幕",
+   "position": null,
+   "function": "建立人物、秩序和启动冲突。",
+   "example": {
+    "film": "《哈姆雷特》（Hamlet, 1996）",
+    "what_happens": "父王鬼魂告诉哈姆雷特自己遭克劳狄斯谋杀，并命他复仇。",
+    "source_url": "https://en.wikipedia.org/wiki/Hamlet_(1996_film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "街道底噪",
+    "ai_failure": "空间和人物身份连续性不稳",
+    "ai_workaround": "单条生5–15秒；同定妆图；单人环境",
+    "why": "先给观众读清旧秩序，再让冲突种子进入画面。",
+    "basis": "Freytag 戏剧图：引入、上升、高潮、下降与灾难"
+   }
+  },
+  {
+   "name": "第二幕",
+   "position": null,
+   "function": "扩大冲突并让角色采取试探性行动。",
+   "example": {
+    "film": "《哈姆雷特》（Hamlet, 1996）",
+    "what_happens": "哈姆雷特佯狂；波洛涅斯把他的反常解释为对奥菲利娅的相思。",
+    "source_url": "https://en.wikipedia.org/wiki/Hamlet_(1996_film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
+    ],
+    "camera": "track",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "门轴吱响",
+    "ai_failure": "探索动作重复、房间布局漂移",
+    "ai_workaround": "单条生5–15秒；同定妆图；静止落幅接",
+    "why": "逐步靠近未知目标，用移动视线呈现试探和承诺扩大。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "第三幕",
+   "position": null,
+   "function": "让核心对抗发生重大转折。",
+   "example": {
+    "film": "《哈姆雷特》（Hamlet, 1996）",
+    "what_happens": "戏中戏令克劳狄斯仓皇离席；哈姆雷特随后误杀躲藏的波洛涅斯。",
+    "source_url": "https://en.wikipedia.org/wiki/Hamlet_(1996_film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
+    ],
+    "camera": "push-in",
+    "cut_in": "match-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     3
+    ],
+    "pause": false,
+    "sfx": "纸张撕裂",
+    "ai_failure": "关键道具文字乱码、手部动作穿帮",
+    "ai_workaround": "单条5–15秒；同定妆图；字后期加",
+    "why": "视觉形状匹配后突然给出新事实，让认知转折清楚。",
+    "basis": "赖兹《电影剪辑技巧》：连续动作匹配与戏剧性剪辑"
+   }
+  },
+  {
+   "name": "第四幕",
+   "position": null,
+   "function": "把转折的后果推向最终危机。",
+   "example": {
+    "film": "《哈姆雷特》（Hamlet, 1996）",
+    "what_happens": "奥菲利娅溺亡；克劳狄斯与雷欧提斯布置毒剑和毒酒的决斗陷阱。",
+    "source_url": "https://en.wikipedia.org/wiki/Hamlet_(1996_film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "handheld",
+    "cut_in": "jump-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     1,
+     3
+    ],
+    "pause": false,
+    "sfx": "急促呼吸",
+    "ai_failure": "抖动时脸部变形、画面中段自切",
+    "ai_workaround": "单条生5–15秒；同定妆图；视频续写保运动",
+    "why": "缩短镜头并保留运动声，把转折的后果推成逼近的危机。",
+    "basis": "Freytag 戏剧图：引入、上升、高潮、下降与灾难"
+   }
+  },
+  {
+   "name": "第五幕",
+   "position": null,
+   "function": "完成最终对抗并交代新秩序。",
+   "example": {
+    "film": "《哈姆雷特》（Hamlet, 1996）",
+    "what_happens": "墓园冲突后进入决斗，王室多人死亡，福丁布拉斯进入宫廷。",
+    "source_url": "https://en.wikipedia.org/wiki/Hamlet_(1996_film)",
+    "check_note": "原样保留"
+   },
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium-close"
+    ],
+    "camera": "pull-out",
+    "cut_in": "dissolve",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     5
+    ],
+    "pause": true,
+    "sfx": "清晨鸟鸣",
+    "ai_failure": "结尾空间回不到开场、人物样貌变化",
+    "ai_workaround": "单条5–15秒；同定妆图；静止落幅",
+    "why": "回到开场构图但改变人物状态，让新秩序形成闭环。",
+    "basis": "Freytag 戏剧图：引入、上升、高潮、下降与灾难"
+   }
+  }
+ ],
+ "how_to_compress": "60秒把第一/二幕、第三幕、第四/五幕各合为一组；15秒不保留五幕名目，只保留启动冲突、关键转折、结果。绝不能删第三幕或等价的中心转折。",
+ "common_mistakes": [
+  "把弗赖塔格五项当成唯一五幕定义",
+  "五幕之间没有可感知的策略或局势变化",
+  "为凑五幕而重复同一种阻碍"
+ ],
+ "ai_video_notes": "五幕若各换一套服装会造成时间线混乱；先做角色状态参考板，每幕只改一个可见变量，并用标题卡明确转场。",
+ "related": "最像弗赖塔格金字塔；前者是分幕组织法，后者给五段赋予说明、上升、高潮、下降、灾难的特定悲剧功能。",
+ "sources": [
+  {
+   "title": "《诗艺》（Ars Poetica）",
+   "url": "https://en.wikipedia.org/wiki/List_of_story_structures",
+   "checked": true
+  },
+  {
+   "title": "Act (drama)",
+   "url": "https://en.wikipedia.org/wiki/Act_(drama)",
+   "checked": true
+  }
+ ],
+ "craft_sources": [
+  {
+   "title": "Freytag 戏剧图：引入、上升、高潮、下降与灾难",
+   "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3FD7B0A7E2A0116C55FA33A5CB9EAB25/S1054204322000788a.pdf/div-class-title-catastrophe-of-the-catastrophe-div.pdf"
+  },
+  {
+   "title": "赖兹《电影剪辑技巧》：连续动作匹配与戏剧性剪辑",
+   "url": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf"
+  },
+  {
+   "title": "TikTok 短视频最佳实践：开头几秒抓注意力",
+   "url": "https://ads.tiktok.com/business/en-AU/blog/tiktok-short-video-best-practice"
+  }
+ ]
+}

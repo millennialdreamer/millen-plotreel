@@ -1,43 +1,43 @@
 {
- "编号": "H7",
- "名": "六种情绪曲线",
- "别名": [
-  "六种基本故事情绪弧",
+ "id": "H7",
+ "name": "The Six Emotional Arcs",
+ "aliases": [
+  "Six basic emotional arcs of stories",
   "The emotional arcs of stories are dominated by six basic shapes"
  ],
- "种类": "加料",
- "一句话": "用文本情绪随时间升降的六种统计形状校准体验。",
- "提出者": "安德鲁·J·里根等（Andrew J. Reagan et al.，2016）",
- "推动": [
-  "节奏情绪"
+ "kind": "addon",
+ "summary": "Uses six statistical shapes of text sentiment over time to calibrate the viewer's experience.",
+ "originator": "Andrew J. Reagan et al. (2016)",
+ "drivers": [
+  "rhythm-mood"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   30,
   10800
  ],
- "类型标签": [
-  "戏"
+ "type_tags": [
+  "drama"
  ],
- "适合类型": [
-  "剧情片",
-  "动画",
-  "预告片",
-  "长短叙事"
+ "suits": [
+  "drama film",
+  "animation",
+  "trailer",
+  "long and short narrative"
  ],
- "不适合": "将情感词频曲线误当人物弧光、因果结构或创作铁律；该研究是文本语料统计。",
- "短片怎么压": "60秒任选一条曲线的转折点做两到三段情绪；15秒只做一次升或落，或“跌—起”。绝不能删的是方向改变的那个情绪拐点。",
- "常见用错": [
-  "把六形状归给冯内古特本人",
-  "把正负情绪当好坏剧情",
-  "只用配乐强拉曲线而无事件支撑"
+ "not_for": "Mistaking sentiment word-frequency curves for character arcs, causal structure or hard rules of craft; the study is a statistical analysis of a text corpus.",
+ "how_to_compress": "At 60 s, take the turning point of any one curve and make two or three emotional segments; at 15 s, do only one rise or fall, or a 'fall–rise'. The emotional turning point where the direction changes can never be cut.",
+ "common_mistakes": [
+  "Attributing the six shapes to Vonnegut himself",
+  "Treating positive and negative emotion as good and bad plot",
+  "Forcing the curve with score alone, with no event to support it"
  ],
- "AI视频要注意": "每条5—15秒先设定单一情绪和可见事件，后期以音乐、色温、镜头速度连接；不要让一条生成承担完整三段情绪转折。",
- "和谁像": "H2；H7量的是叙事文本的情绪走势，H2分类的是故事母题/命运模式。",
- "出处": [
+ "ai_video_notes": "Set a single emotion and a visible event for each 5–15 s clip first, then link them in post with music, colour temperature and shot speed; do not make one generation carry a full three-stage emotional turn.",
+ "related": "H2; H7 measures the emotional trajectory of narrative text, while H2 classifies story motifs or patterns of fate.",
+ "sources": [
   {
-   "标题": "The emotional arcs of stories are dominated by six basic shapes",
-   "网址": "https://link.springer.com/article/10.1140/epjds/s13688-016-0093-1",
-   "核对过": true
+   "title": "The emotional arcs of stories are dominated by six basic shapes",
+   "url": "https://link.springer.com/article/10.1140/epjds/s13688-016-0093-1",
+   "checked": true
   }
  ]
 }

@@ -1,41 +1,41 @@
 {
- "编号": "N36",
- "名": "古德温声画意义关系三分",
- "别名": [
-  "图解、增义与脱节"
+ "id": "N36",
+ "name": "Goodwin's Three Relations Between Music and Image",
+ "aliases": [
+  "Illustration, amplification and disjuncture"
  ],
- "种类": "原型",
- "一句话": "按图解、增义或脱节选择歌词与画面的关系",
- "提出者": "安德鲁·古德温（Andrew Goodwin）；1992年《在分心工厂中起舞》（Dancing in the Distraction Factory），本次读到2019年论文转引",
- "推动": [
-  "母题",
-  "节奏情绪"
+ "kind": "archetype",
+ "summary": "Chooses the relation between lyrics and image: illustration, amplification or disjuncture.",
+ "originator": "Andrew Goodwin; Dancing in the Distraction Factory (1992), read here as cited in a 2019 paper",
+ "drivers": [
+  "motif",
+  "rhythm-mood"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   600
  ],
- "类型标签": [
-  "MV"
+ "type_tags": [
+  "music-video"
  ],
- "适合类型": [
-  "音乐录像",
-  "歌曲视觉化"
+ "suits": [
+  "music video",
+  "song visualisation"
  ],
- "不适合": "歌曲本身没有语言也能处理声画关系，但不能生硬套用“歌词逐字图解”的分法。",
- "短片怎么压": "60秒：只选一个关系，重复一个视觉母题推进；15秒：图解用一个动作，增义用一个新情境，脱节用明确反差。绝不能删音乐与画面可感知的关系；可删故事背景。",
- "常见用错": [
-  "三种关系被误排成三幕",
-  "以为脱节就是随便配图",
-  "把歌词每个名词逐字拍出"
+ "not_for": "A song with no language can still be handled in terms of sound–image relations, but the \"word-for-word illustration of lyrics\" split should not be applied rigidly.",
+ "how_to_compress": "60 s: choose just one relation and advance by repeating one visual motif. 15 s: illustration uses one action, amplification one new situation, disjuncture a clear contrast. Never cut the perceptible relation between music and image; the story background can go.",
+ "common_mistakes": [
+  "Mistakenly arranging the three relations as three acts",
+  "Thinking disjuncture means pairing random images",
+  "Filming every noun in the lyrics literally"
  ],
- "AI视频要注意": "增义最易因每句重生角色而碎裂。用同一地点与同一道具，歌词变化只调整动作；不要按每行歌词另设人物。",
- "和谁像": "像MV结构，但本项不规定主歌副歌或节奏段落，而是选择声画如何产生意义，能够叠在任何MV时序骨架上。",
- "出处": [
+ "ai_video_notes": "Amplification is most likely to fall apart when characters are regenerated for each line. Use the same location and the same prop, and let lyric changes adjust only the action; do not set up a separate character for each lyric line.",
+ "related": "Resembles MV structure, but this entry does not prescribe verse, chorus or rhythmic sections; it chooses how sound and image produce meaning, and can be laid over any MV timing skeleton.",
+ "sources": [
   {
-   "标题": "《为现实发声：纪录片音乐录像的混合形式》（Voicing Reality: The Hybrid Form of Documentary Music Videos），罗斯·赫肯斯（Roos Hekkens），2019，转引安德鲁·古德温1992年原书第86—88页",
-   "网址": "https://www.utupub.fi/server/api/core/bitstreams/41736cb6-2436-478a-8054-41845d27e4db/content",
-   "核对过": true
+   "title": "Voicing Reality: The Hybrid Form of Documentary Music Videos, Roos Hekkens, 2019, citing Andrew Goodwin's 1992 book, pp. 86–88",
+   "url": "https://www.utupub.fi/server/api/core/bitstreams/41736cb6-2436-478a-8054-41845d27e4db/content",
+   "checked": true
   }
  ]
 }

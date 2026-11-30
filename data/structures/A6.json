@@ -1,317 +1,317 @@
 {
- "编号": "A6",
- "名": "八序列",
- "别名": [
-  "八段式（Eight-Sequence Structure）",
-  "序列方法（Sequence Approach）"
+ "id": "A6",
+ "name": "Eight-Sequence Structure",
+ "aliases": [
+  "Eight-Segment Form (八段式, bāduànshì)",
+  "Sequence Approach"
  ],
- "种类": "骨架",
- "一句话": "把长片拆成八个各有张力和小结局的戏剧单元。",
- "提出者": "弗兰克·丹尼尔（Frank Daniel），通行说法；保罗·古利诺（Paul Joseph Gulino）2004年著书系统化",
- "推动": [
-  "节奏情绪",
-  "冲突"
+ "kind": "skeleton",
+ "summary": "Splits a feature into eight dramatic units, each with its own tension and mini-resolution.",
+ "originator": "Frank Daniel, by common account; systematised by Paul Joseph Gulino in his 2004 book",
+ "drivers": [
+  "rhythm-mood",
+  "conflict"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   1200,
   9000
  ],
- "类型标签": [
-  "戏",
-  "短剧"
+ "type_tags": [
+  "drama",
+  "short-drama"
  ],
- "类型已校": true,
- "适合类型": [
-  "长片",
-  "类型片",
-  "悬疑",
-  "犯罪"
+ "types_reviewed": true,
+ "suits": [
+  "feature film",
+  "genre film",
+  "mystery",
+  "crime"
  ],
- "不适合": "15秒广告或不靠因果推进的诗电影；每段都需要独立目标和结果，篇幅太短会碎裂。",
- "节奏走势": "中间最短",
- "首镜最长秒": 3,
- "节拍": [
+ "not_for": "15-second ads or poetic films that do not advance by causality; each segment needs its own goal and outcome, and at short lengths it fragments.",
+ "rhythm_trend": "shortest-in-middle",
+ "first_shot_max_seconds": 3,
+ "beats": [
   {
-   "名": "序列一",
-   "位置": null,
-   "作用": "建立主角、常态和将要爆发的问题。",
-   "例子": {
-    "片": "《星球大战》（Star Wars, 1977）",
-    "发生了什么": "莉娅把死星图纸交给R2；卢克买下机器人并看见求救影像。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "改了：补正为死星图纸，并明确卢克看见求救影像"
+   "name": "Sequence 1",
+   "position": null,
+   "function": "Establishes the protagonist, the normal state and the problem about to erupt.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "Leia gives the Death Star plans to R2; Luke buys the droids and sees the distress message.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "changed: corrected to the Death Star plans, and made explicit that Luke sees the distress message"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
     ],
-    "运镜": "推",
-    "进切法": "开场",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": false,
-    "音效": "闹钟骤响",
-    "AI易错": "人物脸型和室内陈设漂移",
-    "AI绕法": "单条生5–15秒；同定妆图；单人推镜",
-    "为什么": "先用主角受困的可见细节抓人，再交代日常秩序。",
-    "依据": "八序列结构：每个序列作为带张力与解决的戏剧单元"
+    "pause": false,
+    "sfx": "alarm clock blares",
+    "ai_failure": "face shape and room furnishings drift",
+    "ai_workaround": "generate 5–15 s per clip; same character reference image; single-person push-in",
+    "why": "Hook with a visible detail of the protagonist's entrapment first, then establish the daily order.",
+    "basis": "Eight-sequence structure: each sequence as a dramatic unit with tension and resolution"
    }
   },
   {
-   "名": "序列二",
-   "位置": null,
-   "作用": "把人物推入第一幕末的不可逆承诺。",
-   "例子": {
-    "片": "《星球大战》（Star Wars, 1977）",
-    "发生了什么": "帝国军杀害卢克的叔叔婶婶、焚毁农场；他决定随欧比旺离开。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "原样保留"
+   "name": "Sequence 2",
+   "position": null,
+   "function": "Pushes the character into the irreversible commitment at the end of Act One.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "Imperial troops kill Luke's aunt and uncle and burn the farm; he decides to leave with Obi-Wan.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
     ],
-    "运镜": "固定",
-    "进切法": "声音先入",
-    "音乐": "推高",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": false,
-    "音效": "手机震动",
-    "AI易错": "屏幕文字乱码、手指畸变",
-    "AI绕法": "单条生5–15秒；同定妆图；屏幕后期加字",
-    "为什么": "先听见打断常态的信号，再看主角意识到无法回避。",
-    "依据": "默奇《眨眼之间》：剪辑六要素"
+    "pause": false,
+    "sfx": "phone vibrates",
+    "ai_failure": "garbled screen text, distorted fingers",
+    "ai_workaround": "generate 5–15 s per clip; same character reference image; add screen text in post",
+    "why": "First hear the signal that interrupts normality, then see the protagonist realise there is no avoiding it.",
+    "basis": "Murch, In the Blink of an Eye: The Rule of Six for editing"
    }
   },
   {
-   "名": "序列三",
-   "位置": null,
-   "作用": "展开新世界的第一轮追求与阻力。",
-   "例子": {
-    "片": "《星球大战》（Star Wars, 1977）",
-    "发生了什么": "卢克一行在莫斯艾斯利雇韩和丘巴卡，乘千年隼逃离塔图因。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "改了：补正为逃离塔图因，而非笼统的帝国追击"
+   "name": "Sequence 3",
+   "position": null,
+   "function": "Develops the first round of pursuit and resistance in the new world.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "In Mos Eisley, Luke's party hires Han and Chewbacca and escapes Tatooine on the Millennium Falcon.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "changed: corrected to escaping Tatooine, rather than a vague Imperial pursuit"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "中景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
     ],
-    "运镜": "跟",
-    "进切法": "硬切",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": false,
-    "音效": "脚步踩水",
-    "AI易错": "行进方向与步态跳变",
-    "AI绕法": "单条生5–15秒；同定妆图；单人单向行走",
-    "为什么": "空间突然打开，把进入新世界的行动感交给观众。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "footsteps splashing in water",
+    "ai_failure": "walking direction and gait jump",
+    "ai_workaround": "generate 5–15 s per clip; same character reference image; one person walking in one direction",
+    "why": "Space suddenly opens, giving the audience the sense of action on entering a new world.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "序列四",
-   "位置": null,
-   "作用": "以中点前后的阶段性高潮改变目标或局势。",
-   "例子": {
-    "片": "《星球大战》（Star Wars, 1977）",
-    "发生了什么": "众人抵达后发现奥德朗已被死星摧毁，千年隼随即被牵引光束捕获。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "改了：调正奥德朗毁灭与被捕获的先后"
+   "name": "Sequence 4",
+   "position": null,
+   "function": "A stage climax around the midpoint changes the goal or the situation.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "On arrival they find Alderaan already destroyed by the Death Star, and the Falcon is then caught in a tractor beam.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "changed: corrected the order of Alderaan's destruction and the capture"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
     ],
-    "运镜": "甩",
-    "进切法": "甩切",
-    "音乐": "骤停",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "whip",
+    "cut_in": "whip-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1,
      3
     ],
-    "停顿": false,
-    "音效": "金属撞击",
-    "AI易错": "冲击动作变形、镜头中段自切",
-    "AI绕法": "单条5–15秒；同定妆图；撞后定住再接",
-    "为什么": "在阶段性胜利或真相点骤停，给目标翻面留出冲击。",
-    "依据": "八序列结构：每个序列作为带张力与解决的戏剧单元"
+    "pause": false,
+    "sfx": "metal impact",
+    "ai_failure": "impact motion deforms; shot cuts itself in mid-clip",
+    "ai_workaround": "single 5–15 s clip; same character reference image; hold still after the impact, then continue",
+    "why": "Stop abruptly at the point of partial victory or truth, leaving room for the shock as the goal flips.",
+    "basis": "Eight-sequence structure: each sequence as a dramatic unit with tension and resolution"
    }
   },
   {
-   "名": "序列五",
-   "位置": null,
-   "作用": "让中点后的新目标带来更复杂的行动。",
-   "例子": {
-    "片": "《星球大战》（Star Wars, 1977）",
-    "发生了什么": "卢克、韩和丘巴卡潜入死星拘留区，救出将被处决的莉娅。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "原样保留"
+   "name": "Sequence 5",
+   "position": null,
+   "function": "The new post-midpoint goal brings more complex action.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "Luke, Han and Chewbacca infiltrate the Death Star's detention area and rescue Leia, who is about to be executed.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
     ],
-    "运镜": "移",
-    "进切法": "匹配剪辑",
-    "音乐": "铺",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "track",
+    "cut_in": "match-cut",
+    "music": "bed",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": false,
-    "音效": "衣料摩擦",
-    "AI易错": "移动方向和人物位置不连续",
-    "AI绕法": "单条生5–15秒；同定妆图；静止落幅接末帧",
-    "为什么": "沿同一视觉方向转入新策略，让目标变化清晰可读。",
-    "依据": "默奇《眨眼之间》：剪辑六要素"
+    "pause": false,
+    "sfx": "fabric rustle",
+    "ai_failure": "movement direction and character positions are discontinuous",
+    "ai_workaround": "generate 5–15 s per clip; same character reference image; end on a still frame and join from the last frame",
+    "why": "Turn into the new strategy along the same visual direction, so the change of goal reads clearly.",
+    "basis": "Murch, In the Blink of an Eye: The Rule of Six for editing"
    }
   },
   {
-   "名": "序列六",
-   "位置": null,
-   "作用": "加剧反作用力，把成功推向失败或代价。",
-   "例子": {
-    "片": "《星球大战》（Star Wars, 1977）",
-    "发生了什么": "欧比旺为让众人逃离而死于维达剑下；帝国用追踪器锁定雅文四号。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "原样保留"
+   "name": "Sequence 6",
+   "position": null,
+   "function": "Intensifies the opposing force, pushing success toward failure or cost.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "Obi-Wan dies under Vader's blade so that the others can escape; the Empire locks on to Yavin 4 with a tracking device.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "大特写"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "extreme-close-up"
     ],
-    "运镜": "手持",
-    "进切法": "跳切",
-    "音乐": "推高",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "handheld",
+    "cut_in": "jump-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      1,
      3
     ],
-    "停顿": false,
-    "音效": "急促喘息",
-    "AI易错": "手持抖动失控、表情漂移",
-    "AI绕法": "单条生5–15秒；同定妆图；视频续写保运动声",
-    "为什么": "压缩失败链条，让代价连续涌来并把观众推向低点。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "rapid panting",
+    "ai_failure": "handheld shake runs out of control, expression drift",
+    "ai_workaround": "generate 5–15 s per clip; same character reference image; extend the video to keep motion and sound",
+    "why": "Compress the chain of failures so costs arrive in succession and push the audience to the low point.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "序列七",
-   "位置": null,
-   "作用": "发动最后方案并聚集高潮压力。",
-   "例子": {
-    "片": "《星球大战》（Star Wars, 1977）",
-    "发生了什么": "反抗军根据图纸发现排热口弱点，战机编队攻击逼近雅文的死星。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "改了：补足图纸发现弱点与最后方案的发动"
+   "name": "Sequence 7",
+   "position": null,
+   "function": "Launches the final plan and gathers climactic pressure.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "From the plans, the Rebels find the exhaust-port weakness, and a fighter squadron attacks as the Death Star closes on Yavin.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "changed: added that the plans reveal the weakness and that the final plan is launched"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "中景"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "medium"
     ],
-    "运镜": "推",
-    "进切法": "声音先入",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "sound-leads",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      2,
      4
     ],
-    "停顿": true,
-    "音效": "门锁咔哒",
-    "AI易错": "双人同框和交接物体不稳",
-    "AI绕法": "单条5–15秒；同定妆图；单人备道具",
-    "为什么": "短暂停顿后让新方案落地，把高潮压力集中到主角身上。",
-    "依据": "八序列结构：每个序列作为带张力与解决的戏剧单元"
+    "pause": true,
+    "sfx": "door lock clicks",
+    "ai_failure": "two people in frame and handed-over objects are unstable",
+    "ai_workaround": "single 5–15 s clip; same character reference image; one person prepares the props",
+    "why": "After a brief pause, land the new plan and concentrate the climactic pressure on the protagonist.",
+    "basis": "Eight-sequence structure: each sequence as a dramatic unit with tension and resolution"
    }
   },
   {
-   "名": "序列八",
-   "位置": null,
-   "作用": "完成高潮、收束后果和新秩序。",
-   "例子": {
-    "片": "《星球大战》（Star Wars, 1977）",
-    "发生了什么": "韩回援，卢克以原力命中排热口摧毁死星；莉娅授予二人勋章。",
-    "出处网址": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
-    "核对": "原样保留"
+   "name": "Sequence 8",
+   "position": null,
+   "function": "Completes the climax and settles the consequences and the new order.",
+   "example": {
+    "film": "Star Wars (1977)",
+    "what_happens": "Han returns to help; Luke uses the Force to hit the exhaust port and destroys the Death Star; Leia awards the two men medals.",
+    "source_url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
     ],
-    "运镜": "拉",
-    "进切法": "匹配剪辑",
-    "音乐": "收",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "pull-out",
+    "cut_in": "match-cut",
+    "music": "out",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      3,
      6
     ],
-    "停顿": true,
-    "音效": "远处鸟鸣",
-    "AI易错": "新旧空间细节错位",
-    "AI绕法": "单条5–15秒；同定妆图；推后定住接",
-    "为什么": "用开场呼应的构图收束后果，让新秩序一眼成立。",
-    "依据": "默奇《眨眼之间》：剪辑六要素"
+    "pause": true,
+    "sfx": "distant birdsong",
+    "ai_failure": "details of the old and new spaces are misaligned",
+    "ai_workaround": "single 5–15 s clip; same character reference image; hold still after the pull-out, then join",
+    "why": "Settle the consequences with a composition that echoes the opening, so the new order is established at a glance.",
+    "basis": "Murch, In the Blink of an Eye: The Rule of Six for editing"
    }
   }
  ],
- "短片怎么压": "60秒将八段压成四个双序列：问题/承诺、尝试/反转、代价/方案、高潮/余波；15秒不宜保留八段，改为单个序列的目标—阻碍—结果。绝不能删每一段的“结果改变下一段目标”。",
- "常见用错": [
-  "把八序列当八等长场景",
-  "每段没有自己的目标和临时结局",
-  "误以为它独立于三幕而忘记2—4—2的宏观分布"
+ "how_to_compress": "At 60 s, compress the eight into four paired sequences: problem/commitment, attempt/reversal, cost/plan, climax/aftermath. At 15 s, do not keep eight; use a single sequence's goal–obstacle–outcome. Never cut, in any segment, the way its outcome changes the next segment's goal.",
+ "common_mistakes": [
+  "Treating the eight sequences as eight scenes of equal length",
+  "Giving a sequence no goal of its own and no provisional resolution",
+  "Assuming it is independent of three-act structure and forgetting the 2–4–2 macro distribution"
  ],
- "AI视频要注意": "每序列都换地点会让成本和连续性失控；每两序列复用一个主场景和可追踪关键物，再用字幕或声音桥转场。",
- "和谁像": "最像三幕式；其常见分布是2—4—2，差别是它要求每个序列像小电影一样有局部张力与结局。",
- "出处": [
+ "ai_video_notes": "Changing location in every sequence lets cost and continuity run out of control; reuse one main setting and a trackable key object for every two sequences, then bridge transitions with titles or sound.",
+ "related": "Closest to Three-Act Structure; its usual distribution is 2–4–2. The difference is that it requires each sequence to have local tension and a resolution, like a small film.",
+ "sources": [
   {
-   "标题": "《电影编剧：序列方法》（Screenwriting: The Sequence Approach）",
-   "网址": "https://www.bloomsbury.com/us/screenwriting-9798765104644/",
-   "核对过": true
+   "title": "Screenwriting: The Sequence Approach",
+   "url": "https://www.bloomsbury.com/us/screenwriting-9798765104644/",
+   "checked": true
   },
   {
-   "标题": "Sequence (filmmaking)",
-   "网址": "https://en.wikipedia.org/wiki/Sequence_(filmmaking)",
-   "核对过": true
+   "title": "Sequence (filmmaking)",
+   "url": "https://en.wikipedia.org/wiki/Sequence_(filmmaking)",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "八序列结构：每个序列作为带张力与解决的戏剧单元",
-   "网址": "https://www.studiobinder.com/blog/8-sequence-structure/"
+   "title": "Eight-sequence structure: each sequence as a dramatic unit with tension and resolution",
+   "url": "https://www.studiobinder.com/blog/8-sequence-structure/"
   },
   {
-   "标题": "默奇《眨眼之间》：剪辑六要素",
-   "网址": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+   "title": "Murch, In the Blink of an Eye: The Rule of Six for editing",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
   },
   {
-   "标题": "TikTok 短视频最佳实践：开头几秒抓注意力",
-   "网址": "https://ads.tiktok.com/business/en-AU/blog/tiktok-short-video-best-practice"
+   "title": "TikTok short-video best practices: grab attention in the first few seconds",
+   "url": "https://ads.tiktok.com/business/en-AU/blog/tiktok-short-video-best-practice"
   }
  ]
 }

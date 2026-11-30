@@ -1,39 +1,39 @@
 {
- "编号": "N39",
- "名": "反身式纪录片组织",
- "别名": [
-  "让再现方式本身成为问题"
+ "id": "N39",
+ "name": "Reflexive Documentary Organisation",
+ "aliases": [
+  "Making the mode of representation itself the question"
  ],
- "种类": "原型",
- "一句话": "把取景、剪辑和表演的制作机制暴露给观众",
- "提出者": "比尔·尼科尔斯；二十世纪末系统分类，实践先例更早",
- "推动": [
-  "意外",
-  "母题"
+ "kind": "archetype",
+ "summary": "Expose the production mechanics of framing, editing and performance to the audience.",
+ "originator": "Bill Nichols; systematically classified in the late twentieth century, with earlier practical precedents",
+ "drivers": [
+  "surprise",
+  "motif"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   30,
   14400
  ],
- "适合类型": [
-  "媒介反思",
-  "再现伦理",
-  "真假影像"
+ "suits": [
+  "media reflection",
+  "ethics of representation",
+  "real and fake images"
  ],
- "不适合": "拍摄花絮若没有改变观众对影像真实性的判断，不足以构成反身组织。",
- "短片怎么压": "60秒：先给一段看似自明的材料，再暴露其取舍，重看一次；15秒：一个镜头向外揭出摄影机或剪辑接点。绝不能删由制作暴露引发的认识变化。",
- "常见用错": [
-  "把幕后花絮当反身",
-  "揭穿之后不给新问题",
-  "为耍聪明损害对象"
+ "not_for": "Behind-the-scenes footage that does not change the audience's judgement of the image's truthfulness is not enough to make a reflexive organisation.",
+ "how_to_compress": "60 seconds: first give a piece of seemingly self-evident material, then expose its selection, and look at it again; 15 seconds: one shot that turns outward to reveal the camera or an edit point. Never cut the change in understanding caused by exposing the production.",
+ "common_mistakes": [
+  "Treating behind-the-scenes footage as reflexivity",
+  "Debunking without offering a new question",
+  "Damaging the subject in order to be clever"
  ],
- "AI视频要注意": "露出制作装置那一拍容易出现多层空间错误。先拍成品画面，再切独立制作示意，不要求AI连续拉远显露整组人。",
- "和谁像": "像戏中戏或套层，但目标是检验纪录影像如何建构知识，不只是揭示另一层虚构故事。",
- "出处": [
+ "ai_video_notes": "The beat that reveals the production apparatus easily produces multi-layer spatial errors. Shoot the finished picture first, then cut to a separate production diagram, and do not ask the AI for one continuous pull-back revealing the whole crew.",
+ "related": "Similar to a play within a play or nested frames, but the aim is to test how documentary images construct knowledge, not merely to reveal another layer of fictional story.",
+ "sources": [
   {
-   "标题": "比尔·尼科尔斯的六种纪录片模式（Bill Nichols’ Six Modes of Documentary），开放教材中的分类说明",
-   "网址": "https://workforce.libretexts.org/Workbench/Fim_Production_P8fgsGtaYP/10:_Documentary_styles_and_approaches/10.01:_Bill_Nichols_six_modes_of_documentary",
-   "核对过": true
+   "title": "Bill Nichols’ Six Modes of Documentary, classification notes in an open textbook",
+   "url": "https://workforce.libretexts.org/Workbench/Fim_Production_P8fgsGtaYP/10:_Documentary_styles_and_approaches/10.01:_Bill_Nichols_six_modes_of_documentary",
+   "checked": true
   }
  ]
 }

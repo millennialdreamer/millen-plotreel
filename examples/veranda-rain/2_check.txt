@@ -1,19 +1,12 @@
-骨架：C1 起承转合 · 60 秒
+Skeleton: C1 Qi-cheng-zhuan-he (setup, development, turn, conclusion) · 60 s
 
-  过　秒数连着、加起来等于总长
-  过　骨架的每一拍都在，合并删掉的都登记了，不能删的没删
-  过　每一拍都是看得见的画面
-  过　开头有钩子
-  过　拍与拍之间是但是或所以，没有「然后」
-  过　埋下的都用上了，用上的都埋过
-  过　结尾还了开头欠的
-  过　写明了偏没偏离原想法
+  PASS  Seconds run on without gaps and add up to the total length
+  PASS  Every beat of the skeleton is there, merged or dropped beats are registered, and none that must stay was dropped
+  PASS  Every beat is a picture the audience can see
+  PASS  The opening has a hook
+  PASS  Beats are linked by but or therefore, never by "and then"
+  PASS  Everything set up is paid off, and everything paid off was set up
+  PASS  The ending answers the question the opening raised
+  PASS  It says whether the sheet departs from the original idea
 
-提醒（不拦，自己看）：
-  · 「起」—小道具：小道具大小不对、每条长得不一样。给它一张参考图，或只在一条里出现
-  · 「承」有 17 秒：一条生成片通常最长 15 秒，这一拍要拆成几条，接头怎么接要先想好
-  · 「转」有 20 秒：一条生成片通常最长 15 秒，这一拍要拆成几条，接头怎么接要先想好
-  · 「转」—小道具：小道具大小不对、每条长得不一样。给它一张参考图，或只在一条里出现
-  · 这个骨架本身（里面提到的片是调研时举的例子，不是你这条）：最容易在转这一拍让角色或关键物突然变样。起承用固定构图建立位置关系；转拆成独立动作或剪辑切换；合用特写和音效兑现结果。
-
-全过（程序只查得了形式；好不好看还要人看）
+All passed (the program can only check the form; whether it is any good still needs a person to watch)

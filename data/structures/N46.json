@@ -1,42 +1,42 @@
 {
- "编号": "N46",
- "名": "中心—辐条叙事",
- "别名": [
-  "返回枢纽的模块探索"
+ "id": "N46",
+ "name": "Hub-and-Spoke Narrative",
+ "aliases": [
+  "Modular exploration returning to a hub"
  ],
- "种类": "原型",
- "一句话": "从共同枢纽进入各模块，带回状态再选择去向",
- "提出者": "萨姆·卡博·阿什韦尔；2015年将其列为循环生长式的变体；长期游戏设计惯例",
- "推动": [
-  "欲望",
-  "母题"
+ "kind": "archetype",
+ "summary": "Enter each module from a shared hub, bring back state, then choose the next destination.",
+ "originator": "Sam Kabo Ashwell; listed in 2015 as a variant of the loop-and-grow pattern; long-standing game-design convention",
+ "drivers": [
+  "desire",
+  "motif"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   60,
   14400
  ],
- "类型标签": [
-  "戏"
+ "type_tags": [
+  "drama"
  ],
- "适合类型": [
-  "探索游戏",
-  "任务集",
-  "互动展览"
+ "suits": [
+  "exploration game",
+  "quest collection",
+  "interactive exhibition"
  ],
- "不适合": "故事要求不可逆的连续逃亡时，反复返回安全中心会破坏紧迫感。",
- "短片怎么压": "60秒：中心提出一个缺口，进入一个模块，带回改变中心的信息；15秒：只给出出发和带回的差别。绝不能删带回状态对中心的改变；其它辐条可全删。",
- "常见用错": [
-  "枢纽只当机械菜单",
-  "模块没有互相影响",
-  "拿任意分章冒充空间枢纽"
+ "not_for": "When the story requires an irreversible, continuous flight, repeated returns to a safe centre destroy the urgency.",
+ "how_to_compress": "60 seconds: the hub poses a gap, enter one module, bring back information that changes the hub; 15 seconds: show only the difference between departure and return. Never cut the change the returned state makes to the hub; all the other spokes can go.",
+ "common_mistakes": [
+  "Treating the hub as a mechanical menu",
+  "Modules that do not affect each other",
+  "Passing off arbitrary chapters as a spatial hub"
  ],
- "AI视频要注意": "返回枢纽时场景会被重新生成。复用同一背景素材，把新增物件后期合成；每一模块用独立5—15秒镜头展示。",
- "和谁像": "像环形或串珠，但它允许选择模块顺序、多次返回同一中心，并携带累积状态；不是固定首尾呼应。",
- "出处": [
+ "ai_video_notes": "The scene gets regenerated each time the story returns to the hub. Reuse the same background plate and composite new objects in post; show each module in a separate 5–15 second shot.",
+ "related": "Resembles ring structure or string-of-beads structure, but it allows choosing the order of the modules, returning to the same centre many times, and carrying accumulated state; it is not a fixed echo between opening and ending.",
+ "sources": [
   {
-   "标题": "选择类游戏的标准模式（Standard Patterns in Choice-Based Games），萨姆·卡博·阿什韦尔，2015年1月26日",
-   "网址": "https://heterogenoustasks.wordpress.com/2015/01/26/standard-patterns-in-choice-based-games/",
-   "核对过": true
+   "title": "Standard Patterns in Choice-Based Games, Sam Kabo Ashwell, 26 January 2015",
+   "url": "https://heterogenoustasks.wordpress.com/2015/01/26/standard-patterns-in-choice-based-games/",
+   "checked": true
   }
  ]
 }

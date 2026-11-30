@@ -1,42 +1,42 @@
 {
- "编号": "N19",
- "名": "等级阶梯式升级流",
- "别名": [
-  "关卡与能力双标记"
+ "id": "N19",
+ "name": "Level-Ladder Progression",
+ "aliases": [
+  "Gates and Abilities as Dual Markers"
  ],
- "种类": "原型",
- "一句话": "以等级门槛组织挑战并验证能力成长",
- "提出者": "通行说法；中文网文吸收角色扮演游戏机制后的连载模式",
- "推动": [
-  "欲望",
-  "冲突"
+ "kind": "archetype",
+ "summary": "Organise challenges by level thresholds and verify growth in ability.",
+ "originator": "Common usage; a serialisation pattern of Chinese web fiction after it absorbed role-playing game mechanics",
+ "drivers": [
+  "desire",
+  "conflict"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   60,
   172800
  ],
- "类型标签": [
-  "戏"
+ "type_tags": [
+  "drama"
  ],
- "适合类型": [
-  "修炼",
-  "游戏改编",
-  "职业竞赛"
+ "suits": [
+  "cultivation",
+  "game adaptation",
+  "professional competition"
  ],
- "不适合": "成长主要是情感认知、无法量化时，不宜只用等级代替人物变化。",
- "短片怎么压": "60秒：展示一个门槛、一次获得能力的代价、一次通关检验；15秒：用同一障碍的两次尝试显出升级。绝不能删能力提升的代价或限制；可删多级名称。",
- "常见用错": [
-  "只有等级字幕没有能力差异",
-  "奖励不改变行动选择",
-  "无限加级使旧努力失去价值"
+ "not_for": "When growth is mainly emotional or cognitive and cannot be quantified, do not use levels alone in place of character change.",
+ "how_to_compress": "60 seconds: show one threshold, the cost of gaining an ability, and one clearing test; 15 seconds: show the upgrade with two attempts at the same obstacle. Never cut the cost or limit of the ability gain; the names of the many levels can go.",
+ "common_mistakes": [
+  "Level captions with no difference in ability",
+  "Rewards that do not change action choices",
+  "Endless added levels that make earlier effort worthless"
  ],
- "AI视频要注意": "升级前后镜头会误改体型与脸。以同一服装、固定机位和同一障碍对照，等级界面后期叠加，不让模型生成数字。",
- "和谁像": "像英雄成长弧，但升级流以可比较的能力和关卡门槛组织长篇；不等同于人格转变，也不必换地图。",
- "出处": [
+ "ai_video_notes": "Shots before and after the upgrade wrongly change body shape and face. Compare using the same costume, a fixed camera and the same obstacle; overlay the level interface in post and do not let the model generate numbers.",
+ "related": "Like the Hero's Growth Arc, but a level-up story organises a long work by comparable abilities and level thresholds; it is not the same as personality change, and the map need not change.",
+ "sources": [
   {
-   "标题": "世界与自我的标记点：网络文学升级机制的游戏溯源与迁移分析，王秋实",
-   "网址": "https://www.chinawriter.com.cn/n1/2025/0728/c404023-40530960.html",
-   "核对过": true
+   "title": "Markers of World and Self: A Game-Origin and Transfer Analysis of Level-Up Mechanisms in Web Literature, Wang Qiushi",
+   "url": "https://www.chinawriter.com.cn/n1/2025/0728/c404023-40530960.html",
+   "checked": true
   }
  ]
 }

@@ -1,39 +1,39 @@
 {
- "编号": "N55",
- "名": "格雷马斯行动元模型",
- "别名": [
-  "欲求、助阻与传递三轴"
+ "id": "N55",
+ "name": "Greimas Actantial Model",
+ "aliases": [
+  "The three axes of desire, help/hindrance and transmission"
  ],
- "种类": "加料",
- "一句话": "围绕目标配置主体、客体、助阻者与授受关系",
- "提出者": "阿尔吉达斯·朱利安·格雷马斯（Algirdas Julien Greimas）；1966年《结构语义学》（Sémantique structurale）",
- "推动": [
-  "欲望",
-  "冲突"
+ "kind": "addon",
+ "summary": "Arrange subject, object, helper, opponent and giver-receiver relations around a goal.",
+ "originator": "Algirdas Julien Greimas; Sémantique structurale (1966)",
+ "drivers": [
+  "desire",
+  "conflict"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   14400
  ],
- "适合类型": [
-  "任务故事",
-  "寓言",
-  "制度冲突"
+ "suits": [
+  "quest story",
+  "fable",
+  "institutional conflict"
  ],
- "不适合": "把六个行动元当六个人会制造冗余；同一人可兼任多元，抽象制度也可承担功能。",
- "短片怎么压": "60秒：保留追求者、目标、一个帮助因素和一个阻力，授受关系合入目标来源；15秒：只拍目标被谁阻碍及为何必须取得。绝不能删主体与客体的欲求关系。",
- "常见用错": [
-  "行动元等同人物性格",
-  "每个元都配一名角色",
-  "把助手永远等同好人"
+ "not_for": "Treating the six actants as six people creates redundancy; one person can fill several actants, and an abstract institution can carry a function.",
+ "how_to_compress": "60 seconds: keep the seeker, the goal, one helping factor and one resistance, folding the giver-receiver relation into the source of the goal; 15 seconds: shoot only who blocks the goal and why it must be obtained. Never cut the desire relation between subject and object.",
+ "common_mistakes": [
+  "Equating actants with character personality",
+  "Assigning one character to each actant",
+  "Always equating the helper with a good person"
  ],
- "AI视频要注意": "六个人同框没有必要。让帮助或阻碍化成道具、门禁或规则，以一个主角完成动作，授予者用画外信息表达。",
- "和谁像": "像普罗普三十一功能，但行动元描述角色在行动中的关系，不是故事事件的固定先后链。",
- "出处": [
+ "ai_video_notes": "Six people in one frame is unnecessary. Turn help or hindrance into props, access control or rules, have one protagonist perform the action, and express the giver through off-screen information.",
+ "related": "Like Propp's thirty-one functions, but actants describe relations among roles in action, not a fixed chain of story events in sequence.",
+ "sources": [
   {
-   "标题": "格雷马斯：行动元模型（The Actantial Model），符号学应用理论网站",
-   "网址": "https://www.signosemio.com/pages/greimas/actantial-model.php",
-   "核对过": true
+   "title": "Greimas: The Actantial Model, Signo applied semiotic theory website",
+   "url": "https://www.signosemio.com/pages/greimas/actantial-model.php",
+   "checked": true
   }
  ]
 }

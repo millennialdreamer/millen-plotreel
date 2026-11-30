@@ -1,53 +1,53 @@
 {
- "编号": "D12",
- "名": "一镜到底 / 实时",
- "别名": [
-  "单镜头电影",
-  "连续长镜头",
-  "实时叙事"
+ "id": "D12",
+ "name": "One Take / Real Time",
+ "aliases": [
+  "Single-Shot Film",
+  "Continuous Long Take",
+  "Real-Time Narrative"
  ],
- "种类": "加料",
- "一句话": "让一个行动段落连续呈现，让压力随观众观看时间累积。",
- "提出者": "通行说法",
- "推动": [
-  "冲突",
-  "节奏情绪"
+ "kind": "addon",
+ "summary": "Present an action sequence continuously, so pressure accumulates with the viewing time.",
+ "originator": "Common usage",
+ "drivers": [
+  "conflict",
+  "rhythm-mood"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   5,
   8400
  ],
- "类型标签": [
-  "戏",
-  "无台词"
+ "type_tags": [
+  "drama",
+  "no-dialogue"
  ],
- "类型已校": true,
- "适合类型": [
-  "密室",
-  "倒计时惊悚",
-  "舞蹈",
-  "现场观察",
-  "连续动作喜剧"
+ "types_reviewed": true,
+ "suits": [
+  "locked room",
+  "countdown thriller",
+  "dance",
+  "live observation",
+  "continuous-action comedy"
  ],
- "不适合": "要展示相隔很久的因果，或连续行动中有大量无法承担悬念的等待，强行保留时长会拖慢叙事。",
- "短片怎么压": "60秒从压力已建立之处切入，合并路程与信息交代，让同一段行动在一分钟内完成。15秒一个角色完成一次动作，目标、阻碍和结果尽量在同一空间内出现。可删进场和离场，绝不能删观众亲眼看见压力改变行动的时刻。",
- "常见用错": [
-  "以为切换机位必然破坏实时叙事",
-  "靠走廊绕行撑长镜头，中段没有动作进展",
-  "把观感连续的隐藏剪接标作真正的一次连续拍摄"
+ "not_for": "Stories that must show causes and effects far apart in time, or whose continuous action holds a lot of waiting that cannot sustain suspense; forcing the full duration slows the narrative.",
+ "how_to_compress": "60 seconds: cut in where pressure is already established, merge travel and information delivery, and finish the same action within one minute. 15 seconds: one character completes one action; goal, obstacle and result appear in the same space where possible. Entrances and exits can go; the moment when the audience sees pressure change the action with their own eyes cannot.",
+ "common_mistakes": [
+  "Believing that changing camera position necessarily breaks real-time narrative",
+  "Stretching the long take by circling corridors, with no progress of action in the middle",
+  "Labelling a hidden edit that merely looks continuous as a truly continuous shot"
  ],
- "AI视频要注意": "中段转向、遮挡和多人交接最容易漂移。15秒内优先用一次短生成完成一个动作。60秒可用走过门框、经过暗处或贴近道具做遮挡拼接，锁定每段首尾参考和移动方向，后期铺连续的环境声。需要真正的单镜头时，选能一次拍完的实拍或连续渲染方案。",
- "和谁像": "D10 处理段落边界，D12 控制一段动作如何连续呈现。一镜到底说的是画面是否切断，实时说的是故事时间与放映时间怎样对应。塞巴斯蒂安·席佩尔（Sebastian Schipper）的《维多利亚》（Victoria，2015）同时采用这两项约束。",
- "出处": [
+ "ai_video_notes": "Mid-take turns, occlusions and multi-person handoffs drift most easily. Within 15 seconds, prefer one short generation for one action. At 60 seconds, stitch with occlusions such as walking through a doorframe, passing through darkness or moving close to a prop; lock the reference frames at the start and end of each segment and the movement direction, and lay continuous ambient sound in post. When a true single shot is needed, choose a live-action or continuous-render approach that can be completed in one take.",
+ "related": "D10 handles segment boundaries; D12 controls how an action sequence is presented continuously. One take is about whether the picture is cut; real time is about how story time corresponds to screen time. Sebastian Schipper's Victoria (2015) uses both constraints.",
+ "sources": [
   {
-   "标题": "英国电影协会《用十一次尝试回顾单镜头电影》（Hot Takes: A Short History of the One-Shot Movie in 11 Attempts）",
-   "网址": "https://www.bfi.org.uk/lists/single-take-films",
-   "核对过": true
+   "title": "British Film Institute, Hot Takes: A Short History of the One-Shot Movie in 11 Attempts",
+   "url": "https://www.bfi.org.uk/lists/single-take-films",
+   "checked": true
   },
   {
-   "标题": "《塞巴斯蒂安·席佩尔如何拍成一镜到底的惊悚片》（How Sebastian Schipper Created a One Take Thriller That Surpassed Hitchcock）访谈",
-   "网址": "https://www.theguardian.com/film/2016/mar/24/sebastian-schipper-thriller-victoria--interview",
-   "核对过": true
+   "title": "How Sebastian Schipper Created a One Take Thriller That Surpassed Hitchcock (interview)",
+   "url": "https://www.theguardian.com/film/2016/mar/24/sebastian-schipper-thriller-victoria--interview",
+   "checked": true
   }
  ]
 }

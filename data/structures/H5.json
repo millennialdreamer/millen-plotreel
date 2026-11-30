@@ -1,971 +1,971 @@
 {
- "编号": "H5",
- "名": "普罗普31功能",
- "别名": [
-  "31项功能",
-  "《民间故事形态学》（Morphology of the Folktale）"
+ "id": "H5",
+ "name": "Propp's 31 Functions",
+ "aliases": [
+  "The 31 functions",
+  "Morphology of the Folktale"
  ],
- "种类": "骨架",
- "一句话": "俄国神奇故事可由固定顺序的31种行动功能组成。",
- "提出者": "弗拉基米尔·普罗普（Vladimir Propp，1928）",
- "推动": [
-  "冲突",
-  "欲望"
+ "kind": "skeleton",
+ "summary": "A Russian wondertale can be composed of 31 kinds of action functions in a fixed order.",
+ "originator": "Vladimir Propp, 1928",
+ "drivers": [
+  "conflict",
+  "desire"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   300,
   10800
  ],
- "类型标签": [
-  "戏"
+ "type_tags": [
+  "drama"
  ],
- "适合类型": [
-  "童话",
-  "奇幻冒险",
-  "任务故事"
+ "suits": [
+  "fairy tale",
+  "fantasy adventure",
+  "quest story"
  ],
- "不适合": "写现实主义群像或将31项当每部故事都必须齐全；原理论样本是俄国神奇故事。",
- "节奏走势": "无固定",
- "首镜最长秒": 2.5,
- "节拍": [
+ "not_for": "Writing realist ensemble pieces, or treating all 31 as required in every story; the original theory's sample is Russian wondertales.",
+ "rhythm_trend": "free",
+ "first_shot_max_seconds": 2.5,
+ "beats": [
   {
-   "名": "离家（absentation）",
-   "位置": null,
-   "作用": "家庭成员离开，制造可被破坏的空缺。",
-   "例子": {
-    "片": "《阿拉丁》（Aladdin，1992）",
-    "发生了什么": "茉莉公主不满宫中生活，乔装逃出王宫走进市集。",
-    "出处网址": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
-    "核对": "新补"
+   "name": "Absentation",
+   "position": null,
+   "function": "A family member leaves, creating a vacancy that can be breached.",
+   "example": {
+    "film": "Aladdin (1992)",
+    "what_happens": "Princess Jasmine, unhappy with palace life, disguises herself and slips out of the palace into the marketplace.",
+    "source_url": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "全景"
+   "craft": {
+    "shot_size": [
+     "full"
     ],
-    "运镜": "固定",
-    "进切法": "开场",
-    "音乐": "无",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "none",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.6,
      2.2
     ],
-    "停顿": false,
-    "音效": "关门声",
-    "AI易错": "人物走出时变脸",
-    "AI绕法": "生5秒源片裁切；定妆图拍离开背影五秒截取",
-    "为什么": "空位出现，观众立刻知道有人离开。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "door closing",
+    "ai_failure": "Face changes as the character walks out",
+    "ai_workaround": "Generate a 5 s source clip and trim; shoot the exit from behind using the character reference image and take a five-second cut",
+    "why": "An empty place appears, and the audience knows at once that someone has left.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "禁令（interdiction）",
-   "位置": null,
-   "作用": "向主人公提出禁止或命令。",
-   "例子": {
-    "片": "《阿拉丁》（Aladdin，1992）",
-    "发生了什么": "奇迹之洞的守护者准阿拉丁入洞，警告他只能碰神灯。",
-    "出处网址": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
-    "核对": "新补"
+   "name": "Interdiction",
+   "position": null,
+   "function": "A prohibition or command is addressed to the hero.",
+   "example": {
+    "film": "Aladdin (1992)",
+    "what_happens": "The guardian of the Cave of Wonders lets Aladdin in and warns him to touch only the lamp.",
+    "source_url": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "特写"
+   "craft": {
+    "shot_size": [
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "声音先入",
-    "音乐": "无",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "none",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.2,
      1.8
     ],
-    "停顿": false,
-    "音效": "低声警告",
-    "AI易错": "画面文字乱码",
-    "AI绕法": "生5秒源片裁切；用实物封条，禁令后配音",
-    "为什么": "一句禁令使下一动作有代价。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "low-voiced warning",
+    "ai_failure": "On-screen text garbled",
+    "ai_workaround": "Generate a 5 s source clip and trim; use a physical seal, and dub the prohibition afterwards",
+    "why": "A single prohibition gives the next action a cost.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "违禁（violation）",
-   "位置": null,
-   "作用": "禁令被违反，危险得以进入。",
-   "例子": {
-    "片": "《阿拉丁》（Aladdin，1992）",
-    "发生了什么": "阿布伸手拿走洞中宝石，洞窟随即坍塌。",
-    "出处网址": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
-    "核对": "新补"
+   "name": "Violation",
+   "position": null,
+   "function": "The prohibition is broken, and danger gets in.",
+   "example": {
+    "film": "Aladdin (1992)",
+    "what_happens": "Abu reaches out and takes a gem in the cave, and the cave promptly collapses.",
+    "source_url": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium-close"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "进",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "in",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      1.1,
      1.7
     ],
-    "停顿": false,
-    "音效": "封条撕裂声",
-    "AI易错": "末帧不静止导致跳变",
-    "AI绕法": "生5秒源片裁切；先让封条静止再续拍撕开",
-    "为什么": "切到禁物动作完成违规。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "seal tearing",
+    "ai_failure": "Last frame not still, causing a jump",
+    "ai_workaround": "Generate a 5 s source clip and trim; let the seal settle first, then continue by shooting it torn open",
+    "why": "Cutting to the action on the forbidden object completes the violation.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "侦察（reconnaissance）",
-   "位置": null,
-   "作用": "反派探知猎物或宝物。",
-   "例子": null,
-   "制作": {
-    "景别": [
-     "特写"
+   "name": "Reconnaissance",
+   "position": null,
+   "function": "The villain scouts out the prey or the treasure.",
+   "example": null,
+   "craft": {
+    "shot_size": [
+     "close-up"
     ],
-    "运镜": "推",
-    "进切法": "硬切",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.1,
      1.6
     ],
-    "停顿": false,
-    "音效": "窥视呼吸声",
-    "AI易错": "反派脸突然换人",
-    "AI绕法": "生5秒源片裁切；同反派定妆图只拍眼睛",
-    "为什么": "让反派先发现目标。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "breathing of someone peering",
+    "ai_failure": "Villain's face suddenly changes to another person",
+    "ai_workaround": "Generate a 5 s source clip and trim; use the same villain reference image and shoot only the eyes",
+    "why": "Let the villain discover the target first.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "透露（delivery）",
-   "位置": null,
-   "作用": "反派取得所需情报。",
-   "例子": {
-    "片": "《白雪公主与七个小矮人》（Snow White and the Seven Dwarfs，1937）",
-    "发生了什么": "魔镜告诉王后，白雪公主仍活着，住在七矮人家。",
-    "出处网址": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
-    "核对": "新补"
+   "name": "Delivery",
+   "position": null,
+   "function": "The villain obtains the information he or she needs.",
+   "example": {
+    "film": "Snow White and the Seven Dwarfs (1937)",
+    "what_happens": "The Magic Mirror tells the Queen that Snow White is still alive and lives with the seven dwarfs.",
+    "source_url": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "大特写"
+   "craft": {
+    "shot_size": [
+     "extreme-close-up"
     ],
-    "运镜": "固定",
-    "进切法": "匹配剪辑",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      0.9,
      1.4
     ],
-    "停顿": false,
-    "音效": "纸张翻动声",
-    "AI易错": "情报字样乱码",
-    "AI绕法": "生5秒源片裁切；只拍标记图案，信息后配音",
-    "为什么": "观众看见秘密已落入敌手。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "paper rustling",
+    "ai_failure": "Intelligence text garbled",
+    "ai_workaround": "Generate a 5 s source clip and trim; shoot only the marker pattern, and dub the information afterwards",
+    "why": "The audience sees that the secret has fallen into enemy hands.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "欺骗（trickery）",
-   "位置": null,
-   "作用": "反派伪装以骗取信任。",
-   "例子": {
-    "片": "《白雪公主与七个小矮人》（Snow White and the Seven Dwarfs，1937）",
-    "发生了什么": "王后喝药变成卖货老妇，带毒苹果来到矮人小屋。",
-    "出处网址": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
-    "核对": "新补"
+   "name": "Trickery",
+   "position": null,
+   "function": "The villain disguises himself or herself to win trust by deceit.",
+   "example": {
+    "film": "Snow White and the Seven Dwarfs (1937)",
+    "what_happens": "The Queen drinks a potion and becomes an old peddler woman, bringing a poisoned apple to the dwarfs' cottage.",
+    "source_url": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium-close"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.4,
      2.0
     ],
-    "停顿": false,
-    "音效": "伪装布摩擦声",
-    "AI易错": "变装中脸融化",
-    "AI绕法": "生5秒源片裁切；定妆图生伪装完成态",
-    "为什么": "用外貌反差告知骗局启动。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "rubbing of disguise cloth",
+    "ai_failure": "Face melts during the costume change",
+    "ai_workaround": "Generate a 5 s source clip and trim; generate the finished disguise from the character reference image",
+    "why": "A contrast in appearance signals that the deception has begun.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "共谋（complicity）",
-   "位置": null,
-   "作用": "受害者受骗而助敌。",
-   "例子": {
-    "片": "《白雪公主与七个小矮人》（Snow White and the Seven Dwarfs，1937）",
-    "发生了什么": "白雪公主信了老妇的劝诱，亲口咬下毒苹果。",
-    "出处网址": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
-    "核对": "新补"
+   "name": "Complicity",
+   "position": null,
+   "function": "The victim is deceived and thereby helps the enemy.",
+   "example": {
+    "film": "Snow White and the Seven Dwarfs (1937)",
+    "what_happens": "Snow White believes the old woman's urging and bites the poisoned apple herself.",
+    "source_url": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium-close"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.1,
      1.7
     ],
-    "停顿": false,
-    "音效": "门锁轻响",
-    "AI易错": "双人交接手错位",
-    "AI绕法": "生5秒源片裁切；单拍受害者开门避交接",
-    "为什么": "受害者自己的动作让陷阱生效。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "soft door-latch click",
+    "ai_failure": "Hands misaligned in a two-person handover",
+    "ai_workaround": "Generate a 5 s source clip and trim; shoot only the victim opening the door, avoiding the handover",
+    "why": "The victim's own action makes the trap work.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "加害或匮乏（villainy/lack）",
-   "位置": null,
-   "作用": "造成伤害或暴露缺失，任务成立。",
-   "例子": {
-    "片": "《白雪公主与七个小矮人》（Snow White and the Seven Dwarfs，1937）",
-    "发生了什么": "白雪公主吃下毒苹果，倒地陷入假死般的沉睡。",
-    "出处网址": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
-    "核对": "新补"
+   "name": "Villainy / Lack",
+   "position": null,
+   "function": "Harm is done or a lack is exposed, and the quest is established.",
+   "example": {
+    "film": "Snow White and the Seven Dwarfs (1937)",
+    "what_happens": "Snow White eats the poisoned apple, falls to the ground, and sinks into a death-like sleep.",
+    "source_url": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "特写"
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
     ],
-    "运镜": "甩",
-    "进切法": "硬切",
-    "音乐": "骤停",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "whip",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.5,
      2.2
     ],
-    "停顿": true,
-    "音效": "空箱落地声",
-    "AI易错": "伤害场面人物增减",
-    "AI绕法": "生5秒源片裁切；拍空位与缺失物件",
-    "为什么": "用结果画面把任务明确化。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": true,
+    "sfx": "empty box hitting the ground",
+    "ai_failure": "Characters appear or vanish in the harm scene",
+    "ai_workaround": "Generate a 5 s source clip and trim; shoot the empty place and the missing object",
+    "why": "Use the resulting image to make the quest explicit.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "中介（mediation）",
-   "位置": null,
-   "作用": "不幸被传知，英雄被请求或命令行动。",
-   "例子": {
-    "片": "《白雪公主与七个小矮人》（Snow White and the Seven Dwarfs，1937）",
-    "发生了什么": "动物识破王后伪装，赶去矿场向七矮人示警。",
-    "出处网址": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
-    "核对": "新补"
+   "name": "Mediation",
+   "position": null,
+   "function": "The misfortune becomes known, and the hero is asked or ordered to act.",
+   "example": {
+    "film": "Snow White and the Seven Dwarfs (1937)",
+    "what_happens": "The animals see through the Queen's disguise and rush to the mine to warn the seven dwarfs.",
+    "source_url": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium-close"
     ],
-    "运镜": "固定",
-    "进切法": "声音先入",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.2,
      1.8
     ],
-    "停顿": false,
-    "音效": "求救声",
-    "AI易错": "报信人和英雄混脸",
-    "AI绕法": "生5秒源片裁切；画外求救配英雄反应",
-    "为什么": "让不幸传到英雄那里。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "cries for help",
+    "ai_failure": "Messenger and hero faces blend",
+    "ai_workaround": "Generate a 5 s source clip and trim; use an off-screen cry for help over the hero's reaction",
+    "why": "Gets the misfortune to the hero.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "开始反行动（beginning counteraction）",
-   "位置": null,
-   "作用": "英雄同意或决定补救。",
-   "例子": {
-    "片": "《怪物史瑞克》（Shrek，2001）",
-    "发生了什么": "童话人物涌入沼泽，史瑞克决定找法夸德要求迁走他们。",
-    "出处网址": "https://en.wikipedia.org/wiki/Shrek",
-    "核对": "新补"
+   "name": "Beginning Counteraction",
+   "position": null,
+   "function": "The hero agrees or decides to set things right.",
+   "example": {
+    "film": "Shrek (2001)",
+    "what_happens": "Fairy-tale characters flood into the swamp, and Shrek decides to find Farquaad and demand that they be moved out.",
+    "source_url": "https://en.wikipedia.org/wiki/Shrek",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "特写"
+   "craft": {
+    "shot_size": [
+     "close-up"
     ],
-    "运镜": "推",
-    "进切法": "硬切",
-    "音乐": "推高",
-    "AI怎么接": "接上一条末帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
      1.1,
      1.8
     ],
-    "停顿": false,
-    "音效": "握拳衣料声",
-    "AI易错": "推镜接末帧失速",
-    "AI绕法": "生5秒源片裁切；前条落稳后接静止脸",
-    "为什么": "决心必须成为看得见的选择。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "cloth rustle of a clenched fist",
+    "ai_failure": "Push-in loses speed when continued from the last frame",
+    "ai_workaround": "Generate a 5 s source clip and trim; let the previous clip settle, then continue with a still face",
+    "why": "Resolve must become a visible choice.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "出发（departure）",
-   "位置": null,
-   "作用": "英雄离开家。",
-   "例子": {
-    "片": "《怪物史瑞克》（Shrek，2001）",
-    "发生了什么": "史瑞克让知道杜洛克道路的驴子同行，离开沼泽。",
-    "出处网址": "https://en.wikipedia.org/wiki/Shrek",
-    "核对": "新补"
+   "name": "Departure",
+   "position": null,
+   "function": "The hero leaves home.",
+   "example": {
+    "film": "Shrek (2001)",
+    "what_happens": "Shrek takes along Donkey, who knows the way to Duloc, and leaves the swamp.",
+    "source_url": "https://en.wikipedia.org/wiki/Shrek",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "全景"
+   "craft": {
+    "shot_size": [
+     "full"
     ],
-    "运镜": "跟",
-    "进切法": "硬切",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.3,
      2.0
     ],
-    "停顿": false,
-    "音效": "急促脚步声",
-    "AI易错": "跟拍中段自行跳切",
-    "AI绕法": "生5秒源片裁切；定妆图新起跟拍",
-    "为什么": "动作跨过门槛把目标推向外部。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "hurried footsteps",
+    "ai_failure": "The follow shot jump-cuts by itself midway",
+    "ai_workaround": "Generate a 5 s source clip and trim; start a new follow shot from the character reference image",
+    "why": "The action crosses the threshold and pushes the goal outward.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "赠予者的首要功能（first function of donor）",
-   "位置": null,
-   "作用": "英雄遭试验、询问或攻击。",
-   "例子": null,
-   "制作": {
-    "景别": [
-     "中景"
+   "name": "First Function of the Donor",
+   "position": null,
+   "function": "The hero is tested, questioned or attacked.",
+   "example": null,
+   "craft": {
+    "shot_size": [
+     "medium"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "收",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.4,
      2.0
     ],
-    "停顿": false,
-    "音效": "试验机关响",
-    "AI易错": "两人同框比例乱",
-    "AI绕法": "生5秒源片裁切；只拍单人面对机关",
-    "为什么": "试验以物理阻碍呈现。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "sound of the trial mechanism",
+    "ai_failure": "Proportions off when two people share the frame",
+    "ai_workaround": "Generate a 5 s source clip and trim; shoot only one person facing the mechanism",
+    "why": "The test appears as a physical obstacle.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "英雄反应（hero's reaction）",
-   "位置": null,
-   "作用": "英雄通过或未通过试验。",
-   "例子": null,
-   "制作": {
-    "景别": [
-     "近景"
+   "name": "Hero's Reaction",
+   "position": null,
+   "function": "The hero passes or fails the test.",
+   "example": null,
+   "craft": {
+    "shot_size": [
+     "medium-close"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "无",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "none",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.1,
      1.7
     ],
-    "停顿": false,
-    "音效": "一次用力喘息",
-    "AI易错": "手部操作扭曲",
-    "AI绕法": "生5秒源片裁切；拍脸和机关结果交叉",
-    "为什么": "让观众从结果判断是否通过。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "one hard gasp",
+    "ai_failure": "Hand actions distort",
+    "ai_workaround": "Generate a 5 s source clip and trim; intercut the face with the mechanism's result",
+    "why": "Lets the audience judge pass or fail from the result.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "获得神奇物（receipt of magical agent）",
-   "位置": null,
-   "作用": "取得魔法工具或助手。",
-   "例子": {
-    "片": "《阿拉丁》（Aladdin，1992）",
-    "发生了什么": "阿布拿回神灯，阿拉丁在洞中擦灯唤出神灯精灵。",
-    "出处网址": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
-    "核对": "新补"
+   "name": "Receipt of a Magical Agent",
+   "position": null,
+   "function": "Obtain a magic tool or helper.",
+   "example": {
+    "film": "Aladdin (1992)",
+    "what_happens": "Abu retrieves the lamp, and in the cave Aladdin rubs it and summons the Genie.",
+    "source_url": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "特写"
+   "craft": {
+    "shot_size": [
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "匹配剪辑",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.3,
      1.9
     ],
-    "停顿": false,
-    "音效": "金属清鸣",
-    "AI易错": "赠物双手交接错位",
-    "AI绕法": "生5秒源片裁切；空台上神奇物独立显现",
-    "为什么": "道具特写让新能力易认。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "clear metallic ring",
+    "ai_failure": "Hands misaligned when handing over the gift",
+    "ai_workaround": "Generate a 5 s source clip and trim; the magical object appears by itself on an empty table",
+    "why": "A prop close-up makes the new ability easy to recognise.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "引路（guidance）",
-   "位置": null,
-   "作用": "英雄被带到目标处。",
-   "例子": {
-    "片": "《怪物史瑞克》（Shrek，2001）",
-    "发生了什么": "驴子认得去杜洛克的路，领史瑞克前往法夸德城堡。",
-    "出处网址": "https://en.wikipedia.org/wiki/Shrek",
-    "核对": "新补"
+   "name": "Guidance",
+   "position": null,
+   "function": "The hero is brought to the place of the goal.",
+   "example": {
+    "film": "Shrek (2001)",
+    "what_happens": "Donkey knows the road to Duloc and leads Shrek to Farquaad's castle.",
+    "source_url": "https://en.wikipedia.org/wiki/Shrek",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "远景"
+   "craft": {
+    "shot_size": [
+     "wide"
     ],
-    "运镜": "移",
-    "进切法": "硬切",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "track",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.3,
      2.0
     ],
-    "停顿": false,
-    "音效": "远处风声",
-    "AI易错": "移动镜头空间漂移",
-    "AI绕法": "生5秒源片裁切；截取平稳移动",
-    "为什么": "方向明确，观众知道要去哪。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "distant wind",
+    "ai_failure": "Space drifts in moving shots",
+    "ai_workaround": "Generate a 5 s source clip and trim; take a steady stretch of movement",
+    "why": "The direction is clear, so the audience knows where they are heading.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "斗争（struggle）",
-   "位置": null,
-   "作用": "英雄与反派直接交锋。",
-   "例子": {
-    "片": "《阿拉丁》（Aladdin，1992）",
-    "发生了什么": "阿拉丁从冰原返回王宫，与贾方争夺神灯。",
-    "出处网址": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
-    "核对": "新补"
+   "name": "Struggle",
+   "position": null,
+   "function": "The hero and the villain clash directly.",
+   "example": {
+    "film": "Aladdin (1992)",
+    "what_happens": "Aladdin returns from the icy wastes to the palace and fights Jafar for the lamp.",
+    "source_url": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium-close"
     ],
-    "运镜": "手持",
-    "进切法": "硬切",
-    "音乐": "推高",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "handheld",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.2,
      1.9
     ],
-    "停顿": false,
-    "音效": "兵器撞击声",
-    "AI易错": "双人打斗肢体混合",
-    "AI绕法": "生5秒源片裁切；分拍双方单人出招与受击",
-    "为什么": "切速上扬但交锋方向仍清楚。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "weapons clashing",
+    "ai_failure": "Limbs merge in a two-person fight",
+    "ai_workaround": "Generate a 5 s source clip and trim; shoot each side's single-person strikes and hits separately",
+    "why": "Cutting speed rises while the direction of the clash stays clear.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "标记（branding）",
-   "位置": null,
-   "作用": "英雄获得可辨认记号。",
-   "例子": {
-    "片": "《灰姑娘》（Cinderella，1950）",
-    "发生了什么": "灰姑娘午夜逃离舞会，在宫殿台阶遗下一只玻璃鞋。",
-    "出处网址": "https://en.wikipedia.org/wiki/Cinderella_(1950_film)",
-    "核对": "新补"
+   "name": "Branding",
+   "position": null,
+   "function": "The hero receives a recognisable mark.",
+   "example": {
+    "film": "Cinderella (1950)",
+    "what_happens": "At midnight Cinderella flees the ball and leaves one glass slipper on the palace steps.",
+    "source_url": "https://en.wikipedia.org/wiki/Cinderella_(1950_film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "大特写"
+   "craft": {
+    "shot_size": [
+     "extreme-close-up"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      0.9,
      1.4
     ],
-    "停顿": false,
-    "音效": "皮肤擦碰声",
-    "AI易错": "伤痕位置变来变去",
-    "AI绕法": "生5秒源片裁切；固定身体部位生成单一标记",
-    "为什么": "记号留作后面认出的证据。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "skin scraping",
+    "ai_failure": "The scar's position keeps changing",
+    "ai_workaround": "Generate a 5 s source clip and trim; fix a body part and generate a single mark",
+    "why": "The mark is kept as evidence for the later recognition.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "胜利（victory）",
-   "位置": null,
-   "作用": "反派被击败。",
-   "例子": {
-    "片": "《阿拉丁》（Aladdin，1992）",
-    "发生了什么": "阿拉丁诱贾方许愿变精灵，贾方反被囚入自己的神灯。",
-    "出处网址": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
-    "核对": "新补"
+   "name": "Victory",
+   "position": null,
+   "function": "The villain is defeated.",
+   "example": {
+    "film": "Aladdin (1992)",
+    "what_happens": "Aladdin tricks Jafar into wishing to become a genie, and Jafar is trapped in his own lamp.",
+    "source_url": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "全景"
+   "craft": {
+    "shot_size": [
+     "full"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "推高",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.4,
      2.0
     ],
-    "停顿": false,
-    "音效": "倒地重响",
-    "AI易错": "敌人倒地形体融化",
-    "AI绕法": "生5秒源片裁切；先拍敌影消失再拍英雄",
-    "为什么": "明确反派失势。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "heavy thud of falling",
+    "ai_failure": "The enemy's body melts as he falls",
+    "ai_workaround": "Generate a 5 s source clip and trim; shoot the enemy's shadow vanishing first, then the hero",
+    "why": "Makes clear the villain has lost power.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "消除不幸或匮乏（liquidation）",
-   "位置": null,
-   "作用": "最初的伤害或缺失被补足。",
-   "例子": {
-    "片": "《白雪公主与七个小矮人》（Snow White and the Seven Dwarfs，1937）",
-    "发生了什么": "王子来到玻璃棺前亲吻白雪公主，解除毒苹果魔咒。",
-    "出处网址": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
-    "核对": "新补"
+   "name": "Liquidation",
+   "position": null,
+   "function": "The initial harm or lack is made good.",
+   "example": {
+    "film": "Snow White and the Seven Dwarfs (1937)",
+    "what_happens": "The Prince comes to the glass coffin and kisses Snow White, breaking the poisoned-apple spell.",
+    "source_url": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "特写"
+   "craft": {
+    "shot_size": [
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "匹配剪辑",
-    "音乐": "收",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.3,
      1.9
     ],
-    "停顿": false,
-    "音效": "原物归位声",
-    "AI易错": "失物外形不一致",
-    "AI绕法": "生5秒源片裁切；用同道具参考图拍归位",
-    "为什么": "回到最初缺口，完成第一轮目标。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "original object returning to place",
+    "ai_failure": "The lost object's shape is inconsistent",
+    "ai_workaround": "Generate a 5 s source clip and trim; use the same prop reference image to shoot the return",
+    "why": "Returns to the initial gap and completes the first round's goal.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "返回（return）",
-   "位置": null,
-   "作用": "英雄回程。",
-   "例子": {
-    "片": "《怪物史瑞克》（Shrek，2001）",
-    "发生了什么": "史瑞克把菲奥娜交给法夸德后，独自回到空荡沼泽。",
-    "出处网址": "https://en.wikipedia.org/wiki/Shrek",
-    "核对": "新补"
+   "name": "Return",
+   "position": null,
+   "function": "The hero travels back.",
+   "example": {
+    "film": "Shrek (2001)",
+    "what_happens": "After handing Fiona over to Farquaad, Shrek returns alone to the empty swamp.",
+    "source_url": "https://en.wikipedia.org/wiki/Shrek",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "远景"
+   "craft": {
+    "shot_size": [
+     "wide"
     ],
-    "运镜": "跟",
-    "进切法": "声音先入",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "sound-leads",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.2,
      1.8
     ],
-    "停顿": false,
-    "音效": "熟悉钟声",
-    "AI易错": "返程跟拍中段自切",
-    "AI绕法": "生5秒源片裁切；定妆图新起返程跟拍",
-    "为什么": "声音先把家带回叙事。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "familiar bell",
+    "ai_failure": "The return follow shot cuts by itself midway",
+    "ai_workaround": "Generate a 5 s source clip and trim; start a new return follow shot from the character reference image",
+    "why": "Sound brings home back into the narrative first.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "追赶（pursuit）",
-   "位置": null,
-   "作用": "英雄受追击。",
-   "例子": {
-    "片": "《灰姑娘》（Cinderella，1950）",
-    "发生了什么": "灰姑娘午夜奔出王宫，宫廷卫兵在身后追赶。",
-    "出处网址": "https://en.wikipedia.org/wiki/Cinderella_(1950_film)",
-    "核对": "新补"
+   "name": "Pursuit",
+   "position": null,
+   "function": "The hero is pursued.",
+   "example": {
+    "film": "Cinderella (1950)",
+    "what_happens": "At midnight Cinderella runs out of the palace, the royal guards chasing behind her.",
+    "source_url": "https://en.wikipedia.org/wiki/Cinderella_(1950_film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium-close"
     ],
-    "运镜": "跟",
-    "进切法": "硬切",
-    "音乐": "推高",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "follow",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      1.0,
      1.6
     ],
-    "停顿": false,
-    "音效": "追兵脚步声",
-    "AI易错": "追逐续段换场景",
-    "AI绕法": "生5秒源片裁切；同向续写再截取五秒素材",
-    "为什么": "追击声压近制造新的危险。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "pursuers' footsteps",
+    "ai_failure": "The continued chase segment switches scenes",
+    "ai_workaround": "Generate a 5 s source clip and trim; continue in the same direction, then cut five seconds of footage",
+    "why": "The sound of the pursuit closing in creates new danger.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "援救（rescue）",
-   "位置": null,
-   "作用": "英雄逃离追赶。",
-   "例子": {
-    "片": "《灰姑娘》（Cinderella，1950）",
-    "发生了什么": "魔法在午夜消失，灰姑娘与动物朋友躲进林中避开卫兵。",
-    "出处网址": "https://en.wikipedia.org/wiki/Cinderella_(1950_film)",
-    "核对": "新补"
+   "name": "Rescue",
+   "position": null,
+   "function": "The hero escapes the pursuit.",
+   "example": {
+    "film": "Cinderella (1950)",
+    "what_happens": "The magic ends at midnight, and Cinderella and her animal friends hide in the woods to evade the guards.",
+    "source_url": "https://en.wikipedia.org/wiki/Cinderella_(1950_film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "特写"
+   "craft": {
+    "shot_size": [
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "骤停",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.2,
      1.8
     ],
-    "停顿": false,
-    "音效": "闸门合拢声",
-    "AI易错": "多人救援动作错乱",
-    "AI绕法": "生5秒源片裁切；拍闸门阻隔追兵避同框",
-    "为什么": "一声关门让观众知道已脱险。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "gate closing",
+    "ai_failure": "Actions muddled in a multi-person rescue",
+    "ai_workaround": "Generate a 5 s source clip and trim; shoot the gate blocking the pursuers to avoid shared frames",
+    "why": "One door slam tells the audience the danger has passed.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "不被认出的抵达（unrecognized arrival）",
-   "位置": null,
-   "作用": "英雄以未认出身份到达。",
-   "例子": null,
-   "制作": {
-    "景别": [
-     "中景"
+   "name": "Unrecognized Arrival",
+   "position": null,
+   "function": "The hero arrives with identity unrecognised.",
+   "example": null,
+   "craft": {
+    "shot_size": [
+     "medium"
     ],
-    "运镜": "固定",
-    "进切法": "叠化",
-    "音乐": "无",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "dissolve",
+    "music": "none",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.3,
      1.9
     ],
-    "停顿": true,
-    "音效": "街市细语声",
-    "AI易错": "主角伪装后换脸",
-    "AI绕法": "生5秒源片裁切；原定妆图仅换斗篷与逆光",
-    "为什么": "熟悉地方里的陌生待遇建立悬念。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": true,
+    "sfx": "murmurs of a street market",
+    "ai_failure": "The protagonist's face changes after disguise",
+    "ai_workaround": "Generate a 5 s source clip and trim; use the same character reference image and change only the cloak and backlight",
+    "why": "Strange treatment in a familiar place creates suspense.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "无根据的要求（unfounded claims）",
-   "位置": null,
-   "作用": "假英雄提出冒功或权利要求。",
-   "例子": {
-    "片": "《灰姑娘》（Cinderella，1950）",
-    "发生了什么": "两位继姐争着试穿玻璃鞋，试图被当作舞会上的姑娘。",
-    "出处网址": "https://en.wikipedia.org/wiki/Cinderella_(1950_film)",
-    "核对": "新补"
+   "name": "Unfounded Claims",
+   "position": null,
+   "function": "A false hero makes a claim to credit or rights.",
+   "example": {
+    "film": "Cinderella (1950)",
+    "what_happens": "Both stepsisters fight to try on the glass slipper, trying to be taken as the girl from the ball.",
+    "source_url": "https://en.wikipedia.org/wiki/Cinderella_(1950_film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium-close"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.2,
      1.8
     ],
-    "停顿": false,
-    "音效": "冒领宣称声",
-    "AI易错": "假英雄与主角混脸",
-    "AI绕法": "生5秒源片裁切；假英雄单独定妆单人拍",
-    "为什么": "让冒功者先占据话语权。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "false claimant's declaration",
+    "ai_failure": "The false hero's and the protagonist's faces blend",
+    "ai_workaround": "Generate a 5 s source clip and trim; give the false hero a separate reference image and shoot alone",
+    "why": "Lets the false claimant take the floor first.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "艰难任务（difficult task）",
-   "位置": null,
-   "作用": "英雄被交付难题。",
-   "例子": {
-    "片": "《灰姑娘》（Cinderella，1950）",
-    "发生了什么": "继母把灰姑娘锁进阁楼，她必须赶上公爵的试鞋。",
-    "出处网址": "https://en.wikipedia.org/wiki/Cinderella_(1950_film)",
-    "核对": "新补"
+   "name": "Difficult Task",
+   "position": null,
+   "function": "The hero is set a hard problem.",
+   "example": {
+    "film": "Cinderella (1950)",
+    "what_happens": "The stepmother locks Cinderella in the attic, and she must make it in time for the Duke's slipper fitting.",
+    "source_url": "https://en.wikipedia.org/wiki/Cinderella_(1950_film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "全景"
+   "craft": {
+    "shot_size": [
+     "full"
     ],
-    "运镜": "固定",
-    "进切法": "声音先入",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.3,
      2.0
     ],
-    "停顿": false,
-    "音效": "机关启动声",
-    "AI易错": "机关结构连续变化",
-    "AI绕法": "生5秒源片裁切；用同一机关参考图拍静态",
-    "为什么": "以清晰障碍设立判胜标准。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "mechanism starting",
+    "ai_failure": "The mechanism's structure keeps changing",
+    "ai_workaround": "Generate a 5 s source clip and trim; shoot it static from the same mechanism reference image",
+    "why": "A clear obstacle sets the criterion for winning.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "解决（solution）",
-   "位置": null,
-   "作用": "难题被完成。",
-   "例子": {
-    "片": "《灰姑娘》（Cinderella，1950）",
-    "发生了什么": "老鼠偷回钥匙救她出阁楼；玻璃鞋被摔碎后她拿出另一只。",
-    "出处网址": "https://en.wikipedia.org/wiki/Cinderella_(1950_film)",
-    "核对": "新补"
+   "name": "Solution",
+   "position": null,
+   "function": "The problem is solved.",
+   "example": {
+    "film": "Cinderella (1950)",
+    "what_happens": "The mice steal back the key and free her from the attic; after the glass slipper is smashed she produces the other one.",
+    "source_url": "https://en.wikipedia.org/wiki/Cinderella_(1950_film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "特写"
+   "craft": {
+    "shot_size": [
+     "close-up"
     ],
-    "运镜": "固定",
-    "进切法": "匹配剪辑",
-    "音乐": "推高",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.1,
      1.7
     ],
-    "停顿": false,
-    "音效": "机关解锁声",
-    "AI易错": "机关解锁前后变形",
-    "AI绕法": "生5秒源片裁切；同机关参考图拍解锁结果",
-    "为什么": "同构图前后对照直接证明完成。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "mechanism unlocking",
+    "ai_failure": "The mechanism deforms before and after unlocking",
+    "ai_workaround": "Generate a 5 s source clip and trim; shoot the unlocked result from the same mechanism reference image",
+    "why": "A before-and-after comparison in the same composition proves completion directly.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "认出（recognition）",
-   "位置": null,
-   "作用": "真英雄身份被识别。",
-   "例子": {
-    "片": "《灰姑娘》（Cinderella，1950）",
-    "发生了什么": "公爵为灰姑娘穿上另一只玻璃鞋，确认她是舞会姑娘。",
-    "出处网址": "https://en.wikipedia.org/wiki/Cinderella_(1950_film)",
-    "核对": "新补"
+   "name": "Recognition",
+   "position": null,
+   "function": "The true hero's identity is recognised.",
+   "example": {
+    "film": "Cinderella (1950)",
+    "what_happens": "The Duke puts the other glass slipper on Cinderella, confirming she is the girl from the ball.",
+    "source_url": "https://en.wikipedia.org/wiki/Cinderella_(1950_film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "大特写"
+   "craft": {
+    "shot_size": [
+     "extreme-close-up"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "收",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.2,
      1.8
     ],
-    "停顿": true,
-    "音效": "认出时吸气声",
-    "AI易错": "标记形状与前面不符",
-    "AI绕法": "生5秒源片裁切；沿用标记参考图单拍",
-    "为什么": "旧记号回收，让身份有证据。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": true,
+    "sfx": "intake of breath on recognition",
+    "ai_failure": "The mark's shape does not match the earlier one",
+    "ai_workaround": "Generate a 5 s source clip and trim; reuse the mark reference image in a single shot",
+    "why": "The old mark is paid off, giving the identity its evidence.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "揭露（exposure）",
-   "位置": null,
-   "作用": "假英雄或反派被揭穿。",
-   "例子": {
-    "片": "《灰姑娘》（Cinderella，1950）",
-    "发生了什么": "两位继姐试鞋均失败；灰姑娘亮出另一只，继母大惊。",
-    "出处网址": "https://en.wikipedia.org/wiki/Cinderella_(1950_film)",
-    "核对": "新补"
+   "name": "Exposure",
+   "position": null,
+   "function": "The false hero or the villain is exposed.",
+   "example": {
+    "film": "Cinderella (1950)",
+    "what_happens": "Both stepsisters fail the fitting; Cinderella produces the other slipper, and the stepmother is shocked.",
+    "source_url": "https://en.wikipedia.org/wiki/Cinderella_(1950_film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium-close"
     ],
-    "运镜": "推",
-    "进切法": "硬切",
-    "音乐": "骤停",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.0,
      1.6
     ],
-    "停顿": false,
-    "音效": "面具坠地声",
-    "AI易错": "摘面具过程换脸",
-    "AI绕法": "生5秒源片裁切；直接生成面具落地后的脸",
-    "为什么": "切到假英雄失势，完成指认。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "mask hitting the ground",
+    "ai_failure": "The face changes while the mask is removed",
+    "ai_workaround": "Generate a 5 s source clip and trim; generate the face after the mask has dropped",
+    "why": "Cutting to the false hero losing standing completes the identification.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "变形（transfiguration）",
-   "位置": null,
-   "作用": "英雄获得新外貌或地位标志。",
-   "例子": null,
-   "制作": {
-    "景别": [
-     "中景"
+   "name": "Transfiguration",
+   "position": null,
+   "function": "The hero is given a new appearance or a sign of status.",
+   "example": null,
+   "craft": {
+    "shot_size": [
+     "medium"
     ],
-    "运镜": "固定",
-    "进切法": "叠化",
-    "音乐": "进",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "dissolve",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.3,
      1.9
     ],
-    "停顿": false,
-    "音效": "披风展开声",
-    "AI易错": "变身过程身体融化",
-    "AI绕法": "生5秒源片裁切；同定妆图生成前后两态叠化",
-    "为什么": "外观变化表现身份提高。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "cape unfurling",
+    "ai_failure": "The body melts during the transformation",
+    "ai_workaround": "Generate a 5 s source clip and trim; dissolve between two states generated from the same character reference image",
+    "why": "A change of appearance shows raised status.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "惩罚（punishment）",
-   "位置": null,
-   "作用": "反派受惩。",
-   "例子": {
-    "片": "《阿拉丁》（Aladdin，1992）",
-    "发生了什么": "贾方变精灵后被关进神灯，精灵把灯扔回奇迹之洞。",
-    "出处网址": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
-    "核对": "新补"
+   "name": "Punishment",
+   "position": null,
+   "function": "The villain is punished.",
+   "example": {
+    "film": "Aladdin (1992)",
+    "what_happens": "After Jafar becomes a genie he is shut in the lamp, and the Genie throws the lamp back into the Cave of Wonders.",
+    "source_url": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "远景"
+   "craft": {
+    "shot_size": [
+     "wide"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "收",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.1,
      1.7
     ],
-    "停顿": false,
-    "音效": "铁门关闭声",
-    "AI易错": "群体押送人数乱变",
-    "AI绕法": "生5秒源片裁切；只拍反派被门隔开的背影",
-    "为什么": "把反派退出画面当作结算。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "iron gate closing",
+    "ai_failure": "The number of people escorting a group keeps changing",
+    "ai_workaround": "Generate a 5 s source clip and trim; shoot only the villain's back, separated by a door",
+    "why": "Treat the villain's exit from the frame as the settlement.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   },
   {
-   "名": "婚礼（wedding）",
-   "位置": null,
-   "作用": "英雄成婚和／或登位。",
-   "例子": {
-    "片": "《怪物史瑞克》（Shrek，2001）",
-    "发生了什么": "史瑞克与菲奥娜在沼泽成婚，童话人物到场庆祝。",
-    "出处网址": "https://en.wikipedia.org/wiki/Shrek",
-    "核对": "新补"
+   "name": "Wedding",
+   "position": null,
+   "function": "The hero marries and/or ascends the throne.",
+   "example": {
+    "film": "Shrek (2001)",
+    "what_happens": "Shrek and Fiona marry in the swamp, with fairy-tale characters attending to celebrate.",
+    "source_url": "https://en.wikipedia.org/wiki/Shrek",
+    "check_note": "added"
    },
-   "制作": {
-    "景别": [
-     "全景"
+   "craft": {
+    "shot_size": [
+     "full"
     ],
-    "运镜": "固定",
-    "进切法": "硬切",
-    "音乐": "收",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1.8,
      2.5
     ],
-    "停顿": false,
-    "音效": "礼钟一响",
-    "AI易错": "婚礼群演脸和手错乱",
-    "AI绕法": "生5秒源片裁切；只拍双人剪影或王座",
-    "为什么": "以仪式图像确认新秩序。",
-    "依据": "普罗普《故事形态学》：31项功能"
+    "pause": false,
+    "sfx": "A single chime of the ceremonial bell",
+    "ai_failure": "Faces and hands of the wedding extras garble",
+    "ai_workaround": "Generate a 5 s source clip and trim; shoot only the couple's silhouette or the throne",
+    "why": "A ceremonial image confirms the new order.",
+    "basis": "Propp, Morphology of the Folktale: the 31 functions"
    }
   }
  ],
- "短片怎么压": "60秒取“匮乏—出发—试验/神奇物—斗争—消除匮乏”五项；15秒取“匮乏—行动—解决”三项。绝不能删的是触发任务的加害/匮乏。",
- "常见用错": [
-  "强塞31项",
-  "误把角色当功能",
-  "忽略功能虽按固定序但可省略"
+ "how_to_compress": "For 60 s, take five: Villainy / Lack, Departure, First Function of the Donor / Receipt of a Magical Agent, Struggle, Liquidation. For 15 s, take three: Villainy / Lack, action, Solution. What must never be cut is the Villainy / Lack that triggers the quest.",
+ "common_mistakes": [
+  "Forcing in all 31",
+  "Mistaking characters for functions",
+  "Ignoring that functions follow a fixed order but may be omitted"
  ],
- "AI视频要注意": "特殊物、标记、变形跨镜极易不连续；将其设计为颜色和形状稳定的单一关键物，每次用特写确认，避免长镜头连续变身。",
- "和谁像": "英雄之旅；普罗普是对特定民间故事动作功能的序列分析，不是坎贝尔的心理成长阶段。",
- "出处": [
+ "ai_video_notes": "Special objects, marks and transfigurations break continuity across shots very easily; design each as a single key object with stable colour and shape, confirm it with a close-up each time, and avoid long shots of continuous transformation.",
+ "related": "Hero's Journey; Propp's is a sequence analysis of the action functions of a specific body of folktales, not Campbell's stages of psychological growth.",
+ "sources": [
   {
-   "标题": "《民间故事形态学》（Morphology of the Folktale）第III章“功能”",
-   "核对过": false
+   "title": "Morphology of the Folktale, Chapter III, “Functions”",
+   "checked": false
   },
   {
-   "标题": "Folktale Classification and Structure",
-   "网址": "https://guides.library.harvard.edu/fairytales/structure",
-   "核对过": true
+   "title": "Folktale Classification and Structure",
+   "url": "https://guides.library.harvard.edu/fairytales/structure",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "普罗普《故事形态学》：31项功能",
-   "网址": "https://www.buffalo.edu/content/dam/www/advancement/loyalblues/bookclub/MorphologyoftheFolktale.pdf"
+   "title": "Propp, Morphology of the Folktale: the 31 functions",
+   "url": "https://www.buffalo.edu/content/dam/www/advancement/loyalblues/bookclub/MorphologyoftheFolktale.pdf"
   },
   {
-   "标题": "波德维尔《好莱坞怎样讲故事》：平均镜头长度",
-   "网址": "https://imagesociale.fr/wp-content/uploads/Bordwell-_TheWayHollywoodTellsIt.pdf"
+   "title": "Bordwell, The Way Hollywood Tells It: average shot length",
+   "url": "https://imagesociale.fr/wp-content/uploads/Bordwell-_TheWayHollywoodTellsIt.pdf"
   },
   {
-   "标题": "赖兹《电影剪辑技巧》：声音与视觉节奏",
-   "网址": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf"
+   "title": "Reisz, The Technique of Film Editing: sound and visual rhythm",
+   "url": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf"
   }
  ]
 }

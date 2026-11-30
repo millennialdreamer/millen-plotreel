@@ -1,231 +1,231 @@
 {
- "编号": "C1",
- "名": "起承转合",
- "别名": [
-  "起承转结",
-  "起承転結（きしょうてんけつ）"
+ "id": "C1",
+ "name": "Qi-cheng-zhuan-he (setup, development, turn, conclusion)",
+ "aliases": [
+  "Qi-cheng-zhuan-jie (起承转结)",
+  "Kishōtenketsu (起承転結, きしょうてんけつ)"
  ],
- "种类": "骨架",
- "一句话": "起事、承接、转出意外，再收束前意。",
- "提出者": "古代诗论通行说法；《诗法家数》旧题元代杨载（1271—1323），该书归属有争议；日本四格漫画沿用此法",
- "推动": [
-  "意外"
+ "kind": "skeleton",
+ "summary": "Open the matter, carry it on, turn out a surprise, then close by returning to the opening idea.",
+ "originator": "Common account from classical Chinese poetics; Shifa jiashu (詩法家數, Poetic Rules of the Masters) is traditionally attributed to Yang Zai (1271–1323) of the Yuan dynasty, though the attribution is disputed; Japanese four-panel manga follow the method",
+ "drivers": [
+  "surprise"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   10,
   600
  ],
- "类型标签": [
-  "无台词",
-  "戏",
-  "喜剧",
-  "意识流"
+ "type_tags": [
+  "no-dialogue",
+  "drama",
+  "comedy",
+  "stream"
  ],
- "类型已校": true,
- "常用": true,
- "适合类型": [
-  "四格改编",
-  "反转喜剧",
-  "单事件动画短片",
-  "微型广告"
+ "types_reviewed": true,
+ "common_uses": true,
+ "suits": [
+  "four-panel adaptation",
+  "twist comedy",
+  "single-event animated short",
+  "micro ad"
  ],
- "不适合": "需要多条人物线共同成长的长片；四段单线难承载复杂因果。",
- "不能删": [
-  "转"
+ "not_for": "Feature films in which several characters grow together; four segments on a single line can hardly carry complex causality.",
+ "must_keep": [
+  "Zhuan (turn)"
  ],
- "节奏走势": "无固定",
- "首镜最长秒": 4,
- "节拍": [
+ "rhythm_trend": "free",
+ "first_shot_max_seconds": 4,
+ "beats": [
   {
-   "名": "起",
-   "位置": [
+   "name": "Qi (setup)",
+   "position": [
     0,
     13
    ],
-   "作用": "让观众认清人物、场景与最初局面。",
-   "例子": {
-    "片": "《鸟！鸟！鸟！》（For the Birds，2000）",
-    "发生了什么": "小鸟陆续落在电线上，争吵着挤占位置。",
-    "出处网址": "https://en.wikipedia.org/wiki/For_the_Birds_(film)#Plot",
-    "核对": "原样保留"
+   "function": "Lets the audience identify the characters, the setting and the initial situation.",
+   "example": {
+    "film": "For the Birds (2000)",
+    "what_happens": "Small birds land on the wire one after another, squabbling over places.",
+    "source_url": "https://en.wikipedia.org/wiki/For_the_Birds_(film)#Plot",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "全景",
-     "中景"
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
     ],
-    "运镜": "固定",
-    "进切法": "开场",
-    "音乐": "铺",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      4
     ],
-    "停顿": false,
-    "音效": "窗外鸟鸣",
-    "AI易错": "环境元素无端变化",
-    "AI绕法": "静态构图，限定单一地点与时段",
-    "为什么": "用稳定全景交代关系位置，让观众先认清局面。",
-    "依据": "古人作诗的布局章法｜上海市民政局"
+    "pause": false,
+    "sfx": "birdsong outside the window",
+    "ai_failure": "environmental elements change for no reason",
+    "ai_workaround": "static composition; limit to a single location and time of day",
+    "why": "A stable wide shot lays out the positions and relationships, so the audience first understands the situation.",
+    "basis": "The Layout of Poems by the Ancients | Shanghai Civil Affairs Bureau"
    }
   },
   {
-   "名": "承",
-   "位置": [
+   "name": "Cheng (development)",
+   "position": [
     13,
     42
    ],
-   "作用": "沿原局面推进，让观众形成预期。",
-   "例子": {
-    "片": "《鸟！鸟！鸟！》（For the Birds，2000）",
-    "发生了什么": "小鸟先嘲笑大鸟。大鸟落上电线后，两只小鸟啄它的脚趾。",
-    "出处网址": "https://en.wikipedia.org/wiki/For_the_Birds_(film)#Plot",
-    "核对": "改了：嘲笑发生在大鸟落上电线前，啄脚趾的是两只小鸟"
+   "function": "Carries the original situation forward so the audience forms an expectation.",
+   "example": {
+    "film": "For the Birds (2000)",
+    "what_happens": "The small birds first mock the big bird. After it lands on the wire, two small birds peck at its toes.",
+    "source_url": "https://en.wikipedia.org/wiki/For_the_Birds_(film)#Plot",
+    "check_note": "changed: the mocking comes before the big bird lands on the wire, and it is two small birds that peck its toes"
    },
-   "制作": {
-    "景别": [
-     "中景",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "medium",
+     "medium-close"
     ],
-    "运镜": "移",
-    "进切法": "匹配剪辑",
-    "音乐": "铺",
-    "AI怎么接": "视频续写",
-    "单镜秒": [
+    "camera": "track",
+    "cut_in": "match-cut",
+    "music": "bed",
+    "ai_join": "video-extend",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": false,
-    "音效": "茶杯落桌",
-    "AI易错": "移动衔接速度断裂",
-    "AI绕法": "移动镜头用视频续写，保持速度和环境声",
-    "为什么": "沿人物视线移到日常细节，延长原有预期而不抢转折。",
-    "依据": "The Technique of Film Editing｜Karel Reisz、Gavin Millar"
+    "pause": false,
+    "sfx": "teacup set down on a table",
+    "ai_failure": "speed breaks at movement joins",
+    "ai_workaround": "for moving shots use video extension, keeping speed and ambient sound",
+    "why": "Follow a character's gaze to an everyday detail, extending the existing expectation without stealing the turn.",
+    "basis": "The Technique of Film Editing | Karel Reisz, Gavin Millar"
    }
   },
   {
-   "名": "转",
-   "位置": [
+   "name": "Zhuan (turn)",
+   "position": [
     42,
     75
    ],
-   "作用": "用新情况改写前面的预期。",
-   "例子": {
-    "片": "《鸟！鸟！鸟！》（For the Birds，2000）",
-    "发生了什么": "大鸟最后一根脚趾脱离电线，电线回弹，把小鸟弹上天。",
-    "出处网址": "https://en.wikipedia.org/wiki/For_the_Birds_(film)#Plot",
-    "核对": "改了：电线在大鸟最后一根脚趾松脱时回弹"
+   "function": "Rewrites the earlier expectation with a new development.",
+   "example": {
+    "film": "For the Birds (2000)",
+    "what_happens": "The big bird's last toe comes off the wire; the wire snaps back and flings the small birds into the sky.",
+    "source_url": "https://en.wikipedia.org/wiki/For_the_Birds_(film)#Plot",
+    "check_note": "changed: the wire snaps back as the big bird's last toe lets go"
    },
-   "制作": {
-    "景别": [
-     "特写",
-     "近景"
+   "craft": {
+    "shot_size": [
+     "close-up",
+     "medium-close"
     ],
-    "运镜": "甩",
-    "进切法": "硬切",
-    "音乐": "骤停",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "whip",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      1,
      2
     ],
-    "停顿": false,
-    "音效": "杯子裂响",
-    "AI易错": "裂纹与碎片形态失真",
-    "AI绕法": "不生成裂变过程，只生成裂后静物",
-    "为什么": "用突发细节改写平静预期，观众立刻重读前面的关系。",
-    "依据": "经验"
+    "pause": false,
+    "sfx": "cup cracks",
+    "ai_failure": "crack and fragment shapes are distorted",
+    "ai_workaround": "do not generate the cracking process; generate only the still object after it has cracked",
+    "why": "A sudden detail rewrites the calm expectation, and the audience immediately rereads the earlier relationships.",
+    "basis": "rule of thumb"
    }
   },
   {
-   "名": "合",
-   "位置": [
+   "name": "He (conclusion)",
+   "position": [
     75,
     100
    ],
-   "作用": "兑现转折并回扣最初的人物关系。",
-   "例子": {
-    "片": "《鸟！鸟！鸟！》（For the Birds，2000）",
-    "发生了什么": "小鸟掉回来时羽毛全失，反被大鸟嘲笑。",
-    "出处网址": "https://en.wikipedia.org/wiki/For_the_Birds_(film)#Plot",
-    "核对": "原样保留"
+   "function": "Pays off the turn and returns to the original relationship between the characters.",
+   "example": {
+    "film": "For the Birds (2000)",
+    "what_happens": "When the small birds fall back, they have lost all their feathers and are mocked in turn by the big bird.",
+    "source_url": "https://en.wikipedia.org/wiki/For_the_Birds_(film)#Plot",
+    "check_note": "kept as is"
    },
-   "制作": {
-    "景别": [
-     "近景",
-     "全景"
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "full"
     ],
-    "运镜": "拉",
-    "进切法": "叠化",
-    "音乐": "收",
-    "AI怎么接": "新起首帧",
-    "单镜秒": [
+    "camera": "pull-out",
+    "cut_in": "dissolve",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
      3,
      5
     ],
-    "停顿": true,
-    "音效": "轻轻放下杯子",
-    "AI易错": "回扣物件位置对不上",
-    "AI绕法": "复用起拍构图与定妆图，单独生成静止落幅",
-    "为什么": "回到起拍关系构图，让新情况带来的变化落在人物之间。",
-    "依据": "In the Blink of an Eye：The Rule of Six"
+    "pause": true,
+    "sfx": "cup gently set down",
+    "ai_failure": "position of the called-back object does not match",
+    "ai_workaround": "reuse the Qi composition and character reference image; generate the still final frame separately",
+    "why": "Return to the composition of the Qi relationship, so the change brought by the new situation lands between the characters.",
+    "basis": "In the Blink of an Eye: The Rule of Six"
    }
   }
  ],
- "位置来源": "经验值",
- "短片怎么压": "60秒可让起承各占一个动作、转合各占一个画面；15秒把起承合成同一镜头，把转合做成连续动作。转必须保留，否则只剩平铺直叙。四格的一格一拍是画格分配，不等于影片时间各占25%。",
- "常见用错": [
-  "把转写成毫无铺垫的换题，导致结无法回扣。",
-  "把合写成解释台词，替代可见的结果。",
-  "误把四格的画格比例当成影视时长比例。"
+ "position_source": "rule of thumb",
+ "how_to_compress": "At 60 s, Qi and Cheng can take one action each, and Zhuan and He one image each. At 15 s, fold Qi and Cheng into one shot and make Zhuan and He one continuous action. Zhuan must be kept, or only flat narration remains. One panel per beat in four-panel manga is a panel allocation, not 25% of running time each.",
+ "common_mistakes": [
+  "Writing Zhuan as a change of subject with no preparation, so that He cannot call back to anything.",
+  "Writing He as explanatory dialogue in place of a visible result.",
+  "Mistaking the panel ratio of four-panel manga for the running-time ratio of film."
  ],
- "AI视频要注意": "最容易在转这一拍让角色或关键物突然变样。起承用固定构图建立位置关系；转拆成独立动作或剪辑切换；合用特写和音效兑现结果。",
- "和谁像": "与序破急都能形成开端、发展、收尾；起承转合强调第三拍改变理解，序破急强调由缓到急的速度组织。",
- "出处": [
+ "ai_video_notes": "The Zhuan beat is where a character or key object most easily changes suddenly. Build the positional relationships in Qi and Cheng with a fixed composition; split Zhuan into a separate action or an edit cut; deliver the result in He with a close-up and a sound effect.",
+ "related": "Like Jo-ha-kyū (序破急), it gives a beginning, development and ending; Qi-cheng-zhuan-he stresses that the third beat changes understanding, whereas Jo-ha-kyū stresses organising speed from slow to fast.",
+ "sources": [
   {
-   "标题": "《诗法家数》〈绝句〉、〈总论〉",
-   "网址": "https://zh.wikisource.org/wiki/詩法家數",
-   "核对过": true
+   "title": "Shifa jiashu (詩法家數), 'Jueju' and 'Zonglun' sections",
+   "url": "https://zh.wikisource.org/wiki/詩法家數",
+   "checked": true
   },
   {
-   "标题": "〈古人作诗的布局章法〉，起承转合释义",
-   "网址": "https://mzj.sh.gov.cn/lnb-wsws/20200518/MZ_LNB12_16758.html",
-   "核对过": true
+   "title": "The Layout of Poems by the Ancients: an explanation of qi-cheng-zhuan-he",
+   "url": "https://mzj.sh.gov.cn/lnb-wsws/20200518/MZ_LNB12_16758.html",
+   "checked": true
   },
   {
-   "标题": "《诗法家数》旧题作者与年代考辨",
-   "网址": "https://wuguo.org/zh-cn/novels/shi-fa-jia-shu",
-   "核对过": false
+   "title": "A critical study of the attributed author and date of Shifa jiashu",
+   "url": "https://wuguo.org/zh-cn/novels/shi-fa-jia-shu",
+   "checked": false
   },
   {
-   "标题": "《四格漫画的画法：基础篇》（4コマまんがの描き方 基本編）",
-   "网址": "https://www.kfca.jp/app-def/S-102/wordpress/wp-content/uploads/2016/04/yonkomakakikata.pdf",
-   "核对过": true
+   "title": "How to Draw Four-Panel Manga: Basics (4コマまんがの描き方 基本編)",
+   "url": "https://www.kfca.jp/app-def/S-102/wordpress/wp-content/uploads/2016/04/yonkomakakikata.pdf",
+   "checked": true
   },
   {
-   "标题": "皮克斯《鸟！鸟！鸟！》（For the Birds，2000）作品简介",
-   "网址": "https://www.pixar.com/for-the-birds",
-   "核对过": true
+   "title": "Pixar, For the Birds (2000): film overview",
+   "url": "https://www.pixar.com/for-the-birds",
+   "checked": true
   },
   {
-   "标题": "《鸟！鸟！鸟！》剧情梗概",
-   "网址": "https://en.wikipedia.org/wiki/For_the_Birds_(film)",
-   "核对过": true
+   "title": "For the Birds: plot synopsis",
+   "url": "https://en.wikipedia.org/wiki/For_the_Birds_(film)",
+   "checked": true
   }
  ],
- "制作依据": [
+ "craft_sources": [
   {
-   "标题": "古人作诗的布局章法｜上海市民政局",
-   "网址": "https://mzj.sh.gov.cn/lnb-wsws/20200518/MZ_LNB12_16758.html"
+   "title": "The Layout of Poems by the Ancients | Shanghai Civil Affairs Bureau",
+   "url": "https://mzj.sh.gov.cn/lnb-wsws/20200518/MZ_LNB12_16758.html"
   },
   {
-   "标题": "The Technique of Film Editing｜Karel Reisz、Gavin Millar",
-   "网址": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf"
+   "title": "The Technique of Film Editing | Karel Reisz, Gavin Millar",
+   "url": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf"
   },
   {
-   "标题": "In the Blink of an Eye：The Rule of Six",
-   "网址": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+   "title": "In the Blink of an Eye: The Rule of Six",
+   "url": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
   }
  ]
 }

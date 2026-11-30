@@ -1,41 +1,41 @@
 {
- "编号": "N4",
- "名": "皮克斯二十二条创作检查",
- "别名": [
-  "科茨叙事经验清单"
+ "id": "N4",
+ "name": "Pixar's 22 Rules of Storytelling",
+ "aliases": [
+  "Coats's storytelling rules checklist"
  ],
- "种类": "加料",
- "一句话": "叠加努力共情、逆舒适区和结局反推检查",
- "提出者": "艾玛·科茨（Emma Coats）；2011年起个人推文，2012年广泛汇编，并非皮克斯官方统一节拍表",
- "推动": [
-  "冲突",
-  "欲望"
+ "kind": "addon",
+ "summary": "Overlay checks for empathy through effort, going against the comfort zone, and working back from the ending.",
+ "originator": "Emma Coats; personal tweets from 2011, widely compiled in 2012; not an official, unified Pixar beat sheet",
+ "drivers": [
+  "conflict",
+  "desire"
  ],
- "适合片长秒": [
+ "length_range_seconds": [
   15,
   10800
  ],
- "类型标签": [
-  "戏"
+ "type_tags": [
+  "drama"
  ],
- "适合类型": [
-  "动画",
-  "人物冒险"
+ "suits": [
+  "animation",
+  "character adventure"
  ],
- "不适合": "不能用来直接分配全片节拍；清单同时包含写作过程建议。",
- "短片怎么压": "60秒：只选努力共情、逆舒适区、失败代价三项检查；15秒：以一个努力动作和一个代价镜头体现。绝不能删主人公的主动尝试；不必逐条拍二十二项。",
- "常见用错": [
-  "把二十二条当成时间顺序",
-  "把个人经验说成公司定律",
-  "用巧合替主角解围"
+ "not_for": "Cannot be used to allocate beats across a whole film directly; the list also contains advice on the writing process.",
+ "how_to_compress": "60 seconds: choose only three checks: empathy through effort, against the comfort zone, and the cost of failure; 15 seconds: show them with one effort action and one cost shot. Never cut the protagonist's active attempt; there is no need to shoot all twenty-two.",
+ "common_mistakes": [
+  "Treating the twenty-two rules as a chronological order",
+  "Presenting personal experience as company law",
+  "Using coincidence to rescue the protagonist"
  ],
- "AI视频要注意": "逆舒适区的挑战别一次生成多人混战。保留一个明确障碍，角色失败、改法、尝试分别生成，复用人物参考。",
- "和谁像": "第四条就是皮克斯故事句（F10），这里不重复；本条讲其余几条作为创作检查的用法。",
- "出处": [
+ "ai_video_notes": "Do not generate a multi-person brawl in one go for the against-the-comfort-zone challenge. Keep one clear obstacle, generate the character's failure, the change of method and the new attempt separately, and reuse the character reference.",
+ "related": "Rule 4 is the Pixar story sentence (F10), which is not repeated here; this entry covers using the remaining rules as creative checks.",
+ "sources": [
   {
-   "标题": "皮克斯的22条叙事规则（Pixar’s 22 Rules of Storytelling），艾玛·科茨的个人经验汇编",
-   "网址": "https://s3.amazonaws.com/files.commons.gc.cuny.edu/wp-content/blogs.dir/4120/files/2018/08/Pixars-22-Rules-of-Storytelling.pdf",
-   "核对过": true
+   "title": "Pixar’s 22 Rules of Storytelling, a compilation of Emma Coats's personal experience",
+   "url": "https://s3.amazonaws.com/files.commons.gc.cuny.edu/wp-content/blogs.dir/4120/files/2018/08/Pixars-22-Rules-of-Storytelling.pdf",
+   "checked": true
   }
  ]
 }

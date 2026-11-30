@@ -1,0 +1,48 @@
+{
+ "id": "H1",
+ "name": "救猫咪十种类型",
+ "aliases": [
+  "Save the Cat! 十类型",
+  "十种故事类型"
+ ],
+ "kind": "archetype",
+ "summary": "用十种转变承诺选择故事方向，再套入节拍表。",
+ "originator": "布莱克·斯奈德（Blake Snyder，2005）",
+ "drivers": [
+  "motif",
+  "conflict"
+ ],
+ "length_range_seconds": [
+  60,
+  10800
+ ],
+ "type_tags": [
+  "drama",
+  "short-drama"
+ ],
+ "suits": [
+  "商业电影",
+  "类型长短片",
+  "系列开发"
+ ],
+ "not_for": "想用它替代具体人物欲望或场景因果时；它是类型选择而不是完整剧本。",
+ "how_to_compress": "60秒只选一种类型的“三要素”做可见版本；15秒仅兑现核心承诺。绝不能删的是该类型区别于其他类型的三要素关系。",
+ "common_mistakes": [
+  "把十类当题材标签",
+  "同时承诺三种类型却不选主导",
+  "误把类型要素当固定情节"
+ ],
+ "ai_video_notes": "AI短片篇幅不足以展示所有类型要素。先让首镜给出类型承诺（如密闭空间+怪物），再用单一危机兑现，别试图压入完整长片节拍。",
+ "related": "H2；H1是斯奈德的创作型十类及各自三要素，H2是布克的七种宏观情节分类。",
+ "sources": [
+  {
+   "title": "《救猫咪！最后一本电影剧本写作书》（Save the Cat!）第十章“电影类型”",
+   "checked": false
+  },
+  {
+   "title": "SAVE THE CAT!® GENRE LOGLINES",
+   "url": "https://savethecat.com/wp-content/uploads/2016/06/GenreLoglines.pdf",
+   "checked": true
+  }
+ ]
+}
