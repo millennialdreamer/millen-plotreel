@@ -130,7 +130,6 @@ with tempfile.TemporaryDirectory() as 目:
     稿 = json.loads(f.read_text(encoding="utf-8")); 稿.update(想法="小女孩等雷阵雨过去", 开头欠着="她还出不出得去", 结尾还了="雨停了她出去了", 感觉="安静")
     for b in 稿["节拍"]: b["画面"] = "檐廊上女孩抱膝坐着，脚边一支捕虫网，天色发暗"
     f.write_text(json.dumps(稿, ensure_ascii=False), encoding="utf-8")
-    净 = {k: v for k, v in os.environ.items() if k not in ("PLOTREEL_LLM_CMD",)}
     def 裸(*参): return subprocess.run([sys.executable, *map(str, 参)], capture_output=True, text=True, cwd=此, env={**净, "PLOTREEL_LLM_CMD": ""})
     r = 跑("blindread.py", f, "--题"); 查("盲读 --题 出给读者的题，里面没有作者的意图", "檐廊" in r.stdout and "出不出得去" not in r.stdout)
     全答 = {"前三秒看到什么": "女孩坐着", "看完前三秒最想知道什么": "她在等什么", "局面在哪里翻过来（不止一次就都写，并说哪一次最要紧）": "读不出", "哪里最快、哪里停下来": "读不出", "结尾停在什么画面、交代了什么": "她坐着", "一句话讲这个故事": "女孩坐着", "看完是什么感觉": "安静", "看不懂或接不上的地方": ["第二段和第三段一样"]}
@@ -188,4 +187,5 @@ r = 跑("build.py"); 查("结构库每一条都合格式", r.returncode == 0, r.
 # 数据
 sys.path.insert(0, str(此)); from common import 读库; 库 = 读库(); 骨 = [s for s in 库 if s["种类"] == "骨架"]
 查(f"数据 {len(库)} 条、骨架 {len(骨)} 个，每个骨架有节拍、片长、推动", len(库) >= 137 and all(s.get("节拍") and s.get("适合片长秒") and s.get("推动") for s in 骨))
+查("自测 从头到尾没读本机配置、没带外部模型命令", 净.get("PLOTREEL_NO_LOCAL") == "1" and not any(k.startswith("PLOTREEL_") and k != "PLOTREEL_NO_LOCAL" for k in 净))
 print(f"\n{'全过' if not 坏 else f'{len(坏)} 项不过'}"); sys.exit(1 if 坏 else 0)
