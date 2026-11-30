@@ -54,7 +54,8 @@ def 量素材(路, 目):
     片 = sorted(p for p in (路.iterdir() if 路.is_dir() else [路]) if p.suffix.lower() in 视频尾)
     if not 片: sys.exit(f"{路} 里没有视频文件（认 {'、'.join(sorted(视频尾))}）")
     if len(片) > 40: sys.exit(f"素材有 {len(片)} 条，一次最多 40 条。先分批，或把明显不用的挪走。")
-    帧目 = 目 / "frames"; import shutil; shutil.rmtree(帧目, ignore_errors=True); 帧目.mkdir(parents=True)
+    帧目 = 目 / "frames"; 帧目.mkdir(parents=True, exist_ok=True)
+    for f in 帧目.glob("*_素材*_*s.jpg"): f.unlink()      # 只清上次自己抽的图，目录里别的东西不动
     出, 图 = [], []
     for i, p in enumerate(片, 1):
         长 = 片长(p)
@@ -67,6 +68,8 @@ def 量素材(路, 目):
             subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", str(p), "-frames:v", "1", "-vf", "scale=480:-2", "-q:v", "5", "-y", str(f)], capture_output=True)
             if f.exists(): 图.append(str(f)); 号.append((len(图), round(t, 1)))
         出.append({"号": i, "文件": str(p.resolve()), "名": p.name, "秒": round(长, 2), "里面的切点": 找切点(p), "图": 号})
+    if not 出: sys.exit(f"{路} 里的 {len(片)} 个视频都量不出时长（坏了，或者只有声音）：{'、'.join(p.name for p in 片[:5])}")
+    if len(出) < len(片): print(f"提醒：这几条量不出时长，跳过了：{'、'.join(p.name for p in 片 if p.name not in {c['名'] for c in 出})}", file=sys.stderr)
     return 出, 图
 def 素材题(素, 骨, 秒, 类型):
     单 = "\n".join(f"素材{c['号']}「{c['名']}」{c['秒']} 秒" + (f"（里面有切点：{c['里面的切点']}）" if c["里面的切点"] else "") + "：" + "、".join(f"图{n}=第{t}秒" for n, t in c["图"]) for c in 素)
@@ -92,17 +95,19 @@ def 素材题(素, 骨, 秒, 类型):
 候选骨架：
 {目录文(骨)}'''
 def 出稿(s, 秒, 出文件, 照=None):
-    r = subprocess.run([sys.executable, str(此 / "beats.py"), s["编号"], "--秒", str(秒), "--出", str(出文件)] + (["--照", str(照)] if 照 else []), capture_output=True, text=True)
+    r = subprocess.run([sys.executable, str(此 / "beats.py"), s["编号"], "--秒", str(秒), "--出", str(出文件)] + (["--照", str(照)] if 照 else []), capture_output=True, text=True, encoding="utf-8", errors="replace")
     if r.returncode != 0: sys.exit(f"排 {s['编号']} 的空稿出错：{r.stderr[-300:]}")
     return json.loads(pathlib.Path(出文件).read_text(encoding="utf-8"))
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     g = p.add_mutually_exclusive_group(required=True)
     g.add_argument("--想法", "--idea", dest="想法"); g.add_argument("--剧本", "--script", dest="剧本"); g.add_argument("--素材", "--footage", dest="素材")
-    p.add_argument("--秒", "--seconds", dest="秒", type=int); p.add_argument("--类型", "--type", dest="类型", action="extend", nargs="+", default=[])
+    p.add_argument("--秒", "--seconds", dest="秒", type=int); p.add_argument("--类型", "--type", dest="类型", action="extend", nargs="+", default=[], help="只能用：" + "、".join(类型词表) + "（drama, voiceover, no-dialogue, stream-of-consciousness, comedy, ad, suspense, short-drama, MV, documentary）")
     p.add_argument("--出", "--out", dest="出", required=True); p.add_argument("--答", "--answer", dest="答")
     p.add_argument("--照", "--like", dest="照", help="teardown.py 拆出来的参考片：只按它的骨架对，秒数和镜头节奏照它排（想法、剧本入口用）")
     a = p.parse_args(); a.类型 = 拆(a.类型)
+    if a.照 and a.素材: sys.exit("--照 只用于想法和剧本入口；素材入口按素材本身排，不能同时照参考片。去掉其中一个。")
+    if a.秒 is not None and a.秒 < 3: sys.exit("片长至少 3 秒")
     错 = [x for x in a.类型 if x not in 类型词表]
     if 错: sys.exit(f"类型不认识：{'、'.join(错)}。只能用：{'、'.join(类型词表)}")
     目 = pathlib.Path(a.出); 目.mkdir(parents=True, exist_ok=True); 库 = 读库(); 表 = {s["编号"]: s for s in 库}
@@ -117,7 +122,7 @@ def main():
             try: 文 = pathlib.Path(a.剧本).read_text(encoding="utf-8")
             except OSError: sys.exit(f"读不到 {a.剧本}")
             if len(文) > 30000: sys.exit("剧本超过三万字。按集或按场拆开，一次适配一段。")
-            估 = max(10, len(re.sub(r"\s", "", 文)) // 5)      # 很粗：一秒五个字
+            估 = max(10, int(len(re.findall(r"[\u3040-\u30ff\u3400-\u9fff]", 文)) / 5 + len(re.findall(r"[A-Za-z0-9']+", 文)) / 2.5))      # 很粗：中日文一秒五个字，英文一秒两三个词
         else: 文, 估 = a.想法, None
         骨 = 候选(库, a.秒 or 估, a.类型); 题 = 文字题("一份剧本" if a.剧本 else "一句想法", 文, 骨, a.秒, a.类型)
     if a.照 and not a.素材:
@@ -128,7 +133,7 @@ def main():
     if not 骨: sys.exit("这个片长和类型下，库里没有合适的骨架可对。放宽类型或改片长。")
     if a.答: 读 = 读答(a.答, dict, ["候选"])
     else:
-        原答 = 问模型(题, 图); 读 = 取json(原答)
+        原答 = 问模型(题, 图); 读 = 取json(原答, dict)
         if 原答: (目 / "模型原答.txt").write_text(原答, encoding="utf-8")
         if not isinstance(读, dict) or "候选" not in 读:
             (目 / "题.txt").write_text(题, encoding="utf-8")

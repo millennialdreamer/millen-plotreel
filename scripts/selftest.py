@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
 """改了程序或数据后跑一遍：python3 selftest.py   全过才算没改坏。不联网、不调模型（盲读不在这里测）。"""
 import json, subprocess, sys, tempfile, pathlib, copy
+for _流 in (sys.stdout, sys.stderr):
+    try: _流.reconfigure(encoding="utf-8", errors="replace")
+    except (AttributeError, ValueError): pass
 此 = pathlib.Path(__file__).parent; 坏 = []
 import os
 净 = {**{k: v for k, v in os.environ.items() if not k.startswith("PLOTREEL_")}, "PLOTREEL_NO_LOCAL": "1"}      # 自测不读本机私有配置、不调外部模型
-def 跑(*参): return subprocess.run([sys.executable, *map(str, 参)], capture_output=True, text=True, cwd=此, env=净)
+def 跑(*参): return subprocess.run([sys.executable, *map(str, 参)], capture_output=True, text=True, encoding="utf-8", errors="replace", cwd=此, env=净)
 def 查(名, 好, 话=""):
     print(("  过　" if 好 else "  不过　") + 名 + ("" if 好 else f"：{话}"))
     if not 好: 坏.append(名)
@@ -122,6 +125,20 @@ with tempfile.TemporaryDirectory() as 目:
         照 = json.loads(跑("beats.py", "C1", "--秒", "60", "--照", h).stdout)
         查("排拍 --照：按参考片的占比排秒数", [b["止"] for b in 照["节拍"]] == [12, 36, 51, 60] and 照["参考镜头"]["承"] == [10, 20])
         查("排拍 --照：骨架不一样要拒绝", 跑("beats.py", "F1", "--秒", "60", "--照", h).returncode != 0)
+        h2 = 目 / "拆2.json"; h2.write_text(json.dumps(dict(拆, 节拍=[dict(x, 名="开端") for x in 拆["节拍"]]), ensure_ascii=False), encoding="utf-8")
+        r = 跑("beats.py", "C1", "--秒", "60", "--照", h2); 查("排拍 --照：参考片的拍名一拍都对不上要说人话", r.returncode != 0 and "Traceback" not in r.stderr and "对不上" in r.stderr, r.stderr[-200:])
+        节 = {x["名"]: x for x in 拆["节拍"]}; 倒 = [dict(节["转"], 占比=[0, 25]), dict(节["起"], 占比=[25, 45]), dict(节["承"], 占比=[45, 85]), dict(节["合"], 占比=[85, 100])]
+        h3 = 目 / "拆3.json"; h3.write_text(json.dumps(dict(拆, 节拍=倒), ensure_ascii=False), encoding="utf-8"); 照 = json.loads(跑("beats.py", "C1", "--秒", "60", "--照", h3).stdout)
+        查("排拍 --照：参考片倒叙开场时按骨架顺序排、只借每拍长短，并提醒", [b["止"] for b in 照["节拍"]] == [12, 36, 51, 60] and any("顺序不一样" in x for x in 照["提醒"]), str(照["节拍"])[:200])
+        t = 目 / "拆片.json"; r = 跑("teardown.py", 片, "--出", t)
+        查("拆片 没配模型时抽帧、出题、告诉人下一步", t.with_suffix(".题.txt").exists() and len(list(t.with_suffix(".frames").glob("*.jpg"))) >= 6 and "--答" in r.stdout, r.stdout[-300:] + r.stderr[-300:])
+        拆答 = 目 / "拆答.json"; 拆答.write_text(json.dumps({"每图": [], "骨架": "C1", "为什么是它": "测试", "备选骨架": "", "钩子": "x", "留人靠什么": "y", "拿不准": "",
+            "节拍": [{"名": "合", "起": 45, "止": 60, "这片里是什么": "d"}, {"名": "起", "起": 0, "止": 8, "这片里是什么": "a"}, {"名": "承", "起": 8, "止": 25, "这片里是什么": "b"}, {"名": "转", "起": 25, "止": 45, "这片里是什么": "c"}]}, ensure_ascii=False), encoding="utf-8")
+        r = 跑("teardown.py", 片, "--出", t, "--答", 拆答); 拆果 = json.loads(t.read_text(encoding="utf-8")) if t.exists() else {}
+        查("拆片 并答案：拍按时间排好，每拍数出镜头", r.returncode == 0 and 拆果.get("骨架") == "C1" and [x["名"] for x in 拆果.get("节拍", [])] == ["起", "承", "转", "合"] and [x["镜头数"] for x in 拆果["节拍"]] == [2, 2, 3, 2], r.stdout[-300:] + r.stderr[-300:])
+        拆答.write_text(json.dumps({"骨架": "C1", "节拍": [{"名": "开端", "起": 0, "止": 60}]}, ensure_ascii=False), encoding="utf-8"); t2 = 目 / "拆片2.json"
+        r = 跑("teardown.py", 片, "--出", t2, "--答", 拆答); 拆果 = json.loads(t2.read_text(encoding="utf-8")) if t2.exists() else {}
+        查("拆片 答案的拍名一拍都对不上：说清楚，不写半成品的骨架", r.returncode == 0 and "骨架" not in 拆果 and "对不上" in r.stdout, r.stdout[-300:])
     else: print("  跳过　对片（没有 ffmpeg）")
 # 盲读、拆片：不配外部模型时走「出题 → 答卷」的路
 with tempfile.TemporaryDirectory() as 目:
@@ -130,7 +147,7 @@ with tempfile.TemporaryDirectory() as 目:
     稿 = json.loads(f.read_text(encoding="utf-8")); 稿.update(想法="小女孩等雷阵雨过去", 开头欠着="她还出不出得去", 结尾还了="雨停了她出去了", 感觉="安静")
     for b in 稿["节拍"]: b["画面"] = "檐廊上女孩抱膝坐着，脚边一支捕虫网，天色发暗"
     f.write_text(json.dumps(稿, ensure_ascii=False), encoding="utf-8")
-    def 裸(*参): return subprocess.run([sys.executable, *map(str, 参)], capture_output=True, text=True, cwd=此, env={**净, "PLOTREEL_LLM_CMD": ""})
+    def 裸(*参): return subprocess.run([sys.executable, *map(str, 参)], capture_output=True, text=True, encoding="utf-8", errors="replace", cwd=此, env={**净, "PLOTREEL_LLM_CMD": ""})
     r = 跑("blindread.py", f, "--题"); 查("盲读 --题 出给读者的题，里面没有作者的意图", "檐廊" in r.stdout and "出不出得去" not in r.stdout)
     全答 = {"前三秒看到什么": "女孩坐着", "看完前三秒最想知道什么": "她在等什么", "局面在哪里翻过来（不止一次就都写，并说哪一次最要紧）": "读不出", "哪里最快、哪里停下来": "读不出", "结尾停在什么画面、交代了什么": "她坐着", "一句话讲这个故事": "女孩坐着", "看完是什么感觉": "安静", "看不懂或接不上的地方": ["第二段和第三段一样"]}
     答 = 目 / "答.json"; 答.write_text("好的，答案如下：\n```json\n" + json.dumps(全答, ensure_ascii=False) + "\n```", encoding="utf-8")
@@ -172,7 +189,9 @@ with tempfile.TemporaryDirectory() as 目:
         素 = 目 / "素"; 素.mkdir()
         for i, (源, 长) in enumerate([("testsrc2", 6), ("mandelbrot", 5), ("smptebars", 7), ("rgbtestsrc", 4)], 1):
             subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi", "-t", str(长), "-i", 源 + "=s=320x240:r=24", "-f", "lavfi", "-t", str(长), "-i", "sine=frequency=330", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", str(素 / f"c{i}.mp4")], capture_output=True)
-        出 = 目 / "素出"; r = 跑("fit.py", "--素材", 素, "--出", 出)
+        出 = 目 / "素出"; (出 / "frames").mkdir(parents=True); (出 / "frames" / "我自己的.txt").write_text("别删", encoding="utf-8")
+        跑("fit.py", "--素材", 素, "--出", 出); r = 跑("fit.py", "--素材", 素, "--出", 出)
+        查("适配 素材重跑只清自己上次抽的图，输出目录里别人的文件不动", (出 / "frames" / "我自己的.txt").exists() and len(list((出 / "frames").glob("*.jpg"))) == len({f.name for f in (出 / "frames").glob("*.jpg")}) <= 12)
         查("适配 素材入口：量每条素材、抽帧、出题", r.returncode == 2 and len(list((出 / "frames").glob("*.jpg"))) >= 4 and "素材4" in (出 / "题.txt").read_text(encoding="utf-8"), r.stdout[-200:] + r.stderr[-300:])
         答.write_text(json.dumps({"素材": [{"号": i, "看到什么": f"第{i}条里的测试图案在动", "景别": "全景"} for i in range(1, 5)], "类型": ["无台词"], "秒": 14, "感觉": "x", "一句话故事": "四段图案",
             "候选": [候("C1", [{"名": "起", "用": [{"素材": 3, "入": 0, "出": 3}], "内容": "彩条", "来源": "素材里有"}, {"名": "承", "用": [{"素材": 1, "入": 1, "出": 5}], "内容": "图案", "来源": "素材里有"},
@@ -184,6 +203,24 @@ with tempfile.TemporaryDirectory() as 目:
         r = 跑("verify.py", 粗, 单f); 查("粗剪出来的片和制作单对得上", r.returncode == 0 and "量到 4 个镜头" in r.stdout, r.stdout[-400:])
         r = 跑("roughcut.py", 目 / "想法" / "版A.json", "--出", 目 / "x.mp4"); 查("粗剪 拿没有素材的稿去剪要说人话", r.returncode != 0 and "Traceback" not in r.stderr)
 r = 跑("build.py"); 查("结构库每一条都合格式", r.returncode == 0, r.stdout[-300:])
+# 读坏文件、空值、模型答案里的杂字
+with tempfile.TemporaryDirectory() as 目:
+    目 = pathlib.Path(目); 坏f = 目 / "坏.json"; 坏f.write_text('{"秒": 60,}', encoding="utf-8")
+    for 程 in ("check.py", "plan.py", "verify.py", "blindread.py"):
+        r = 跑(程, 坏f) if 程 != "verify.py" else 跑(程, 目 / "没有.mp4", 坏f)
+        if 程 != "verify.py" or shutil.which("ffmpeg"): 查(f"{程} 读到不合法的 JSON 说人话，不甩报错堆栈", r.returncode != 0 and "Traceback" not in r.stderr, r.stderr[-200:])
+    稿f = 目 / "空.json"; 跑("beats.py", "C1", "--秒", "60", "--出", 稿f); 稿 = json.loads(稿f.read_text(encoding="utf-8"))
+    for b in 稿["节拍"]: b["画面"] = None; b["种"] = "捕虫网"
+    稿["开头欠着"] = None; 稿f.write_text(json.dumps(稿, ensure_ascii=False), encoding="utf-8"); r = 跑("check.py", 稿f)
+    查("体检 格子写成 null、种写成一个字符串也不崩，种不会被逐字拆开", "Traceback" not in r.stderr and "「捕」" not in r.stdout, r.stderr[-300:])
+    from common import 取json
+    查("取模型答案：前面有方括号、包着代码框都认", 取json('说明[1]：{"a":1}') == {"a": 1} and 取json('```json\n{"候选": []}\n```', dict) == {"候选": []} and 取json("[1] 备注 {坏}", list) == [1])
+    import build; 错 = []; 样 = 目 / "X1.json"; 样.write_text(json.dumps({"编号": "X1", "名": "样", "一句话": "样", "种类": "加料", "推动": ["冲突"], "出处": [{"标题": "某书", "网址": "某书第三章"}]}, ensure_ascii=False), encoding="utf-8")
+    build.查一条(样, 错); 查("数据检查：出处的网址一栏写的不是链接要拦", any("http" in x for x in 错), str(错))
+    from teardown import 读字幕
+    for 码 in ("utf-8", "utf-16", "gbk"):
+        f = 目 / f"字幕{码}.srt"; f.write_bytes("1\r\n00:00:01,000 --> 00:00:03,000\r\n她推开门\r\n".encode(码))
+        查(f"拆片 读 {码} 编码的字幕", 读字幕(f) == [(1, "她推开门")], str(读字幕(f)))
 # 数据
 sys.path.insert(0, str(此)); from common import 读库; 库 = 读库(); 骨 = [s for s in 库 if s["种类"] == "骨架"]
 查(f"数据 {len(库)} 条、骨架 {len(骨)} 个，每个骨架有节拍、片长、推动", len(库) >= 137 and all(s.get("节拍") and s.get("适合片长秒") and s.get("推动") for s in 骨))

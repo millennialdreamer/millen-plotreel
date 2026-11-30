@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "millen-plotreel",
+  "owner": {
+    "name": "millennialdreamer",
+    "url": "https://github.com/millennialdreamer"
+  },
+  "description": "Install millen-plotreel as a Claude plugin.",
+  "plugins": [
+    {
+      "name": "millen-plotreel",
+      "source": "./",
+      "description": "Story-structure toolchain for AI agents: fit an idea, script or footage to one of 137 narrative structures, then turn it into a shot list, AI clip plan and rough cut, and measure the finished cut against the plan.",
+      "license": "MIT",
+      "keywords": [
+        "storytelling",
+        "story-structure",
+        "screenwriting",
+        "shot-list",
+        "video-editing",
+        "ai-video",
+        "ffmpeg",
+        "agent-skill"
+      ]
+    }
+  ]
+}

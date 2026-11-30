@@ -1,5 +1,8 @@
 """共用：读结构库、词表、本机配置、高危清单、调外部模型、量视频。零依赖（量视频要 ffmpeg）。"""
 import json, os, pathlib, re, subprocess, sys
+for _流 in (sys.stdout, sys.stderr):      # Windows 控制台默认不是 UTF-8，打印中文会崩：统一按 UTF-8 输出
+    try: _流.reconfigure(encoding="utf-8", errors="replace")
+    except (AttributeError, ValueError): pass
 根 = pathlib.Path(__file__).resolve().parent.parent
 库目录 = 根 / "data" / "structures"
 类型词表 = ["戏", "口播", "无台词", "意识流", "喜剧", "广告", "悬疑", "短剧", "MV", "纪录"]
@@ -45,15 +48,34 @@ def 读高危():
             出 += [(x.get("认") or x.get("做法"), f"{x.get('类','')}：{x.get('说','')}（本机档案）") for x in d if (x.get("认") or x.get("做法")) and x.get("说")]
         except (OSError, ValueError) as e: print(f"本机高危档案读不了（{e}），只用内置的", file=sys.stderr)
     return 出
-def 取json(文):
-    m = re.search(r"(\{.*\}|\[.*\])", 文 or "", re.S)
-    try: return json.loads(m.group(1)) if m else None
-    except ValueError: return None
+def 取json(文, 型=None):
+    """从模型的回答里取出 JSON：外面包了代码框、前后有说明文字、文字里夹着方括号都认。
+    型给 dict 或 list 时只要这一种；不给时先找对象、再找数组。"""
+    文 = re.sub(r"```(?:json)?", "", 文 or "")
+    try:
+        d = json.loads(文)
+        if 型 is None or isinstance(d, 型): return d
+    except ValueError: pass
+    解 = json.JSONDecoder()
+    for 型们 in ([型] if 型 else [dict, list]):
+        开 = "{" if 型们 is dict else "["
+        for m in re.finditer(re.escape(开), 文):
+            try: d, _ = 解.raw_decode(文, m.start())
+            except ValueError: continue
+            if isinstance(d, 型们): return d
+    return None
+def 读json(文件, 名="文件"):
+    """读用户给的稿、制作单、拆片：读不到或不是合法 JSON 时用人话说，不甩报错堆栈。"""
+    try: d = json.loads(pathlib.Path(文件).read_text(encoding="utf-8-sig"))
+    except OSError: sys.exit(f"读不到{名} {文件}：看看路径对不对")
+    except ValueError as e: sys.exit(f"{名} {文件} 不是合法的 JSON（第 {getattr(e, 'lineno', '?')} 行附近）：多半是手改时漏了逗号、引号或括号")
+    if not isinstance(d, dict): sys.exit(f"{名} {文件} 里应该是一个 JSON 对象（{{…}}），现在是 {type(d).__name__}")
+    return d
 def 读答(文件, 型, 要键=()):
     """读子代理存下来的答案文件：外面包了代码框、前后有废话都认；不对就用人话说哪里不对。"""
     try: 文 = pathlib.Path(文件).read_text(encoding="utf-8")
     except OSError: sys.exit(f"读不到 {文件}")
-    d = 取json(文)
+    d = 取json(文, 型)
     if not isinstance(d, 型): sys.exit(f"{文件} 里没找到{'一个 JSON 对象' if 型 is dict else '一个 JSON 数组'}。让子代理只把 JSON 本体写进文件，不要加说明文字。")
     缺 = [k for k in 要键 if k not in d]
     if 缺: sys.exit(f"{文件} 里缺这几项：{'、'.join(缺)}。让子代理照题目把每一项都答上。")
@@ -63,7 +85,7 @@ def 问模型(提示, 图=()):
     令 = 本机().get("模型命令")
     if not 令: return None
     try:
-        r = subprocess.run(令, shell=True, input=提示, capture_output=True, text=True, timeout=1500, env={**os.environ, "PLOTREEL_IMAGES": "\n".join(map(str, 图))})
+        r = subprocess.run(令, shell=True, input=提示, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=1500, env={**os.environ, "PLOTREEL_IMAGES": "\n".join(map(str, 图))})
         if r.returncode != 0: print(f"模型命令出错：{r.stderr[-300:]}", file=sys.stderr); return None
         return r.stdout
     except Exception as e:
@@ -73,14 +95,20 @@ def 要ffmpeg():
     import shutil
     if not shutil.which("ffmpeg") or not shutil.which("ffprobe"): sys.exit("这一步要 ffmpeg 和 ffprobe：先装上（macOS: brew install ffmpeg；Ubuntu: apt install ffmpeg）")
 def 片长(视频):
-    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(视频)], capture_output=True, text=True)
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(视频)], capture_output=True, text=True, encoding="utf-8", errors="replace")
     try: return float(r.stdout.strip())
     except ValueError: return 0.0
 def 帧差(视频):
     """每一帧和前一帧差多少（ffmpeg 的 scene 分数），返回 [(秒, 分数)]。"""
-    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(视频), "-vf", "scale=320:-2,select='gte(scene,0)',metadata=print:file=-", "-an", "-f", "null", "-"], capture_output=True, text=True)
-    刻 = re.findall(r"pts_time:([\d.]+)", r.stdout); 分 = re.findall(r"lavfi\.scene_score=([\d.]+)", r.stdout)
-    return [(float(a), float(b)) for a, b in zip(刻, 分)]
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(视频), "-vf", "scale=320:-2,select='gte(scene,0)',metadata=print:file=-", "-an", "-f", "null", "-"], capture_output=True, text=True, encoding="utf-8", errors="replace")
+    if r.returncode != 0: sys.exit(f"ffmpeg 读不了 {视频}：{r.stderr.strip()[-300:]}")
+    出, 刻 = [], None      # 逐帧配对：先看到这一帧的时间，再看到它的分数（时间可能是负的）
+    for 行 in r.stdout.splitlines():
+        m = re.search(r"pts_time:(-?[\d.]+)", 行)
+        if m: 刻 = float(m[1]); continue
+        m = re.search(r"lavfi\.scene_score=(-?[\d.]+)", 行)
+        if m and 刻 is not None: 出.append((刻, float(m[1]))); 刻 = None
+    return 出
 def 找切点(视频, 阈值=0.08, 最短=0.4, 倍=3.0):
     """找硬切，返回切点秒数（不含 0 和结尾）。
     不用固定门槛（偏暗、同色调的片里硬切的帧差也很小，固定门槛会大量漏）：一帧算切点，要同时满足
@@ -97,10 +125,15 @@ def 找切点(视频, 阈值=0.08, 最短=0.4, 倍=3.0):
         if not 净 or t - 净[-1] >= 最短: 净.append(t)
     return 净
 def 找静音(视频, 分贝=-45, 最短=0.4):
-    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(视频), "-af", f"silencedetect=noise={分贝}dB:d={最短}", "-vn", "-f", "null", "-"], capture_output=True, text=True)
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(视频), "-af", f"silencedetect=noise={分贝}dB:d={最短}", "-vn", "-f", "null", "-"], capture_output=True, text=True, encoding="utf-8", errors="replace")
     if "Audio:" not in r.stderr: return None
-    起 = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", r.stderr)]; 止 = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", r.stderr)]
-    return [(round(a, 2), round(b, 2)) for a, b in zip(起, 止)]
+    出, 起 = [], None      # 逐条配对：一段静音先报开始、再报结束（开头可能是负的）
+    for 行 in r.stderr.splitlines():
+        m = re.search(r"silence_start: (-?[\d.]+)", 行)
+        if m: 起 = max(0.0, float(m[1])); continue
+        m = re.search(r"silence_end: (-?[\d.]+)", 行)
+        if m and 起 is not None: 出.append((round(起, 2), round(float(m[1]), 2))); 起 = None
+    return 出
 def 走势判(均长列, 走势):
     """均长列：按拍顺序每拍的平均单镜秒。返回 (合不合, 说明)。"""
     x = [v for v in 均长列 if v]

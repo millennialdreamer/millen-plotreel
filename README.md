@@ -1,4 +1,11 @@
-<p align="center"><img src="docs/img/hero.png" alt="Plotreel：从一句想法，到能开拍、能剪、能验的制作单" width="100%"></p>
+<p align="center"><img src="docs/img/hero.png" alt="millen-plotreel：从一句想法，到能开拍、能剪、能验的制作单" width="100%"></p>
+
+<p align="center">
+<a href="https://github.com/millennialdreamer/millen-plotreel/actions/workflows/selftest.yml"><img src="https://github.com/millennialdreamer/millen-plotreel/actions/workflows/selftest.yml/badge.svg" alt="selftest"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-24292f" alt="MIT + CC BY 4.0"></a>
+<a href="SKILL.md"><img src="https://img.shields.io/badge/agent%20skill-SKILL.md-d1462f" alt="Agent skill"></a>
+<img src="https://img.shields.io/badge/dependencies-none-2f7d4f" alt="no dependencies">
+</p>
 
 <p align="center">
 <a href="README.en.md">English</a> ·
@@ -7,7 +14,7 @@
 <a href="CONTRIBUTING.md">参与</a>
 </p>
 
-# Plotreel
+# millen-plotreel
 
 给 AI 代理（Claude Code 等）用的故事结构技能：**从一句想法，一路做到能开拍、能剪、能验的制作单。**
 
@@ -38,6 +45,7 @@
 一句话讲这个故事：一个女孩在檐廊等雨、看蜻蜓，暴雨中外婆收被单，随后两人一起在雨里吃西瓜。
 
   对不上　开头的钩子：读者没有读到女孩想捉蜻蜓、雨会不会阻碍她捉成这件事。
+  对不上　翻转：读者认为最要紧的翻转是暴雨落下，不是外婆端出西瓜。
   对不上　结尾：读者读到雨仍在下、两人留在檐廊吃西瓜；作者要还的是雨停后女孩不再捉蜻蜓。
   对不上　整个故事：读者没有读到蜻蜓飞到女孩身边、女孩因此放弃捕捉的核心变化。
 ```
@@ -65,15 +73,30 @@
   · 片里多出来、计划里没有的切点：56.0 秒（生成片中段自己切了一刀也会出现在这里）
 ```
 
-全部过程和文件在 [`examples/veranda-rain`](examples/veranda-rain)。输出都是程序真跑出来的，没有修饰；读者是一个模型。
+全部过程和文件在 [`examples/veranda-rain`](examples/veranda-rain)。输出都是程序真跑出来的，上面是节选，完整的在目录里；读者是一个模型。
 
 ## 安装
 
-```bash
-git clone https://github.com/millennialdreamer/plotreel ~/.claude/skills/plotreel
+**Claude Code，当插件装**：
+
+```text
+/plugin marketplace add millennialdreamer/millen-plotreel
+/plugin install millen-plotreel@millen-plotreel
 ```
 
-只要 Python 3.9 以上，没有第三方依赖。对片和拆片要 `ffmpeg`。
+**Skills 命令行支持的代理**（Claude Code、Codex、Cursor、Gemini CLI 等）：
+
+```bash
+npx skills add millennialdreamer/millen-plotreel
+```
+
+**手动**：把整个仓库放进代理读技能的目录（Claude Code 是 `~/.claude/skills/`，Codex 是 `~/.agents/skills/`）：
+
+```bash
+git clone https://github.com/millennialdreamer/millen-plotreel ~/.claude/skills/millen-plotreel
+```
+
+只要 Python 3.9 以上，没有第三方依赖。素材适配、粗剪、对片和拆片要 `ffmpeg` 和 `ffprobe`。装好后在技能目录里跑 `python3 scripts/selftest.py`，最后一行是「全过」就说明装好了（不联网、不调模型）。
 
 装好后直接跟代理说话：
 
@@ -95,7 +118,7 @@ git clone https://github.com/millennialdreamer/plotreel ~/.claude/skills/plotree
 |---|---|---|
 | 骨架：能从头排到尾 | 53 | 三幕式、故事圈、七点结构、起承转合、序破急、短剧爽点循环、母题变奏、罗生门式、预告片三段式、落语的枕—本题—落 |
 | 加料：叠在骨架上的手法 | 53 | 戏剧反讽、契诃夫的枪、But / Therefore、付费卡点、黄金三章、J cut / L cut、库里肖夫效应 |
-| 原型：挑方向用 | 31 | 七种基本情节、六种情绪曲线、观察式纪录片、分支叙事 |
+| 原型：挑方向用 | 31 | 七种基本情节、三十六种戏剧情境、观察式纪录片、分支叙事 |
 
 每个骨架的每一拍带着：起什么作用、真片里是哪场戏、压到 60 秒和 15 秒怎么压、常见用错、通行的镜头和剪法、用 AI 生成最容易栽在哪和怎么绕。东方的（起承转合、序破急、章回钩、能、落语）、短内容的（短剧、短视频、广告口播）、不走情节的（母题变奏、联想蒙太奇）都在。
 
@@ -114,7 +137,7 @@ export PLOTREEL_RISKS=/路径/我的高危.json  # 你自己攒的「AI 容易�
 
 这个库是「AI 查资料、人抽查」做出来的，照实说：
 
-- 133 条有出处网址，随机抽查过能打开。归纳是对原作者方法的转述，不是原文。
+- 133 条有出处（132 条带网址，随机抽查过能打开；有书只写到章节）。其中 14 条的出处调研时没打开核对过，`docs/STRUCTURES.md` 里标着。另有 4 条没查到出处，按通行说法写。归纳是对原作者方法的转述，不是原文。
 - 320 拍里 311 拍带真片例子。另派了一轮专门上网核对，改正了 37 个；但**没有人逐条看过片**。
 - 每拍预填的镜头、切法、声音是整理出来的通行做法，多数标的是「经验」。试用时这些默认值大多被改掉——它们是提醒，不是答案。
 - 找切点靠画面突变：叠化、藏切这类软转场会漏；偏暗、同色调的片也可能漏硬切。先对着抽出来的画面核一下镜头数，不对就调 `--阈值`。

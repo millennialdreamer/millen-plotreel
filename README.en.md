@@ -1,39 +1,74 @@
-<p align="center"><img src="docs/img/hero.png" alt="Plotreel: from a one-line idea to a plan you can shoot, cut, and verify" width="100%"></p>
+<p align="center"><img src="docs/img/hero.en.png" alt="millen-plotreel: from a one-line idea to a plan you can shoot, cut, and verify" width="100%"></p>
+
+<p align="center">
+<a href="https://github.com/millennialdreamer/millen-plotreel/actions/workflows/selftest.yml"><img src="https://github.com/millennialdreamer/millen-plotreel/actions/workflows/selftest.yml/badge.svg" alt="selftest"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-24292f" alt="MIT + CC BY 4.0"></a>
+<a href="SKILL.md"><img src="https://img.shields.io/badge/agent%20skill-SKILL.md-d1462f" alt="Agent skill"></a>
+<img src="https://img.shields.io/badge/dependencies-none-2f7d4f" alt="no dependencies">
+</p>
 
 <p align="center"><a href="README.md">中文</a> · <a href="docs/STRUCTURES.md">137 structures</a> · <a href="examples/veranda-rain">Worked example</a> · <a href="CONTRIBUTING.md">Contributing</a></p>
 
-# Plotreel
+# millen-plotreel
 
 A story-structure skill for AI agents (Claude Code and similar): **take a one-line idea all the way to a production plan you can shoot, cut, and verify.**
 
-Most story-structure tools stop at a beat sheet. The real work comes after: splitting each beat into shots, deciding how each one cuts in, breaking the film into AI-generated clips, working out where every clip's first frame comes from, and checking whether the final cut matches what you planned. This skill connects those steps, Form and numbers are checked by programs; whether the writing actually reads the way you meant is checked by a reader who has no idea what you intended.
+Most story-structure tools stop at a beat sheet. The real work comes after: splitting each beat into shots, deciding how each one cuts in, breaking the film into AI-generated clips, working out where every clip's first frame comes from, and checking whether the final cut matches what you planned. This skill connects those steps. Form and numbers are checked by programs; whether the writing actually reads the way you meant is checked by a reader who has no idea what you intended.
 
-> **Language note.** The structure database, CLI output, and field names are in Chinese. Your agent runs the scripts and answers in your language. Flag names have English aliases (`--seconds`, `--type`, `--out` …); flag values and JSON keys are Chinese. English data is on the roadmap, and help is welcome.
+> **Language note.** The structure database, CLI output, and field names are in Chinese. Your agent runs the scripts and answers in your language. Flag names have English aliases (`--seconds`, `--type`, `--out` …); flag values and JSON keys are Chinese (for example `--type 戏` means drama; the allowed values are listed in `fit.py -h`). There is no English data yet; help is welcome.
 
-<p align="center"><img src="docs/img/pipeline.png" alt="From an idea, a script, or footage to a verified cut" width="100%"></p>
+<p align="center"><img src="docs/img/pipeline.en.png" alt="From an idea, a script, or footage to a verified cut" width="100%"></p>
 
 ## What it answers
 
 | Your question | What you get |
 |---|---|
-| Which structure fits what I have? | **Fit**: give it a one-line idea, a script, or a folder of footage. It matches the best two or three skeletons, lays your content into every beat, and tells you which beats are still missing |
-| Is the beat sheet sound? | A checker verifies timing, missing beats, vague writing, "and then" joins, and setups that never pay off |
-| Did I write what I meant? | **Blind read**: a reader with no context says what they got from the visuals alone; a judge compares it with your stated intent |
-| How do I shoot and cut it? | A shot list: shot size, camera move, duration, how each shot cuts in, where music enters and stops |
+| Which structure fits what I have? | **Fit** (`fit.py`): give it a one-line idea, a script, or a folder of footage. It matches the best two or three skeletons, lays your content into every beat, and tells you which beats are still missing |
+| Is the beat sheet sound? | **Check** (`check.py`) verifies timing, missing beats, vague writing, "and then" joins, and setups that never pay off |
+| Did I write what I meant? | **Blind read** (`blindread.py`): a reader with no context says what they got from the visuals alone; a judge compares it with your stated intent |
+| How do I shoot and cut it? | **Plan** (`plan.py`): a shot list with shot size, camera move, duration, how each shot cuts in, where music enters and stops |
 | How do I make it with AI video? | Key-image list, screen geography, clips within your model's length limit, where each clip's first frame comes from, its end pose, and its likely failure |
-| What can this footage become? | Fit assigns each shot a clip with in and out points; **roughcut** assembles them into a hard-cut edit |
-| Does the final cut match? | **Verify**: measures real cuts and silences. Missed cuts, a visible seam where clips should join, dropped ambience |
-| Why does that video work? Can I borrow it? | **Teardown**: its skeleton, beat timings, shot lengths, and hook, rescaled to your own length |
+| What can this footage become? | Fit assigns each shot a clip with in and out points; **roughcut** (`roughcut.py`) assembles them into a hard-cut edit |
+| Does the final cut match? | **Verify** (`verify.py`): measures real cuts and silences. Missed cuts, a visible seam where clips should join, dropped ambience |
+| Why does that video work? Can I borrow it? | **Teardown** (`teardown.py`): its skeleton, beat timings, shot lengths, and hook, rescaled to your own length |
 
 ## Install
 
-```bash
-git clone https://github.com/millennialdreamer/plotreel ~/.claude/skills/plotreel
+**Claude Code**, as a plugin:
+
+```text
+/plugin marketplace add millennialdreamer/millen-plotreel
+/plugin install millen-plotreel@millen-plotreel
 ```
 
-Python 3.9+, no third-party packages. `verify` and `teardown` need `ffmpeg`.
+**Any agent the Skills CLI supports** (Claude Code, Codex, Cursor, Gemini CLI and others):
+
+```bash
+npx skills add millennialdreamer/millen-plotreel
+```
+
+**By hand**: clone the whole repository into the folder your agent loads skills from (`~/.claude/skills/` for Claude Code, `~/.agents/skills/` for Codex):
+
+```bash
+git clone https://github.com/millennialdreamer/millen-plotreel ~/.claude/skills/millen-plotreel
+```
+
+Python 3.9+, no third-party packages. Footage fitting, `roughcut`, `verify` and `teardown` need `ffmpeg` and `ffprobe`. To check the install, run `python3 scripts/selftest.py` in the skill folder: it needs no network and no model, and its last line is `全过` ("all passed").
 
 Then just talk to your agent: *"60-second silent short, a girl waiting out a thunderstorm on her grandmother's porch. Build me a structure."* See [SKILL.md](SKILL.md) for the commands.
+
+## How a run goes
+
+The programs need no model of their own. Where a step needs reading (fitting an idea to structures, the blind read, a teardown), the program writes the question to a file (`题.txt`, "question"), prints the next command and exits with code `2`. Your agent hands the question to a sub-agent that has no context, saves its JSON answer, and runs the same command again with `--答 answer.json` (`--answer`). See [SKILL.md](SKILL.md) for the full order of steps, and [`examples/veranda-rain`](examples/veranda-rain) for every file of a complete run.
+
+To let the programs call a model themselves instead, set a command that reads the prompt on standard input and prints the answer:
+
+```bash
+export PLOTREEL_LLM_CMD="your-command"        # image paths, if any, arrive one per line in PLOTREEL_IMAGES
+export PLOTREEL_RISKS=/path/to/my-risks.json  # optional: your own list of shots AI video gets wrong, same format as data/risks.json
+```
+
+The same two settings can go in `local/local.json` (`{"模型命令": "…", "高危档案": "…"}`). `local/` is ignored by git; it is for your own machine.
 
 ## What is in the database
 
@@ -41,7 +76,7 @@ Then just talk to your agent: *"60-second silent short, a girl waiting out a thu
 
 ## What has and has not been verified
 
-The database was researched by AI and spot-checked by a human. 133 entries cite sources. 311 of 320 beats have a film example; a second pass corrected 37 of them, but **nobody has watched every film**. Default shot and cut suggestions are conventions, mostly marked as rules of thumb. Cut detection misses dissolves and can miss hard cuts in dark, low-contrast footage, so check the shot count against the extracted frames. The blind reader and judge are models and can be wrong. The programs check form and numbers. **They cannot tell whether your film is good.**
+The database was researched by AI and spot-checked by a human. 133 entries cite sources (14 of those were not opened and checked during research; `docs/STRUCTURES.md` marks them), and 4 follow common usage without a source. Entries numbered `N…` were added later and their type tags are unreviewed, so `fit.py` and `teardown.py` do not pick them on their own; name them explicitly to use them. 311 of 320 beats have a film example; a second pass corrected 37 of them, but **nobody has watched every film**. Default shot and cut suggestions are conventions, mostly marked as rules of thumb. Cut detection misses dissolves and can miss hard cuts in dark, low-contrast footage, so check the shot count against the extracted frames. The blind reader and judge are models and can be wrong. The programs check form and numbers. **They cannot tell whether your film is good.**
 
 ## What it is not
 

@@ -2,7 +2,7 @@
 """检查结构库每一条合不合格式，并由它生成给人看的 docs/STRUCTURES.md。改了 data/ 以后跑。
 用法：build.py            检查 + 生成；退出码 0=全部合格
       build.py --links    另外逐个试出处网址还能不能打开（慢，要联网）"""
-import json, re, subprocess, sys
+import json, os, re, shutil, subprocess, sys
 from common import 根, 库目录, 读库, 序键, 种类词, 推动词表, 类型词表, 景别词, 运镜词, 切法词, 音乐词, 走势词
 接法词 = ["新起首帧", "接上一条末帧", "视频续写"]
 def 查一条(f, 错):
@@ -17,12 +17,14 @@ def 查一条(f, 错):
     if not s.get("推动") or [x for x in s["推动"] if x not in 推动词表]: 坏(f"推动要从 {'、'.join(推动词表)} 里选一到两个")
     if [x for x in s.get("类型标签") or [] if x not in 类型词表]: 坏(f"类型标签只能用 {'、'.join(类型词表)}")
     if s.get("节奏走势") and s["节奏走势"] not in 走势词: 坏("节奏走势不在词表里")
-    for o in s.get("出处") or []:
+    for o in (s.get("出处") or []) + (s.get("制作依据") or []):
         if not o.get("标题"): 坏("出处要有标题")
+        if o.get("网址") and not str(o["网址"]).startswith(("http://", "https://")): 坏(f"出处的网址要是 http(s) 链接；书名章节写进标题：{str(o['网址'])[:30]}")
+        if "核对过" in o and not isinstance(o["核对过"], bool): 坏("出处的「核对过」只能是 true 或 false")
     if s.get("种类") != "骨架": return
     拍 = s.get("节拍") or []; 段 = s.get("适合片长秒")
     if len(拍) < 2: 坏("骨架至少要两拍")
-    if not (isinstance(段, list) and len(段) == 2 and 段[0] <= 段[1]): 坏("骨架要写适合片长秒 [最短, 最长]")
+    if not (isinstance(段, list) and len(段) == 2 and all(isinstance(x, (int, float)) for x in 段) and 段[0] <= 段[1]): 坏("骨架要写适合片长秒 [最短, 最长]")
     名 = [b.get("名") for b in 拍]
     if len(set(名)) != len(名) or not all(名): 坏("拍名不能空、不能重")
     for n in s.get("不能删") or []:
@@ -60,19 +62,27 @@ def 写清单(列):
         for o in (s.get("出处") or []) + (s.get("制作依据") or []):
             出.append(f"- 出处：{o.get('标题','')} {o.get('网址','')}" + ("" if o.get("核对过", True) else "（调研时没打开核对）"))
         if not s.get("出处"): 出.append("- 出处：未查到，按通行说法")
-    (根 / "docs" / "STRUCTURES.md").write_text("\n".join(出) + "\n", encoding="utf-8")
+    f = 根 / "docs" / "STRUCTURES.md"; 新 = "\n".join(出) + "\n"
+    if not f.exists() or f.read_text(encoding="utf-8") != 新:      # 内容没变就不动文件
+        with open(f, "w", encoding="utf-8", newline="\n") as h: h.write(新)
 def main():
     错 = []
-    for f in sorted(库目录.glob("*.json")): 查一条(f, 错)
+    for f in sorted(库目录.glob("*.json")):
+        try: 查一条(f, 错)
+        except Exception as e: 错.append(f"{f.name}：检查时出错（{type(e).__name__}: {e}），多半是某一格的值类型不对，比如该写数字的写成了空值")
     try:
         for x in json.loads((根 / "data" / "risks.json").read_text(encoding="utf-8")): re.compile(x["认"]); x["类"]; x["说"]
     except Exception as e: 错.append(f"data/risks.json 有问题：{e}")
+    if 错:      # 有不合格的就先报出来，不生成文档（坏数据也生成不出来）
+        for x in 错: print("不合格：" + x)
+        print(f"{len(错)} 处不合格，docs/STRUCTURES.md 没有更新"); sys.exit(1)
     列 = 读库(); 写清单(列); 骨 = [s for s in 列 if s["种类"] == "骨架"]; 拍 = [b for s in 骨 for b in s["节拍"]]
     print(f"{len(列)} 条：骨架 {len(骨)}、加料 {sum(s['种类']=='加料' for s in 列)}、原型 {sum(s['种类']=='原型' for s in 列)}；有出处 {sum(bool(s.get('出处')) for s in 列)} 条")
     print(f"骨架共 {len(拍)} 拍：带真片例子 {sum(bool(b.get('例子')) for b in 拍)}、带位置 {sum(bool(b.get('位置')) for b in 拍)}、带通行做法 {sum(bool(b.get('制作')) for b in 拍)}")
-    if "--links" in sys.argv:
+    if "--links" in sys.argv and not shutil.which("curl"): print("没找到 curl，跳过网址检查")
+    elif "--links" in sys.argv:
         网 = sorted({o["网址"] for s in 列 for o in (s.get("出处") or []) + (s.get("制作依据") or []) if str(o.get("网址", "")).startswith("http")} | {b["例子"]["出处网址"] for b in 拍 if b.get("例子") and str(b["例子"].get("出处网址", "")).startswith("http")})
-        死 = [u for u in 网 if subprocess.run(["curl", "-sL", "-o", "/dev/null", "-m", "15", "-A", "Mozilla/5.0", "-w", "%{http_code}", u], capture_output=True, text=True).stdout not in ("200", "403", "429")]
+        死 = [u for u in 网 if subprocess.run(["curl", "-sL", "-o", os.devnull, "-m", "15", "-A", "Mozilla/5.0", "-w", "%{http_code}", u], capture_output=True, text=True, encoding="utf-8", errors="replace").stdout not in ("200", "403", "429")]
         print(f"网址 {len(网)} 个，打不开 {len(死)} 个" + ("：" if 死 else "")); [print("  " + u) for u in 死]
     for x in 错: print("不合格：" + x)
     print("全部合格，docs/STRUCTURES.md 已更新" if not 错 else f"{len(错)} 处不合格")

@@ -8,7 +8,7 @@
   blindread.py 稿.json --答 答.json --判 判.json   打印对照表；退出码 0=都对得上
 配了「模型命令」（local/local.json 或环境变量 PLOTREEL_LLM_CMD）时，直接 blindread.py 稿.json 一步跑完。"""
 import argparse, json, re, sys
-from common import 读库, 靠节奏, 问模型, 取json, 读答
+from common import 读库, 靠节奏, 问模型, 取json, 读答, 读json
 题 = ["前三秒看到什么", "看完前三秒最想知道什么", "局面在哪里翻过来（不止一次就都写，并说哪一次最要紧）", "哪里最快、哪里停下来", "结尾停在什么画面、交代了什么", "一句话讲这个故事", "看完是什么感觉",
      "看不懂或接不上的地方"]
 def 出题(稿):
@@ -20,9 +20,9 @@ def 出题(稿):
 前七个键各写一句话（照你读到的写；读不出来就写「读不出」）。最后一个键写数组，每项一句，指出哪两段之间接不上、哪里看不懂、哪里前后打架；没有就写空数组。不要输出别的。'''
 def 判题(稿, 答, s):
     关 = s.get("不能删") or []
-    作 = {"前三秒靠什么留人、欠着什么": 稿.get("开头欠着", ""), "结尾还了什么": 稿.get("结尾还了", ""), "想法": 稿.get("想法", ""),
+    作 = {"前三秒靠什么留人、欠着什么": (稿.get("开头欠着") or ""), "结尾还了什么": (稿.get("结尾还了") or ""), "想法": (稿.get("想法") or ""),
          "关键的一拍": "、".join(关) or "（骨架没指定）", "关键一拍的画面": "；".join(x["画面"] for x in 稿["节拍"] if any(n in x["名"] for n in 关))}
-    感 = 稿.get("感觉", ""); 有感 = len(感) >= 2 and "盲读会拿它对" not in 感
+    感 = (稿.get("感觉") or ""); 有感 = len(感) >= 2 and "盲读会拿它对" not in 感
     if 有感: 作["想让观众有的感觉"] = 感
     第二 = ('"节奏"：这个骨架不靠翻转，靠快慢和气氛。读者感到的最快处和停下来处，是不是落在作者排的位置上（作者各拍：' + "；".join(f"{x['名']} {x['起']}–{x['止']} 秒" for x in 稿["节拍"]) + '）。读者没读出快慢变化就算对不上。') if 靠节奏(s) else '"翻转"：读者认为最要紧的那一次翻转，是不是落在作者的关键一拍上（读者列了几次的，看他说最要紧的那次；骨架没指定关键一拍就看读者有没有读出一个翻转）。'
     项 = ['"开头的钩子"：读者看完前三秒想知道的，是不是作者想让他欠着的那个问题。', 第二,
@@ -40,17 +40,17 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("稿"); p.add_argument("--题", "--question", dest="题", action="store_true"); p.add_argument("--答", "--answer", dest="答"); p.add_argument("--判", "--verdict", dest="判")
     a = p.parse_args()
-    稿 = json.load(open(a.稿, encoding="utf-8"))
+    稿 = 读json(a.稿, "节拍稿")
     s = next((x for x in 读库() if x["编号"] == 稿.get("骨架")), None) or sys.exit("稿里的骨架库里没有")
     if a.题: print(出题(稿)); return
     if a.答: 答 = 读答(a.答, dict, 题)
     else:
-        答 = 取json(问模型(出题(稿)))
+        答 = 取json(问模型(出题(稿)), dict)
         if not isinstance(答, dict):
             sys.exit(f"没配外部模型（或它没答出来）。照三步走：\n  1) python3 blindread.py {a.稿} --题   把打印出来的题交给一个没有上下文的子代理，答案存成 答.json\n  2) python3 blindread.py {a.稿} --答 答.json")
     if a.判: 判 = 读答(a.判, list)
     else:
-        判 = 取json(问模型(判题(稿, 答, s)))
+        判 = 取json(问模型(判题(稿, 答, s)), list)
         if not isinstance(判, list):
             print(判题(稿, 答, s))
             print(f"\n↑ 把上面这段交给另一个没有上下文的子代理，答案存成 判.json，再跑：python3 blindread.py {a.稿} --答 {a.答 or '答.json'} --判 判.json", file=sys.stderr); sys.exit(2)

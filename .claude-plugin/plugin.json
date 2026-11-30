@@ -1,0 +1,25 @@
+{
+  "name": "millen-plotreel",
+  "description": "Story-structure toolchain for AI agents: fit an idea, script or footage to one of 137 narrative structures, then turn it into a shot list, AI clip plan and rough cut, and measure the finished cut against the plan.",
+  "version": "0.1.0",
+  "author": {
+    "name": "millennialdreamer",
+    "url": "https://github.com/millennialdreamer"
+  },
+  "homepage": "https://github.com/millennialdreamer/millen-plotreel",
+  "repository": "https://github.com/millennialdreamer/millen-plotreel",
+  "license": "MIT",
+  "keywords": [
+    "storytelling",
+    "story-structure",
+    "screenwriting",
+    "shot-list",
+    "video-editing",
+    "ai-video",
+    "ffmpeg",
+    "agent-skill"
+  ],
+  "skills": [
+    "./"
+  ]
+}

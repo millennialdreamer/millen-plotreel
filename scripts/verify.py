@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """成片剪出来后，自动量它真实的切点和静音，对照制作单（或节拍稿）看：钩子、转折落在哪，节奏对不对，声音断没断。
-用法：verify.py 成片.mp4 制作单.json [--阈值 0.3]     退出码 0=对得上"""
+用法：verify.py 成片.mp4 制作单.json [--阈值 0.08]     退出码 0=对得上；切点、镜头长短、静音之外，总长和计划差 1 秒以上也算对不上"""
 import argparse, json, sys
-from common import 读库, 片长, 找切点, 找静音, 走势判, 靠节奏, 要ffmpeg
+from common import 读库, 读json, 片长, 找切点, 找静音, 走势判, 靠节奏, 要ffmpeg
 要切 = {"硬切", "匹配剪辑", "跳切", "甩切", "黑场"}
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("视频"); p.add_argument("计划"); p.add_argument("--阈值", "--threshold", dest="阈值", type=float, default=0.08)
     a = p.parse_args(); 要ffmpeg()
-    计 = json.load(open(a.计划, encoding="utf-8")); 库 = {x["编号"]: x for x in 读库()}; s = 库.get(计.get("骨架"), {})
+    计 = 读json(a.计划, "制作单或节拍稿"); 库 = {x["编号"]: x for x in 读库()}; s = 库.get(计.get("骨架"), {})
     长 = 片长(a.视频) or sys.exit("读不出这条片的时长")
     切 = 找切点(a.视频, a.阈值); 界 = [0.0] + 切 + [round(长, 2)]
     段 = [(界[i], 界[i + 1]) for i in range(len(界) - 1)]

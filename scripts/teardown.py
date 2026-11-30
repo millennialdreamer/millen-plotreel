@@ -19,7 +19,8 @@ def 抽帧(视频, 段, 长, 目, 最多=28):
     for x in sorted(x for x in 刻 if 0 <= x < 长):
         if not 稀 or x - 稀[-1] >= 0.8: 稀.append(x)
     if len(稀) > 最多: 稀 = [稀[round(i * (len(稀) - 1) / (最多 - 1))] for i in range(最多)]
-    目 = pathlib.Path(目); shutil.rmtree(目, ignore_errors=True); 目.mkdir(parents=True, exist_ok=True); 图 = []      # 先清掉上次抽的，免得新旧编号混在一起
+    目 = pathlib.Path(目); 目.mkdir(parents=True, exist_ok=True); 图 = []
+    for f in 目.glob("[0-9][0-9]_*s.jpg"): f.unlink()      # 先清掉上次自己抽的图，免得新旧编号混在一起；目录里别的东西不动
     for i, x in enumerate(稀):
         f = 目 / f"{i+1:02d}_{x:.1f}s.jpg"
         subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-ss", f"{x:.2f}", "-i", str(视频), "-frames:v", "1", "-vf", "scale=480:-2", "-q:v", "5", "-y", str(f)], capture_output=True)
@@ -27,11 +28,19 @@ def 抽帧(视频, 段, 长, 目, 最多=28):
     return 图
 def 读字幕(f):
     出 = []
-    for 块 in re.split(r"\n\s*\n", pathlib.Path(f).read_text(encoding="utf-8", errors="ignore")):
+    try: 原 = pathlib.Path(f).read_bytes()
+    except OSError: sys.exit(f"读不到字幕 {f}")
+    码们 = ["utf-16"] if 原[:2] in (b"\xff\xfe", b"\xfe\xff") else ["utf-8-sig", "gb18030"]      # 中文字幕常见 UTF-8、带 BOM 的 UTF-16、GBK
+    for 码 in 码们:
+        try: 文 = 原.decode(码); break
+        except UnicodeDecodeError: continue
+    else: 文 = 原.decode("utf-8", errors="replace")
+    for 块 in re.split(r"\n\s*\n", 文.replace("\r\n", "\n")):
         m = re.search(r"(\d+):(\d+):(\d+)[,.](\d+)\s*-->", 块)
         if m:
             字 = " ".join(l.strip() for l in 块.split("\n")[块.split("\n").index(next(l for l in 块.split("\n") if "-->" in l)) + 1:] if l.strip())
             if 字: 出.append((int(m[1]) * 3600 + int(m[2]) * 60 + int(m[3]), 字))
+    if not 出: print(f"字幕 {f} 里一句台词也没读出来（要 .srt 格式：序号、00:00:01,000 --> 00:00:03,000、台词）。这次按没有台词出题。", file=sys.stderr)
     return 出
 def 出题(图, 长, 切, 骨, 定, 词):
     目录 = "\n".join(f"{s['编号']} {s['名']}：{s['一句话']}｜拍：{' → '.join(b['名'] for b in s['节拍'])}" for s in 骨)
@@ -52,7 +61,8 @@ def 并(果, 读, 库, 段, 长):
     s = next((x for x in 库 if x["编号"] == 读.get("骨架")), None)
     if not s: print("答案里的骨架编号库里没有，只留了切点数据。"); return
     名 = [b["名"] for b in s["节拍"]]
-    拍 = [x for x in 读.get("节拍") or [] if x.get("名") in 名 and isinstance(x.get("起"), (int, float)) and isinstance(x.get("止"), (int, float)) and x["止"] > x["起"]]
+    拍 = sorted((x for x in 读.get("节拍") or [] if x.get("名") in 名 and isinstance(x.get("起"), (int, float)) and isinstance(x.get("止"), (int, float)) and x["止"] > x["起"]), key=lambda x: x["起"])
+    if not 拍: print(f"答案里的拍名和 {s['编号']} 的拍名一拍也对不上（要逐字照抄），只留了切点数据。让作答的人照题里的拍名重答。"); return
     for x in 拍:
         里 = [d for d in 段 if d[0] < x["止"] - 0.2 and d[1] > x["起"] + 0.2]
         x["各镜秒"] = [round(min(d[1], x["止"]) - max(d[0], x["起"]), 2) for d in 里]; x["镜头数"] = len(里)
@@ -84,7 +94,7 @@ def main():
         if a.骨架 and not any(s["编号"] == a.骨架 and s["种类"] == "骨架" for s in 库): sys.exit(f"{a.骨架} 不是库里的骨架")
         骨 = [s for s in 库 if s["种类"] == "骨架" and (s["编号"] == a.骨架 if a.骨架 else not s["编号"].startswith("N"))]
         图 = 抽帧(a.视频, 段, 长, 出.with_suffix(".frames")); 题 = 出题(图, 长, 切, 骨, a.骨架, 读字幕(a.字幕) if a.字幕 else [])
-        读 = 取json(问模型(题, [f for *_, f in 图]))
+        读 = 取json(问模型(题, [f for *_, f in 图]), dict)
         if isinstance(读, dict): 并(果, 读, 库, 段, 长)
         else:
             题f = 出.with_suffix(".题.txt"); 题f.write_text(题, encoding="utf-8")
