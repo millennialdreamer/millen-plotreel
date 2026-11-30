@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/img/hero.png" alt="Story Structures：从一句想法，到能开拍、能剪、能验的制作单" width="100%"></p>
+<p align="center"><img src="docs/img/hero.png" alt="Plotreel：从一句想法，到能开拍、能剪、能验的制作单" width="100%"></p>
 
 <p align="center">
 <a href="README.en.md">English</a> ·
@@ -7,7 +7,7 @@
 <a href="CONTRIBUTING.md">参与</a>
 </p>
 
-# Story Structures
+# Plotreel
 
 给 AI 代理（Claude Code 等）用的故事结构技能：**从一句想法，一路做到能开拍、能剪、能验的制作单。**
 
@@ -70,7 +70,7 @@
 ## 安装
 
 ```bash
-git clone https://github.com/millennialdreamer/story-structures ~/.claude/skills/story-structures
+git clone https://github.com/millennialdreamer/plotreel ~/.claude/skills/plotreel
 ```
 
 只要 Python 3.9 以上，没有第三方依赖。对片和拆片要 `ffmpeg`。
@@ -104,8 +104,8 @@ git clone https://github.com/millennialdreamer/story-structures ~/.claude/skills
 默认情况下，盲读和拆片里需要「读」的那一步，由你的代理派子代理来做（`--题` 出题，`--答` 收答案），不需要任何配置。想让程序自己一步跑完，可以配一条外部模型命令：
 
 ```bash
-export STORY_LLM_CMD="你的命令"     # 提示从标准输入进；图片路径在环境变量 STORY_IMAGES 里，一行一个；答案打到标准输出
-export STORY_RISKS=/路径/我的高危.json  # 你自己攒的「AI 容易拍错的画面」，格式同 data/risks.json
+export PLOTREEL_LLM_CMD="你的命令"     # 提示从标准输入进；图片路径在环境变量 PLOTREEL_IMAGES 里，一行一个；答案打到标准输出
+export PLOTREEL_RISKS=/路径/我的高危.json  # 你自己攒的「AI 容易拍错的画面」，格式同 data/risks.json
 ```
 
 也可以写进 `local/local.json`（`{"模型命令": "…", "高危档案": "…"}`）。`local/` 目录不进仓库，放你自己机器上的私有接法。

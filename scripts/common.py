@@ -27,13 +27,13 @@ def 拆(列):
     return [y for x in 列 or [] for y in re.split(r"[,，、\s]+", x) if y]
 def 本机():
     """本机私有配置（不随仓库发布）：local/local.json，可被环境变量盖掉。
-    键：模型命令（STORY_LLM_CMD）、高危档案（STORY_RISKS）。"""
+    键：模型命令（PLOTREEL_LLM_CMD）、高危档案（PLOTREEL_RISKS）。"""
     f = 根 / "local" / "local.json"; 配 = {}
-    if f.exists() and not os.environ.get("STORY_NO_LOCAL"):
+    if f.exists() and not os.environ.get("PLOTREEL_NO_LOCAL"):
         try: 配 = json.loads(f.read_text(encoding="utf-8"))
         except ValueError: print(f"local/local.json 不是合法 JSON，当它不存在", file=sys.stderr)
-    if os.environ.get("STORY_LLM_CMD"): 配["模型命令"] = os.environ["STORY_LLM_CMD"]
-    if os.environ.get("STORY_RISKS"): 配["高危档案"] = os.environ["STORY_RISKS"]
+    if os.environ.get("PLOTREEL_LLM_CMD"): 配["模型命令"] = os.environ["PLOTREEL_LLM_CMD"]
+    if os.environ.get("PLOTREEL_RISKS"): 配["高危档案"] = os.environ["PLOTREEL_RISKS"]
     return 配
 def 读高危():
     """AI 生成视频容易出错的画面：data/risks.json，加上本机自己攒的（高危档案，同样格式或 {"条":[…]}）。返回 [(正则, 说明)]。"""
@@ -59,11 +59,11 @@ def 读答(文件, 型, 要键=()):
     if 缺: sys.exit(f"{文件} 里缺这几项：{'、'.join(缺)}。让子代理照题目把每一项都答上。")
     return d
 def 问模型(提示, 图=()):
-    """有配「模型命令」就调它：提示从标准输入进，图片路径放在环境变量 STORY_IMAGES（一行一个），答案从标准输出取。没配返回 None。"""
+    """有配「模型命令」就调它：提示从标准输入进，图片路径放在环境变量 PLOTREEL_IMAGES（一行一个），答案从标准输出取。没配返回 None。"""
     令 = 本机().get("模型命令")
     if not 令: return None
     try:
-        r = subprocess.run(令, shell=True, input=提示, capture_output=True, text=True, timeout=1500, env={**os.environ, "STORY_IMAGES": "\n".join(map(str, 图))})
+        r = subprocess.run(令, shell=True, input=提示, capture_output=True, text=True, timeout=1500, env={**os.environ, "PLOTREEL_IMAGES": "\n".join(map(str, 图))})
         if r.returncode != 0: print(f"模型命令出错：{r.stderr[-300:]}", file=sys.stderr); return None
         return r.stdout
     except Exception as e:

@@ -3,7 +3,7 @@
 import json, subprocess, sys, tempfile, pathlib, copy
 此 = pathlib.Path(__file__).parent; 坏 = []
 import os
-净 = {**{k: v for k, v in os.environ.items() if not k.startswith("STORY_")}, "STORY_NO_LOCAL": "1"}      # 自测不读本机私有配置、不调外部模型
+净 = {**{k: v for k, v in os.environ.items() if not k.startswith("PLOTREEL_")}, "PLOTREEL_NO_LOCAL": "1"}      # 自测不读本机私有配置、不调外部模型
 def 跑(*参): return subprocess.run([sys.executable, *map(str, 参)], capture_output=True, text=True, cwd=此, env=净)
 def 查(名, 好, 话=""):
     print(("  过　" if 好 else "  不过　") + 名 + ("" if 好 else f"：{话}"))
@@ -130,8 +130,8 @@ with tempfile.TemporaryDirectory() as 目:
     稿 = json.loads(f.read_text(encoding="utf-8")); 稿.update(想法="小女孩等雷阵雨过去", 开头欠着="她还出不出得去", 结尾还了="雨停了她出去了", 感觉="安静")
     for b in 稿["节拍"]: b["画面"] = "檐廊上女孩抱膝坐着，脚边一支捕虫网，天色发暗"
     f.write_text(json.dumps(稿, ensure_ascii=False), encoding="utf-8")
-    净 = {k: v for k, v in os.environ.items() if k not in ("STORY_LLM_CMD",)}
-    def 裸(*参): return subprocess.run([sys.executable, *map(str, 参)], capture_output=True, text=True, cwd=此, env={**净, "STORY_LLM_CMD": ""})
+    净 = {k: v for k, v in os.environ.items() if k not in ("PLOTREEL_LLM_CMD",)}
+    def 裸(*参): return subprocess.run([sys.executable, *map(str, 参)], capture_output=True, text=True, cwd=此, env={**净, "PLOTREEL_LLM_CMD": ""})
     r = 跑("blindread.py", f, "--题"); 查("盲读 --题 出给读者的题，里面没有作者的意图", "檐廊" in r.stdout and "出不出得去" not in r.stdout)
     全答 = {"前三秒看到什么": "女孩坐着", "看完前三秒最想知道什么": "她在等什么", "局面在哪里翻过来（不止一次就都写，并说哪一次最要紧）": "读不出", "哪里最快、哪里停下来": "读不出", "结尾停在什么画面、交代了什么": "她坐着", "一句话讲这个故事": "女孩坐着", "看完是什么感觉": "安静", "看不懂或接不上的地方": ["第二段和第三段一样"]}
     答 = 目 / "答.json"; 答.write_text("好的，答案如下：\n```json\n" + json.dumps(全答, ensure_ascii=False) + "\n```", encoding="utf-8")

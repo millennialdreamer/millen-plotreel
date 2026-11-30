@@ -1,8 +1,8 @@
-<p align="center"><img src="docs/img/hero.png" alt="Story Structures: from a one-line idea to a plan you can shoot, cut, and verify" width="100%"></p>
+<p align="center"><img src="docs/img/hero.png" alt="Plotreel: from a one-line idea to a plan you can shoot, cut, and verify" width="100%"></p>
 
 <p align="center"><a href="README.md">中文</a> · <a href="docs/STRUCTURES.md">137 structures</a> · <a href="examples/veranda-rain">Worked example</a> · <a href="CONTRIBUTING.md">Contributing</a></p>
 
-# Story Structures
+# Plotreel
 
 A story-structure skill for AI agents (Claude Code and similar): **take a one-line idea all the way to a production plan you can shoot, cut, and verify.**
 
@@ -28,7 +28,7 @@ Most story-structure tools stop at a beat sheet. The real work comes after: spli
 ## Install
 
 ```bash
-git clone https://github.com/millennialdreamer/story-structures ~/.claude/skills/story-structures
+git clone https://github.com/millennialdreamer/plotreel ~/.claude/skills/plotreel
 ```
 
 Python 3.9+, no third-party packages. `verify` and `teardown` need `ffmpeg`.

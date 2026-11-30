@@ -6,7 +6,7 @@
   blindread.py 稿.json --题                    打印给读者的题 → 交给子代理，答案存成 答.json
   blindread.py 稿.json --答 答.json            打印给判官的题 → 交给另一个子代理，答案存成 判.json
   blindread.py 稿.json --答 答.json --判 判.json   打印对照表；退出码 0=都对得上
-配了「模型命令」（local/local.json 或环境变量 STORY_LLM_CMD）时，直接 blindread.py 稿.json 一步跑完。"""
+配了「模型命令」（local/local.json 或环境变量 PLOTREEL_LLM_CMD）时，直接 blindread.py 稿.json 一步跑完。"""
 import argparse, json, re, sys
 from common import 读库, 靠节奏, 问模型, 取json, 读答
 题 = ["前三秒看到什么", "看完前三秒最想知道什么", "局面在哪里翻过来（不止一次就都写，并说哪一次最要紧）", "哪里最快、哪里停下来", "结尾停在什么画面、交代了什么", "一句话讲这个故事", "看完是什么感觉",
