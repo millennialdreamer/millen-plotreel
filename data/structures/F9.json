@@ -1,0 +1,190 @@
+{
+ "编号": "F9",
+ "名": "TED 式",
+ "别名": [
+  "TED演讲式表达",
+  "单一核心观点演讲"
+ ],
+ "种类": "骨架",
+ "一句话": "围绕一个核心观点，用故事、证据和例子逐步展开，最后回扣观点。",
+ "提出者": "克里斯·安德森（Chris Anderson），2016年《TED Talks: The Official TED Guide to Public Speaking》；并非官方固定节拍模板",
+ "推动": [
+  "欲望",
+  "节奏情绪"
+ ],
+ "适合片长秒": [
+  180,
+  1080
+ ],
+ "类型标签": [
+  "口播"
+ ],
+ "类型已校": true,
+ "适合类型": [
+  "知识短讲",
+  "观点表达",
+  "人物经验分享"
+ ],
+ "不适合": "需要多线剧情或纯动作推进的内容；演讲的论证节奏可能削弱戏剧行动。",
+ "节奏走势": "先长后短",
+ "首镜最长秒": 3,
+ "节拍": [
+  {
+   "名": "开场故事或切入",
+   "位置": null,
+   "作用": "让观众进入具体情境并建立兴趣。",
+   "例子": {
+    "片": "《大独裁者》（The Great Dictator，1940）",
+    "发生了什么": "冒充独裁者的理发师走上讲台，开口说自己不想当皇帝。",
+    "出处网址": "https://www.charliechaplin.com/en/articles/29-the-final-speech-from-the-great-dictator-What",
+    "核对": "新补"
+   },
+   "制作": {
+    "景别": [
+     "近景",
+     "特写"
+    ],
+    "运镜": "推",
+    "进切法": "开场",
+    "音乐": "进",
+    "AI怎么接": "新起首帧",
+    "单镜秒": [
+     2,
+     4
+    ],
+    "停顿": false,
+    "音效": "纸张落桌声",
+    "AI易错": "脸部表情和手势漂移",
+    "AI绕法": "同一定妆图，单人近景生成5–15秒",
+    "为什么": "先给一个具体困境，让观众带着问题听下去。",
+    "依据": "Video Advertising Guide for Small Businesses | TikTok for Business"
+   }
+  },
+  {
+   "名": "核心观点",
+   "位置": null,
+   "作用": "清楚提出整场分享要传递的一个想法。",
+   "例子": {
+    "片": "《大独裁者》（The Great Dictator，1940）",
+    "发生了什么": "理发师对着麦克风说，人应该彼此帮助，让彼此过得更好。",
+    "出处网址": "https://www.charliechaplin.com/en/articles/29-the-final-speech-from-the-great-dictator-What",
+    "核对": "新补"
+   },
+   "制作": {
+    "景别": [
+     "中景",
+     "近景"
+    ],
+    "运镜": "固定",
+    "进切法": "硬切",
+    "音乐": "骤停",
+    "AI怎么接": "接上一条末帧",
+    "单镜秒": [
+     4,
+     7
+    ],
+    "停顿": true,
+    "音效": "短促吸气声",
+    "AI易错": "口型或画中文字变形",
+    "AI绕法": "同定妆图固定机位拍5–15秒，观点后期叠字",
+    "为什么": "停一拍再直说主张，给观众明确的理解锚点。",
+    "依据": "TEDx Organizer Guide: Prepare speakers and program"
+   }
+  },
+  {
+   "名": "展开与支撑",
+   "位置": null,
+   "作用": "用故事、证据和例子解释观点。",
+   "例子": {
+    "片": "《大独裁者》（The Great Dictator，1940）",
+    "发生了什么": "理发师举飞机和广播为例，说这些发明拉近了人与人的距离。",
+    "出处网址": "https://www.charliechaplin.com/en/articles/29-the-final-speech-from-the-great-dictator-What",
+    "核对": "新补"
+   },
+   "制作": {
+    "景别": [
+     "特写",
+     "中景"
+    ],
+    "运镜": "跟",
+    "进切法": "声音先入",
+    "音乐": "推高",
+    "AI怎么接": "视频续写",
+    "单镜秒": [
+     2,
+     5
+    ],
+    "停顿": false,
+    "音效": "翻页声",
+    "AI易错": "图表文字乱码、长镜头中段跳切",
+    "AI绕法": "同定妆图分拍5–15秒，图表和文字后期加",
+    "为什么": "用例证不断兑现观点，让信息推进带着节奏。",
+    "依据": "IN THE BLINK OF AN EYE — THE RULE OF SIX"
+   }
+  },
+  {
+   "名": "结尾",
+   "位置": null,
+   "作用": "回扣核心想法并留下启发。",
+   "例子": {
+    "片": "《大独裁者》（The Great Dictator，1940）",
+    "发生了什么": "理发师号召众人团结，又呼唤汉娜抬头。汉娜听着广播，转向阳光。",
+    "出处网址": "https://en.wikipedia.org/wiki/The_Great_Dictator",
+    "核对": "新补"
+   },
+   "制作": {
+    "景别": [
+     "近景"
+    ],
+    "运镜": "拉",
+    "进切法": "匹配剪辑",
+    "音乐": "收",
+    "AI怎么接": "接上一条末帧",
+    "单镜秒": [
+     4,
+     7
+    ],
+    "停顿": true,
+    "音效": "室内余响",
+    "AI易错": "回扣画面构图接不上",
+    "AI绕法": "同定妆图拍5–15秒静止落幅，末帧续接",
+    "为什么": "回到开场的人或物，把观点落成可记住的余味。",
+    "依据": "经验"
+   }
+  }
+ ],
+ "短片怎么压": "60秒用一个情境开场、一个观点、一个证据或例子、一个回扣；15秒只留情境和观点，若要说服则保留最有力的一条证据。",
+ "常见用错": [
+  "把TED误当成统一的四段剧本公式",
+  "观点太多导致中心消失",
+  "开头铺垫过长或结尾重复总结"
+ ],
+ "AI视频要注意": "多段口播若生成长镜头易出现口型和人物漂移；按观点拆成短镜头，旁白后配，画面用单人或单物证据镜头。",
+ "和谁像": "像论证文或纪录短片，区别是TED指南强调传达一个值得分享的核心想法，并不规定剧情节拍次序。",
+ "出处": [
+  {
+   "标题": "TED Talks: The Official TED Guide to Public Speaking",
+   "网址": "https://www.ted.com/about/programs-initiatives/ted-talks-the-official-ted-guide-to-public-speaking",
+   "核对过": true
+  },
+  {
+   "标题": "TEDx Speaker Guide",
+   "网址": "https://storage.ted.com/tedx/manuals/tedx_speaker_guide.pdf",
+   "核对过": false
+  }
+ ],
+ "制作依据": [
+  {
+   "标题": "TEDx Organizer Guide: Prepare speakers and program",
+   "网址": "https://www.ted.com/tedx/organizer-guide/prepare-speakers-and-program"
+  },
+  {
+   "标题": "IN THE BLINK OF AN EYE — THE RULE OF SIX",
+   "网址": "https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf"
+  },
+  {
+   "标题": "Video Advertising Guide for Small Businesses | TikTok for Business",
+   "网址": "https://ads.tiktok.com/business/en/guides/video-advertising-guide?redirected=1"
+  }
+ ]
+}

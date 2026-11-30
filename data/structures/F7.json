@@ -1,0 +1,166 @@
+{
+ "编号": "F7",
+ "名": "并且—但是—因此",
+ "别名": [
+  "ABT",
+  "并列背景—阻碍—后果（And–But–Therefore）"
+ ],
+ "种类": "骨架",
+ "一句话": "用背景、阻碍、后果把主题压成一条因果线",
+ "提出者": "兰迪·奥尔森（Randy Olson）2011年起整理，2015年在《休斯敦，我们有一个叙事》（Houston, We Have a Narrative）中系统化；其网站追溯至弗兰克·丹尼尔（Frank Daniel）1986年的讲述",
+ "推动": [
+  "冲突",
+  "欲望"
+ ],
+ "适合片长秒": [
+  15,
+  180
+ ],
+ "类型标签": [
+  "口播"
+ ],
+ "类型已校": true,
+ "常用": true,
+ "适合类型": [
+  "短片提案",
+  "科普短视频",
+  "公益传播",
+  "单场戏",
+  "短广告"
+ ],
+ "不适合": "多线叙事或需要保留多重歧义的作品；硬压成一条“因此”会丢失重要分支。",
+ "不能删": [
+  "但是"
+ ],
+ "节奏走势": "先长后短",
+ "首镜最长秒": 3,
+ "节拍": [
+  {
+   "名": "并且",
+   "位置": null,
+   "作用": "交代主角或议题的已有状态与目标，让观众知道在乎什么。",
+   "例子": {
+    "片": "《大白鲨》（Jaws，1975）",
+    "发生了什么": "海滨小镇阿米蒂依赖海滩生活，警长布罗迪负责居民安全。",
+    "出处网址": "https://en.wikipedia.org/wiki/Jaws_(film)",
+    "核对": "原样保留"
+   },
+   "制作": {
+    "景别": [
+     "中景",
+     "全景"
+    ],
+    "运镜": "移",
+    "进切法": "开场",
+    "音乐": "铺",
+    "AI怎么接": "新起首帧",
+    "单镜秒": [
+     2,
+     3
+    ],
+    "停顿": false,
+    "音效": "环境底噪",
+    "AI易错": "场景细节漂移，人物脸不稳定",
+    "AI绕法": "单条5秒；同定妆图；单人匀速移拍",
+    "为什么": "给观众一眼读懂目标的空间和动作，随后阻碍才有分量。",
+    "依据": "Trey Parker and Matt Stone: 'This happened, and then this happened, and then this happens -- that’s not a movie, that’s not a story', NYU writing seminar - 2014"
+   }
+  },
+  {
+   "名": "但是",
+   "位置": null,
+   "作用": "引入打断常态的冲突，使前述目标面临阻碍。",
+   "例子": {
+    "片": "《大白鲨》（Jaws，1975）",
+    "发生了什么": "大白鲨袭击海滨居民，使小镇的安全受到威胁。",
+    "出处网址": "https://en.wikipedia.org/wiki/Jaws_(film)",
+    "核对": "原样保留"
+   },
+   "制作": {
+    "景别": [
+     "近景",
+     "特写"
+    ],
+    "运镜": "推",
+    "进切法": "甩切",
+    "音乐": "骤停",
+    "AI怎么接": "新起首帧",
+    "单镜秒": [
+     1,
+     2
+    ],
+    "停顿": false,
+    "音效": "警报短鸣",
+    "AI易错": "多人关系错乱，运动方向反转",
+    "AI绕法": "单条5秒；同定妆图；阻碍物另拍静物镜头",
+    "为什么": "冲突出现就切近并抽掉音乐，让目标受阻瞬间变硬。",
+    "依据": "Trey Parker and Matt Stone: 'This happened, and then this happened, and then this happens -- that’s not a movie, that’s not a story', NYU writing seminar - 2014"
+   }
+  },
+  {
+   "名": "因此",
+   "位置": null,
+   "作用": "呈现由冲突促成的行动或后果，让故事向前走。",
+   "例子": {
+    "片": "《大白鲨》（Jaws，1975）",
+    "发生了什么": "布罗迪与海洋生物学家胡珀、捕鲨人昆特出海追杀鲨鱼。",
+    "出处网址": "https://en.wikipedia.org/wiki/Jaws_(film)",
+    "核对": "原样保留"
+   },
+   "制作": {
+    "景别": [
+     "中景",
+     "近景"
+    ],
+    "运镜": "跟",
+    "进切法": "声音先入",
+    "音乐": "推高",
+    "AI怎么接": "视频续写",
+    "单镜秒": [
+     1,
+     2
+    ],
+    "停顿": false,
+    "音效": "门锁咔哒",
+    "AI易错": "长镜头中段切断，动作接不上",
+    "AI绕法": "单条5秒续写；同定妆图；单人转身到门边",
+    "为什么": "让行动直接由阻碍触发，用连续动作把因果拍出来。",
+    "依据": "Technique of Film Editing, Reissue of 2nd Edition, Second Edition"
+   }
+  }
+ ],
+ "短片怎么压": "60秒：并且用一个人物目标加一个现状， 但是只留一个阻碍，因此让角色采取可见行动。15秒：并且可压成画面前提，字幕或动作给但是，末镜必须出现因此；绝不能删阻碍，否则只剩事件罗列。",
+ "常见用错": [
+  "并且段堆背景资料，迟迟没有冲突",
+  "但是只是换话题，与前提不相撞",
+  "因此只作总结口号，没有行动或后果"
+ ],
+ "AI视频要注意": "最容易在因此拍只剩旁白，画面没有可见行动。把前提和阻碍做成清楚的单人或单物镜头，因此拍给动作结果；用字幕连接因果。",
+ "和谁像": "像F3但是／因此；ABT要求先给“并且”的共同前提，再落一个“但是”和一个“因此”，F3可在任何相邻情节间反复检查因果。",
+ "出处": [
+  {
+   "标题": "ABT叙事训练计划（ABT Narrative Training Program）",
+   "网址": "https://abtnarrative.com/",
+   "核对过": true
+  },
+  {
+   "标题": "兰迪·奥尔森：ABT叙事模板（The ABT Narrative Template）",
+   "网址": "https://static1.squarespace.com/static/602d656a3d9bab5833f9a23b/t/63f51392f689e94cdc31cb78/1677005721574/Randy%2BOlson.pdf",
+   "核对过": true
+  }
+ ],
+ "制作依据": [
+  {
+   "标题": "Trey Parker and Matt Stone: 'This happened, and then this happened, and then this happens -- that’s not a movie, that’s not a story', NYU writing seminar - 2014",
+   "网址": "https://speakola.com/arts/matt-stone-trey-parker-nyu-writing-class-2014"
+  },
+  {
+   "标题": "Technique of Film Editing, Reissue of 2nd Edition, Second Edition",
+   "网址": "https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf"
+  },
+  {
+   "标题": "David Bordwell: Precise Tools in Film Studies - Cinemetrics",
+   "网址": "https://cinemetrics.uchicago.edu/article/5dcb488e-0f5c-4a5c-824b-a052518861ba"
+  }
+ ]
+}
