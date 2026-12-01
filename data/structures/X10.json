@@ -41,6 +41,12 @@
     12
    ],
    "function": "An ordinary object and one surprising fact about it (price, distance, number of hands). Opens: how did it get here?",
+   "example": {
+    "film": "Leonard E. Read: I, Pencil (1958 essay)",
+    "what_happens": "Essay paras 1–6: an ordinary wooden pencil introduces itself, claims nobody on earth knows how to make it, and asks you to pick it up: wood, lacquer, label, graphite, metal, eraser.",
+    "source_url": "https://fee.org/resources/i-pencil/",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "close-up"
@@ -68,6 +74,12 @@
     25
    ],
    "function": "The raw material and the place it comes from.",
+   "example": {
+    "film": "Leonard E. Read: I, Pencil (1958 essay)",
+    "what_happens": "Para 8: its family tree starts with a cedar from Northern California and Oregon, and the saws, trucks and people needed to fell it.",
+    "source_url": "https://fee.org/resources/i-pencil/",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "wide"
@@ -95,6 +107,12 @@
     75
    ],
    "function": "Each stop: one place, one transformation, one number (cost, time or people). Each stop answers 'then what?' and opens the next.",
+   "example": {
+    "film": "Leonard E. Read: I, Pencil (1958 essay)",
+    "what_happens": "Paras 9–18: rail to a mill in San Leandro, slats cut, dried and tinted, shipped across the country, grooved in the factory; graphite from Ceylon, clay from Mississippi, lacquer with castor oil, carbon-black label, brass ferrule, eraser from rapeseed oil.",
+    "source_url": "https://fee.org/resources/i-pencil/",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full",
@@ -123,6 +141,12 @@
     88
    ],
    "function": "Add it up: how many people, places, kilometres or steps it took. This is the point of the piece.",
+   "example": {
+    "film": "Leonard E. Read: I, Pencil (1958 essay)",
+    "what_happens": "Paras 19–21: millions of people had a hand in it, each knowing only a tiny part, none of them working in order to make a pencil.",
+    "source_url": "https://fee.org/resources/i-pencil/",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full"

@@ -42,6 +42,12 @@
     15
    ],
    "function": "One person, scene or moment from the news that carries the larger issue in miniature. Opens: why are we looking at this?",
+   "example": {
+    "film": "ProPublica/NPR, Nina Martin and Renee Montagne: Nothing Protects Black Women From Dying in Pregnancy and Childbirth (2017)",
+    "what_happens": "Opening paras: friends and family gather at an Atlanta funeral home for Shalon Irving, a 36-year-old CDC epidemiologist who died three weeks after giving birth.",
+    "source_url": "https://www.propublica.org/article/nothing-protects-black-women-from-dying-in-pregnancy-and-childbirth",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "medium-close",
@@ -70,6 +76,12 @@
     30
    ],
    "function": "Say in one or two sentences what this case is an example of and why it matters to the viewer now. Answers the lead's question; opens: why is this happening?",
+   "example": {
+    "film": "ProPublica/NPR, Nina Martin and Renee Montagne: Nothing Protects Black Women From Dying in Pregnancy and Childbirth (2017)",
+    "what_happens": "The paragraph after the funeral scene: her death stands for the high maternal death rate of Black women in the US; even her degrees, insurance and support could not protect her.",
+    "source_url": "https://www.propublica.org/article/nothing-protects-black-women-from-dying-in-pregnancy-and-childbirth",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -97,6 +109,12 @@
     80
    ],
    "function": "Numbers, causes and other voices. Each point answers the open question and opens a narrower one; alternate the general with a specific example.",
+   "example": {
+    "film": "ProPublica/NPR, Nina Martin and Renee Montagne: Nothing Protects Black Women From Dying in Pregnancy and Childbirth (2017)",
+    "what_happens": "From right after the nut graf: CDC figures (Black mothers die at three to four times the rate of white mothers), New York City data on college-educated Black mothers, experts, then causes and bias in care, woven with Shalon's last weeks.",
+    "source_url": "https://www.propublica.org/article/nothing-protects-black-women-from-dying-in-pregnancy-and-childbirth",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full",
@@ -125,6 +143,12 @@
     100
    ],
    "function": "Return to the person or scene from the opening, now seen with what the viewer has learned, and leave one takeaway they can carry.",
+   "example": {
+    "film": "ProPublica/NPR, Nina Martin and Renee Montagne: Nothing Protects Black Women From Dying in Pregnancy and Childbirth (2017)",
+    "what_happens": "Final paragraph: back to her family; her 11-month-old daughter Soleil wakes her grandmother every morning to play, and the grandmother gets up.",
+    "source_url": "https://www.propublica.org/article/nothing-protects-black-women-from-dying-in-pregnancy-and-childbirth",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "medium-close",
@@ -159,7 +183,7 @@
   {
    "title": "Poynter: The Nut Graf, Part I (2003)",
    "url": "https://www.poynter.org/archive/2003/the-nut-graf-part-i/",
-   "checked": false
+   "checked": true
   },
   {
    "title": "NPR Training: Nut graf and lead duos that point readers in the right direction (2025)",

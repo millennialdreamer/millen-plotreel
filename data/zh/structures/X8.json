@@ -40,6 +40,12 @@
     15
    ],
    "function": "以事实陈述事件或问题。留下：为什么？",
+   "example": {
+    "film": "TapRooT 博客，马克·帕拉迪斯《五问法传说：纪念堂之谜的真相》（2013）",
+    "what_happens": "「纪念碑之谜」一节，按通常讲法：华盛顿特区一座纪念建筑在损坏。",
+    "source_url": "https://taproot.com/saved-post-5-whys-folklore-the-truth-behind-a-monumental-mystery/",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "close-up"
@@ -67,6 +73,12 @@
     30
    ],
    "function": "直接原因，同时引出下一个为什么。",
+   "example": {
+    "film": "TapRooT 博客，马克·帕拉迪斯《五问法传说：纪念堂之谜的真相》（2013）",
+    "what_happens": "第一问：经常用强力化学品清洗。",
+    "source_url": "https://taproot.com/saved-post-5-whys-folklore-the-truth-behind-a-monumental-mystery/",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -94,6 +106,12 @@
     45
    ],
    "function": "原因背后的原因，更不显眼。",
+   "example": {
+    "film": "TapRooT 博客，马克·帕拉迪斯《五问法传说：纪念堂之谜的真相》（2013）",
+    "what_happens": "第二问：因为要清掉大量鸟粪。",
+    "source_url": "https://taproot.com/saved-post-5-whys-folklore-the-truth-behind-a-monumental-mystery/",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -121,6 +139,12 @@
     70
    ],
    "function": "再问一到三次，答案越来越短，直到不再是表面症状。",
+   "example": {
+    "film": "TapRooT 博客，马克·帕拉迪斯《五问法传说：纪念堂之谜的真相》（2013）",
+    "what_happens": "第三、四问：鸟来吃蜘蛛，蜘蛛来吃黄昏时被吸引到建筑周围的成群小虫。",
+    "source_url": "https://taproot.com/saved-post-5-whys-folklore-the-truth-behind-a-monumental-mystery/",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full",
@@ -149,6 +173,12 @@
     85
    ],
    "function": "改了它，结果就不会再发生的那个原因。",
+   "example": {
+    "film": "TapRooT 博客，马克·帕拉迪斯《五问法传说：纪念堂之谜的真相》（2013）",
+    "what_happens": "第五问：晚上的照明把小虫引来。",
+    "source_url": "https://taproot.com/saved-post-5-whys-folklore-the-truth-behind-a-monumental-mystery/",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "close-up"
@@ -176,6 +206,12 @@
     100
    ],
    "function": "拉开看整条链：改掉根因会怎样一路影响回最初的结果。",
+   "example": {
+    "film": "TapRooT 博客，马克·帕拉迪斯《五问法传说：纪念堂之谜的真相》（2013）",
+    "what_happens": "解决办法：改变晚上的照明方式。同一篇文章随后说明真实情况复杂得多（成因很多，修缮花了五年多、2500 万美元），所以只能当教学寓言用，不能当史实。",
+    "source_url": "https://taproot.com/saved-post-5-whys-folklore-the-truth-behind-a-monumental-mystery/",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full"

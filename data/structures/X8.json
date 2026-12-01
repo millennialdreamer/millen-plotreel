@@ -40,6 +40,12 @@
     15
    ],
    "function": "The event or problem as a plain fact. Opens: why?",
+   "example": {
+    "film": "TapRooT blog, Mark Paradies: 5 Whys Folklore: The Truth Behind a Monumental Mystery (2013)",
+    "what_happens": "'A Monumental Mystery' section, as the tale is usually told: a monument in Washington, D.C. is deteriorating.",
+    "source_url": "https://taproot.com/saved-post-5-whys-folklore-the-truth-behind-a-monumental-mystery/",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "close-up"
@@ -67,6 +73,12 @@
     30
    ],
    "function": "The immediate cause, which raises the next why.",
+   "example": {
+    "film": "TapRooT blog, Mark Paradies: 5 Whys Folklore: The Truth Behind a Monumental Mystery (2013)",
+    "what_happens": "Why #1: harsh chemicals are used often to clean it.",
+    "source_url": "https://taproot.com/saved-post-5-whys-folklore-the-truth-behind-a-monumental-mystery/",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -94,6 +106,12 @@
     45
    ],
    "function": "The cause behind the cause, less visible.",
+   "example": {
+    "film": "TapRooT blog, Mark Paradies: 5 Whys Folklore: The Truth Behind a Monumental Mystery (2013)",
+    "what_happens": "Why #2: they are needed to remove large amounts of bird droppings.",
+    "source_url": "https://taproot.com/saved-post-5-whys-folklore-the-truth-behind-a-monumental-mystery/",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -121,6 +139,12 @@
     70
    ],
    "function": "One to three more whys, each answer shorter, until the answers stop being symptoms.",
+   "example": {
+    "film": "TapRooT blog, Mark Paradies: 5 Whys Folklore: The Truth Behind a Monumental Mystery (2013)",
+    "what_happens": "Why #3 and #4: the birds come to eat spiders, and the spiders come to eat swarms of insects drawn to the monument at dusk.",
+    "source_url": "https://taproot.com/saved-post-5-whys-folklore-the-truth-behind-a-monumental-mystery/",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full",
@@ -149,6 +173,12 @@
     85
    ],
    "function": "The cause that, if changed, would stop the outcome recurring.",
+   "example": {
+    "film": "TapRooT blog, Mark Paradies: 5 Whys Folklore: The Truth Behind a Monumental Mystery (2013)",
+    "what_happens": "Why #5: the evening lighting attracts the insects.",
+    "source_url": "https://taproot.com/saved-post-5-whys-folklore-the-truth-behind-a-monumental-mystery/",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "close-up"
@@ -176,6 +206,12 @@
     100
    ],
    "function": "Pull out to the whole chain: what fixing the root would change, back up to the original outcome.",
+   "example": {
+    "film": "TapRooT blog, Mark Paradies: 5 Whys Folklore: The Truth Behind a Monumental Mystery (2013)",
+    "what_happens": "Solution: change how the monument is lit in the evening. The same article then shows the real case was messier (several causes; repairs took over five years and $25 million), so use it as a teaching parable, not history.",
+    "source_url": "https://taproot.com/saved-post-5-whys-folklore-the-truth-behind-a-monumental-mystery/",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full"

@@ -40,6 +40,12 @@
     15
    ],
    "function": "一个小而具体的变化。留下：这么小的事为什么要紧？",
+   "example": {
+    "film": "NOAA 北极专页，马克·塞雷兹《北极为什么对气候变化这么敏感，我们为什么要在意？》",
+    "what_happens": "第 3 段：假设地表开始稍微变暖。",
+    "source_url": "https://pmel.noaa.gov/arctic-zone/essay_serreze.html",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "close-up"
@@ -67,6 +73,12 @@
     35
    ],
    "function": "A 导致 B，B 又反过来推动 A。慢慢画出一圈。",
+   "example": {
+    "film": "NOAA 北极专页，马克·塞雷兹《北极为什么对气候变化这么敏感，我们为什么要在意？》",
+    "what_happens": "第 3 段：一部分反光的冰雪融化，露出更暗的海面和陆地，吸收更多阳光，北极又暖了一点。",
+    "source_url": "https://pmel.noaa.gov/arctic-zone/essay_serreze.html",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -94,6 +106,12 @@
     55
    ],
    "function": "用更大的数字再绕一圈；观众此时能抢在旁白前猜出每一环。",
+   "example": {
+    "film": "NOAA 北极专页，马克·塞雷兹《北极为什么对气候变化这么敏感，我们为什么要在意？》",
+    "what_happens": "第 3–4 段：更暖就化得更多、暗面更大；融化季开始得更早、结束得更晚，开阔海面夏天存下热量，秋冬再放出来。",
+    "source_url": "https://pmel.noaa.gov/arctic-zone/essay_serreze.html",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -121,6 +139,12 @@
     75
    ],
    "function": "把回路往前推：没有东西拦着会怎样。",
+   "example": {
+    "film": "NOAA 北极专页，马克·塞雷兹《北极为什么对气候变化这么敏感，我们为什么要在意？》",
+    "what_happens": "第 5 段：「北极放大效应」已经出现并会增强，可能影响更南边的风暴路径、降水和寒潮。",
+    "source_url": "https://pmel.noaa.gov/arctic-zone/essay_serreze.html",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full",
@@ -149,6 +173,12 @@
     90
    ],
    "function": "让它慢下来的调节力量，或者说明缺少这样的力量。回答：会一直下去吗？",
+   "example": {
+    "film": "NOAA 北极专页，马克·塞雷兹《北极为什么对气候变化这么敏感，我们为什么要在意？》",
+    "what_happens": "第 4 段：冬天几乎没有日照，这个反馈那时无法直接起作用；稳定的大气让增温留在近地面。",
+    "source_url": "https://pmel.noaa.gov/arctic-zone/essay_serreze.html",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full"

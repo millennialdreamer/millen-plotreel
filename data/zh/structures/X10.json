@@ -41,6 +41,12 @@
     12
    ],
    "function": "一件普通东西和关于它的一个意外事实（价格、路程、经手人数）。留下：它是怎么来的？",
+   "example": {
+    "film": "伦纳德·里德《我，铅笔》（1958 年文章）",
+    "what_happens": "正文第 1–6 段：一支普通木铅笔自我介绍，说世上没有一个人会做它，请读者拿起来看：木头、漆、字、石墨、金属、橡皮。",
+    "source_url": "https://fee.org/resources/i-pencil/",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "close-up"
@@ -68,6 +74,12 @@
     25
    ],
    "function": "原料和它的产地。",
+   "example": {
+    "film": "伦纳德·里德《我，铅笔》（1958 年文章）",
+    "what_happens": "第 8 段：家谱从北加州和俄勒冈的一棵雪松开始，还有砍树要用的锯子、卡车和人。",
+    "source_url": "https://fee.org/resources/i-pencil/",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "wide"
@@ -95,6 +107,12 @@
     75
    ],
    "function": "每一站：一个地点、一次变化、一个数字（成本、时间或人数）。每站回答「然后呢？」并引出下一站。",
+   "example": {
+    "film": "伦纳德·里德《我，铅笔》（1958 年文章）",
+    "what_happens": "第 9–18 段：铁路运到圣莱安德罗的木材厂，切板、烘干、上色，横跨全国运到工厂开槽；锡兰的石墨、密西西比的黏土、含蓖麻油的漆、炭黑印字、黄铜箍、菜籽油做的橡皮。",
+    "source_url": "https://fee.org/resources/i-pencil/",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full",
@@ -123,6 +141,12 @@
     88
    ],
    "function": "算总账：经手多少人、多少地方、多少公里或多少步。这是全片的论点。",
+   "example": {
+    "film": "伦纳德·里德《我，铅笔》（1958 年文章）",
+    "what_happens": "第 19–21 段：几百万人参与了它的制造，每人只懂一小块，没有一个人是为了做铅笔而干活。",
+    "source_url": "https://fee.org/resources/i-pencil/",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full"

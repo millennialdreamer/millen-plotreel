@@ -36,6 +36,12 @@
     10
    ],
    "function": "一个和主题有关的惊人事实、问题或画面。留下：跟我有什么关系？",
+   "example": {
+    "film": "TED 演讲，杰米·奥利弗《教每个孩子认识食物》（2010）",
+    "what_happens": "0:00：这场演讲的 18 分钟里，会有四个美国人死于他们吃的东西。",
+    "source_url": "https://www.ted.com/talks/jamie_oliver_teach_every_child_about_food/transcript",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "close-up"
@@ -63,6 +69,12 @@
     35
    ],
    "function": "说明问题，并说明它落在观众身上：一个例子、一个数字、一句「这关乎你」。留下：那怎么办？",
+   "example": {
+    "film": "TED 演讲，杰米·奥利弗《教每个孩子认识食物》（2010）",
+    "what_happens": "1:05–13:52：孩子会比父母短命，饮食相关疾病是头号杀手；西弗吉尼亚亨廷顿的几户人家；快餐、超市和标签；认不出蔬菜的孩子；调味奶。",
+    "source_url": "https://www.ted.com/talks/jamie_oliver_teach_every_child_about_food/transcript",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "medium",
@@ -91,6 +103,12 @@
     65
    ],
    "function": "解决办法、它怎么起作用、为什么正好对上需要；回应最主要的疑虑。",
+   "example": {
+    "film": "TED 演讲，杰米·奥利弗《教每个孩子认识食物》（2010）",
+    "what_happens": "13:53–16:46：「这是可以预防的」：每家大超市配一个食物大使，快餐减糖减脂，诚实的标签，学校吃新鲜饭，每个孩子毕业时会做十道菜。",
+    "source_url": "https://www.ted.com/talks/jamie_oliver_teach_every_child_about_food/transcript",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -118,6 +136,12 @@
     85
    ],
    "function": "让观众想象用了办法之后（或不用的后果）的样子。要具体、有画面感。",
+   "example": {
+    "film": "TED 演讲，杰米·奥利弗《教每个孩子认识食物》（2010）",
+    "what_happens": "17:26–18:30：一个人教三个人做饭，这样传 25 轮就是全美国；亨廷顿的厨房一年已经教到全镇十分之一的人。对未来的描绘主要靠已经做到的成果。",
+    "source_url": "https://www.ted.com/talks/jamie_oliver_teach_every_child_about_food/transcript",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "medium",
@@ -146,6 +170,12 @@
     100
    ],
    "function": "一件现在就能做的具体事，以及怎么做。",
+   "example": {
+    "film": "TED 演讲，杰米·奥利弗《教每个孩子认识食物》（2010）",
+    "what_happens": "18:30–21:09：企业应该支持米歇尔·奥巴马，把钱给已经在做这件事的人；然后是他的心愿：一起建立一场长久的运动，教每个孩子认识食物。",
+    "source_url": "https://www.ted.com/talks/jamie_oliver_teach_every_child_about_food/transcript",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "close-up"

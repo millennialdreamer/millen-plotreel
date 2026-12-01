@@ -40,6 +40,12 @@
     12
    ],
    "function": "按流传的原样说出这个说法和出处。留下：是真的吗？",
+   "example": {
+    "film": "《发现》杂志 特里·明奇《维生素 C 真能治感冒吗？》（2023）",
+    "what_happens": "开头几段：每到感冒季维生素 C 补充剂就摆满货架，号称能对付感冒，但证据争了几十年。",
+    "source_url": "https://www.discovermagazine.com/health/is-vitamin-c-actually-an-effective-cold-remedy",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "close-up"
@@ -67,6 +73,12 @@
     28
    ],
    "function": "人们讲的故事：真实但最弱。说清为什么：没有对照、可能是巧合、记忆不可靠。",
+   "example": {
+    "film": "《发现》杂志 特里·明奇《维生素 C 真能治感冒吗？》（2023）",
+    "what_happens": "讲莱纳斯·鲍林那一节：这位化学家迷上维生素 C，据说每天吃到 18 克；某维 C 冲剂品牌的创始人说自己每天吃六克以上。",
+    "source_url": "https://www.discovermagazine.com/health/is-vitamin-c-actually-an-effective-cold-remedy",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "medium"
@@ -121,6 +133,12 @@
     70
    ],
    "function": "如果有随机或对照实验：结果站得住吗？",
+   "example": {
+    "film": "《发现》杂志 特里·明奇《维生素 C 真能治感冒吗？》（2023）",
+    "what_happens": "Cochrane 综述前一段：几十项临床试验都没能证明大剂量能让普通人少感冒。",
+    "source_url": "https://www.discovermagazine.com/health/is-vitamin-c-actually-an-effective-cold-remedy",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -148,6 +166,12 @@
     85
    ],
    "function": "把所有实验放在一起的系统综述怎么说；没有就直说这一级是空的。",
+   "example": {
+    "film": "《发现》杂志 特里·明奇《维生素 C 真能治感冒吗？》（2023）",
+    "what_happens": "2013 年 Cochrane 综述（29 项安慰剂对照试验）：普通人感冒次数不减少，高强度体力压力人群约减半，病程成人缩短约 8%、儿童约 14%；另有 2021 年哈佛牵头的一篇综述。",
+    "source_url": "https://www.discovermagazine.com/health/is-vitamin-c-actually-an-effective-cold-remedy",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -175,6 +199,12 @@
     100
    ],
    "function": "按爬到的最高一级给答案：属实、很可能、未证实或不实；以及对观众意味着什么。",
+   "example": {
+    "film": "《发现》杂志 特里·明奇《维生素 C 真能治感冒吗？》（2023）",
+    "what_happens": "结尾几段：研究局限很多；对普通人益处很小；真正有用的是不吸烟、多吃蔬果、运动、睡够。结论在开头附近也先给过一次。",
+    "source_url": "https://www.discovermagazine.com/health/is-vitamin-c-actually-an-effective-cold-remedy",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "medium-close"
@@ -208,12 +238,12 @@
   {
    "title": "Oxford Centre for Evidence-Based Medicine: OCEBM Levels of Evidence",
    "url": "https://www.cebm.ox.ac.uk/resources/levels-of-evidence/ocebm-levels-of-evidence",
-   "checked": false
+   "checked": true
   },
   {
    "title": "Oxford Centre for Evidence-Based Medicine: Explanation of the 2011 OCEBM Levels of Evidence",
    "url": "https://www.cebm.ox.ac.uk/resources/levels-of-evidence/explanation-of-the-2011-ocebm-levels-of-evidence",
-   "checked": false
+   "checked": true
   }
  ]
 }

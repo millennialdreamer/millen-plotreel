@@ -42,6 +42,12 @@
     15
    ],
    "function": "新闻里的一个人、一个场景或一个瞬间，把大问题缩成一个小样本。留下的问题：为什么看这个？",
+   "example": {
+    "film": "ProPublica/NPR 妮娜·马丁、蕾妮·蒙塔涅《什么都保护不了死于妊娠和分娩的黑人女性》（2017）",
+    "what_happens": "开头几段：亲友在亚特兰大的殡仪馆送别沙隆·欧文，她 36 岁，是美国疾控中心的流行病学家，产后三周去世。",
+    "source_url": "https://www.propublica.org/article/nothing-protects-black-women-from-dying-in-pregnancy-and-childbirth",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "medium-close",
@@ -70,6 +76,12 @@
     30
    ],
    "function": "一两句话挑明：这个个案是哪件大事的缩影，为什么现在跟观众有关。回答开头的问题；留下：为什么会这样？",
+   "example": {
+    "film": "ProPublica/NPR 妮娜·马丁、蕾妮·蒙塔涅《什么都保护不了死于妊娠和分娩的黑人女性》（2017）",
+    "what_happens": "葬礼场景之后那一段：她的死成了美国黑人女性孕产妇高死亡率的缩影；学历、保险和身边的支持都没能保住她。",
+    "source_url": "https://www.propublica.org/article/nothing-protects-black-women-from-dying-in-pregnancy-and-childbirth",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -97,6 +109,12 @@
     80
    ],
    "function": "数据、成因、其他声音。每一点回答上一个问题、再抛出一个更窄的问题；一般结论和具体例子交替出现。",
+   "example": {
+    "film": "ProPublica/NPR 妮娜·马丁、蕾妮·蒙塔涅《什么都保护不了死于妊娠和分娩的黑人女性》（2017）",
+    "what_happens": "紧接核心段之后：疾控中心数据（黑人母亲死亡率是白人母亲的三到四倍）、纽约市受过大学教育的黑人母亲的数据、专家说法，再讲成因和医疗中的偏见，中间穿插沙隆最后几周的经历。",
+    "source_url": "https://www.propublica.org/article/nothing-protects-black-women-from-dying-in-pregnancy-and-childbirth",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full",
@@ -125,6 +143,12 @@
     100
    ],
    "function": "回到开头那个人或场景，观众带着刚学到的东西重看一眼，留下一句能带走的结论。",
+   "example": {
+    "film": "ProPublica/NPR 妮娜·马丁、蕾妮·蒙塔涅《什么都保护不了死于妊娠和分娩的黑人女性》（2017）",
+    "what_happens": "最后一段：回到她的家人；11 个月大的女儿索蕾尔每天早上叫醒外婆陪她玩，外婆就起床。",
+    "source_url": "https://www.propublica.org/article/nothing-protects-black-women-from-dying-in-pregnancy-and-childbirth",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "medium-close",
@@ -159,7 +183,7 @@
   {
    "title": "Poynter: The Nut Graf, Part I (2003)",
    "url": "https://www.poynter.org/archive/2003/the-nut-graf-part-i/",
-   "checked": false
+   "checked": true
   },
   {
    "title": "NPR Training: Nut graf and lead duos that point readers in the right direction (2025)",

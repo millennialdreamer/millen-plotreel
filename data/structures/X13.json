@@ -40,6 +40,12 @@
     12
    ],
    "function": "The claim exactly as it circulates, with where it comes from. Opens: is it true?",
+   "example": {
+    "film": "Discover, Tree Meinch: Is Vitamin C Actually an Effective Cold Remedy? (2023)",
+    "what_happens": "Opening paras: every cold season vitamin C supplements fill the shelves, with supposed powers against colds, though the evidence has been debated for decades.",
+    "source_url": "https://www.discovermagazine.com/health/is-vitamin-c-actually-an-effective-cold-remedy",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "close-up"
@@ -67,6 +73,12 @@
     28
    ],
    "function": "The stories people tell: real but weakest. Say why: no comparison, chance, memory.",
+   "example": {
+    "film": "Discover, Tree Meinch: Is Vitamin C Actually an Effective Cold Remedy? (2023)",
+    "what_happens": "Section on Linus Pauling: the chemist became obsessed with vitamin C and reportedly took up to 18 g a day; the founder of a vitamin C drink brand says he takes six-plus grams daily.",
+    "source_url": "https://www.discovermagazine.com/health/is-vitamin-c-actually-an-effective-cold-remedy",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "medium"
@@ -121,6 +133,12 @@
     70
    ],
    "function": "Randomised or controlled tests, if any: do they hold up?",
+   "example": {
+    "film": "Discover, Tree Meinch: Is Vitamin C Actually an Effective Cold Remedy? (2023)",
+    "what_happens": "Paragraph before the Cochrane review: dozens of clinical trials have failed to show that high doses prevent colds in the average person.",
+    "source_url": "https://www.discovermagazine.com/health/is-vitamin-c-actually-an-effective-cold-remedy",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -148,6 +166,12 @@
     85
    ],
    "function": "What systematic reviews say when all the trials are put together; or say plainly that this rung is missing.",
+   "example": {
+    "film": "Discover, Tree Meinch: Is Vitamin C Actually an Effective Cold Remedy? (2023)",
+    "what_happens": "Cochrane 2013 (29 placebo-controlled trials): no fewer colds in the general population, about half the colds in people under heavy physical stress, colds about 8% shorter in adults and 14% in children; plus a 2021 Harvard-led review.",
+    "source_url": "https://www.discovermagazine.com/health/is-vitamin-c-actually-an-effective-cold-remedy",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -175,6 +199,12 @@
     100
    ],
    "function": "The answer sized to the highest rung reached: true, likely, unproven or false; and what that means for the viewer.",
+   "example": {
+    "film": "Discover, Tree Meinch: Is Vitamin C Actually an Effective Cold Remedy? (2023)",
+    "what_happens": "Closing paras: research has many limits; little benefit for the average person; what does help is not smoking, eating fruit and vegetables, exercise and sleep. The verdict is also previewed near the top.",
+    "source_url": "https://www.discovermagazine.com/health/is-vitamin-c-actually-an-effective-cold-remedy",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "medium-close"
@@ -208,12 +238,12 @@
   {
    "title": "Oxford Centre for Evidence-Based Medicine: OCEBM Levels of Evidence",
    "url": "https://www.cebm.ox.ac.uk/resources/levels-of-evidence/ocebm-levels-of-evidence",
-   "checked": false
+   "checked": true
   },
   {
    "title": "Oxford Centre for Evidence-Based Medicine: Explanation of the 2011 OCEBM Levels of Evidence",
    "url": "https://www.cebm.ox.ac.uk/resources/levels-of-evidence/explanation-of-the-2011-ocebm-levels-of-evidence",
-   "checked": false
+   "checked": true
   }
  ]
 }

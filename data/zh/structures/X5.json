@@ -7,7 +7,7 @@
  ],
  "kind": "skeleton",
  "summary": "开头摆出一件常识解释不了的事，排除显而易见的答案，给出线索，再揭晓谜底，并说明这个答案还能解释什么。",
- "originator": "罗伯特·西奥迪尼（Robert B. Cialdini）把社会心理学当悬案来教和写（《Journal of Social and Clinical Psychology》2005 年文章；他的教材每章以一个谜开头）；奇普·希思与丹·希思《让创意更有黏性》（Made to Stick，2007）推广给了传播者；这里的节拍顺序是人工归纳的",
+ "originator": "罗伯特·西奥迪尼（Robert B. Cialdini）把社会心理学当悬案来教和写（《Journal of Social and Clinical Psychology》2005 年文章；他的教材每章以一个谜开头）；奇普·希思与丹·希思《让创意更有黏性》（Made to Stick，2007）推广给了传播者。六个节拍对应二手来源转引的那篇 2005 年文章里的六步（提出谜题、加深谜题、用证据排除其他解释、给出线索、解开谜题、引出对所研究现象的含义）；原文本身没能打开",
  "drivers": [
   "surprise",
   "desire"
@@ -42,6 +42,12 @@
     15
    ],
    "function": "一件真实、可查、常识解释不了的事，并承诺看完就能自己解开。留下：为什么？",
+   "example": {
+    "film": "《科学美国人》菲尔·普莱特《夜空为什么是黑的？要谢大爆炸》（2024）",
+    "what_happens": "开头几段：一个简单问题却有深刻的答案：夜空为什么是黑的？",
+    "source_url": "https://www.scientificamerican.com/article/why-is-the-night-sky-dark-olbers/",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "close-up"
@@ -69,6 +75,12 @@
     30
    ],
    "function": "说明它比看上去还怪：本该适用的显然解释，被事实否定了。",
+   "example": {
+    "film": "《科学美国人》菲尔·普莱特《夜空为什么是黑的？要谢大爆炸》（2024）",
+    "what_happens": "前半到中段：显而易见的答案（星星不够多）是错的；如果宇宙无限、不变、星星均匀分布，每一层星壳都一样亮，任何方向都会落在一颗星上，天空应该一片通明。",
+    "source_url": "https://www.scientificamerican.com/article/why-is-the-night-sky-dark-olbers/",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "medium",
@@ -97,6 +109,12 @@
     55
    ],
    "function": "把观众最可能想到的一两个解释拿出来，用证据说明各自为何不成立。每排除一个，问题就收窄一点。",
+   "example": {
+    "film": "《科学美国人》菲尔·普莱特《夜空为什么是黑的？要谢大爆炸》（2024）",
+    "what_happens": "中段：说尘埃和气体云挡住了光也不行，因为它们吸收光后会被加热，自己也发光。",
+    "source_url": "https://www.scientificamerican.com/article/why-is-the-night-sky-dark-olbers/",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full",
@@ -125,6 +143,12 @@
     75
    ],
    "function": "解谜需要的概念、机制或数据，紧挨在揭晓之前给，让观众差一点就能自己解开。",
+   "example": {
+    "film": "《科学美国人》菲尔·普莱特《夜空为什么是黑的？要谢大爆炸》（2024）",
+    "what_happens": "讲爱伦·坡和开尔文的几段：1848 年爱伦·坡提出宇宙有限、远处的光还没到达我们；后来开尔文算出了数学。",
+    "source_url": "https://www.scientificamerican.com/article/why-is-the-night-sky-dark-olbers/",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -152,6 +176,12 @@
     90
    ],
    "function": "直白给出答案，并拿回开头的谜核对一遍。",
+   "example": {
+    "film": "《科学美国人》菲尔·普莱特《夜空为什么是黑的？要谢大爆炸》（2024）",
+    "what_happens": "接近结尾：宇宙有开端且在膨胀，足够远的光还没传到我们这里；作者补充说光是膨胀本身也会让天空变暗。",
+    "source_url": "https://www.scientificamerican.com/article/why-is-the-night-sky-dark-olbers/",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "medium",
@@ -180,6 +210,12 @@
     100
    ],
    "function": "这个答案还能解释的另一件事，最好落到观众身边或回到当下的新闻。",
+   "example": {
+    "film": "《科学美国人》菲尔·普莱特《夜空为什么是黑的？要谢大爆炸》（2024）",
+    "what_happens": "最后几段：138 亿年的宇宙年龄、红移和恒星燃尽，也意味着夜空会越来越黑；以开尔文「悖论会随着理解加深而消失」收尾。",
+    "source_url": "https://www.scientificamerican.com/article/why-is-the-night-sky-dark-olbers/",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "medium"
@@ -216,7 +252,14 @@
    "checked": true
   },
   {
-   "title": "罗伯特·西奥迪尼《What's the best secret device for engaging student interest? The answer is in the title》，《Journal of Social and Clinical Psychology》24(1)，2005，第 22–29 页"
+   "title": "罗伯特·西奥迪尼《What's the best secret device for engaging student interest? The answer is in the title》，《Journal of Social and Clinical Psychology》24(1)，2005，第 22–29 页",
+   "url": "https://doi.org/10.1521/jscp.24.1.22.59166",
+   "checked": false
+  },
+  {
+   "title": "Anecdote（2008）《我们为什么要在意悬疑故事》，列出西奥迪尼 2005 年文章里的六步",
+   "url": "https://www.anecdote.com/2008/04/why-should-we-care-about-mystery-stories/",
+   "checked": true
   },
   {
    "title": "Stanford GSB: Made to Stick: Why Some Ideas Survive and Others Die (Chip Heath and Dan Heath, 2007)",
