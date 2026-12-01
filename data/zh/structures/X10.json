@@ -1,0 +1,199 @@
+{
+ "id": "X10",
+ "name": "跟着一件东西走",
+ "aliases": [
+  "物的传记",
+  "供应链之旅"
+ ],
+ "kind": "skeleton",
+ "summary": "拿一件日常物品，从源头一站一站跟到观众手里，让看不见的系统变成一条谁都跟得上的路线。",
+ "originator": "伦纳德·里德（Leonard E. Read）的文章《我，铅笔》（I, Pencil，1958）定下了这个写法；美国国家公共电台 Planet Money 的「做一件 T 恤」项目（2013）是常被引用的广播加视频实例；没有固定节拍模板",
+ "drivers": [
+  "motif",
+  "desire"
+ ],
+ "length_range_seconds": [
+  30,
+  1200
+ ],
+ "type_tags": [
+  "voiceover",
+  "documentary"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "经济或贸易解读",
+  "制造过程",
+  "价格或供应类新闻"
+ ],
+ "not_for": "没有可追踪的实物的题目；抽象的「东西」没有路线可走。",
+ "must_keep": [
+  "手里这件东西"
+ ],
+ "rhythm_trend": "even",
+ "first_shot_max_seconds": 3,
+ "beats_source": "据出处人工归纳；位置是经验值",
+ "beats": [
+  {
+   "name": "手里这件东西",
+   "position": [
+    0,
+    12
+   ],
+   "function": "一件普通东西和关于它的一个意外事实（价格、路程、经手人数）。留下：它是怎么来的？",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "拿起它的声音",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "特写这件东西，它是全片的视觉主线。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "起点",
+   "position": [
+    12,
+    25
+   ],
+   "function": "原料和它的产地。",
+   "craft": {
+    "shot_size": [
+     "wide"
+    ],
+    "camera": "pull-out",
+    "cut_in": "match-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "产地的声音",
+    "ai_failure": "生成的地点千篇一律，还可能歪曲真实国家",
+    "ai_workaround": "用带移动点的地图，或用真实素材",
+    "why": "从成品匹配剪到原料。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "沿途几站",
+   "position": [
+    25,
+    75
+   ],
+   "function": "每一站：一个地点、一次变化、一个数字（成本、时间或人数）。每站回答「然后呢？」并引出下一站。",
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
+    ],
+    "camera": "track",
+    "cut_in": "match-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "每站一个路线提示音",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "各站里东西保持在画面同一位置，视线一路跟着。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "看不见的总账",
+   "position": [
+    75,
+    88
+   ],
+   "function": "算总账：经手多少人、多少地方、多少公里或多少步。这是全片的论点。",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "pull-out",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     4
+    ],
+    "pause": false,
+    "sfx": "计数声",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "拉开到一张地图上的整条路线，总数往上跳。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "回到手里",
+   "position": [
+    88,
+    100
+   ],
+   "function": "又是那件东西，这次它带着整条路线；一句结论或接回当下的新闻。",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "再次拿起的声音",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "和开头镜头匹配。",
+    "basis": "经验"
+   }
+  }
+ ],
+ "how_to_compress": "60 秒：东西和意外事实、起点、三站各一个数字、总账、回到手里。30 秒：东西、起点、最出人意料的一站、总账。各站之间东西不能丢。",
+ "common_mistakes": [
+  "东西丢了，各站变成行业泛讲",
+  "站太多却没有数字",
+  "没有总账，旅程成不了论点"
+ ],
+ "ai_video_notes": "生成的真实国家和工人画面可能失真；优先用地图、真实素材，或画风统一的物品插画。",
+ "related": "D8 母题变奏也重复一个元素；C8 串珠式用一条线串起段落。X9 十倍缩放是穿过尺度而不是地点。",
+ "sources": [
+  {
+   "title": "FEE: I, Pencil (Leonard E. Read, 1958)",
+   "url": "https://fee.org/resources/i-pencil/",
+   "checked": true
+  },
+  {
+   "title": "NPR: Planet Money Explores The Economics Of T-Shirts (2013)",
+   "url": "https://www.npr.org/2013/12/02/248151300/planet-money-explores-the-economics-of-t-shirts",
+   "checked": true
+  },
+  {
+   "title": "NPR: Planet Money Makes A T-Shirt (interactive)",
+   "url": "https://apps.npr.org/tshirt/",
+   "checked": true
+  }
+ ]
+}

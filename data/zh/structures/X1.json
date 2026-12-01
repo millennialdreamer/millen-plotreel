@@ -1,0 +1,194 @@
+{
+ "id": "X1",
+ "name": "倒金字塔",
+ "aliases": [
+  "要事先说",
+  "导语先行"
+ ],
+ "kind": "skeleton",
+ "summary": "第一句就把新闻说完，之后按重要程度递减补细节，从结尾往前删到哪里都还成立。",
+ "originator": "19 世纪后期以来新闻编辑部的通行写法，常认为与电报有关；没有单一作者，也不是固定节拍模板",
+ "drivers": [
+  "desire"
+ ],
+ "length_range_seconds": [
+  15,
+  180
+ ],
+ "type_tags": [
+  "voiceover",
+  "documentary"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "新闻快讯",
+  "事实更新",
+  "突发事件解读"
+ ],
+ "not_for": "靠揭晓或悬念取胜的片子：先给答案就把底牌花掉了。做「新闻—分析—结论」时它只管前半段，分析部分要接 X2 或 X3。",
+ "must_keep": [
+  "导语"
+ ],
+ "rhythm_trend": "lengthening",
+ "first_shot_max_seconds": 3,
+ "beats_source": "据出处人工归纳；位置是经验值",
+ "beats": [
+  {
+   "name": "导语",
+   "position": [
+    0,
+    20
+   ],
+   "function": "一两句话说清：发生了什么、涉及谁、何时何地、为什么现在重要。观众看到这里就走也拿到了新闻。留下的问题：有多大？可靠吗？",
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "短新闻提示音",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "标题事实以字卡上屏，和旁白同时到，眼睛耳朵先收到同一件事。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "关键数字或来源",
+   "position": [
+    20,
+    45
+   ],
+   "function": "给导语撑腰的那一个数字或来源，交代规模。回答：多大、谁说的？留下：怎么走到这一步的？",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "数字跳动声",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "一镜一个数字，慢推，让规模被看到而不只是被听到。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "背景",
+   "position": [
+    45,
+    70
+   ],
+   "function": "之前发生过什么、这件事属于哪股趋势。回答：怎么走到这一步？留下：当事人怎么说？",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "pull-out",
+    "cut_in": "dissolve",
+    "music": "bed",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "轻扫声",
+    "ai_failure": "地图和时间轴变形、地名标错",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "拉出到时间轴或地图，让单一事件落进更大的图景。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "当事人或专家一句话",
+   "position": [
+    70,
+    88
+   ],
+   "function": "当事人或专家的一句话，让事实落到人身上。",
+   "craft": {
+    "shot_size": [
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "环境底噪",
+    "ai_failure": "生成的人脸会被当成真有其人说了这话",
+    "ai_workaround": "用真实素材、注明来源的照片或纯文字引语卡",
+    "why": "引语的声音或字卡先进，画面再跟上并停住。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "接下来看什么",
+   "position": [
+    88,
+    100
+   ],
+   "function": "最次要的细节，时间不够先删它；视频里用「接下来会怎样」收尾，免得戛然而止。",
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "无",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "屏上给一个日期或下一步，结尾有个抓手。",
+    "basis": "经验"
+   }
+  }
+ ],
+ "how_to_compress": "60 秒：导语、一个关键数字、一句背景、一句引语或「接下来看什么」。30 秒：导语、一个关键数字、一句后续。从下往上删，导语绝不能删。",
+ "common_mistakes": [
+  "先铺氛围，把新闻埋在后面",
+  "导语里塞三个数字",
+  "结尾停在最次要的细节上、没有收尾句，视频像断了"
+ ],
+ "ai_video_notes": "真实事件的生成画面容易被当成现场素材。真素材保持原样，示意图要标注，事实、地图、数字用代码动画画。",
+ "related": "和 F1 悬念—加码—翻转相反，F1 把结果往后藏。X3 SCQA、X2 华尔街日报体补上它缺的分析；F7 ABT 把同一条新闻压成一条因果线。",
+ "sources": [
+  {
+   "title": "Purdue OWL: The Inverted Pyramid",
+   "url": "https://owl.purdue.edu/owl/subject_specific_writing/journalism_and_journalistic_writing/the_inverted_pyramid.html",
+   "checked": true
+  },
+  {
+   "title": "Nielsen Norman Group: Inverted Pyramid: Writing for Comprehension",
+   "url": "https://www.nngroup.com/articles/inverted-pyramid/",
+   "checked": true
+  }
+ ]
+}

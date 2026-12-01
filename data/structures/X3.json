@@ -1,0 +1,199 @@
+{
+ "id": "X3",
+ "name": "Situation–Complication–Question–Answer (SCQA)",
+ "aliases": [
+  "SCQA",
+  "Minto introduction"
+ ],
+ "kind": "skeleton",
+ "summary": "Start from what the audience already accepts, add the change that disturbs it, voice the question that change raises, then give the answer and its supporting points.",
+ "originator": "Barbara Minto, The Pyramid Principle (first published 1987), developed from her work at McKinsey; the support part follows her answer-first pyramid",
+ "drivers": [
+  "conflict",
+  "desire"
+ ],
+ "length_range_seconds": [
+  20,
+  300
+ ],
+ "type_tags": [
+  "voiceover"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "news analysis",
+  "business or policy explainer",
+  "answer to a viewer's question"
+ ],
+ "not_for": "Topics where the audience shares no starting situation, or stories that need suspense rather than a clear answer.",
+ "must_keep": [
+  "Complication",
+  "Answer"
+ ],
+ "rhythm_trend": "even",
+ "first_shot_max_seconds": 3,
+ "beats_source": "Compiled by hand from the sources; positions are rules of thumb",
+ "beats": [
+  {
+   "name": "Situation",
+   "position": [
+    0,
+    15
+   ],
+   "function": "A fact the audience already knows or accepts; no news yet. Opens: so what has changed?",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "ambient bed",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "A calm, familiar picture sets the baseline the change will break.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Complication",
+   "position": [
+    15,
+    35
+   ],
+   "function": "The change, the news, or the problem that disturbs the situation. Should be specific enough to raise exactly one question.",
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "short hit",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Cut closer and drop the music the moment the baseline breaks.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Question",
+   "position": [
+    35,
+    45
+   ],
+   "function": "Say out loud the question the viewer now has (what should we do / why did this happen / what does it mean). One sentence.",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "none",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.5,
+     2.5
+    ],
+    "pause": true,
+    "sfx": "silence",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "The question alone on screen, in silence, is the hinge of the piece.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Answer",
+   "position": [
+    45,
+    60
+   ],
+   "function": "The answer in one sentence, before any proof.",
+   "craft": {
+    "shot_size": [
+     "medium",
+     "full"
+    ],
+    "camera": "pull-out",
+    "cut_in": "hard-cut",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "music returns",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Pull out to reveal the answer as a single line or diagram.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Supporting Points",
+   "position": [
+    60,
+    100
+   ],
+   "function": "Two or three reasons or facts, each a summary of the evidence under it, in a clear order (time, structure, or importance); close by restating the answer.",
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "tick per point",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Number the points on screen so the viewer knows how many are coming and when it ends.",
+    "basis": "rule of thumb"
+   }
+  }
+ ],
+ "how_to_compress": "60 s: one sentence each for situation, complication and question, the answer, two supporting points. 30 s: Minto's answer-first order: answer, the complication that makes it matter, one supporting point. Never cut the complication.",
+ "common_mistakes": [
+  "A situation the audience does not actually share, so the complication has nothing to break",
+  "A complication that raises several questions at once",
+  "Supporting points that overlap or are not of the same kind"
+ ],
+ "ai_video_notes": "Not specific: it is a script order. Keep the question and the answer as on-screen text drawn in code animation.",
+ "related": "F7 ABT has the same opening shape (And = situation, But = complication, Therefore ≈ answer) but does not voice the question or build supporting points. X1 Inverted Pyramid puts the news first; this puts the reader's question first.",
+ "sources": [
+  {
+   "title": "Barbara Minto: The Pyramid Principle (official site)",
+   "url": "https://www.barbaraminto.com/",
+   "checked": true
+  },
+  {
+   "title": "Monash University: Business paper using the Minto approach",
+   "url": "https://www.monash.edu/student-academic-success/excel-at-writing/how-to-write/business-paper-using-the-minto-approach",
+   "checked": false
+  },
+  {
+   "title": "Barbara Minto, The Pyramid Principle: Logic in Writing and Thinking (3rd ed., FT Prentice Hall), chapter on the introduction"
+  }
+ ]
+}

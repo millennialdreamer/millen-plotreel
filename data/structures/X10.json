@@ -1,0 +1,199 @@
+{
+ "id": "X10",
+ "name": "Follow the Object",
+ "aliases": [
+  "Object biography",
+  "Supply-chain journey"
+ ],
+ "kind": "skeleton",
+ "summary": "Take one everyday object and follow it from origin to the viewer's hands, one stop at a time, so a system nobody sees becomes a route anyone can follow.",
+ "originator": "Leonard E. Read's essay I, Pencil (1958) set the form; NPR Planet Money's T-shirt project (2013) is a widely cited radio-and-video example; no fixed beat template",
+ "drivers": [
+  "motif",
+  "desire"
+ ],
+ "length_range_seconds": [
+  30,
+  1200
+ ],
+ "type_tags": [
+  "voiceover",
+  "documentary"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "economy or trade explainer",
+  "how-it's-made",
+  "news about prices or supply"
+ ],
+ "not_for": "Topics with no physical or traceable thing to follow; an abstract 'object' loses the route.",
+ "must_keep": [
+  "The Object in Hand"
+ ],
+ "rhythm_trend": "even",
+ "first_shot_max_seconds": 3,
+ "beats_source": "Compiled by hand from the sources; positions are rules of thumb",
+ "beats": [
+  {
+   "name": "The Object in Hand",
+   "position": [
+    0,
+    12
+   ],
+   "function": "An ordinary object and one surprising fact about it (price, distance, number of hands). Opens: how did it get here?",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "handling sound",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Close on the object; it will be the visual thread of the whole piece.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Where It Starts",
+   "position": [
+    12,
+    25
+   ],
+   "function": "The raw material and the place it comes from.",
+   "craft": {
+    "shot_size": [
+     "wide"
+    ],
+    "camera": "pull-out",
+    "cut_in": "match-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "place sound",
+    "ai_failure": "Generated places look generic and can misrepresent a real country",
+    "ai_workaround": "Use a map with a moving dot, or real footage",
+    "why": "Match-cut from the object to its raw material.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Stops Along the Way",
+   "position": [
+    25,
+    75
+   ],
+   "function": "Each stop: one place, one transformation, one number (cost, time or people). Each stop answers 'then what?' and opens the next.",
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
+    ],
+    "camera": "track",
+    "cut_in": "match-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "a route tick per stop",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Keep the object in the same screen position across stops so the eye follows it.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "The Hidden Count",
+   "position": [
+    75,
+    88
+   ],
+   "function": "Add it up: how many people, places, kilometres or steps it took. This is the point of the piece.",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "pull-out",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     4
+    ],
+    "pause": false,
+    "sfx": "counter",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Pull out to the whole route on one map; the total counts up.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Back in Hand",
+   "position": [
+    88,
+    100
+   ],
+   "function": "The same object again, now carrying the route; one takeaway or link to today's news.",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "handling sound again",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Match the opening shot.",
+    "basis": "rule of thumb"
+   }
+  }
+ ],
+ "how_to_compress": "60 s: the object and its surprising fact, origin, three stops with one number each, the total, back in hand. 30 s: object, origin, the single most surprising stop, the total. Never lose the object between stops.",
+ "common_mistakes": [
+  "Losing the object: stops become a general lecture on the industry",
+  "Too many stops with no numbers",
+  "No total, so the journey never becomes an argument"
+ ],
+ "ai_video_notes": "Generated pictures of real countries and workers can misrepresent them; prefer maps, real footage, or a consistent drawn object.",
+ "related": "D8 Motif and Variation also repeats one element; C8 Bead-String links episodes by a thread. X9 Powers of Ten travels through scales instead of places.",
+ "sources": [
+  {
+   "title": "FEE: I, Pencil (Leonard E. Read, 1958)",
+   "url": "https://fee.org/resources/i-pencil/",
+   "checked": true
+  },
+  {
+   "title": "NPR: Planet Money Explores The Economics Of T-Shirts (2013)",
+   "url": "https://www.npr.org/2013/12/02/248151300/planet-money-explores-the-economics-of-t-shirts",
+   "checked": true
+  },
+  {
+   "title": "NPR: Planet Money Makes A T-Shirt (interactive)",
+   "url": "https://apps.npr.org/tshirt/",
+   "checked": true
+  }
+ ]
+}

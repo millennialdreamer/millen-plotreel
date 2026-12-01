@@ -1,0 +1,194 @@
+{
+ "id": "X1",
+ "name": "Inverted Pyramid",
+ "aliases": [
+  "Most important first",
+  "Summary lead"
+ ],
+ "kind": "skeleton",
+ "summary": "Say the news in the first sentence, then add details in falling order of importance, so the piece can be cut from the end at any point.",
+ "originator": "Common newsroom practice since the late 19th century, usually linked to the telegraph; no single author and not a fixed beat template",
+ "drivers": [
+  "desire"
+ ],
+ "length_range_seconds": [
+  15,
+  180
+ ],
+ "type_tags": [
+  "voiceover",
+  "documentary"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "news brief",
+  "fact update",
+  "breaking-news explainer"
+ ],
+ "not_for": "Pieces whose value is a reveal or suspense: giving the answer first spends it. For a news, analysis, takeaway film it only covers the first half; pair it with X2 or X3 for the analysis.",
+ "must_keep": [
+  "Lead"
+ ],
+ "rhythm_trend": "lengthening",
+ "first_shot_max_seconds": 3,
+ "beats_source": "Compiled by hand from the sources; positions are rules of thumb",
+ "beats": [
+  {
+   "name": "Lead",
+   "position": [
+    0,
+    20
+   ],
+   "function": "In one or two sentences: what happened, to whom, when, where, and why it matters now. A viewer who stops here still has the news. Opens: how big is it, and is it true?",
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "short news sting",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "The headline fact lands on screen as a title card while the voice says it, so eye and ear get the same thing first.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Key Number or Source",
+   "position": [
+    20,
+    45
+   ],
+   "function": "The one figure or source that makes the lead credible and gives it scale. Answers: how big, says who? Opens: how did it come to this?",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "counter tick",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "One number per shot, pushed in, so the scale is felt and not just heard.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Context",
+   "position": [
+    45,
+    70
+   ],
+   "function": "What came before and what trend this fits into. Answers: how did it come to this? Opens: what do the people involved say?",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "pull-out",
+    "cut_in": "dissolve",
+    "music": "bed",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "soft whoosh",
+    "ai_failure": "Maps and timelines drift and mislabel places",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Pull out to a timeline or map so the single event sits inside a larger picture.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Voice or Quote",
+   "position": [
+    70,
+    88
+   ],
+   "function": "One line from someone involved or an expert, so the fact has a human stake.",
+   "craft": {
+    "shot_size": [
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "sound-leads",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "room tone",
+    "ai_failure": "A generated face reads as a real person who said it",
+    "ai_workaround": "Use real footage, a photo with credit, or a plain quote card",
+    "why": "Let the quoted voice or quote card come in before the picture, then hold.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "What to Watch Next",
+   "position": [
+    88,
+    100
+   ],
+   "function": "The least essential detail, cut first when time is short; in video, close on what happens next so the piece does not just stop.",
+   "craft": {
+    "shot_size": [
+     "full",
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "none",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "A date or next step on screen gives the ending a handle.",
+    "basis": "rule of thumb"
+   }
+  }
+ ],
+ "how_to_compress": "60 s: lead, one key number, one line of context, one quote or what to watch. 30 s: lead, one key number, one line on what happens next. Cut from the bottom up; never cut the lead.",
+ "common_mistakes": [
+  "Opening with scene-setting and burying the news",
+  "Packing three numbers into the lead",
+  "Ending on the least important detail with no closing line, so the video just stops"
+ ],
+ "ai_video_notes": "Generated pictures of a real event can be taken as footage of it. Keep real footage real, label illustrations, and draw facts, maps and numbers in code animation.",
+ "related": "The opposite of F1 Hook–Escalation–Twist, which holds the payoff back. X3 SCQA and X2 the WSJ formula add the analysis this lacks; F7 ABT compresses the same news into one causal line.",
+ "sources": [
+  {
+   "title": "Purdue OWL: The Inverted Pyramid",
+   "url": "https://owl.purdue.edu/owl/subject_specific_writing/journalism_and_journalistic_writing/the_inverted_pyramid.html",
+   "checked": true
+  },
+  {
+   "title": "Nielsen Norman Group: Inverted Pyramid: Writing for Comprehension",
+   "url": "https://www.nngroup.com/articles/inverted-pyramid/",
+   "checked": true
+  }
+ ]
+}

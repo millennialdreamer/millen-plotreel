@@ -1,0 +1,194 @@
+{
+ "id": "X12",
+ "name": "Controlled Comparison",
+ "aliases": [
+  "Method of difference",
+  "Two cases, one difference"
+ ],
+ "kind": "skeleton",
+ "summary": "Put two cases side by side that are alike in almost everything, point to the one thing that differs, show the different outcomes, and argue that difference is the cause, then check the other differences.",
+ "originator": "John Stuart Mill's method of difference, A System of Logic (1843), Book III, chapter VIII; its use as an explainer structure (two countries, two cities, two products) is a practitioner pattern",
+ "drivers": [
+  "conflict",
+  "desire"
+ ],
+ "length_range_seconds": [
+  30,
+  600
+ ],
+ "type_tags": [
+  "voiceover",
+  "documentary"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "policy comparison",
+  "why-here-not-there news",
+  "product or design comparison"
+ ],
+ "not_for": "Cases that differ in many ways at once; a single-difference story there is false precision.",
+ "must_keep": [
+  "The One Difference"
+ ],
+ "rhythm_trend": "even",
+ "first_shot_max_seconds": 3,
+ "beats_source": "Compiled by hand from the sources; positions are rules of thumb",
+ "beats": [
+  {
+   "name": "Two Cases",
+   "position": [
+    0,
+    20
+   ],
+   "function": "Two cases shown as twins: same size, same starting point, same conditions. Opens: so why did they end up so different?",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "ambient",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "A split screen held for the whole piece: left and right never swap.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Different Outcomes",
+   "position": [
+    20,
+    35
+   ],
+   "function": "The gap in outcomes, with one number each.",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "hit",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "The two numbers side by side, music out.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "The One Difference",
+   "position": [
+    35,
+    60
+   ],
+   "function": "The single factor that differs between them, and how it works.",
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     4
+    ],
+    "pause": false,
+    "sfx": "highlight sweep",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Highlight the one differing element on both halves of the split screen.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Ruling Out the Rest",
+   "position": [
+    60,
+    85
+   ],
+   "function": "Name the other differences a sceptic would raise and show why they do not explain the gap.",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "tick per item",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Tick each alternative off a short list.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "What It Shows",
+   "position": [
+    85,
+    100
+   ],
+   "function": "The claim, sized to the evidence: two cases suggest, they do not prove.",
+   "craft": {
+    "shot_size": [
+     "medium"
+    ],
+    "camera": "pull-out",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "none",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Pull out from the split screen to the wider world the claim applies to.",
+    "basis": "rule of thumb"
+   }
+  }
+ ],
+ "how_to_compress": "60 s: the twins, outcomes, the difference, the strongest alternative ruled out, a sized claim. 30 s: twins, outcomes, the difference, one line of caveat. Never drop the caveat.",
+ "common_mistakes": [
+  "Cases that are not actually alike",
+  "Cherry-picking the one pair that fits",
+  "Claiming proof from two cases"
+ ],
+ "ai_video_notes": "Not specific; a fixed split screen in code animation keeps left and right consistent.",
+ "related": "F13 Before and After compares one case at two times; this compares two cases at the same time. D3 Multi-Strand intercuts storylines without isolating a cause.",
+ "sources": [
+  {
+   "title": "Mill's Methods, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mill%27s_methods",
+   "checked": true
+  },
+  {
+   "title": "John Stuart Mill, A System of Logic, Ratiocinative and Inductive (Project Gutenberg), Book III, chapter VIII: Of the Four Methods of Experimental Inquiry",
+   "url": "https://www.gutenberg.org/ebooks/27942",
+   "checked": false
+  }
+ ]
+}

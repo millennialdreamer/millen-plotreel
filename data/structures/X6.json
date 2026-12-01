@@ -1,0 +1,200 @@
+{
+ "id": "X6",
+ "name": "Misconception First",
+ "aliases": [
+  "Refutation explainer",
+  "You think X, actually Y"
+ ],
+ "kind": "skeleton",
+ "summary": "State what most people believe, let it fail a test in front of the viewer, explain why intuition goes wrong, then give the correct idea and re-run the test.",
+ "originator": "Derek Muller's PhD research (University of Sydney, 2008), which found that science videos presenting and then refuting common misconceptions taught better than clear expository ones; he later built Veritasium on it. Beat order compiled by hand",
+ "drivers": [
+  "surprise",
+  "conflict"
+ ],
+ "length_range_seconds": [
+  30,
+  900
+ ],
+ "type_tags": [
+  "voiceover"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "science explainer",
+  "myth-busting",
+  "counter-intuitive news"
+ ],
+ "not_for": "Topics with no widespread wrong belief; inventing one to knock down is a straw man. Also avoid repeating a harmful myth more vividly than its correction.",
+ "must_keep": [
+  "The Common Idea",
+  "The Test"
+ ],
+ "rhythm_trend": "even",
+ "first_shot_max_seconds": 3,
+ "beats_source": "Compiled by hand from the sources; positions are rules of thumb",
+ "beats": [
+  {
+   "name": "The Common Idea",
+   "position": [
+    0,
+    15
+   ],
+   "function": "State the wrong but natural belief fairly, and ask the viewer to commit: what do you think will happen? Opens: am I right?",
+   "craft": {
+    "shot_size": [
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": true,
+    "sfx": "soft tick",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Put the question and two or three options on screen, then a short pause to let the viewer choose.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "The Test",
+   "position": [
+    15,
+    35
+   ],
+   "function": "A demonstration, experiment or fact where the common idea predicts wrongly. Opens: why was I wrong?",
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "the result's own sound",
+    "ai_failure": "A generated demonstration can fake the physics",
+    "ai_workaround": "Film or simulate the real thing; label a simulation as one",
+    "why": "Let the result play out in real time; stop the music on the surprise.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Why Intuition Fails",
+   "position": [
+    35,
+    55
+   ],
+   "function": "Name the reasonable-sounding step where the common idea goes wrong.",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     4
+    ],
+    "pause": false,
+    "sfx": "none",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Highlight the faulty step in the viewer's own chain of reasoning.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "The Correct Idea",
+   "position": [
+    55,
+    80
+   ],
+   "function": "The correct model, in one sentence and one picture.",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "rising tone",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Draw the correct model over the same diagram so the change is visible.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Re-run and Contrast",
+   "position": [
+    80,
+    100
+   ],
+   "function": "Apply the correct idea to the same test and one new case; put the wrong and right ideas side by side once more.",
+   "craft": {
+    "shot_size": [
+     "medium",
+     "full"
+    ],
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "resolving chord",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Match-cut back to the test, now predicted correctly.",
+    "basis": "rule of thumb"
+   }
+  }
+ ],
+ "how_to_compress": "60 s: the common idea with a moment to guess, the test, one line on why intuition fails, the correct idea, a quick re-run. 30 s: 'most people think X', the test, 'actually Y, because Z'. Never skip stating the misconception: that is what makes it work.",
+ "common_mistakes": [
+  "A misconception nobody actually holds",
+  "Explaining the right answer without ever stating the wrong one",
+  "Mocking the viewer for the wrong belief"
+ ],
+ "ai_video_notes": "Demonstrations are the risk: a generated clip can show physics that is wrong. Use real footage or labelled simulation.",
+ "related": "E6 Dramatic Irony and N24 Reversal and Recognition are the drama cousins. X5 Mystery-First starts from an unexplained event, this starts from the viewer's own belief. F7 ABT can carry the same turn in one line.",
+ "sources": [
+  {
+   "title": "CompADRE: Designing Effective Multimedia for Physics Education (Derek Muller, PhD thesis, University of Sydney, 2008)",
+   "url": "https://www.compadre.org/portal/items/detail.cfm?ID=11344",
+   "checked": true
+  },
+  {
+   "title": "Muller and Sharma: Tackling misconceptions in introductory physics using multimedia presentations (UniServe Science proceedings, 2007 symposium)",
+   "url": "https://openjournals.library.sydney.edu.au/IISME/article/view/6345",
+   "checked": false
+  },
+  {
+   "title": "Muller, Bewes, Sharma and Reimann: Saying the wrong thing: improving learning with multimedia by including misconceptions (Journal of Computer Assisted Learning 24(2), 2008)",
+   "url": "https://doi.org/10.1111/j.1365-2729.2007.00248.x",
+   "checked": false
+  }
+ ]
+}

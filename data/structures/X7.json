@@ -1,0 +1,195 @@
+{
+ "id": "X7",
+ "name": "Competing Explanations Tested in Turn",
+ "aliases": [
+  "Multiple working hypotheses",
+  "Suspects lineup"
+ ],
+ "kind": "skeleton",
+ "summary": "Lay out several explanations for one fact side by side, test each against the evidence, and say which survive and what is still unknown.",
+ "originator": "T. C. Chamberlin, The Method of Multiple Working Hypotheses (Science, 1890; revised 1897), a classic of scientific method; its use as a video structure is a practitioner pattern",
+ "drivers": [
+  "desire",
+  "conflict"
+ ],
+ "length_range_seconds": [
+  45,
+  900
+ ],
+ "type_tags": [
+  "voiceover",
+  "documentary"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "why-did-this-happen news",
+  "disputed cause",
+  "science controversy"
+ ],
+ "not_for": "Facts with one well-established cause; staging a contest there invents doubt.",
+ "must_keep": [
+  "The Candidates"
+ ],
+ "rhythm_trend": "even",
+ "first_shot_max_seconds": 3,
+ "beats_source": "Compiled by hand from the sources; positions are rules of thumb",
+ "beats": [
+  {
+   "name": "The Fact to Explain",
+   "position": [
+    0,
+    12
+   ],
+   "function": "One clear, checked fact. Opens: what caused it?",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "hit",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "The fact as one image or number.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "The Candidates",
+   "position": [
+    12,
+    25
+   ],
+   "function": "Name two to four explanations at once and give each a fair statement. Opens: which one is it?",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     4
+    ],
+    "pause": false,
+    "sfx": "card flip per candidate",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "All candidates visible together, like a lineup, so the viewer keeps score.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Test One by One",
+   "position": [
+    25,
+    75
+   ],
+   "function": "Each candidate meets one piece of evidence: it survives, weakens or is out. Each test answers 'is it this one?' and opens 'then which?'.",
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "stamp on each verdict",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Return to the lineup after each test and mark the result.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "What Survives",
+   "position": [
+    75,
+    90
+   ],
+   "function": "The explanation or combination that best fits all the evidence, and how sure we can be.",
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "rising tone",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Push in on the survivor in the lineup.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "What We Still Don't Know",
+   "position": [
+    90,
+    100
+   ],
+   "function": "The open question, or what new evidence would settle it.",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "pull-out",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "none",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Pull out to leave space on screen for the open question.",
+    "basis": "rule of thumb"
+   }
+  }
+ ],
+ "how_to_compress": "60 s: the fact, three candidates, one decisive test each, the survivor and one line of uncertainty. 30 s: two candidates, one test that separates them, the verdict. Never drop the stated uncertainty.",
+ "common_mistakes": [
+  "Weak candidates set up only to be knocked down",
+  "Testing candidates with different kinds of evidence so they are not comparable",
+  "Announcing more certainty than the evidence allows"
+ ],
+ "ai_video_notes": "Not specific; keep the scoreboard in code animation so it stays consistent across the piece.",
+ "related": "N40 Investigative Documentary Evidence Chain revises one explanation step by step; here several are kept alive and scored. X5 Mystery-First hides the answer for suspense; D4 Rashomon presents versions without ruling between them.",
+ "sources": [
+  {
+   "title": "Chamberlin, The Method of Multiple Working Hypotheses (Science 148, 1965 reprint of the 1890 paper)",
+   "url": "https://www.whoi.edu/cms/files/chamberlin65sci_72744.pdf",
+   "checked": true
+  },
+  {
+   "title": "Chamberlin, The Method of Multiple Working Hypotheses (Journal of Geology, 1897 revision)",
+   "url": "https://mantleplumes.awh.durham.ac.uk/WebDocuments/Chamberlin1897.pdf",
+   "checked": true
+  }
+ ]
+}

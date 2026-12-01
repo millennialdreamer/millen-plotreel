@@ -1,0 +1,219 @@
+{
+ "id": "X13",
+ "name": "证据阶梯",
+ "aliases": [
+  "从传闻到实验",
+  "由弱到强的证据"
+ ],
+ "kind": "skeleton",
+ "summary": "拿一个说法，沿着证据一级级往上爬：传闻、观察数据、实验、综述，最后按爬到的最高一级给出有分寸的结论。",
+ "originator": "循证医学的证据等级，如牛津循证医学中心证据等级（OCEBM Levels of Evidence，2011）；拿来做事实核查视频结构是从业者做法",
+ "drivers": [
+  "desire"
+ ],
+ "length_range_seconds": [
+  45,
+  900
+ ],
+ "type_tags": [
+  "voiceover",
+  "documentary"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "健康或饮食说法核查",
+  "网传说法核查",
+  "科学新闻"
+ ],
+ "not_for": "不靠研究回答的问题（价值、口味、政策取舍）；阶梯会给出它们不可能有的精确。",
+ "must_keep": [
+  "结论"
+ ],
+ "rhythm_trend": "lengthening",
+ "first_shot_max_seconds": 3,
+ "beats_source": "据出处人工归纳；位置是经验值",
+ "beats": [
+  {
+   "name": "说法",
+   "position": [
+    0,
+    12
+   ],
+   "function": "按流传的原样说出这个说法和出处。留下：是真的吗？",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "消息提示音",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "说法做成引语卡，旁边是一架空梯子。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "个例传闻",
+   "position": [
+    12,
+    28
+   ],
+   "function": "人们讲的故事：真实但最弱。说清为什么：没有对照、可能是巧合、记忆不可靠。",
+   "craft": {
+    "shot_size": [
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "一级的咔哒声",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "点亮最底一级。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "观察数据",
+   "position": [
+    28,
+    50
+   ],
+   "function": "对现成人群的比较研究：显示了什么，以及什么混杂因素也能解释它。",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     4
+    ],
+    "pause": false,
+    "sfx": "一级的咔哒声",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "一张简单图表，再把混杂因素画上去。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "实验",
+   "position": [
+    50,
+    70
+   ],
+   "function": "如果有随机或对照实验：结果站得住吗？",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     4
+    ],
+    "pause": false,
+    "sfx": "一级的咔哒声",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "两组并排；音乐朝顶端推高。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "多项研究的综述",
+   "position": [
+    70,
+    85
+   ],
+   "function": "把所有实验放在一起的系统综述怎么说；没有就直说这一级是空的。",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "一级的咔哒声",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "点亮顶端，或让它明显地暗着。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "结论",
+   "position": [
+    85,
+    100
+   ],
+   "function": "按爬到的最高一级给答案：属实、很可能、未证实或不实；以及对观众意味着什么。",
+   "craft": {
+    "shot_size": [
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": true,
+    "sfx": "无",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "整架梯子入画，结论放在最高亮起的那一级旁。",
+    "basis": "经验"
+   }
+  }
+ ],
+ "how_to_compress": "60 秒：说法、传闻、能找到的最好研究、结论。30 秒：说法、「最强的证据是……」、结论。结论不能比最高一级更强。",
+ "common_mistakes": [
+  "直接跳到顶端，不说低几级为什么会误导",
+  "把一篇研究当综述",
+  "结论措辞比证据更强"
+ ],
+ "ai_video_notes": "绝不生成图表、论文标题或期刊页面；展示真实来源，概括用代码动画画。",
+ "related": "N40 调查纪录片证据链随证据修正解释；这里是给一个说法的证据分级。X7 比较的是解释，不是证据等级。",
+ "sources": [
+  {
+   "title": "Oxford Centre for Evidence-Based Medicine: OCEBM Levels of Evidence",
+   "url": "https://www.cebm.ox.ac.uk/resources/levels-of-evidence/ocebm-levels-of-evidence",
+   "checked": false
+  },
+  {
+   "title": "Oxford Centre for Evidence-Based Medicine: Explanation of the 2011 OCEBM Levels of Evidence",
+   "url": "https://www.cebm.ox.ac.uk/resources/levels-of-evidence/explanation-of-the-2011-ocebm-levels-of-evidence",
+   "checked": false
+  }
+ ]
+}

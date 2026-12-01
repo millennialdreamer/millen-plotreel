@@ -1,0 +1,200 @@
+{
+ "id": "X6",
+ "name": "从常见误解讲起",
+ "aliases": [
+  "反驳式讲解",
+  "你以为 X，其实 Y"
+ ],
+ "kind": "skeleton",
+ "summary": "先说出多数人以为的答案，让它当着观众的面经不起检验，解释直觉错在哪，再给出正确的理解并重做一次检验。",
+ "originator": "德里克·穆勒（Derek Muller）在悉尼大学的博士研究（2008）：先摆出常见误解再驳倒的科学视频，比讲得清楚的直叙视频学习效果更好；他后来的 Veritasium 频道就建立在这上面。节拍顺序为人工归纳",
+ "drivers": [
+  "surprise",
+  "conflict"
+ ],
+ "length_range_seconds": [
+  30,
+  900
+ ],
+ "type_tags": [
+  "voiceover"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "科学科普",
+  "辟谣",
+  "反直觉的新闻"
+ ],
+ "not_for": "没有普遍误解的题目，硬造一个来打是稻草人。也别把有害谣言讲得比辟谣更生动。",
+ "must_keep": [
+  "常见想法",
+  "检验"
+ ],
+ "rhythm_trend": "even",
+ "first_shot_max_seconds": 3,
+ "beats_source": "据出处人工归纳；位置是经验值",
+ "beats": [
+  {
+   "name": "常见想法",
+   "position": [
+    0,
+    15
+   ],
+   "function": "公平地说出那个错但自然的想法，并请观众先下注：你觉得会怎样？留下：我对吗？",
+   "craft": {
+    "shot_size": [
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": true,
+    "sfx": "轻提示音",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "问题和两三个选项上屏，短暂停一下让观众选。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "检验",
+   "position": [
+    15,
+    35
+   ],
+   "function": "一个演示、实验或事实，常见想法在这里预测错了。留下：我为什么错？",
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "结果自己的声音",
+    "ai_failure": "生成的演示可能把物理过程编错",
+    "ai_workaround": "实拍或做真实模拟；模拟要标明是模拟",
+    "why": "让结果实时发生；意外出现时停音乐。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "直觉错在哪",
+   "position": [
+    35,
+    55
+   ],
+   "function": "指出常见想法在哪一步听着合理、实际出了错。",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     4
+    ],
+    "pause": false,
+    "sfx": "无",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "在观众自己的推理链上高亮出错的那一步。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "正确的理解",
+   "position": [
+    55,
+    80
+   ],
+   "function": "正确的模型，一句话加一张图。",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "上扬音",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "在同一张图上画出正确模型，让变化看得见。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "重做一遍并对照",
+   "position": [
+    80,
+    100
+   ],
+   "function": "用正确的理解重做同一个检验，再加一个新例子；最后把错和对并排放一次。",
+   "craft": {
+    "shot_size": [
+     "medium",
+     "full"
+    ],
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "落定的和弦",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "匹配剪回检验画面，这次预测对了。",
+    "basis": "经验"
+   }
+  }
+ ],
+ "how_to_compress": "60 秒：常见想法并留一瞬让观众猜、检验、一句直觉错在哪、正确理解、快速重做。30 秒：「多数人以为 X」、检验、「其实是 Y，因为 Z」。不能省掉说出误解这一步，效果全靠它。",
+ "common_mistakes": [
+  "没人真的这么想的「误解」",
+  "只讲正确答案，从不说出错误想法",
+  "嘲笑持错误想法的观众"
+ ],
+ "ai_video_notes": "风险在演示：生成片段可能演出错误的物理。用实拍或标明的模拟。",
+ "related": "E6 戏剧反讽、N24 突转与发现是它在戏剧里的亲戚。X5 悬案式从解释不了的事出发，这里从观众自己的想法出发。F7 ABT 可以一句话完成同样的转折。",
+ "sources": [
+  {
+   "title": "CompADRE: Designing Effective Multimedia for Physics Education (Derek Muller, PhD thesis, University of Sydney, 2008)",
+   "url": "https://www.compadre.org/portal/items/detail.cfm?ID=11344",
+   "checked": true
+  },
+  {
+   "title": "Muller and Sharma: Tackling misconceptions in introductory physics using multimedia presentations (UniServe Science proceedings, 2007 symposium)",
+   "url": "https://openjournals.library.sydney.edu.au/IISME/article/view/6345",
+   "checked": false
+  },
+  {
+   "title": "Muller, Bewes, Sharma and Reimann: Saying the wrong thing: improving learning with multimedia by including misconceptions (Journal of Computer Assisted Learning 24(2), 2008)",
+   "url": "https://doi.org/10.1111/j.1365-2729.2007.00248.x",
+   "checked": false
+  }
+ ]
+}

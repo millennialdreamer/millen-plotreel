@@ -7,7 +7,7 @@
 <img src="https://img.shields.io/badge/dependencies-none-2f7d4f" alt="no dependencies">
 </p>
 
-<p align="center"><b>English</b> · <a href="README.zh.md">中文</a> · <a href="docs/STRUCTURES.md">137 structures</a> · <a href="examples/veranda-rain">Worked example</a> · <a href="CONTRIBUTING.md">Contributing</a></p>
+<p align="center"><b>English</b> · <a href="README.zh.md">中文</a> · <a href="docs/STRUCTURES.md">151 structures</a> · <a href="examples/veranda-rain">Worked example</a> · <a href="CONTRIBUTING.md">Contributing</a></p>
 
 # millen-plotreel
 
@@ -111,7 +111,7 @@ The same settings can go in `local/local.json` (`{"model_command": "…", "risk_
 
 ## What is in the library
 
-137 entries, one file each, in [`data/structures/`](data/structures): 53 skeletons (three-act, story circle, seven-point, kishōtenketsu, jo-ha-kyū, short-drama payoff loop, motif variation, Rashomon-style, trailer three-part …), 53 add-on techniques (dramatic irony, Chekhov's gun, But/Therefore, paywall cliffhangers, J and L cuts …), and 31 archetypes. Each beat carries its function, a scene from a real film, conventional shot and cut choices and where AI video tends to fail; each entry adds how to compress it to 60 or 15 seconds and its common mistakes.
+151 entries, one file each, in [`data/structures/`](data/structures): 66 skeletons (three-act, story circle, seven-point, kishōtenketsu, jo-ha-kyū, short-drama payoff loop, motif variation, Rashomon-style, trailer three-part …), 54 add-on techniques (dramatic irony, Chekhov's gun, But/Therefore, paywall cliffhangers, J and L cuts …), and 31 archetypes. Each beat carries its function, a scene from a real film, conventional shot and cut choices and where AI video tends to fail; each entry adds how to compress it to 60 or 15 seconds and its common mistakes.
 
 ## What has and has not been verified
 

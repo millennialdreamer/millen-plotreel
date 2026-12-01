@@ -1,0 +1,54 @@
+{
+ "id": "X14",
+ "name": "Question Relay",
+ "aliases": [
+  "Open loop every sentence or two",
+  "Information gap"
+ ],
+ "kind": "addon",
+ "summary": "In narration, let each sentence or two answer the question left open by the last and open a new, narrower one, and close every question by the end.",
+ "originator": "George Loewenstein's information-gap theory of curiosity (Psychological Bulletin, 1994); popularised for communicators by Chip and Dan Heath's Made to Stick (2007); the 'every sentence or two' spacing is a practitioner rule of thumb",
+ "drivers": [
+  "desire"
+ ],
+ "length_range_seconds": [
+  15,
+  600
+ ],
+ "type_tags": [
+  "voiceover",
+  "documentary"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "voiceover explainer",
+  "code-animation explainer",
+  "news analysis"
+ ],
+ "not_for": "Mood pieces and stories that want the viewer to rest; a question in every line feels breathless. Do not open questions the piece never answers.",
+ "how_to_compress": "60 s: about one open question per two sentences, each answered within the next two; the main question opened in the first sentence and answered near the end. 30 s: one main question and one or two small ones. Close every question you open.",
+ "common_mistakes": [
+  "Questions the viewer has no stake in yet: curiosity needs a little prior knowledge",
+  "Opening questions and never closing them",
+  "Literal question marks in every line instead of gaps in the information"
+ ],
+ "ai_video_notes": "Not specific to AI video; put the open question on screen as text for a beat, drawn in code animation.",
+ "related": "F11 Golden Three Seconds plus Small Hooks is about grabbing attention with hooks; this is about the logic of the narration, where every answer creates the next question. C3 Chapter-End Hook does the same at the end of an episode. Works on top of X1–X13.",
+ "sources": [
+  {
+   "title": "George Loewenstein, The Psychology of Curiosity: A Review and Reinterpretation (Psychological Bulletin 116(1), 1994)",
+   "url": "https://www.cmu.edu/dietrich/sds/docs/loewenstein/PsychofCuriosity.pdf",
+   "checked": true
+  },
+  {
+   "title": "PBS NOVA: How to Stimulate Curiosity",
+   "url": "https://www.pbs.org/wgbh/nova/article/how-to-stimulate-curiosity/",
+   "checked": true
+  },
+  {
+   "title": "Stanford GSB: Made to Stick: Why Some Ideas Survive and Others Die (Chip Heath and Dan Heath, 2007)",
+   "url": "https://www.gsb.stanford.edu/faculty-research/books/made-stick-why-some-ideas-survive-others-die",
+   "checked": true
+  }
+ ]
+}

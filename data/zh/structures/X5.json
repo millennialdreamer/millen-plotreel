@@ -1,0 +1,227 @@
+{
+ "id": "X5",
+ "name": "悬案式讲解",
+ "aliases": [
+  "解谜式讲解",
+  "谜题—假线索—答案"
+ ],
+ "kind": "skeleton",
+ "summary": "开头摆出一件常识解释不了的事，排除显而易见的答案，给出线索，再揭晓谜底，并说明这个答案还能解释什么。",
+ "originator": "罗伯特·西奥迪尼（Robert B. Cialdini）把社会心理学当悬案来教和写（《Journal of Social and Clinical Psychology》2005 年文章；他的教材每章以一个谜开头）；奇普·希思与丹·希思《让创意更有黏性》（Made to Stick，2007）推广给了传播者；这里的节拍顺序是人工归纳的",
+ "drivers": [
+  "surprise",
+  "desire"
+ ],
+ "length_range_seconds": [
+  30,
+  900
+ ],
+ "type_tags": [
+  "voiceover",
+  "documentary"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "科学科普",
+  "「为什么会这样」类新闻",
+  "历史谜题"
+ ],
+ "not_for": "本来没有谜的题目；给平常事实硬造悬念像标题党。",
+ "must_keep": [
+  "排除假答案",
+  "谜底"
+ ],
+ "rhythm_trend": "long-then-short",
+ "first_shot_max_seconds": 3,
+ "beats_source": "据出处人工归纳；位置是经验值",
+ "beats": [
+  {
+   "name": "谜题",
+   "position": [
+    0,
+    15
+   ],
+   "function": "一件真实、可查、常识解释不了的事，并承诺看完就能自己解开。留下：为什么？",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "一个反常的声音",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "直接给怪事本身，不靠旁白说「很奇怪」。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "把谜加深",
+   "position": [
+    15,
+    30
+   ],
+   "function": "说明它比看上去还怪：本该适用的显然解释，被事实否定了。",
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "低音铺底",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "预期结果和实际结果并排摆。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "排除假答案",
+   "position": [
+    30,
+    55
+   ],
+   "function": "把观众最可能想到的一两个解释拿出来，用证据说明各自为何不成立。每排除一个，问题就收窄一点。",
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "划掉的笔划声",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "每个假答案在屏上被明确划掉，进展看得见。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "线索",
+   "position": [
+    55,
+    75
+   ],
+   "function": "解谜需要的概念、机制或数据，紧挨在揭晓之前给，让观众差一点就能自己解开。",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "上扬音",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "在图里一步步搭出机制；音乐朝揭晓推高。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "谜底",
+   "position": [
+    75,
+    90
+   ],
+   "function": "直白给出答案，并拿回开头的谜核对一遍。",
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": true,
+    "sfx": "静音后一记轻音",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "匹配回开头的画面，这次它被解释了；答案处留一拍静音。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "它还能解释什么",
+   "position": [
+    90,
+    100
+   ],
+   "function": "这个答案还能解释的另一件事，最好落到观众身边或回到当下的新闻。",
+   "craft": {
+    "shot_size": [
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "无",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "快速给第二个例子，说明这个道理带得走。",
+    "basis": "经验"
+   }
+  }
+ ],
+ "how_to_compress": "60 秒：谜题、排除一个假答案、一条线索、谜底、一句延伸。30 秒：谜题、一句话说常见答案为什么不对、谜底。排除假答案那步不能删，没有它谜底只是一条事实。",
+ "common_mistakes": [
+  "谜不够谜，或者标题已经把答案说了",
+  "先揭晓再给线索",
+  "拿没人会信的假答案当靶子"
+ ],
+ "ai_video_notes": "没有特别之处；机制图用代码动画画，生成的示意图会编细节。",
+ "related": "D1 倒叙也先给结果后给原因，但服务于剧情；X7 几种解释逐个排除让多个答案同时在场、逐一打分；E7 红鲱鱼是假答案在虚构里的亲戚。F11 可在拍与拍之间加小钩子。",
+ "sources": [
+  {
+   "title": "APS Observer: Those Who Can, Teach (2004), quoting Robert Cialdini on teaching each class as a mystery",
+   "url": "https://www.psychologicalscience.org/observer/those-who-can-teach",
+   "checked": true
+  },
+  {
+   "title": "罗伯特·西奥迪尼《What's the best secret device for engaging student interest? The answer is in the title》，《Journal of Social and Clinical Psychology》24(1)，2005，第 22–29 页"
+  },
+  {
+   "title": "Stanford GSB: Made to Stick: Why Some Ideas Survive and Others Die (Chip Heath and Dan Heath, 2007)",
+   "url": "https://www.gsb.stanford.edu/faculty-research/books/made-stick-why-some-ideas-survive-others-die",
+   "checked": true
+  }
+ ]
+}

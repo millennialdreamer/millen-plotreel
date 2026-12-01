@@ -1,0 +1,218 @@
+{
+ "id": "X8",
+ "name": "Five Whys Chain",
+ "aliases": [
+  "5 Whys",
+  "Root cause chain"
+ ],
+ "kind": "skeleton",
+ "summary": "Start from an outcome and ask why repeatedly; each answer becomes the next question, until a cause is reached that could actually be changed.",
+ "originator": "Taiichi Ohno of Toyota, Toyota Production System (1978; English 1988), where repeating 'why' five times is described as the basis of Toyota's approach to problems; five is a guide, not a rule",
+ "drivers": [
+  "desire"
+ ],
+ "length_range_seconds": [
+  30,
+  300
+ ],
+ "type_tags": [
+  "voiceover",
+  "documentary"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "accident or failure explainer",
+  "news behind the news",
+  "process explainer"
+ ],
+ "not_for": "Outcomes with many interacting causes; a single chain oversimplifies them (use X7 or X11 instead).",
+ "must_keep": [
+  "Root Cause"
+ ],
+ "rhythm_trend": "shortening",
+ "first_shot_max_seconds": 3,
+ "beats_source": "Compiled by hand from the sources; positions are rules of thumb",
+ "beats": [
+  {
+   "name": "The Outcome",
+   "position": [
+    0,
+    15
+   ],
+   "function": "The event or problem as a plain fact. Opens: why?",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "hit",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "The outcome as one image, the top of a chain that will grow down the screen.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "First Why",
+   "position": [
+    15,
+    30
+   ],
+   "function": "The immediate cause, which raises the next why.",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "track",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "link click",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Each answer drops in as a new link below the last.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Second Why",
+   "position": [
+    30,
+    45
+   ],
+   "function": "The cause behind the cause, less visible.",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "track",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     1.5,
+     3
+    ],
+    "pause": false,
+    "sfx": "link click",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Same move, slightly faster: the chain gathers speed.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Further Whys",
+   "position": [
+    45,
+    70
+   ],
+   "function": "One to three more whys, each answer shorter, until the answers stop being symptoms.",
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
+    ],
+    "camera": "track",
+    "cut_in": "jump-cut",
+    "music": "lift",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "link clicks speed up",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Faster cuts as the chain goes deeper.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Root Cause",
+   "position": [
+    70,
+    85
+   ],
+   "function": "The cause that, if changed, would stop the outcome recurring.",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": true,
+    "sfx": "silence",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Stop and hold on the root, the bottom of the chain.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "What Would Change It",
+   "position": [
+    85,
+    100
+   ],
+   "function": "Pull out to the whole chain: what fixing the root would change, back up to the original outcome.",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "pull-out",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "none",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "The full chain on one screen gives the viewer the whole argument at a glance.",
+    "basis": "rule of thumb"
+   }
+  }
+ ],
+ "how_to_compress": "60 s: outcome, three whys, root cause, one line on the fix. 30 s: outcome, two whys, root cause. Keep the chain visible; never jump to a root cause without the steps.",
+ "common_mistakes": [
+  "Stopping at a person to blame instead of a process",
+  "Asking exactly five whys whether or not the chain needs it",
+  "Steps that do not actually follow from each other"
+ ],
+ "ai_video_notes": "Not specific; the chain diagram should be code-animated so the links stay identical.",
+ "related": "The reverse direction of F3 But/Therefore, which pushes forward from cause to consequence. D5 Reverse Chronology also walks backward, but through events rather than causes. X7 handles several causes at once.",
+ "sources": [
+  {
+   "title": "Institute for Healthcare Improvement: 5 Whys: Finding the Root Cause",
+   "url": "https://www.ihi.org/library/tools/5-whys-finding-root-cause",
+   "checked": true
+  },
+  {
+   "title": "Taiichi Ohno, Toyota Production System: Beyond Large-Scale Production (Productivity Press, 1988)"
+  }
+ ]
+}

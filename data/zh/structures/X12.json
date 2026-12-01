@@ -1,0 +1,194 @@
+{
+ "id": "X12",
+ "name": "只差一处的对照",
+ "aliases": [
+  "差异法",
+  "两个案例，一处不同"
+ ],
+ "kind": "skeleton",
+ "summary": "把几乎一切都相同的两个案例并排，指出唯一不同的那一处，给出不同的结果，论证正是这处不同造成了差别，再检查其他差异。",
+ "originator": "约翰·斯图尔特·密尔（John Stuart Mill）的差异法，《逻辑体系》（A System of Logic，1843）第三卷第八章；拿来做讲解结构（两个国家、两座城市、两件产品）是从业者做法",
+ "drivers": [
+  "conflict",
+  "desire"
+ ],
+ "length_range_seconds": [
+  30,
+  600
+ ],
+ "type_tags": [
+  "voiceover",
+  "documentary"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "政策对比",
+  "「为什么这里这样那里不这样」类新闻",
+  "产品或设计对比"
+ ],
+ "not_for": "同时在很多方面都不同的案例；硬讲成只差一处是虚假的精确。",
+ "must_keep": [
+  "那一处不同"
+ ],
+ "rhythm_trend": "even",
+ "first_shot_max_seconds": 3,
+ "beats_source": "据出处人工归纳；位置是经验值",
+ "beats": [
+  {
+   "name": "两个案例",
+   "position": [
+    0,
+    20
+   ],
+   "function": "两个案例像双胞胎：规模、起点、条件都一样。留下：那为什么结果差这么多？",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "环境声",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "全片保持左右分屏，左右不对调。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "结果不同",
+   "position": [
+    20,
+    35
+   ],
+   "function": "结果的差距，各给一个数字。",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "重音",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "两个数字并排，音乐停。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "那一处不同",
+   "position": [
+    35,
+    60
+   ],
+   "function": "两者唯一不同的因素，以及它怎么起作用。",
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     4
+    ],
+    "pause": false,
+    "sfx": "高亮扫过声",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "在分屏两边同时高亮那个不同的元素。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "排除其他差异",
+   "position": [
+    60,
+    85
+   ],
+   "function": "说出怀疑者会提的其他差异，并说明它们为什么解释不了差距。",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "每项一声勾",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "在一张短清单上逐一勾掉。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "说明了什么",
+   "position": [
+    85,
+    100
+   ],
+   "function": "结论，并按证据大小说话：两个案例只能说明倾向，不能定论。",
+   "craft": {
+    "shot_size": [
+     "medium"
+    ],
+    "camera": "pull-out",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "无",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "从分屏拉开到结论适用的更大范围。",
+    "basis": "经验"
+   }
+  }
+ ],
+ "how_to_compress": "60 秒：双胞胎、结果、那一处不同、排除最强的另一种解释、有分寸的结论。30 秒：双胞胎、结果、不同、一句保留。保留那句不能删。",
+ "common_mistakes": [
+  "两个案例其实并不相像",
+  "专挑最合适的那一对",
+  "拿两个案例宣称证明"
+ ],
+ "ai_video_notes": "没有特别之处；代码动画做固定分屏，左右保持一致。",
+ "related": "F13 前后对比是同一个案例的两个时间点；这里是同一时间的两个案例。D3 多线叙事交叉剪辑多条线，但不分离出原因。",
+ "sources": [
+  {
+   "title": "Mill's Methods, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mill%27s_methods",
+   "checked": true
+  },
+  {
+   "title": "John Stuart Mill, A System of Logic, Ratiocinative and Inductive (Project Gutenberg), Book III, chapter VIII: Of the Four Methods of Experimental Inquiry",
+   "url": "https://www.gutenberg.org/ebooks/27942",
+   "checked": false
+  }
+ ]
+}
