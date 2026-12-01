@@ -201,7 +201,18 @@
   "视频": "video",
   "语言": "language",
   "哪里最快、哪里停下来": "fastest_and_where_it_stops",
-  "前三秒靠什么留人、欠着什么": "hook_and_owed_question"
+  "前三秒靠什么留人、欠着什么": "hook_and_owed_question",
+  "宽": "width",
+  "高": "height",
+  "帧率": "fps",
+  "有声音": "has_audio",
+  "黑屏段": "black_stretches",
+  "定格段": "frozen_stretches",
+  "过暗段": "dark_stretches",
+  "过亮段": "bright_stretches",
+  "能用的段": "usable_ranges",
+  "能用秒": "usable_seconds",
+  "没量的": "not_measured"
  },
  "values": {
   "types": {

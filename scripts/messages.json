@@ -1802,5 +1802,293 @@
  "verify.footer": {
   "en": " (the program only measures cuts, length and silence; whether the picture shows what you wanted still needs a full viewing)",
   "zh": "（程序只量切点、长度、静音；画面里拍没拍出要的东西，还得整条看）"
+ },
+ "roughcut.what_music": {
+  "en": "music file",
+  "zh": "音乐文件"
+ },
+ "roughcut.what_voice": {
+  "en": "voiceover file",
+  "zh": "旁白文件"
+ },
+ "roughcut.what_subs": {
+  "en": "subtitle file",
+  "zh": "字幕文件"
+ },
+ "roughcut.file_not_found": {
+  "en": "Cannot find the {what}: {path}",
+  "zh": "找不到{what}：{path}"
+ },
+ "roughcut.snap_subs_needs_subs": {
+  "en": "--snap-to-subs needs --subs narration.srt (the voiceover's timing) to know where sentences start and end.",
+  "zh": "--对齐句子 要配 --字幕 旁白.srt（旁白的时间轴），才知道每句话从哪儿起、到哪儿停。"
+ },
+ "roughcut.snap_beats_needs_music": {
+  "en": "--snap-to-beats needs --music: the beats are found in the music.",
+  "zh": "--对齐节拍 要配 --音乐：节拍是从音乐里找的。"
+ },
+ "roughcut.subs_empty": {
+  "en": "No subtitle timings could be read from {path}. It should be an .srt file (lines like 00:00:01,000 --> 00:00:03,000).",
+  "zh": "从 {path} 读不出字幕时间。要 .srt 文件（形如 00:00:01,000 --> 00:00:03,000 的行）。"
+ },
+ "roughcut.done_edit": {
+  "en": "Rough cut written: {out} ({count} shots, {seconds} seconds; {joins}). To check it: python3 verify.py {out} {plan}",
+  "zh": "粗剪已出：{out}（{count} 个镜头、{seconds} 秒；{joins}）。对一下：python3 verify.py {out} {plan}"
+ },
+ "roughcut.n_dissolve": {
+  "en": "{n} dissolve(s) of {seconds} s",
+  "zh": "{n} 处叠化（{seconds} 秒）"
+ },
+ "roughcut.n_black": {
+  "en": "{n} dip(s) to black ({seconds} s out, {seconds} s in)",
+  "zh": "{n} 处黑场（淡出 {seconds} 秒、淡入 {seconds} 秒）"
+ },
+ "roughcut.n_lead": {
+  "en": "{n} J-cut(s), sound leading the picture by {seconds} s",
+  "zh": "{n} 处声音先入（比画面早 {seconds} 秒）"
+ },
+ "roughcut.rest_cuts": {
+  "en": "the rest hard cuts",
+  "zh": "其余硬切"
+ },
+ "roughcut.all_cuts": {
+  "en": "hard cuts only",
+  "zh": "只有硬切"
+ },
+ "roughcut.no_cut_note": {
+  "en": "Note: shot(s) {nos} are planned as no-cut (one continuous take). Pieces of separate footage can only be joined with a cut, so the rough cut cuts there.",
+  "zh": "提醒：第 {nos} 镜计划是不切（一镜到底）。分开的素材只能切着接，所以粗剪在那里是硬切。"
+ },
+ "roughcut.moved_head_subs": {
+  "en": "Cuts moved to sentence boundaries of the voiceover (within ±{tol} s):",
+  "zh": "按旁白的句子边界挪了切点（±{tol} 秒以内）："
+ },
+ "roughcut.moved_head_beats": {
+  "en": "Cuts moved onto musical onsets (within ±{tol} s; {n} onsets found where the music plays):",
+  "zh": "按音乐的起音挪了切点（±{tol} 秒以内；音乐响着的地方找到 {n} 个起音）："
+ },
+ "roughcut.moved_line": {
+  "en": "  cut before shot {no}: {old:.2f} s -> {new:.2f} s ({diff:+.2f})",
+  "zh": "  第 {no} 镜前的切点：{old:.2f} 秒 -> {new:.2f} 秒（{diff:+.2f}）"
+ },
+ "roughcut.moved_none": {
+  "en": "  none moved (no boundary within ±{tol} s of a cut, or moving it would leave a shot under 0.5 s)",
+  "zh": "  一个也没挪（切点 ±{tol} 秒内没有边界，或挪了会让某镜短于 0.5 秒）"
+ },
+ "roughcut.onset_limits": {
+  "en": "  The onsets come from a plain loudness detector: it finds drum hits, plucks and clicks, misses soft entries (pads, strings, slow fades), and knows nothing of bars or downbeats. Listen to the cuts.",
+  "zh": "  起音是用简单的响度检测找的：鼓点、拨弦、咔哒声找得到，铺底、弦乐、慢慢渐入的找不到，也不懂小节和强拍。切点要自己听一遍。"
+ },
+ "roughcut.snapped_plan": {
+  "en": "The plan with the moved cuts: {path} (use it for verify.py and export.py, so they see the same cuts)",
+  "zh": "挪过切点的制作单：{path}（verify.py 和 export.py 用这一份，切点才一致）"
+ },
+ "roughcut.voice_line": {
+  "en": "Voiceover: {voice}, laid from 0 s; clip sound is lowered {duck} dB while it speaks.",
+  "zh": "旁白：{voice}，从 0 秒铺起；旁白说话时片段原声压低 {duck} dB。"
+ },
+ "roughcut.voice_long": {
+  "en": "Note: the voiceover ({length} s) is longer than the film ({total} s); the rest is cut off.",
+  "zh": "提醒：旁白（{length} 秒）比片子（{total} 秒）长，多出来的截掉了。"
+ },
+ "roughcut.music_line": {
+  "en": "Music: {music}, entering at {start} s{cues}; lowered {duck} dB {under}.",
+  "zh": "音乐：{music}，{start} 秒进{cues}；{under}压低 {duck} dB。"
+ },
+ "roughcut.music_cues": {
+  "en": ", following the plan's sound cues ({cues})",
+  "zh": "，照制作单的声音提示走（{cues}）"
+ },
+ "roughcut.music_no_cues": {
+  "en": " (the plan has no music cues, so it plays throughout)",
+  "zh": "（制作单没写音乐提示，从头放到尾）"
+ },
+ "roughcut.under_voice": {
+  "en": "under the voiceover",
+  "zh": "旁白说话时"
+ },
+ "roughcut.under_clip": {
+  "en": "under the clip sound",
+  "zh": "片段有声音时"
+ },
+ "roughcut.under_both": {
+  "en": "under the clip sound and the voiceover",
+  "zh": "片段有声音或旁白说话时"
+ },
+ "roughcut.under_none": {
+  "en": "under clip sound (none was heard, so it is never lowered)",
+  "zh": "片段有声音时（这条没听到原声，所以没压）"
+ },
+ "roughcut.music_short": {
+  "en": "Note: the music ({length} s) ends before the film does; it is not looped.",
+  "zh": "提醒：音乐（{length} 秒）比片子先完，不会循环。"
+ },
+ "roughcut.mix_failed": {
+  "en": "ffmpeg could not mix the sound: {err}",
+  "zh": "混不了音：{err}"
+ },
+ "roughcut.loudness_line": {
+  "en": "Loudness: the mix measured {before} LUFS; normalised to {target} LUFS integrated, true peak at most {tp} dBTP (two-pass ffmpeg loudnorm). Measured after: {after} LUFS, true peak {after_tp} dBTP.",
+  "zh": "响度：混音测得 {before} LUFS；按两遍 ffmpeg loudnorm 拉到整体 {target} LUFS、真峰值不超过 {tp} dBTP。出片后测得：{after} LUFS，真峰值 {after_tp} dBTP。"
+ },
+ "export.what_plan": {
+  "en": "plan",
+  "zh": "制作单"
+ },
+ "export.bad_fps": {
+  "en": "Cannot read the frame rate \"{fps}\". Write it like 25, 29.97 or 30000/1001.",
+  "zh": "读不懂帧率「{fps}」。写成 25、29.97 或 30000/1001 这样。"
+ },
+ "export.bad_formats": {
+  "en": "Unknown format(s) \"{formats}\". Use fcpxml, edl, or both: --formats fcpxml,edl",
+  "zh": "不认识的格式「{formats}」。可用 fcpxml、edl，或两个都要：--格式 fcpxml,edl"
+ },
+ "export.missing_footage": {
+  "en": "This plan has shots missing \"footage\" or \"in_point\" (shots {nos}), so there is nothing to put on a timeline. Export works on a plan built from footage, the same one roughcut.py takes.",
+  "zh": "这份制作单有镜头没写「素材」或「入点」（第 {nos} 镜），没东西可以放上时间线。导出只用于照素材排出来的制作单，和粗剪用的是同一份。"
+ },
+ "export.footage_not_found": {
+  "en": "Footage file not found: {path}. Check the \"footage\" path in the plan (a relative path is looked up from the plan's folder).",
+  "zh": "找不到素材文件：{path}。查一下制作单里的「素材」路径（相对路径按制作单所在目录找）。"
+ },
+ "export.done": {
+  "en": "Timeline written: {files} ({count} clips, {seconds} s at {fps} fps; {dissolves} dissolve(s), {blacks} dip(s) to black, {leads} J-cut(s), {markers} beat marker(s)).",
+  "zh": "时间线已出：{files}（{count} 个片段，{seconds} 秒，{fps} 帧每秒；叠化 {dissolves} 处、黑场 {blacks} 处、声音先入 {leads} 处、节拍标记 {markers} 个）。"
+ },
+ "export.mixed_rates": {
+  "en": "Note: the footage has more than one frame rate ({rates}); the timeline is {fps} fps and the editing app will conform the others. Cut points are rounded to whole frames.",
+  "zh": "提醒：素材帧率不止一种（{rates}），时间线用 {fps}，其他的由剪辑软件自己换算。切点都取整到整帧。"
+ },
+ "export.mixed_sizes": {
+  "en": "Note: the footage comes in more than one frame size; the timeline takes the first clip's size.",
+  "zh": "提醒：素材画幅不止一种，时间线按第一条素材的画幅。"
+ },
+ "export.no_cut_note": {
+  "en": "Note: some shots are planned as no-cut (one continuous take); on the timeline they are joined with a cut.",
+  "zh": "提醒：有的镜头计划是不切（一镜到底）；时间线上它们是切着接的。"
+ },
+ "export.how_to_open": {
+  "en": "Final Cut Pro: File > Import > XML. DaVinci Resolve: File > Import > Timeline (FCPXML or EDL). Premiere Pro: File > Import (the EDL), then relink the clips. CapCut desktop: its timeline import takes FCPXML (transitions may not come across); it does not take an EDL. JianYing Pro (the Chinese desktop app): no evidence found that it imports any of these.",
+  "zh": "Final Cut Pro：文件 > 导入 > XML。DaVinci Resolve：文件 > 导入 > 时间线（FCPXML 或 EDL）。Premiere Pro：文件 > 导入（EDL），再重新链接素材。CapCut 桌面版：时间线导入认 FCPXML（转场可能带不过去），不认 EDL。剪映专业版：没查到能导入这些格式。"
+ },
+ "footage.none_found": {
+  "en": "No video files in {path} (looked for {exts}).",
+  "zh": "{path} 里没有视频文件（认这些后缀：{exts}）。"
+ },
+ "footage.header": {
+  "en": "Footage check: {n} clip(s) in {path}",
+  "zh": "素材体检：{path} 里 {n} 条"
+ },
+ "footage.unreadable": {
+  "en": "  {name}: ffprobe finds no picture or no length in it; skipped.",
+  "zh": "  {name}：ffprobe 读不出画面或时长，跳过。"
+ },
+ "footage.clip_line": {
+  "en": "\n[{no}] {name}  {seconds} s  {width}x{height}  {fps} fps  {sound}",
+  "zh": "\n【{no}】{name}  {seconds} 秒  {width}x{height}  {fps} 帧每秒  {sound}"
+ },
+ "footage.sound_yes": {
+  "en": "has sound",
+  "zh": "有声音"
+ },
+ "footage.sound_no": {
+  "en": "no sound track",
+  "zh": "没有音轨"
+ },
+ "footage.stretches_line": {
+  "en": "    black: {black}   frozen: {frozen}   very dark: {dark}   very bright: {bright}",
+  "zh": "    黑屏：{black}　定格：{frozen}　过暗：{dark}　过亮：{bright}"
+ },
+ "footage.sound_line": {
+  "en": "    silent: {silences}   scene cuts inside the clip at (s): {cuts}",
+  "zh": "    静音：{silences}　片段里的切点（秒）：{cuts}"
+ },
+ "footage.usable_line": {
+  "en": "    usable: {ranges}  ({seconds} s in all)",
+  "zh": "    能用的段：{ranges}（共 {seconds} 秒）"
+ },
+ "footage.none": {
+  "en": "none",
+  "zh": "无"
+ },
+ "footage.no_audio": {
+  "en": "no sound track",
+  "zh": "没有音轨"
+ },
+ "footage.partial": {
+  "en": "    Note: ffmpeg stopped partway through {name}; the figures may cover only part of it.",
+  "zh": "    提醒：ffmpeg 读 {name} 中途出错，上面的数可能只覆盖了一部分。"
+ },
+ "footage.not_measured": {
+  "en": "Not measured: camera shake and focus. ffmpeg has no shake measure without extra libraries, and its blur score depends on what is in the frame (a clear sky reads as blurry), so they are left to the eye. Frozen means frames that do not change at all (a stuck recording or a still image), not a calm shot.",
+  "zh": "没量：画面抖动和虚焦。ffmpeg 不装额外的库量不了抖动，它的模糊分又跟画面内容有关（一片晴空也会被判成糊），所以这两项留给人眼看。「定格」指画面完全不变（录制卡住或一张静帧），不是安静的镜头。"
+ },
+ "footage.file_json": {
+  "en": "footage.json",
+  "zh": "素材体检.json"
+ },
+ "footage.file_report": {
+  "en": "footage_report.txt",
+  "zh": "素材体检.txt"
+ },
+ "footage.done": {
+  "en": "Written: {json} (for programs; fit.py can take \"usable_ranges\" as the in and out points it may use) and {report}.",
+  "zh": "已写：{json}（给程序用；fit.py 可以把「能用的段」当作能选的入点出点）和 {report}。"
+ },
+ "verify.what_sheet": {
+  "en": "beat sheet",
+  "zh": "节拍稿"
+ },
+ "verify.frame_opening": {
+  "en": "opening",
+  "zh": "开头"
+ },
+ "verify.frame_line": {
+  "en": "  Frame {n}: {x} s ({file})",
+  "zh": "  第 {n} 张：{x} 秒（{file}）"
+ },
+ "verify.cut_prompt": {
+  "en": "Below are frames from a finished {seconds}-second film, in time order, one near the start, one in the middle of each part and one near the end. You know nothing else about it. Read only what is in the frames; do not fill in gaps for the author.\n{frames}\n\nOutput only one JSON object with exactly these keys: {keys}.\n- per_frame: an array, one item per frame: {{\"frame\": its number, \"seen\": one sentence on what is in it}}\n- first_three_seconds: what the film shows at the start\n- question_after_three_seconds: what you most want to know after the start\n- turns: where the situation reverses (if more than once, list them all and say which one matters most)\n- ending: what picture it ends on and what it settles\n- story_in_one_sentence: the story in one sentence\n- feeling_after: what it feels like after watching\n- confusing_parts: an array, one sentence each: which parts do not connect, what you could not follow; an empty array if none\nWrite \"cannot tell\" for anything you cannot read from the frames. Output nothing else.",
+  "zh": "下面是一条已经剪好的 {seconds} 秒短片里按时间排的画面：开头一张，每一段的中间各一张，结尾一张。你对它一无所知，只照画面里有的读，不要替作者圆。\n{frames}\n\n只输出一个 JSON 对象，键固定为：{keys}。\n- 每图：数组，每张一项：{{\"号\": 第几张, \"看到什么\": 一句话写画面里有什么}}\n- 前三秒看到什么：开头看到什么\n- 看完前三秒最想知道什么：看完开头最想知道什么\n- 局面在哪里翻过来：不止一次就都写，并说哪一次最要紧\n- 结尾停在什么画面、交代了什么\n- 一句话讲这个故事\n- 看完是什么感觉\n- 看不懂或接不上的地方：数组，每项一句；没有就写空数组\n从画面里读不出来的就写「读不出」。不要输出别的。"
+ },
+ "verify.file_prompt": {
+  "en": "prompt.txt",
+  "zh": "题.txt"
+ },
+ "verify.frames_done": {
+  "en": "{count} frames are in {folder}/ and the reader's question is in {prompt}.\nGive the frames and the question to a sub-agent that can see images and knows nothing of the plan; save its answer as answer.json, then run: python3 verify.py {video} {plan} --frames {folder} --answer answer.json",
+  "zh": "{count} 张图在 {folder}/，给读者的题在 {prompt}。\n把图和题交给一个能看图、不知道制作单的子代理，答案存成 答.json，再跑：python3 verify.py {video} {plan} --抽帧 {folder} --答 答.json"
+ },
+ "verify.no_frames": {
+  "en": "No frames could be taken from {video}.",
+  "zh": "从 {video} 抽不出画面。"
+ },
+ "verify.item_beat": {
+  "en": "\"beat {name}\" ({start}-{end} s): whether what the reader saw around there does what this beat should achieve: {goal}",
+  "zh": "\"{name}这一拍\"（{start}-{end} 秒）：读者在这一段看到的，有没有做到这一拍该做到的：{goal}"
+ },
+ "verify.judge_prompt": {
+  "en": "The author planned a short film and wrote down their intent. Another reader, who knows nothing about it, saw only frames of the finished cut and wrote down what they read.\nJudge item by item whether what the reader read matches the author's intent. Go by meaning, not wording. When unsure, judge it as not matching.\n\nThe author's intent: {intent}\nWhat the reader read: {answer}\n\nOutput only one JSON array of {count} items, each {{\"item\": …, \"matches\": true or false, \"difference\": \"empty string if it matches\"}}, fixed as:\n{items}\nOutput nothing else.",
+  "zh": "作者计划了一条短片，并写下了自己的意图。另有一位不知情的读者只看了剪好的片子里抽出来的画面，写下了他读到的。\n请逐项判断读者读到的和作者的意图对不对得上。只看意思，不看措辞。拿不准就判对不上。\n\n作者的意图：{intent}\n读者读到的：{answer}\n\n只输出一个 JSON 数组，{count} 项，每项 {{\"项\": …, \"对得上\": true或false, \"差在哪\": \"对得上就写空串\"}}，固定为：\n{items}\n不要输出别的。"
+ },
+ "verify.give_to_judge": {
+  "en": "\n↑ Give everything above to another sub-agent with no context, save its answer as verdict.json, then run: python3 verify.py {video} {plan} --frames {frames} --answer {answer} --judge verdict.json",
+  "zh": "\n↑ 把上面这段交给另一个没有上下文的子代理，答案存成 判.json，再跑：python3 verify.py {video} {plan} --抽帧 {frames} --答 {answer} --判 判.json"
+ },
+ "verify.intent_missing": {
+  "en": "Note: neither the plan nor the beat sheet has {fields}; those items are judged against nothing. Pass --sheet beats.json (the beat sheet the plan came from).",
+  "zh": "提醒：制作单和节拍稿里都没有 {fields}，这几项没东西可对。加 --节拍稿 节拍稿.json（制作单所出自的那份节拍稿）。"
+ },
+ "verify.cut_all_match": {
+  "en": "\nThe cut reads as planned, item by item. (A model read frames; someone still has to watch the whole film.)",
+  "zh": "\n成片逐项都读得出计划的意思。（这是模型看抽帧读的；整条片子还得有人看一遍。）"
+ },
+ "verify.cut_some_mismatch": {
+  "en": "\n{bad} item(s) do not match. Look at those parts of the cut: the order of shots, what is held long enough to be seen, where the turn lands. If what the reader read is what you really mean, change the intent instead.",
+  "zh": "\n{bad} 项对不上。回去看片子里那几段：镜头顺序、该看清的有没有停够、翻转落在哪。要是读者读出来的才是你真想讲的，就改意图。"
+ },
+ "verify.frame_ending": {
+  "en": "ending",
+  "zh": "结尾"
  }
 }
