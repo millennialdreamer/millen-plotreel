@@ -528,6 +528,11 @@ if HAS_FFMPEG:
         pcm = decode_mono(out)
         lead, before = ed_power(pcm, 10.6, 10.9, 330) - ed_power(pcm, 10.6, 10.9, 880), ed_power(pcm, 10.0, 10.3, 880) - ed_power(pcm, 10.0, 10.3, 330)
         check(f"roughcut: sound-leads starts the next shot's sound before its picture (330 Hz over 880 Hz at 10.6-10.9 s: {lead:.0f} dB; before: {before:.0f} dB)", lead > 20 and before > 20)
+        jp = tmp / "jump.json"; write_json(jp, {"seconds": 8, "skeleton": "C1", "shots": [{"shot_no": 1, "beat": "Setup", "start": 0, "end": 4, "cut_in": "opening", "footage": "c1.mp4", "in_point": 0},
+                                                                                     {"shot_no": 2, "beat": "End", "start": 4, "end": 8, "cut_in": "hard-cut", "footage": "c1.mp4", "in_point": 2}]})
+        r = run("roughcut.py", jp, "--out", tmp / "jump.mp4", "--lang", "en")
+        check("roughcut warns before you watch: two shots reusing the same seconds, and a cut that stays inside one take",
+              r.returncode == 0 and "shot 2 uses 2.0–4.0 s of c1.mp4, which shot 1 already uses" in r.stdout and "the cut between shots 1 and 2 stays inside one take" in r.stdout, r.stdout[-500:])
         two = tmp / "two_shots.mp4"
         subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi", "-t", "4", "-i", "testsrc2=s=320x240:r=25", "-f", "lavfi", "-t", "4", "-i", "mandelbrot=s=320x240:r=25",
                         "-filter_complex", "[0:v][1:v]concat=n=2:v=1:a=0[v]", "-map", "[v]", "-c:v", "libx264", "-pix_fmt", "yuv420p", str(two)], capture_output=True)

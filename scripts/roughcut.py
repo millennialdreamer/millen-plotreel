@@ -22,7 +22,7 @@ Sound (optional):
 With --music or --voice the mix is normalised to --lufs (default -16 LUFS integrated, true peak -1.5 dBTP) with two-pass ffmpeg loudnorm."""
 import argparse, json, pathlib, shutil, subprocess, sys, tempfile
 from common import (require_ffmpeg, read_json, duration, join, t, add_lang_arg, edit_joins, read_srt_cues, sentence_boundaries, snap_cuts, track_beats,
-                    BEAT_MIN_CONFIDENCE, BEAT_MIN_HALF, momentary_loudness, find_silences, measure_loudness, gain_expr, merge_ranges, subtract_ranges, probe_media, dump_json, labels)
+                    BEAT_MIN_CONFIDENCE, BEAT_MIN_HALF, momentary_loudness, find_silences, measure_loudness, gain_expr, merge_ranges, subtract_ranges, probe_media, dump_json, labels, find_cuts)
 SUBS_TOLERANCE, BEATS_TOLERANCE = 0.6, 0.4      # beats: half a beat, at most 0.4 s, so every cut can reach a beat
 # Ducking the music under the voiceover: ffmpeg sidechaincompress keyed by the voice (normalised to -16 LUFS). Threshold 0.01 with the key
 # raised 4x (12 dB) puts the knee about 52 dB under full scale, far under speech and over a clean recording's room tone; ratio 20 then
@@ -208,6 +208,22 @@ def mix_sound(picture, total, plan, a, tmp, notes):
     lines.append(t("roughcut.loudness_line", before=m.get("input_i", "?"), target=a.lufs, tp=a.true_peak, after=after.get("input_i", "?"), after_tp=after.get("input_tp", "?")))
     return lines
 
+def footage_warnings(shots):
+    """Edits that will not read as cuts: two shots using overlapping seconds of the same clip, and a cut between neighbours that stays inside one take."""
+    out, takes = [], {}
+    span = lambda m: (m["in_point"], m["in_point"] + m["end"] - m["start"])
+    for i, m in enumerate(shots):
+        for k in shots[:i]:
+            if k["footage"] == m["footage"]:
+                a, b = max(span(k)[0], span(m)[0]), min(span(k)[1], span(m)[1])
+                if b - a > 0.2: out.append(t("roughcut.reused_footage", no=m.get("shot_no"), other=k.get("shot_no"), a=a, b=b, name=pathlib.Path(m["footage"]).name))
+    for k, m in zip(shots, shots[1:]):
+        if k["footage"] != m["footage"]: continue
+        if k["footage"] not in takes: takes[k["footage"]] = find_cuts(k["footage"])
+        lo, hi = min(span(k)[0], span(m)[0]), max(span(k)[1], span(m)[1])
+        if not any(lo < c < hi for c in takes[k["footage"]]): out.append(t("roughcut.same_take", a=k.get("shot_no"), b=m.get("shot_no"), name=pathlib.Path(m["footage"]).name))
+    return out
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("plan"); p.add_argument("--out", "--出", dest="out", required=True); p.add_argument("--width", "--宽", dest="width", type=int); p.add_argument("--height", "--高", dest="height", type=int)
@@ -279,4 +295,5 @@ def main():
     for x in sound_lines: print(x)
     for x in notes: print(x)
     if too_short: print(t("roughcut.short_footage", nos=join(too_short)))
+    for x in footage_warnings(shots): print(x)
 if __name__ == "__main__": main()

@@ -2746,5 +2746,13 @@
  "roughcut.beat_limits": {
   "en": "  The beats come from a tempo estimate (spectral flux, autocorrelation, dynamic-programming beat tracking). It can lock to half or double the tempo, or to off-beats in swung or syncopated music, and it does not know bars or downbeats. Listen to the cuts.",
   "zh": "  拍点是估速度再跟拍得来的（频谱通量、自相关、动态规划跟拍）。可能锁在一半或两倍速度上，摇摆和切分节奏里可能落在反拍上，也不懂小节和强拍。切点要自己听一遍。"
+ },
+ "roughcut.reused_footage": {
+  "en": "Note: shot {no} uses {a:.1f}–{b:.1f} s of {name}, which shot {other} already uses; the audience sees the same moment twice. Change one in point unless that is the point.",
+  "zh": "提醒：第 {no} 镜用了 {name} 的 {a:.1f}–{b:.1f} 秒，第 {other} 镜已经用过这段，观众会看到同一个瞬间两次。不是故意的话，改其中一镜的入点。"
+ },
+ "roughcut.same_take": {
+  "en": "Note: the cut between shots {a} and {b} stays inside one take of {name}: it reads as a jump cut and may not show as a cut at all. Take one of them from another shot of the footage unless a jump cut is meant.",
+  "zh": "提醒：第 {a} 镜和第 {b} 镜之间这一刀，切在 {name} 同一个镜头里：看起来是跳切，甚至看不出切了。不是要跳切的话，把其中一镜换成素材里另一个镜头。"
  }
 }
