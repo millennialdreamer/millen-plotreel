@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+**Narration for voiceover films.** New `narrate.py`: a beat sheet becomes a narration sheet timed sentence by sentence at speaking speed (English 2.5 words/s, Chinese 5.2 and Japanese 4.8 characters/s, sourced in `data/narration.json`); `--check` tests length, the first line, owed questions, breath, and notes unchanged pictures and slide-announcing words. `blindread.py` reads a narration sheet; `teardown.py --narration` (with `--subs`) measures a reference's narration rhythm; `fit.py` points voiceover scripts to the new step. Worked example `examples/moon-drift` (and `examples/zh/moon-drift`).
+
 **English first.** English is now the main language; Chinese stays complete.
 - Programs print English by default; `--lang zh`, `PLOTREEL_LANG=zh` or `"language": "zh"` in `local/local.json` switches messages, questions for sub-agents and written files to Chinese. Field names, fixed values and flags are accepted in either language, so files written in one language work in the other.
 - Inside the code everything is English: identifiers, field names (`scripts/terms.json`), fixed values as codes (`no-dialogue`, `hard-cut`, `bed` …). Every printed sentence lives in `scripts/messages.json` in both languages.

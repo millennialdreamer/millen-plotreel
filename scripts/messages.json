@@ -1802,5 +1802,305 @@
  "verify.footer": {
   "en": " (the program only measures cuts, length and silence; whether the picture shows what you wanted still needs a full viewing)",
   "zh": "（程序只量切点、长度、静音；画面里拍没拍出要的东西，还得整条看）"
+ },
+ "narrate.what_file": {
+  "en": "beat sheet or narration sheet",
+  "zh": "节拍稿或口播稿"
+ },
+ "narrate.unit_words": {
+  "en": "words",
+  "zh": "词"
+ },
+ "narrate.unit_characters": {
+  "en": "characters",
+  "zh": "字"
+ },
+ "narrate.help_speech": {
+  "en": "the language the narration is spoken in: en, zh or ja (default: guessed from the text)",
+  "zh": "口播用什么语言说：en、zh 或 ja（默认按文字猜）"
+ },
+ "narrate.help_rate": {
+  "en": "speech rate: words a second in English, characters a second in Chinese and Japanese (defaults in data/narration.json)",
+  "zh": "语速：英文每秒几个词，中文、日文每秒几个字（默认值见 data/narration.json）"
+ },
+ "narrate.help_tolerance": {
+  "en": "how far the estimated length may be off the target, as a share (default 0.10 = 10%%)",
+  "zh": "估计总长和目标片长最多差多少，按比例（默认 0.10，即 10%%）"
+ },
+ "narrate.help_first_seconds": {
+  "en": "the first line must take at most this many seconds to say (default 3)",
+  "zh": "第一句最多说几秒（默认 3）"
+ },
+ "narrate.help_gap": {
+  "en": "longest stretch, in seconds, with no question open (default 8)",
+  "zh": "最长可以几秒没有悬着的问题（默认 8）"
+ },
+ "narrate.help_breath": {
+  "en": "longest line, in seconds, that can be said in one breath (default 6)",
+  "zh": "一口气能说完的一句最长几秒（默认 6）"
+ },
+ "narrate.help_still": {
+  "en": "longest stretch, in seconds, of lines with nothing new on screen before a note (default 8)",
+  "zh": "画面没有新东西最长几秒就提醒（默认 8）"
+ },
+ "narrate.bad_rate": {
+  "en": "--rate must be a number above 0.",
+  "zh": "--语速 要大于 0。"
+ },
+ "narrate.check_needs_lines": {
+  "en": "--check checks a narration sheet. This is a beat sheet: first run narrate.py <beat sheet> --out lines.json, write the text, then check lines.json.",
+  "zh": "--查 是查口播稿的。这是节拍稿：先跑 narrate.py <节拍稿> --出 口播.json，写好每句话，再查口播.json。"
+ },
+ "narrate.not_beat_sheet": {
+  "en": "This file has neither \"beats\" nor \"lines\": it is not a beat sheet or a narration sheet.",
+  "zh": "这个文件既没有「节拍」也没有「口播句」，不是节拍稿也不是口播稿。"
+ },
+ "narrate.need_out": {
+  "en": "Say where to write the narration sheet: --out lines.json",
+  "zh": "说一下口播稿写到哪：--出 口播.json"
+ },
+ "narrate.out_with_lines": {
+  "en": "This is already a narration sheet. To re-time it after writing the text, run it without --out; to check it, add --check.",
+  "zh": "这已经是口播稿了。写好字要重新估时，去掉 --出 再跑；要检查，加 --查。"
+ },
+ "narrate.unknown_skeleton": {
+  "en": "The skeleton named in the beat sheet is not in the library. Check the \"skeleton\" field.",
+  "zh": "稿里的骨架库里没有，看看「骨架」那一格。"
+ },
+ "narrate.sheet_fails_check": {
+  "en": "The beat sheet does not pass check.py yet. Run python3 check.py {file}, fix it, then come back.",
+  "zh": "节拍稿还没过体检。先跑 python3 check.py {file}，改到全过再来。"
+ },
+ "narrate.written": {
+  "en": "Narration sheet written to {out}: {n} lines for a {seconds}-second film, spoken in {lang} at {rate} {unit} a second.\nNext: write each line's \"text\", what it leaves open (\"opens\"), which earlier line it answers (\"answers\") and what the picture shows (\"shows\"); then run python3 narrate.py {out} to re-time it and python3 narrate.py {out} --check.",
+  "zh": "口播稿已写到 {out}：{seconds} 秒的片，{n} 句，按 {lang} 每秒 {rate} {unit}估。\n下一步：每句写「文字」、它留下的问题（「留下的问题」）、它回答了前面哪一句（「回答了」）、这时画面上是什么（「画面上」）；再跑 python3 narrate.py {out} 重新估时，然后 python3 narrate.py {out} --查。"
+ },
+ "narrate.retimed": {
+  "en": "Re-timed {n} lines ({empty} still without text): about {total} s against a target of {target} s. Written back to {file}. Next: python3 narrate.py {file} --check",
+  "zh": "已重新估时 {n} 句（还有 {empty} 句没写字）：约 {total} 秒，目标 {target} 秒。已写回 {file}。下一步：python3 narrate.py {file} --查"
+ },
+ "narrate.how_to_fill": {
+  "en": "One line = one sentence the narrator says. text: the sentence (target_units is about how long it may be). opens: the question this line leaves the viewer with (empty if none). answers: the id of the earlier line whose question this one answers (L1, or a list). shows: what is on screen while it is said, in plain words. pause_after: seconds of silence after it. states_fact (first line only): true if the first line states a concrete, surprising fact instead of asking. Lines can be added, removed or moved between beats; ids only need to be unique. To pass a failed check on purpose, write a reason: \"reason\" on the line, or \"reasons\": {\"length\" | \"first_line\" | \"opening_answered\": \"…\"}.",
+  "zh": "一行就是旁白说的一句话。文字：这句话（目标字数是大约能写多长）。留下的问题：这句让观众惦记着的问题（没有就空着）。回答了：它回答的是前面哪一句的问题，写那句的编号（L1，或一组）。画面上：说这句时画面上是什么，大白话。句后停顿：说完停几秒。直接摆事实（只有第一句有）：第一句不是提问、而是直接摆出一个具体又意外的事实，就写 true。句子可以加、删、挪到别的拍，编号不重复就行。故意不守哪条，就写理由：写在那一句的「理由」里，或写在顶上「放行理由」里（键为 length、first_line、opening_answered）。"
+ },
+ "narrate.note_rate": {
+  "en": "Seconds are estimated at {rate} {unit} a second ({lang}); change it with --rate if your narrator is faster or slower. The defaults and their sources are in data/narration.json.",
+  "zh": "秒数按每秒 {rate} {unit}（{lang}）估；旁白说得快或慢就用 --语速 改。默认值和出处见 data/narration.json。"
+ },
+ "narrate.failed_item": {
+  "en": "{name}: {detail}",
+  "zh": "{name}：{detail}"
+ },
+ "narrate.sep": {
+  "en": "; ",
+  "zh": "；"
+ },
+ "narrate.more": {
+  "en": " …",
+  "zh": "……"
+ },
+ "narrate.ok_text": {
+  "en": "Every line has text",
+  "zh": "每句都写了字"
+ },
+ "narrate.bad_no_lines": {
+  "en": "the sheet has no lines",
+  "zh": "稿里一句都没有"
+ },
+ "narrate.bad_empty": {
+  "en": "{n} line(s) have no text yet: {ids}",
+  "zh": "{n} 句还没写字：{ids}"
+ },
+ "narrate.ok_length": {
+  "en": "Estimated length within {pct}% of the target",
+  "zh": "估计总长和目标差不到 {pct}%"
+ },
+ "narrate.bad_length": {
+  "en": "about {total} s against a target of {target} s ({pct}% off, {more:+} s); cut or add words, or change the pauses",
+  "zh": "约 {total} 秒，目标 {target} 秒（差 {pct}%，{more:+} 秒）；删字或加字，或调停顿"
+ },
+ "narrate.ok_first": {
+  "en": "The first line is said within {max} s and opens a question or states a fact",
+  "zh": "第一句 {max} 秒内说完，并且留下了问题或摆出了事实"
+ },
+ "narrate.bad_first_empty": {
+  "en": "the first line has no text",
+  "zh": "第一句没写字"
+ },
+ "narrate.bad_first_long": {
+  "en": "the first line takes about {sec} s to say ({units} {unit}); keep it within {max} s",
+  "zh": "第一句要说约 {sec} 秒（{units} {unit}），压到 {max} 秒内"
+ },
+ "narrate.bad_first_nothing": {
+  "en": "the first line neither opens a question (\"opens\") nor is marked as stating a concrete fact (\"states_fact\": true)",
+  "zh": "第一句既没留下问题（「留下的问题」），也没标成直接摆事实（「直接摆事实」: true）"
+ },
+ "narrate.ok_owed": {
+  "en": "A question is always open (no stretch over {gap} s without one), and the first question is answered",
+  "zh": "一直有问题悬着（没有超过 {gap} 秒的空当），开头的问题有回答"
+ },
+ "narrate.bad_ref_unknown": {
+  "en": "{id} answers {ref}, but there is no line {ref}",
+  "zh": "{id} 回答的是 {ref}，可是没有 {ref} 这一句"
+ },
+ "narrate.bad_ref_later": {
+  "en": "{id} answers {ref}, which does not come before it",
+  "zh": "{id} 回答的 {ref} 不在它前面"
+ },
+ "narrate.bad_ref_nothing": {
+  "en": "{id} answers {ref}, but {ref} opened no question",
+  "zh": "{id} 回答的 {ref} 没留下问题"
+ },
+ "narrate.bad_gap": {
+  "en": "from {start} s to {end} s ({sec} s, lines {lines}) no question is open; leave something unanswered there",
+  "zh": "{start}–{end} 秒（{sec} 秒，{lines} 句）没有悬着的问题；在这段留一个还没回答的问题"
+ },
+ "narrate.bad_no_question": {
+  "en": "no line opens a question",
+  "zh": "没有一句留下问题"
+ },
+ "narrate.bad_opening_unanswered": {
+  "en": "the first question ({id}: {q}) is never answered; mark the line that answers it with \"answers\": \"{id}\"",
+  "zh": "开头的问题（{id}：{q}）一直没回答；回答它的那一句写「回答了」: \"{id}\""
+ },
+ "narrate.note_unanswered": {
+  "en": "{id} opens a question that is never answered: {q}",
+  "zh": "{id} 留下的问题一直没回答：{q}"
+ },
+ "narrate.ok_breath": {
+  "en": "No line longer than {max} s",
+  "zh": "没有超过 {max} 秒的句子"
+ },
+ "narrate.bad_breath": {
+  "en": "too long to say in one breath: {items}; split them, or write a \"reason\"",
+  "zh": "一口气说不完：{items}；拆开，或写「理由」"
+ },
+ "narrate.long_item": {
+  "en": "{id} about {sec} s",
+  "zh": "{id} 约 {sec} 秒"
+ },
+ "narrate.note_still": {
+  "en": "{first}–{last}: about {sec} s with nothing new on screen (\"shows\" empty or the same); give the eye something new",
+  "zh": "{first}–{last}：约 {sec} 秒画面上没有新东西（「画面上」空着或一样）；给眼睛一点新的"
+ },
+ "narrate.note_no_shows": {
+  "en": "{n} line(s) do not say what is on screen yet: {ids}",
+  "zh": "{n} 句还没写画面上是什么：{ids}"
+ },
+ "narrate.note_announce": {
+  "en": "{id} announces instead of telling ({words}); say the thing itself",
+  "zh": "{id} 在报幕而不是在讲（{words}）；直接讲那件事"
+ },
+ "narrate.header": {
+  "en": "Narration sheet: {id} {name}, target {target} s, {n} lines, {lang} at {rate} {unit} a second, about {total} s in all",
+  "zh": "口播稿：{id} {name}，目标 {target} 秒，{n} 句，{lang} 每秒 {rate} {unit}，估计共 {total} 秒"
+ },
+ "narrate.line": {
+  "en": "  {id} {start}–{end} s [{beat}] {text}",
+  "zh": "  {id} {start}–{end} 秒【{beat}】{text}"
+ },
+ "narrate.no_text": {
+  "en": "(no text yet)",
+  "zh": "（还没写）"
+ },
+ "narrate.line_opens": {
+  "en": "  ? {q}",
+  "zh": "  ？{q}"
+ },
+ "narrate.line_answers": {
+  "en": "  -> answers {ids}",
+  "zh": "  → 回答 {ids}"
+ },
+ "narrate.passed_line": {
+  "en": "  pass  {x}",
+  "zh": "  过　{x}"
+ },
+ "narrate.failed_line": {
+  "en": "  FAIL  {x}",
+  "zh": "  不过　{x}"
+ },
+ "narrate.notes_header": {
+  "en": "\nNotes (not blocking, look yourself):",
+  "zh": "\n提醒（不拦，自己看）："
+ },
+ "narrate.note_line": {
+  "en": "  · {x}",
+  "zh": "  · {x}"
+ },
+ "narrate.footer_all_passed": {
+  "en": "\nAll passed. The check tests form and timing only; read it aloud, and run the blind read: python3 blindread.py lines.json --question",
+  "zh": "\n全过。这里只查形式和时长；念出来听一遍，再做盲读：python3 blindread.py 口播.json --题"
+ },
+ "narrate.footer_some_failed": {
+  "en": "\n{n} item(s) failed. Fix them (or write a reason) and check again.",
+  "zh": "\n{n} 项不过。改好（或写理由）再查。"
+ },
+ "blindread.narration_line": {
+  "en": "{n}. {text}",
+  "zh": "{n}. {text}"
+ },
+ "blindread.narration_question_prompt": {
+  "en": "Below is the narration of a {seconds}-second video, sentence by sentence, in the order it is spoken. You do not see the picture and you know nothing else about it. Read it literally and do not fill in gaps for the author.\n{lines}\n\nOutput only one JSON object with exactly these keys: {keys}.\nThe first seven keys each get one sentence (what you read; write \"cannot tell\" if you cannot read it). The last key gets an array, one sentence per item, pointing out which two sentences do not connect, what you could not follow, and where it contradicts itself; an empty array if there is none. Output nothing else.\nWhat the keys ask for:\n- first_three_seconds: what the first sentence tells you\n- question_after_three_seconds: what you most want to know after the first sentence\n- turns: where what you thought turns out otherwise (if more than once, list them all and say which one matters most)\n- fastest_and_where_it_stops: where it moves fastest and where it slows down or stops\n- ending: what it ends on and what it settles\n- story_in_one_sentence: what it is about, in one sentence\n- feeling_after: what it feels like after hearing it\n- confusing_parts: the array",
+  "zh": "下面是一条 {seconds} 秒视频的旁白，按说的顺序一句一句排好。你看不到画面，对它也一无所知，只照字面读，不要替作者圆。\n{lines}\n\n只输出一个 JSON 对象，键固定为：{keys}。\n前七个键各写一句话（照你读到的写；读不出来就写「读不出」）。最后一个键写数组，每项一句，指出哪两句之间接不上、哪里听不懂、哪里前后打架；没有就写空数组。不要输出别的。\n各键问的是：\n- 前三秒看到什么：第一句告诉了你什么\n- 看完前三秒最想知道什么：听完第一句最想知道什么\n- 局面在哪里翻过来（不止一次就都写，并说哪一次最要紧）：你以为的事在哪里变了样\n- 哪里最快、哪里停下来：哪里最快、哪里慢下来或停住\n- 结尾停在什么画面、交代了什么：最后落在哪句话上、交代了什么\n- 一句话讲这个故事：一句话说它在讲什么\n- 看完是什么感觉：听完是什么感觉\n- 看不懂或接不上的地方：那个数组"
+ },
+ "blindread.narration_judge_prompt": {
+  "en": "The author wrote the narration for a short voiceover video and wrote down their intent. Another reader, who knows nothing about it, saw only the narration text and wrote down what they read.\nJudge item by item whether what the reader read matches the author's intent. Go by meaning, not wording. When unsure, judge it as not matching.\n\nThe author's intent: {intent}\nWhat the reader read: {answer}\n\nOutput only one JSON array of {count} items, each {{\"item\": …, \"matches\": true or false, \"difference\": \"empty string if it matches\"}}, fixed as:\n{items}\nOutput nothing else.",
+  "zh": "作者给一条口播短视频写了旁白，并写下了自己的意图。另有一位不知情的读者只看到旁白文字，写下了他读到的。\n请逐项判断读者读到的和作者的意图对不对得上。只看意思，不看措辞。拿不准就判对不上。\n\n作者的意图：{intent}\n读者读到的：{answer}\n\n只输出一个 JSON 数组，{count} 项，每项 {{\"项\": …, \"对得上\": true或false, \"差在哪\": \"对得上就写空串\"}}，固定为：\n{items}\n不要输出别的。"
+ },
+ "blindread.narration_reader_header": {
+  "en": "What the reader read from the narration alone:",
+  "zh": "读者只看旁白读到的："
+ },
+ "blindread.nq_first_three_seconds": {
+  "en": "What the first sentence tells",
+  "zh": "第一句告诉了什么"
+ },
+ "blindread.nq_question_after_three_seconds": {
+  "en": "What the reader most wants to know after the first sentence",
+  "zh": "听完第一句最想知道什么"
+ },
+ "blindread.nq_ending": {
+  "en": "What it ends on, what it settles",
+  "zh": "最后落在哪、交代了什么"
+ },
+ "blindread.nq_feeling_after": {
+  "en": "How it feels after hearing it",
+  "zh": "听完是什么感觉"
+ },
+ "blindread.narration_no_text": {
+  "en": "This narration sheet still has lines without text. Write every line (and run narrate.py lines.json --check) before the blind read.",
+  "zh": "这份口播稿还有句子没写字。每句写好（并跑过 narrate.py 口播.json --查）再盲读。"
+ },
+ "teardown.narration_needs_subs": {
+  "en": "--narration measures the voiceover from its subtitles: add --subs film.srt",
+  "zh": "--口播 是从字幕量旁白节奏的：加上 --字幕 片.srt"
+ },
+ "teardown.narration_summary": {
+  "en": "Narration ({lang}): {sentences} sentences, {average} s each on average, {rate} {unit} a second while speaking, {pauses} pause(s) longer than 0.5 s",
+  "zh": "旁白（{lang}）：{sentences} 句，平均每句 {average} 秒，说话时每秒 {rate} {unit}，超过 0.5 秒的停顿 {pauses} 处"
+ },
+ "teardown.narration_beat_line": {
+  "en": "  {name:<10} {sentences} sentences, {average} s each on average",
+  "zh": "  {name:<10} {sentences} 句、平均每句 {average} 秒"
+ },
+ "teardown.narration_question_line": {
+  "en": "  question at {opened} s: {question} -> answered at {answered}",
+  "zh": "  {opened} 秒提出：{question} → {answered} 回答"
+ },
+ "teardown.narration_never": {
+  "en": "never",
+  "zh": "没回答"
+ },
+ "teardown.narration_ask": {
+  "en": "\n\nThis video is driven by its narration. Also add to the same JSON object \"questions\": an array, each item {{\"opened_at\": seconds, \"question\": \"the question the narration leaves the viewer with at that moment, 15 words at most\", \"answered_at\": seconds when it is answered, or null if never}}, in time order. Read them from the dialogue above.",
+  "zh": "\n\n这条片靠旁白推进。同一个 JSON 对象里另加 \"问题\"：数组，每项 {{\"提出于\": 秒, \"问\": \"旁白这时让观众惦记的问题，25 字以内\", \"回答于\": 回答它的秒数，没回答就写 null}}，按时间排。从上面的台词里读。"
+ },
+ "fit.next_narration": {
+  "en": "For a voiceover: once a version passes the check, put each beat's part of the script in a \"narration\" field (or leave it out and write the lines later), then run python3 narrate.py <version> --out lines.json: it lays out the sentences, times them at speaking speed, and checks that a question is always open.",
+  "zh": "口播片：一版过了体检后，把每拍对应的口播稿放进那一拍的「口播」格（不放也行，之后再写），再跑 python3 narrate.py <版A.json> --出 口播.json：它按句排、按语速估时，并查是不是一直有问题悬着。"
+ },
+ "blindread.narration_some_mismatch": {
+  "en": "\n{bad} item(s) do not match. Change the narration text (do not bend the intent fields to fit). If what the reader read is what you really mean to say, change the intent or the opening instead. After changing, rerun narrate.py lines.json --check and the blind read with a new reader and judge; at most two rounds, and if items still do not match after two rounds, tell the user exactly which ones.",
+  "zh": "\n{bad} 项对不上。改旁白的字（不是改意图那几格去凑）；要是读者读出来的才是你真想讲的，就改意图或开头。改完重跑 narrate.py 口播.json --查，换新的读者和判官再盲读；最多改两轮，两轮还对不上就把对不上的项原样告诉用户。"
  }
 }

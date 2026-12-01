@@ -1,0 +1,227 @@
+{
+ "idea": "The Moon drifts 3.8 cm a year away from Earth; one day it will be too small for total solar eclipses, so go and see the 2027 one.",
+ "seconds": 60,
+ "types": [
+  "voiceover"
+ ],
+ "feeling": "Wonder at a slow, measurable change, then a small push to go and see something before it is gone",
+ "skeleton": "F7",
+ "skeleton_name": "And–But–Therefore (ABT)",
+ "opening_question": "The Moon is leaving us: what do we lose as it goes?",
+ "ending_answer": "Total solar eclipses; the longest one until 2114 happens on 2 August 2027 near Luxor, so go and see it while the Moon is still close enough",
+ "language": "en",
+ "rate": 2.5,
+ "rate_unit": "words",
+ "total_seconds": 0.0,
+ "beats": [
+  {
+   "name": "And",
+   "start": 0,
+   "end": 20,
+   "should_achieve": "Gives the existing state and goal of the protagonist or topic, so the audience knows what is at stake.",
+   "picture": "A laser beam leaves an observatory dome at night, hits a small mirror panel on the grey lunar surface and flashes back; a counter reads +3.8 cm per year"
+  },
+  {
+   "name": "But",
+   "start": 20,
+   "end": 40,
+   "should_achieve": "Introduces the conflict that interrupts the norm, so the goal above meets an obstacle.",
+   "picture": "The Moon's disc slides across the Sun's disc; on a fast-forwarded timeline the Moon's disc shrinks until a bright ring of sunlight is left around it"
+  },
+  {
+   "name": "Therefore",
+   "start": 40,
+   "end": 60,
+   "should_achieve": "Shows the action or consequence the conflict brings about, so the story moves forward.",
+   "picture": "A map of the 2 August 2027 eclipse path crosses Spain, North Africa and Egypt; a timer counts 6:22 over Luxor; the last image is the Moon in a black sky"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L1",
+   "beat": "And",
+   "text": "",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 0.0,
+   "opens": "The Moon is leaving us: what do we lose as it goes?",
+   "answers": "",
+   "shows": "",
+   "pause_after": 0,
+   "states_fact": false
+  },
+  {
+   "id": "L2",
+   "beat": "And",
+   "text": "",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 0.0,
+   "opens": "",
+   "answers": "",
+   "shows": "",
+   "pause_after": 0
+  },
+  {
+   "id": "L3",
+   "beat": "And",
+   "text": "",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 0.0,
+   "opens": "",
+   "answers": "",
+   "shows": "",
+   "pause_after": 0
+  },
+  {
+   "id": "L4",
+   "beat": "And",
+   "text": "",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 0.0,
+   "opens": "",
+   "answers": "",
+   "shows": "",
+   "pause_after": 0
+  },
+  {
+   "id": "L5",
+   "beat": "And",
+   "text": "",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 0.0,
+   "opens": "",
+   "answers": "",
+   "shows": "",
+   "pause_after": 0
+  },
+  {
+   "id": "L6",
+   "beat": "But",
+   "text": "",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 0.0,
+   "opens": "",
+   "answers": "",
+   "shows": "",
+   "pause_after": 0
+  },
+  {
+   "id": "L7",
+   "beat": "But",
+   "text": "",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 0.0,
+   "opens": "",
+   "answers": "",
+   "shows": "",
+   "pause_after": 0
+  },
+  {
+   "id": "L8",
+   "beat": "But",
+   "text": "",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 0.0,
+   "opens": "",
+   "answers": "",
+   "shows": "",
+   "pause_after": 0
+  },
+  {
+   "id": "L9",
+   "beat": "But",
+   "text": "",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 0.0,
+   "opens": "",
+   "answers": "",
+   "shows": "",
+   "pause_after": 0
+  },
+  {
+   "id": "L10",
+   "beat": "But",
+   "text": "",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 0.0,
+   "opens": "",
+   "answers": "",
+   "shows": "",
+   "pause_after": 0
+  },
+  {
+   "id": "L11",
+   "beat": "Therefore",
+   "text": "",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 0.0,
+   "opens": "",
+   "answers": "",
+   "shows": "",
+   "pause_after": 0
+  },
+  {
+   "id": "L12",
+   "beat": "Therefore",
+   "text": "",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 0.0,
+   "opens": "",
+   "answers": "",
+   "shows": "",
+   "pause_after": 0
+  },
+  {
+   "id": "L13",
+   "beat": "Therefore",
+   "text": "",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 0.0,
+   "opens": "",
+   "answers": "",
+   "shows": "",
+   "pause_after": 0
+  },
+  {
+   "id": "L14",
+   "beat": "Therefore",
+   "text": "",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 0.0,
+   "opens": "",
+   "answers": "",
+   "shows": "",
+   "pause_after": 0
+  },
+  {
+   "id": "L15",
+   "beat": "Therefore",
+   "text": "",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 0.0,
+   "opens": "",
+   "answers": "L1",
+   "shows": "",
+   "pause_after": 0
+  }
+ ],
+ "reasons": {},
+ "how_to_fill": "One line = one sentence the narrator says. text: the sentence (target_units is about how long it may be). opens: the question this line leaves the viewer with (empty if none). answers: the id of the earlier line whose question this one answers (L1, or a list). shows: what is on screen while it is said, in plain words. pause_after: seconds of silence after it. states_fact (first line only): true if the first line states a concrete, surprising fact instead of asking. Lines can be added, removed or moved between beats; ids only need to be unique. To pass a failed check on purpose, write a reason: \"reason\" on the line, or \"reasons\": {\"length\" | \"first_line\" | \"opening_answered\": \"…\"}.",
+ "notes": [
+  "Seconds are estimated at 2.5 words a second (en); change it with --rate if your narrator is faster or slower. The defaults and their sources are in data/narration.json."
+ ]
+}

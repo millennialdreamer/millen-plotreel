@@ -1,0 +1,62 @@
+{
+ "idea": "The Moon drifts 3.8 cm a year away from Earth; one day it will be too small for total solar eclipses, so go and see the 2027 one.",
+ "seconds": 60,
+ "types": [
+  "voiceover"
+ ],
+ "feeling": "Wonder at a slow, measurable change, then a small push to go and see something before it is gone",
+ "skeleton": "F7",
+ "skeleton_name": "And–But–Therefore (ABT)",
+ "addons": [],
+ "opening_question": "The Moon is leaving us: what do we lose as it goes?",
+ "ending_answer": "Total solar eclipses; the longest one until 2114 happens on 2 August 2027 near Luxor, so go and see it while the Moon is still close enough",
+ "beats": [
+  {
+   "name": "And",
+   "start": 0,
+   "end": 20,
+   "should_achieve": "Gives the existing state and goal of the protagonist or topic, so the audience knows what is at stake.",
+   "reference": "Jaws (1975): The seaside town of Amity depends on its beach life; Police Chief Brody is responsible for the residents' safety.",
+   "picture": "A laser beam leaves an observatory dome at night, hits a small mirror panel on the grey lunar surface and flashes back; a counter reads +3.8 cm per year",
+   "link": "opening",
+   "setups": [
+    "3.8 cm a year"
+   ],
+   "payoffs": []
+  },
+  {
+   "name": "But",
+   "start": 20,
+   "end": 40,
+   "should_achieve": "Introduces the conflict that interrupts the norm, so the goal above meets an obstacle.",
+   "reference": "Jaws (1975): The great white shark attacks people at the seaside, threatening the town's safety.",
+   "picture": "The Moon's disc slides across the Sun's disc; on a fast-forwarded timeline the Moon's disc shrinks until a bright ring of sunlight is left around it",
+   "link": "but",
+   "setups": [],
+   "payoffs": [
+    "3.8 cm a year"
+   ]
+  },
+  {
+   "name": "Therefore",
+   "start": 40,
+   "end": 60,
+   "should_achieve": "Shows the action or consequence the conflict brings about, so the story moves forward.",
+   "reference": "Jaws (1975): Brody puts to sea with marine biologist Hooper and shark hunter Quint to hunt down the shark.",
+   "picture": "A map of the 2 August 2027 eclipse path crosses Spain, North Africa and Egypt; a timer counts 6:22 over Luxor; the last image is the Moon in a black sky",
+   "link": "therefore",
+   "setups": [],
+   "payoffs": []
+  }
+ ],
+ "merged_or_dropped": [],
+ "left_for_next_episode": [],
+ "departs_from_idea": "no",
+ "reference_shots": {},
+ "how_to_fill": "In \"picture\", write what the audience can really see and hear. In \"link\", use only but or therefore (rhythm-and-mood and motif structures may also use variation/faster/slower/pause). setups = what this beat plants; payoffs = what this beat uses of what was planted earlier. Anything deliberately left to pay off in the next episode goes into left_for_next_episode. A beat that is merged or dropped is written as {\"beat\": beat name, \"reason\": …}; when two beats become one, register the beat that was merged away too. Seconds may be changed, but they must stay continuous and add up to the total seconds. should_achieve, reference and how_to_fill are hints; you do not need to edit them.",
+ "notes": [
+  "The source of this skeleton gives no position for each beat, so the seconds below are an equal split. Adjust them yourself, following each beat's should_achieve and how_to_compress.",
+  "Beats that must not be dropped: But",
+  "Common mistakes: The And section piles up background information and delays the conflict But merely changes the subject and does not collide with the premise Therefore is only a summarising slogan, with no action or consequence"
+ ]
+}

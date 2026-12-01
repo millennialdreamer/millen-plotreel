@@ -331,6 +331,120 @@ with tempfile.TemporaryDirectory() as tmp:
     check("zh: fit writes a Chinese prompt file (题.txt) with Chinese beat names", r.returncode == 2 and "[起]" in ((tmp / "zh_prompt" / "题.txt").read_text(encoding="utf-8") if (tmp / "zh_prompt" / "题.txt").exists() else ""),
           r.stdout[-200:] + r.stderr[-200:])
 
+# ---------- narration: voiceover sheets (narrate.py), blind read on narration, teardown --narration ----------
+from common import speech_language, speech_units
+check("narration: units counted per language (English words, Chinese and Japanese characters, numbers by digits)",
+      (speech_units("In 1969, two men walked on the Moon.", "en"), speech_units("1969年，两个人走上了月球。", "zh"), speech_units("1969年、二人が月を歩いた。", "ja")) == (9, 13, 13)
+      and (speech_language("The Moon"), speech_language("月亮"), speech_language("月が")) == ("en", "zh", "ja"))
+with tempfile.TemporaryDirectory() as tmp:
+    tmp = pathlib.Path(tmp); f = tmp / "f7.json"; run("beats.py", "F7", "--seconds", "36", "--out", f); sheet = read_json(f)
+    sheet.update(idea="The Moon drifts away a little every year", types=["voiceover"], opening_question="What do we lose as the Moon leaves?",
+                 ending_answer="Total solar eclipses, one day", departs_from_idea="no")
+    for b, link in zip(sheet["beats"], ["opening", "but", "therefore"]): b.update(picture="A laser beam leaves an observatory dome and flashes back from the Moon", link=link)
+    write_json(f, sheet); lines_f = tmp / "lines.json"
+    r = run("narrate.py", f, "--out", lines_f); d = read_json(lines_f); lines = d.get("lines") or []
+    check("narrate: a beat sheet becomes a narration sheet, about one line per 4 s, English at 2.5 words a second, the opening question on the first line",
+          r.returncode == 0 and len(lines) == 9 and d.get("rate") == 2.5 and d.get("language") == "en" and lines[0]["opens"] == sheet["opening_question"]
+          and lines[-1]["answers"] == "L1" and lines[0]["target_units"] == 10, r.stdout[-300:] + r.stderr[-300:])
+    zh_sheet = copy.deepcopy(sheet); zh_sheet["beats"][0]["narration"] = "月亮正在离开我们。它每年远三点八厘米！"; g = tmp / "zh_text.json"; write_json(g, zh_sheet)
+    r = run("narrate.py", g, "--out", tmp / "zh_lines.json"); z = read_json(tmp / "zh_lines.json")
+    check("narrate: a beat's \"narration\" is split into sentences and kept; Chinese text is timed in characters at 5.2 a second",
+          r.returncode == 0 and z.get("language") == "zh" and z.get("rate") == 5.2 and [x["text"] for x in z["lines"][:2]] == ["月亮正在离开我们。", "它每年远三点八厘米！"]
+          and z["lines"][0]["seconds"] == round(8 / 5.2, 1), r.stdout[-300:] + r.stderr[-300:])
+    r = run("narrate.py", f, "--out", tmp / "ja.json", "--speech", "ja"); check("narrate: --speech ja uses the Japanese rate (4.8 characters a second)", read_json(tmp / "ja.json").get("rate") == 4.8, r.stderr[-200:])
+    r = run("narrate.py", f, "--out", tmp / "r.json", "--rate", "3"); check("narrate: --rate overrides the default", read_json(tmp / "r.json").get("rate") == 3.0)
+    bad = copy.deepcopy(sheet); bad["beats"][1]["link"] = "then"; write_json(tmp / "bad.json", bad)
+    r = run("narrate.py", tmp / "bad.json", "--out", tmp / "x.json"); check("narrate: a beat sheet that fails check.py is refused with a plain message", r.returncode != 0 and "check.py" in r.stderr and "Traceback" not in r.stderr, r.stderr[-200:])
+    TEXT = ["The Moon is leaving us.", "It drifts four centimetres a year.", "Apollo 11 left a mirror up there.", "Lasers bounce off it every night.",
+            "Tides on Earth pull the Moon outward.", "So it slowly looks smaller.", "Today it just covers the Sun.", "One day it will not.", "See an eclipse while you can."]
+    good = copy.deepcopy(d)
+    for x, text in zip(good["lines"], TEXT): x.update(text=text, shows=f"Picture for: {text}")
+    good["lines"][2]["opens"] = "Why leave a mirror?"; good["lines"][3]["answers"] = "L3"
+    write_json(lines_f, good); r = run("narrate.py", lines_f); good = read_json(lines_f); good["seconds"] = round(good["total_seconds"]); write_json(lines_f, good)
+    check("narrate: re-running on the narration sheet re-times every line from its text", r.returncode == 0 and good["lines"][1]["seconds"] == 2.4 and good["total_seconds"] > 0, r.stdout[-300:] + r.stderr[-200:])
+    def check_lines(change, *flags):
+        x = copy.deepcopy(good); change(x); g = tmp / "changed_lines.json"; write_json(g, x); return run("narrate.py", g, "--check", *flags)
+    r = check_lines(lambda x: None); check("narrate --check: a good narration sheet passes", r.returncode == 0 and "All passed" in r.stdout, r.stdout[-500:])
+    def long_first(x): x["lines"][0]["text"] = "Scientists have found something surprising about the Moon that few people know."
+    def no_hook(x): x["lines"][0]["opens"] = ""
+    def fact_hook(x): x["lines"][0]["opens"] = ""; x["lines"][0]["states_fact"] = True; x["lines"][2]["opens"] = "What do we lose?"; x["lines"][3]["answers"] = ""; x["lines"][-1]["answers"] = "L3"
+    def too_long(x): x["lines"][4]["text"] = "Tides raised on Earth by the Moon run slightly ahead of it, and their pull drags the Moon forward onto a wider orbit every year."
+    def long_ok(x): too_long(x); x["lines"][4]["reason"] = "the one sentence that explains the cause; read fast"; x["reasons"] = {"length": "the cut will run long here on purpose"}
+    def length_off(x): x["lines"][-1]["pause_after"] = 8
+    def early_answer(x): x["lines"][1]["answers"] = "L1"; x["lines"][-1]["answers"] = ""
+    def never(x): x["lines"][-1]["answers"] = ""
+    def bad_ref(x): x["lines"][5]["answers"] = "L9"
+    def empty(x): x["lines"][4]["text"] = ""
+    def announce(x): x["lines"][3]["text"] = "Next up, let's take a look at lasers."
+    for name, change, phrase in [("a first line too long to say in 3 s", long_first, "keep it within 3 s"), ("a first line that opens nothing", no_hook, "neither opens a question"),
+                                 ("a line too long for one breath", too_long, "one breath"), ("the length more than 10% off", length_off, "% off"),
+                                 ("the opening question answered early, nothing open after", early_answer, "no question is open"), ("the opening question never answered", never, "is never answered"),
+                                 ("an answer pointing at a later line", bad_ref, "does not come before it"), ("a line with no text", empty, "have no text yet")]:
+        r = check_lines(change); check(f"narrate --check catches: {name}", r.returncode == 1 and phrase in r.stdout, r.stdout[-400:])
+    r = check_lines(fact_hook); check("narrate --check: a first line marked as stating a fact passes without a question", r.returncode == 0, r.stdout[-400:])
+    r = check_lines(long_ok); check("narrate --check: a long line and a long film with written reasons pass", r.returncode == 0, r.stdout[-400:])
+    r = check_lines(announce); check("narrate --check: words that announce slides are noted, not blocking", r.returncode == 0 and "announces instead of telling" in r.stdout, r.stdout[-400:])
+    r = check_lines(lambda x: [y.update(shows="") for y in x["lines"]]); check("narrate --check: a long stretch with nothing new on screen is noted", r.returncode == 0 and "nothing new on screen" in r.stdout, r.stdout[-400:])
+    r = check_lines(lambda x: None, "--gap", "1"); check("narrate --check: --gap changes how long nothing may be open", r.returncode == 1 and "no question is open" in r.stdout, r.stdout[-300:])
+    r = run("narrate.py", f, "--check"); check("narrate --check on a beat sheet gets a plain message", r.returncode != 0 and "Traceback" not in r.stderr and "beat sheet" in r.stderr, r.stderr[-200:])
+    r = run("blindread.py", lines_f, "--question")
+    check("blindread on a narration sheet: the reader gets the sentences in order, not the intent or the pictures",
+          r.returncode == 0 and "1. The Moon is leaving us." in r.stdout and "9. See an eclipse" in r.stdout and "What do we lose" not in r.stdout and "Picture for" not in r.stdout, r.stdout[-300:])
+    answer = tmp / "answer.json"; write_json(answer, {k: "x" for k in ["first_three_seconds", "question_after_three_seconds", "turns", "fastest_and_where_it_stops", "ending", "story_in_one_sentence", "feeling_after"]} | {"confusing_parts": []})
+    r = run("blindread.py", lines_f, "--answer", answer)
+    check("blindread on a narration sheet: the judge gets the intent and the narration of the key beat", r.returncode == 2 and "saw only the narration text" in r.stdout and "What do we lose as the Moon leaves?" in r.stdout and "Tides on Earth" in r.stdout, r.stdout[-300:])
+    judge = tmp / "verdict.json"; judge.write_text(json.dumps([{"item": n, "matches": True, "difference": ""} for n in ["hook", "reversal", "ending", "whole story", "feeling"]]), encoding="utf-8")
+    sheet_f = tmp / "sheet_feeling.json"; d2 = read_json(lines_f); d2["feeling"] = "Wonder"; write_json(sheet_f, d2)
+    r = run("blindread.py", sheet_f, "--answer", answer, "--judge", judge); check("blindread on a narration sheet: all items match passes", r.returncode == 0 and "from the narration alone" in r.stdout, r.stdout[-300:])
+    d3 = read_json(lines_f); d3["lines"][2]["text"] = ""; write_json(tmp / "holes.json", d3)
+    r = run("blindread.py", tmp / "holes.json", "--question"); check("blindread: a narration sheet with empty lines gets a plain message", r.returncode != 0 and "without text" in r.stderr, r.stderr[-200:])
+    # Chinese mode
+    zf = tmp / "zh_narr.json"; r = run("narrate.py", f, "--out", zf, "--lang", "zh", "--speech", "zh"); z = read_json(zf)
+    check("zh: narrate writes Chinese field names (口播句, 文字, 留下的问题) and prints Chinese", r.returncode == 0 and "口播句" in z and "文字" in z["口播句"][0] and "留下的问题" in z["口播句"][0] and "口播稿已写到" in r.stdout, r.stdout[-200:] + r.stderr[-200:])
+    ZH = ["月亮正在离开我们。", "它每年远四厘米。", "阿波罗十一号放了镜子。", "激光每晚打过去。", "潮汐把月亮往外拽。", "所以它越来越小。", "现在刚好挡住太阳。", "将来就挡不住了。", "趁还能看，去看日全食。"]
+    for x, text in zip(z["口播句"], ZH): x.update(文字=text, 画面上=f"画面：{text}")
+    z["口播句"][2]["留下的问题"] = "为什么放镜子？"; z["口播句"][3]["回答了"] = "L3"; write_json(zf, z)
+    run("narrate.py", zf, "--lang", "zh"); z = read_json(zf); z["秒"] = round(z["估计总秒"]); write_json(zf, z); r = run("narrate.py", zf, "--查", "--lang", "zh")
+    check("zh: a Chinese narration sheet is re-timed and passes the check in Chinese", r.returncode == 0 and "全过" in r.stdout, r.stdout[-500:])
+    r = run("narrate.py", zf, "--check"); check("cross-language: a Chinese-keyed narration sheet passes the check in English mode", r.returncode == 0 and "All passed" in r.stdout, r.stdout[-300:])
+    r = run("blindread.py", zf, "--question", "--lang", "zh"); check("zh: the blind-read question on narration is Chinese and lists the sentences", "旁白" in r.stdout and "1. 月亮正在离开我们。" in r.stdout, r.stdout[-300:])
+    # fit: a voiceover script points to the narration step
+    script = tmp / "vo.txt"; script.write_text("The Moon is leaving us. It drifts away every year. One day there will be no total eclipses.", encoding="utf-8")
+    F7 = beat_names("F7"); fa = tmp / "fit_answer.json"
+    write_json(fa, {"types": ["voiceover"], "seconds": 30, "feeling": "wonder", "story_in_one_line": "The Moon leaves",
+                    "candidates": [candidate("F7", [{"name": n, "content": "x", "origin": "in-source"} for n in F7])]})
+    r = run("fit.py", "--script", script, "--type", "voiceover", "--out", tmp / "fit", "--answer", fa)
+    check("fit: a voiceover script names narrate.py as the next step", r.returncode == 0 and "narrate.py" in r.stdout, r.stdout[-300:] + r.stderr[-200:])
+    r = run("fit.py", "--script", script, "--out", tmp / "fit2", "--answer", fa); check("fit: without --type voiceover the hint is not printed", r.returncode == 0 and "narrate.py" not in r.stdout)
+    r = run("teardown.py", "missing.mp4", "--out", tmp / "td.json", "--narration"); check("teardown --narration without --subs gets a plain message", r.returncode != 0 and "--subs" in r.stderr and "Traceback" not in r.stderr, r.stderr[-200:])
+    from teardown import measure_narration, read_subtitle_spans
+    srt = tmp / "vo.srt"
+    srt.write_text("1\n00:00:00,500 --> 00:00:02,500\nThe Moon is leaving us.\n\n2\n00:00:02,600 --> 00:00:04,000\nEvery year it drifts\n\n3\n00:00:04,000 --> 00:00:05,500\nfour centimetres away.\n\n"
+                   "4\n00:00:06,500 --> 00:00:09,000\nWhy does that matter?\n\n5\n00:00:09,100 --> 00:00:11,900\nBecause one day eclipses end.\n", encoding="utf-8")
+    spans = read_subtitle_spans(srt); n = measure_narration(spans)
+    check("teardown --narration: subtitle cues are joined into sentences; rate, sentence length and pauses over 0.5 s are measured",
+          spans[0] == (0.5, 2.5, "The Moon is leaving us.") and n["sentence_count"] == 4 and n["pauses"] == [[5.5, 6.5]] and n["language"] == "en"
+          and n["rate"] == round(21 / 10.2, 2) and n["average_sentence_seconds"] == round((2 + 2.9 + 2.5 + 2.8) / 4, 2), str(n)[:300])
+    zsrt = tmp / "zh.srt"; zsrt.write_bytes("1\n00:00:00,000 --> 00:00:02,000\n月亮正在离开\n\n2\n00:00:02,200 --> 00:00:04,000\n每年远四厘米\n".encode("gbk"))
+    n = measure_narration(read_subtitle_spans(zsrt)); check("teardown --narration: Chinese subtitles without full stops count each cue as a sentence, rate in characters", n["language"] == "zh" and n["sentence_count"] == 2 and n["rate"] == round(12 / 3.8, 2), str(n)[:300])
+    if HAS_FFMPEG:
+        video = tmp / "vo.mp4"
+        subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi", "-t", "6", "-i", "testsrc2=s=320x240:r=24", "-f", "lavfi", "-t", "6", "-i", "smptebars=s=320x240:r=24",
+                        "-f", "lavfi", "-t", "12", "-i", "sine=frequency=330", "-filter_complex", "[0:v][1:v]concat=n=2:v=1:a=0[v]", "-map", "[v]", "-map", "2:a", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", str(video)], capture_output=True)
+        td = tmp / "td.json"; r = run("teardown.py", video, "--out", td, "--subs", srt, "--narration")
+        prompt = td.with_suffix(".prompt.txt").read_text(encoding="utf-8") if td.with_suffix(".prompt.txt").exists() else ""
+        check("teardown --subs --narration: measures the narration, writes it under \"narration\", and asks where questions open and close",
+              r.returncode == 0 and read_json(td).get("narration", {}).get("sentence_count") == 4 and '"questions"' in prompt and "4 sentences" in r.stdout, r.stdout[-300:] + r.stderr[-300:])
+        ans = tmp / "td_answer.json"
+        write_json(ans, {"skeleton": "F7", "why_this_one": "t", "hook": "h", "what_keeps_viewers": "k", "beats": [{"name": F7[0], "start": 0, "end": 6}, {"name": F7[1], "start": 6, "end": 9}, {"name": F7[2], "start": 9, "end": 12}],
+                         "questions": [{"opened_at": 6.5, "question": "Why does it matter?", "answered_at": 9.1}]})
+        r = run("teardown.py", video, "--out", td, "--subs", srt, "--narration", "--answer", ans); res = read_json(td)
+        check("teardown --narration with the answer: sentences per beat and the questions are kept",
+              r.returncode == 0 and [x.get("sentence_count") for x in res.get("beats", [])] == [2, 1, 1] and res["narration"]["questions"][0]["answered_at"] == 9.1, r.stdout[-300:] + r.stderr[-300:])
+        r = run("teardown.py", video, "--out", tmp / "plain.json", "--subs", srt)
+        check("teardown --subs without --narration: no narration keys, the question is unchanged", "narration" not in read_json(tmp / "plain.json") and '"questions"' not in (tmp / "plain.prompt.txt").read_text(encoding="utf-8"), r.stdout[-200:])
+    else: print("  skip  teardown --narration on a video (no ffmpeg)")
+
 # ---------- messages, terms, English library ----------
 messages = json.loads((HERE / "messages.json").read_text(encoding="utf-8"))
 def fields(s): return sorted({f.split(".")[0].split("[")[0] for _, f, _, _ in string.Formatter().parse(s) if f is not None})

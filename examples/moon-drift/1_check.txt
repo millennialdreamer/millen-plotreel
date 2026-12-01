@@ -1,0 +1,15 @@
+Skeleton: F7 And–But–Therefore (ABT) · 60 s
+
+  PASS  Seconds run on without gaps and add up to the total length
+  PASS  Every beat of the skeleton is there, merged or dropped beats are registered, and none that must stay was dropped
+  PASS  Every beat is a picture the audience can see
+  PASS  The opening has a hook
+  PASS  Beats are linked by but or therefore, never by "and then"
+  PASS  Everything set up is paid off, and everything paid off was set up
+  PASS  The ending answers the question the opening raised
+  PASS  It says whether the sheet departs from the original idea
+
+Notes (not blocking; read them yourself):
+  · The first beat lasts 20 s: start its "picture" with what the first three seconds show
+
+All passed (the program can only check the form; whether it is any good still needs a person to watch)

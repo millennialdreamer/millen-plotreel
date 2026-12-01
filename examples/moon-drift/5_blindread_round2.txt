@@ -1,0 +1,24 @@
+What the reader read from the narration alone:
+  What the first sentence tells: The Moon is moving away from us and is taking something with it, without saying what.
+  What the reader most wants to know after the first sentence: What is the Moon taking away?
+  Where the situation reverses (and which reversal matters most): There are three turns: at sentence 7 the facts about drift turn into a visible effect (a smaller Moon); at sentences 8-11 the 'something' turns out to be total solar eclipses; and at sentences 12-13 it turns from deep time to a specific trip you can take ('But you can be in Egypt on 2 August 2027'), which matters most.
+  Where it moves fastest, where it stops: It moves fastest from sentences 7 to 11, going from 'looks smaller' to the end of total eclipses in five short steps, and it slows at sentences 3-6 for the mirror and laser measurement, then nearly stops at sentence 12 ('You won't be here to see that') before the pivot.
+  What it ends on, what it settles: It ends on a contrast between the Moon's slow departure and a six-minute darkness, and it settles that the 2027 Luxor eclipse is a rare, long one you can actually see.
+  The story in one sentence: Because the Moon is slowly drifting away and will one day be too small to cause total eclipses, you should go see the unusually long total eclipse in Egypt on 2 August 2027.
+  How it feels after hearing it: Wonder at a rare cosmic coincidence, with a small push of urgency to go see it in person.
+
+Checked against the author's intent, item by item:
+  matches   hook
+  no match  reversal: The reader's most important turn is the pivot at sentences 12-13 from deep time to a trip you can take ('But you can be in Egypt on 2 August 2027'). The author's key beat is the mechanism: tides drag the Moon outward, so it looks smaller, it only just covers the Sun, and that lucky fit is why total eclipses happen. The reader saw that as a faster, secondary stretch (sentences 7-11), not the main turn.
+  matches   ending
+  matches   whole story
+  matches   feeling
+
+The reader also picked out 5 place(s) that were unclear or did not connect (these do not block; read each, and fix only those that affect the main line):
+  · Sentence 1 says the Moon is 'taking something', but no sentence ever names what it is taking; you have to infer from sentences 8-11 that it means total eclipses.
+  · Sentences 2 and 3 do not connect directly: the narration jumps from the yearly drift rate to the Apollo 11 mirror without saying that the mirror is how the drift is measured.
+  · Sentence 6 ('Earth's tides pull ahead of the Moon and drag it outward') is hard to follow without a picture, because it never explains how pulling ahead pushes the Moon outward.
+  · Sentences 13 and 14 never actually say that 2 August 2027 is a total solar eclipse; 'day turns to night' and 'No eclipse' in sentence 15 only imply it.
+  · Sentence 16 says the darkness takes 'six minutes', but sentence 14 says six minutes 22 seconds, a small rounding inconsistency.
+
+1 item(s) do not match. Change the narration text (do not bend the intent fields to fit). If what the reader read is what you really mean to say, change the intent or the opening instead. After changing, rerun narrate.py lines.json --check and the blind read with a new reader and judge; at most two rounds, and if items still do not match after two rounds, tell the user exactly which ones.

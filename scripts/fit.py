@@ -194,4 +194,5 @@ def main():
     (out_dir / t("fit.file_report")).write_text(dump_json(report, indent=1), encoding="utf-8")
     if not report["rank"]: sys.exit(t("fit.nothing"))
     print(t("fit.next", more=t("fit.next_more") if len(report["rank"]) > 1 else ""))
+    if a.script and "voiceover" in a.types: print(t("fit.next_narration"))      # a voiceover script: the next step is the narration sheet
 if __name__ == "__main__": main()

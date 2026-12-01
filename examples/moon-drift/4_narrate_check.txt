@@ -1,0 +1,25 @@
+Narration sheet: F7 And–But–Therefore (ABT), target 60 s, 16 lines, en at 2.5 words a second, about 64.8 s in all
+  L1 0.0–2.8 s [And] The Moon is leaving. It's taking something.  ? What is it taking with it?
+  L2 2.8–6.4 s [And] Every year it drifts about 3.8 centimetres further away.  ? How can anyone measure a few centimetres at that distance?
+  L3 6.4–11.2 s [And] In 1969, Apollo 11 left a small mirror on the Moon.  ? Why leave a mirror there?
+  L4 11.2–15.6 s [And] Observatories fire lasers at it and time the light's round trip.  -> answers L2, L3
+  L5 15.6–20.4 s [And] Since then, the Moon has moved more than two metres further out.  ? Why does it drift at all?
+  L6 20.4–24.8 s [But] Earth's tides pull ahead of the Moon and drag it outward.  -> answers L5
+  L7 24.8–28.0 s [But] And a Moon that drifts away looks smaller.  ? What does a smaller Moon cost us?
+  L8 28.0–32.4 s [But] Right now it is just big enough to cover the Sun.
+  L9 32.4–36.4 s [But] That lucky fit is why we get total solar eclipses.  ? How long will the fit last?  -> answers L7
+  L10 36.4–40.8 s [But] In about 620 million years, it will be too small.  -> answers L9
+  L11 40.8–44.8 s [Therefore] Eclipses will leave a ring of sunlight, never full darkness.
+  L12 44.8–47.6 s [Therefore] You won't be here to see that.
+  L13 47.6–52.0 s [Therefore] But you can be in Egypt on 2 August 2027.  ? What happens there?
+  L14 52.0–56.4 s [Therefore] Near Luxor, day turns to night for six minutes 22 seconds.  -> answers L13
+  L15 56.4–60.4 s [Therefore] No eclipse will last that long again until 2114.
+  L16 60.4–64.8 s [Therefore] The Moon takes ages to leave. That darkness takes six minutes.  -> answers L1
+
+  pass  Every line has text
+  pass  Estimated length within 10% of the target
+  pass  The first line is said within 3 s and opens a question or states a fact
+  pass  A question is always open (no stretch over 8 s without one), and the first question is answered
+  pass  No line longer than 6 s
+
+All passed. The check tests form and timing only; read it aloud, and run the blind read: python3 blindread.py lines.json --question

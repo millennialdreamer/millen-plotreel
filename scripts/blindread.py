@@ -6,9 +6,10 @@ With no outside model configured (the default) it takes three steps; the reader 
   blindread.py sheet.json --question                                 print the questions for the reader -> give them to a sub-agent, save its answer as answer.json
   blindread.py sheet.json --answer answer.json                       print the questions for the judge -> give them to another sub-agent, save its answer as verdict.json
   blindread.py sheet.json --answer answer.json --judge verdict.json  print the comparison; exit code 0 = everything matches
-With a "model_command" configured (local/local.json or the environment variable PLOTREEL_LLM_CMD), blindread.py sheet.json does it all in one step."""
+With a "model_command" configured (local/local.json or the environment variable PLOTREEL_LLM_CMD), blindread.py sheet.json does it all in one step.
+A narration sheet from narrate.py (lines.json) works the same way: the reader then sees only the sentences of the narration, in order."""
 import argparse, json, sys
-from common import KEY_TO_ZH, LANG, add_lang_arg, ask_model, beat_names_other_lang, dump_json, extract_json, join, load_library, read_answer, read_json, rhythm_driven, short_name, t, to_en
+from common import KEY_TO_ZH, LANG, MESSAGES, add_lang_arg, ask_model, beat_names_other_lang, dump_json, extract_json, join, load_library, read_answer, read_json, rhythm_driven, short_name, t, to_en
 # The keys the reader answers with; the last one is an array, the rest are one sentence each.
 QUESTION_KEYS = ["first_three_seconds", "question_after_three_seconds", "turns", "fastest_and_where_it_stops", "ending", "story_in_one_sentence", "feeling_after", "confusing_parts"]
 # What beats.py leaves in "feeling" until the author fills it in (Chinese and English templates)
@@ -49,6 +50,17 @@ def judge_criteria(sheet, skeleton):
 def judge_prompt(sheet, answer, skeleton):
     intent, items = judge_criteria(sheet, skeleton)
     return t("blindread.judge_prompt", intent=dump_json(intent), answer=dump_json(answer), count=len(items), items="\n".join(f"{i}. {x}" for i, x in enumerate(items, 1)))
+# ---- a narration sheet (narrate.py): the reader gets only the sentences, in order; the judge gets the same intent and items ----
+def narration_prompt(d):
+    lines = "\n".join(t("blindread.narration_line", n=i, text=x.get("text", "")) for i, x in enumerate(d["lines"], 1))
+    return t("blindread.narration_question_prompt", seconds=d.get("seconds"), lines=lines, keys=json.dumps(prompt_keys(), ensure_ascii=False))
+def narration_as_sheet(d):
+    """The narration sheet seen as a beat sheet: each beat's "picture" is what is said in it (the judge compares the key beat with it)."""
+    beats = [dict(b, picture=" ".join(x.get("text", "") for x in d["lines"] if x.get("beat") == b.get("name"))) for b in d.get("beats") or []]
+    return dict(d, beats=beats)
+def narration_judge_prompt(sheet, answer, skeleton):
+    intent, items = judge_criteria(sheet, skeleton)
+    return t("blindread.narration_judge_prompt", intent=dump_json(intent), answer=dump_json(answer), count=len(items), items="\n".join(f"{i}. {x}" for i, x in enumerate(items, 1)))
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("beat_sheet"); p.add_argument("--question", "--题", dest="question", action="store_true"); p.add_argument("--answer", "--答", dest="answer"); p.add_argument("--judge", "--verdict", "--判", dest="verdict")
@@ -56,22 +68,28 @@ def main():
     a = p.parse_args()
     sheet = read_json(a.beat_sheet, "blindread.what_beat_sheet")
     skeleton = next((x for x in load_library() if x["id"] == sheet.get("skeleton")), None) or sys.exit(t("blindread.unknown_skeleton"))
-    if a.question: print(question_prompt(sheet)); return
+    narration = "lines" in sheet      # a narration sheet from narrate.py: the reader sees only what is said
+    if narration:
+        if not sheet["lines"] or any(not (x.get("text") or "").strip() for x in sheet["lines"]): sys.exit(t("blindread.narration_no_text"))
+        reader_prompt = narration_prompt(sheet); sheet = narration_as_sheet(sheet)
+    else: reader_prompt = question_prompt(sheet)
+    if a.question: print(reader_prompt); return
     if a.answer: answer = read_answer(a.answer, dict, QUESTION_KEYS)
     else:
-        answer = to_en(extract_json(ask_model(question_prompt(sheet)), dict))
+        answer = to_en(extract_json(ask_model(reader_prompt), dict))
         if not isinstance(answer, dict): sys.exit(t("blindread.no_model", sheet=a.beat_sheet))
     if a.verdict: verdict = read_answer(a.verdict, list)
     else:
-        verdict = to_en(extract_json(ask_model(judge_prompt(sheet, answer, skeleton)), list))
+        judge = narration_judge_prompt if narration else judge_prompt
+        verdict = to_en(extract_json(ask_model(judge(sheet, answer, skeleton)), list))
         if not isinstance(verdict, list):
-            print(judge_prompt(sheet, answer, skeleton))
+            print(judge(sheet, answer, skeleton))
             print(t("blindread.give_to_judge", sheet=a.beat_sheet, answer=a.answer or t("blindread.answer_file")), file=sys.stderr); sys.exit(2)
     count = len(judge_criteria(sheet, skeleton)[1])
     if len(verdict) != count or not all(isinstance(x, dict) and isinstance(x.get("matches"), bool) for x in verdict):
         sys.exit(t("blindread.bad_verdict", count=count, got=len(verdict)))
-    print(t("blindread.reader_header"))
-    for k in QUESTION_KEYS[:-1]: print(t("blindread.reader_line", key=t("blindread.q_" + k), value=answer.get(k, '')))
+    print(t("blindread.narration_reader_header" if narration else "blindread.reader_header"))
+    for k in QUESTION_KEYS[:-1]: print(t("blindread.reader_line", key=t(("blindread.nq_" + k) if narration and ("blindread.nq_" + k) in MESSAGES else ("blindread.q_" + k)), value=answer.get(k, '')))
     confusing = answer.get(QUESTION_KEYS[-1]) or []
     print(t("blindread.vs_intent"))
     bad = 0
@@ -82,6 +100,6 @@ def main():
         print(t("blindread.confusing_header", n=len(confusing)))
         for x in confusing[:8]: print(t("blindread.confusing_line", text=x))
         if len(confusing) > 8: print(t("blindread.confusing_more", n=len(confusing) - 8))
-    print(t("blindread.some_mismatch", bad=bad) if bad else t("blindread.all_match"))
+    print(t("blindread.narration_some_mismatch" if narration else "blindread.some_mismatch", bad=bad) if bad else t("blindread.all_match"))
     sys.exit(1 if bad else 0)
 if __name__ == "__main__": main()

@@ -1,0 +1,35 @@
+{
+ "_about": "Defaults for narrate.py and teardown.py --narration: how fast one narrator speaks, per language, and the words that announce slides instead of telling something. Every rate can be overridden with --rate. English is counted in words; Chinese and Japanese in characters (each Han character or kana is one unit; a Latin word is one unit; a number is one unit per digit).",
+ "rates": {
+  "en": {
+   "rate": 2.5,
+   "unit": "words",
+   "basis": "150 words a minute: the low end of the 150-160 wpm recommended for audiobooks (Williams 1998, as cited in Wikipedia, 'Words per minute'). Slide presentations run slower, 100-125 wpm (Wong 2014, same page).",
+   "sources": [
+    {"title": "Words per minute (Wikipedia), section on speech: audiobooks 150-160 wpm, slide presentations 100-125 wpm", "url": "https://en.wikipedia.org/wiki/Words_per_minute"}
+   ]
+  },
+  "zh": {
+   "rate": 5.2,
+   "unit": "characters",
+   "basis": "Read-aloud Mandarin measured at 5.18 syllables a second (Pellegrino, Coupe & Marsico 2011, Table 1); one Chinese character is one syllable.",
+   "sources": [
+    {"title": "Pellegrino, Coupe, Marsico (2011), A cross-language perspective on speech information rate, Language 87(3): 539-558, Table 1", "url": "https://www.cambridge.org/core/journals/language/article/abs/crosslanguage-perspective-on-speech-information-rate/73064B3F77E7CE81C42CAB29B4393F80"}
+   ]
+  },
+  "ja": {
+   "rate": 4.8,
+   "unit": "characters",
+   "basis": "NHK's evening news scripts were read at about 290 characters a minute (Mieno 2019, Table 2), counting kanji and kana alike. In syllables, read-aloud Japanese runs at 7.84 a second (Pellegrino et al. 2011), but a kanji usually stands for more than one syllable, so characters a second are fewer.",
+   "sources": [
+    {"title": "Mieno (2019), Summarization method and accessibility in TV program telops: NHK's news program as a subject, Ritsumeikan Image Arts and Sciences 12, Table 2", "url": "https://ritsumei.repo.nii.ac.jp/record/12932/files/ias_12_mieno.pdf"},
+    {"title": "Pellegrino, Coupe, Marsico (2011), Language 87(3), Table 1", "url": "https://www.cambridge.org/core/journals/language/article/abs/crosslanguage-perspective-on-speech-information-rate/73064B3F77E7CE81C42CAB29B4393F80"}
+   ]
+  }
+ },
+ "announce_words": {
+  "en": ["in this video", "in today's video", "first, let's look", "first let's look", "let's take a look", "let's look at", "let's dive in", "let's get started", "next up", "moving on", "now let's", "without further ado", "before we begin", "as you can see", "in conclusion", "to sum up", "that's it for today", "don't forget to subscribe"],
+  "zh": ["首先我们来看", "我们先来看", "首先来看", "接下来", "下面我们", "我们来看一下", "本期视频", "这期视频", "今天这期", "今天我们来聊", "话不多说", "综上所述", "总而言之", "最后我们来", "以上就是"],
+  "ja": ["まずは", "続いて", "次に", "それでは見ていきましょう", "見ていきましょう", "今回の動画", "この動画では", "さっそく", "まとめると", "以上です"]
+ }
+}

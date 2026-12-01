@@ -1,0 +1,239 @@
+{
+ "idea": "The Moon drifts 3.8 cm a year away from Earth; one day it will be too small for total solar eclipses, so go and see the 2027 one.",
+ "seconds": 60,
+ "types": [
+  "voiceover"
+ ],
+ "feeling": "Wonder at a slow, measurable change, then a small push to go and see something before it is gone",
+ "skeleton": "F7",
+ "skeleton_name": "And–But–Therefore (ABT)",
+ "opening_question": "The Moon is leaving us: what do we lose as it goes?",
+ "ending_answer": "Total solar eclipses; the longest one until 2114 happens on 2 August 2027 near Luxor, so go and see it while the Moon is still close enough",
+ "language": "en",
+ "rate": 2.5,
+ "rate_unit": "words",
+ "total_seconds": 64.8,
+ "beats": [
+  {
+   "name": "And",
+   "start": 0,
+   "end": 20,
+   "should_achieve": "Gives the existing state and goal of the protagonist or topic, so the audience knows what is at stake.",
+   "picture": "A laser beam leaves an observatory dome at night, hits a small mirror panel on the grey lunar surface and flashes back; a counter reads +3.8 cm per year"
+  },
+  {
+   "name": "But",
+   "start": 20,
+   "end": 40,
+   "should_achieve": "Introduces the conflict that interrupts the norm, so the goal above meets an obstacle.",
+   "picture": "The Moon's disc slides across the Sun's disc; on a fast-forwarded timeline the Moon's disc shrinks until a bright ring of sunlight is left around it"
+  },
+  {
+   "name": "Therefore",
+   "start": 40,
+   "end": 60,
+   "should_achieve": "Shows the action or consequence the conflict brings about, so the story moves forward.",
+   "picture": "A map of the 2 August 2027 eclipse path crosses Spain, North Africa and Egypt; a timer counts 6:22 over Luxor; the last image is the Moon in a black sky"
+  }
+ ],
+ "lines": [
+  {
+   "id": "L1",
+   "beat": "And",
+   "text": "The Moon is leaving. It's taking something.",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 2.8,
+   "opens": "What is it taking with it?",
+   "answers": "",
+   "shows": "The Moon in a black sky; a thin line joins it to Earth",
+   "pause_after": 0,
+   "states_fact": true
+  },
+  {
+   "id": "L2",
+   "beat": "And",
+   "text": "Every year it drifts about 3.8 centimetres further away.",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 3.6,
+   "opens": "How can anyone measure a few centimetres at that distance?",
+   "answers": "",
+   "shows": "The line stretches; a counter reads +3.8 cm per year",
+   "pause_after": 0
+  },
+  {
+   "id": "L3",
+   "beat": "And",
+   "text": "In 1969, Apollo 11 left a small mirror on the Moon.",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 4.8,
+   "opens": "Why leave a mirror there?",
+   "answers": "",
+   "shows": "A small mirror panel on grey lunar dust",
+   "pause_after": 0
+  },
+  {
+   "id": "L4",
+   "beat": "And",
+   "text": "Observatories fire lasers at it and time the light's round trip.",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 4.4,
+   "opens": "",
+   "answers": "L2, L3",
+   "shows": "A laser beam leaves an observatory dome, hits the panel and flashes back",
+   "pause_after": 0
+  },
+  {
+   "id": "L5",
+   "beat": "And",
+   "text": "Since then, the Moon has moved more than two metres further out.",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 4.8,
+   "opens": "Why does it drift at all?",
+   "answers": "",
+   "shows": "A tape measure unrolls past two metres beside the Earth-Moon line",
+   "pause_after": 0
+  },
+  {
+   "id": "L6",
+   "beat": "But",
+   "text": "Earth's tides pull ahead of the Moon and drag it outward.",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 4.4,
+   "opens": "",
+   "answers": "L5",
+   "shows": "Earth's ocean bulge leads the Moon and pulls it ahead; the orbit widens",
+   "pause_after": 0
+  },
+  {
+   "id": "L7",
+   "beat": "But",
+   "text": "And a Moon that drifts away looks smaller.",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 3.2,
+   "opens": "What does a smaller Moon cost us?",
+   "answers": "",
+   "shows": "The Moon's disc in the sky shrinks a little",
+   "pause_after": 0
+  },
+  {
+   "id": "L8",
+   "beat": "But",
+   "text": "Right now it is just big enough to cover the Sun.",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 4.4,
+   "opens": "",
+   "answers": "",
+   "shows": "The Moon's disc slides over the Sun's disc and covers it exactly",
+   "pause_after": 0
+  },
+  {
+   "id": "L9",
+   "beat": "But",
+   "text": "That lucky fit is why we get total solar eclipses.",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 4.0,
+   "opens": "How long will the fit last?",
+   "answers": "L7",
+   "shows": "Totality: the corona around a black disc",
+   "pause_after": 0
+  },
+  {
+   "id": "L10",
+   "beat": "But",
+   "text": "In about 620 million years, it will be too small.",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 4.4,
+   "opens": "",
+   "answers": "L9",
+   "shows": "A timeline runs forward; the Moon's disc no longer covers the Sun",
+   "pause_after": 0
+  },
+  {
+   "id": "L11",
+   "beat": "Therefore",
+   "text": "Eclipses will leave a ring of sunlight, never full darkness.",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 4.0,
+   "opens": "",
+   "answers": "",
+   "shows": "A bright ring of sunlight around a dark disc",
+   "pause_after": 0
+  },
+  {
+   "id": "L12",
+   "beat": "Therefore",
+   "text": "You won't be here to see that.",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 2.8,
+   "opens": "",
+   "answers": "",
+   "shows": "An empty desert horizon under a ring-eclipsed Sun",
+   "pause_after": 0
+  },
+  {
+   "id": "L13",
+   "beat": "Therefore",
+   "text": "But you can be in Egypt on 2 August 2027.",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 4.4,
+   "opens": "What happens there?",
+   "answers": "",
+   "shows": "A map of the eclipse path across Spain, North Africa and Egypt",
+   "pause_after": 0
+  },
+  {
+   "id": "L14",
+   "beat": "Therefore",
+   "text": "Near Luxor, day turns to night for six minutes 22 seconds.",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 4.4,
+   "opens": "",
+   "answers": "L13",
+   "shows": "A timer counts 6:22 over Luxor as the sky goes dark",
+   "pause_after": 0
+  },
+  {
+   "id": "L15",
+   "beat": "Therefore",
+   "text": "No eclipse will last that long again until 2114.",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 4.0,
+   "opens": "",
+   "answers": "",
+   "shows": "A calendar strip runs on to 2114",
+   "pause_after": 0
+  },
+  {
+   "id": "L16",
+   "beat": "Therefore",
+   "text": "The Moon takes ages to leave. That darkness takes six minutes.",
+   "target_seconds": 4.0,
+   "target_units": 10,
+   "seconds": 4.4,
+   "opens": "",
+   "answers": "L1",
+   "shows": "The Moon alone in a black sky, as at the start",
+   "pause_after": 0
+  }
+ ],
+ "reasons": {},
+ "how_to_fill": "One line = one sentence the narrator says. text: the sentence (target_units is about how long it may be). opens: the question this line leaves the viewer with (empty if none). answers: the id of the earlier line whose question this one answers (L1, or a list). shows: what is on screen while it is said, in plain words. pause_after: seconds of silence after it. states_fact (first line only): true if the first line states a concrete, surprising fact instead of asking. Lines can be added, removed or moved between beats; ids only need to be unique. To pass a failed check on purpose, write a reason: \"reason\" on the line, or \"reasons\": {\"length\" | \"first_line\" | \"opening_answered\": \"…\"}.",
+ "notes": [
+  "Seconds are estimated at 2.5 words a second (en); change it with --rate if your narrator is faster or slower. The defaults and their sources are in data/narration.json."
+ ]
+}
