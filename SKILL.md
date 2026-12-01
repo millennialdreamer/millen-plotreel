@@ -2,7 +2,7 @@
 name: millen-plotreel
 description: Story-structure toolchain. Give it a one-line idea, a script, or a folder of footage; it fits the material to the closest narrative skeleton (151 structures in the library), lays the content into every beat, then turns the chosen version into a shot list and an AI clip plan, assembles a rough cut from footage, and measures a finished cut's real cuts and silences against the plan. It can also take a reference video apart into a skeleton to borrow. Use when the user asks how to structure an idea or script, what this footage can be cut into, for a beat sheet or shot list, how to make a story with AI video, to pace a film like a reference video, whether a cut's rhythm matches the plan, or says the story feels flat. Also in Chinese — 这个想法/剧本怎么排、这些素材怎么剪、搭骨架、排节拍、出分镜、AI 怎么拍这个故事、照这条片的节奏做一条、片子剪出来节奏对不对、故事太平了. It does not write dialogue or generate video.
 license: MIT
-compatibility: Needs Python 3.9+ (standard library only). Footage fitting, rough cuts, verify and teardown need ffmpeg and ffprobe. No network and no outside model unless the user configures one.
+compatibility: Needs Python 3.9+ (standard library only). Footage fitting, the footage check, rough cuts, timeline export, verify and teardown need ffmpeg and ffprobe. No network and no outside model unless the user configures one.
 ---
 
 # millen-plotreel: a story-structure toolchain
@@ -24,8 +24,10 @@ If the skill folder has a `local/` folder with a notes file in it, read that fir
 | Does it read the way I meant? | `blindread.py` | a beat sheet that passes the check | what a reader without context got, compared item by item with the intent |
 | What does the narrator say, sentence by sentence? (voiceover) | `narrate.py` | a beat sheet that passes the check | a narration sheet: every line timed at speaking speed, what it leaves open, what it answers, what is on screen; `--check` tests length, the first line, owed questions, breath |
 | How to shoot it, cut it, make it with AI? | `plan.py` | a beat sheet that passes the check | a plan: shot list, cuts and rhythm, sound and music, AI clips and how they join |
-| What does the footage look like cut? | `roughcut.py` | a plan with footage in points | a hard-cut rough cut |
-| Does the cut match the plan? | `verify.py` | a cut or rough cut, and its plan | real cuts and silences; missed cuts, exposed seams, sound dropouts |
+| Which stretches of the footage are usable? | `footage.py` | a folder of clips | per clip: size, rate, sound; black, frozen, very dark or bright stretches, silences, scene cuts; usable ranges |
+| What does the footage look like cut? | `roughcut.py` | a plan with footage in points | a rough cut with the plan's transitions; optional music bed, voiceover, cuts snapped to sentences or beats |
+| How do I finish it in an editing app? | `export.py` | the same plan | an FCPXML (Final Cut Pro, Resolve) and a CMX3600 EDL (Premiere, Resolve, Avid) |
+| Does the cut match the plan? | `verify.py` | a cut or rough cut, and its plan | real cuts and silences; missed cuts, exposed seams, sound dropouts; with `--frames`, a blind read of the cut |
 | Why does that video work; can I borrow it? | `teardown.py` | a reference video | its skeleton, beat timings, shot lengths, hook |
 
 Two more for manual use: `pick.py` (only a length and a type, no content yet: see which skeletons suit) and `beats.py` (one named skeleton → an empty beat sheet with timings).
@@ -131,13 +133,28 @@ Shot sizes, camera moves, shot lengths, cuts and music in the draft are the usua
 
 The plan is a plan, not prompts. Writing each clip's prompt, making images and generating is the next step, yours or the user's.
 
-## With footage: a rough cut first (needs ffmpeg)
+## With footage: check it, cut it, take it to an editor (needs ffmpeg)
 
 ```
+python3 footage.py /somewhere/clips --out /somewhere/health
 python3 roughcut.py /somewhere/fit/plan_A.json --out /somewhere/rough_A.mp4
+python3 export.py /somewhere/fit/plan_A.json --out /somewhere/rough_A
 ```
 
-Cuts the footage named in each shot into one film, hard cuts only — no transitions, grading or music. It is for judging structure and rhythm. Each shot starts at its `in_point` and lasts from its `start` to its `end`; `out_point` is a record only and the rough cut does not read it. To adjust, change the shot order, in points and start/end seconds (seconds stay continuous), pass `plan.py --check`, then cut again. If the footage after an in point is too short, the last frame is held to fill, with a note.
+**Footage check** (`footage.py`): writes `footage.json` and a readable report. Per clip: length, size, frame rate, sound; black stretches, frozen stretches (frames that do not change at all), very dark or very bright stretches, silences, scene cuts inside the clip; and the usable ranges (the clip minus the bad stretches, split at its scene cuts, at least 1 s). Shake and focus are not measured. Use it before fitting, and keep in and out points inside the usable ranges.
+
+**Rough cut** (`roughcut.py`): cuts the footage named in each shot into one film, for judging structure and rhythm (no grading). Each shot starts at its `in_point` and lasts from its `start` to its `end`; `out_point` is a record only. Joins follow `cut_in`: `hard-cut`, `match-cut`, `jump-cut`, `whip-cut` cut; `no-cut` also cuts (separate footage cannot be one take; it says so); `dissolve` cross-dissolves, centred on the edit (`--transition-seconds`, default 0.5); `black` fades out before the edit and in after it; `sound-leads` starts the next shot's sound 0.5 s before its picture (`--lead-seconds`). Transitions overlap, so the length stays the plan's. `--hard-cuts-only` cuts everything. If the footage runs out, the last frame is held, with a note.
+- `--music song.mp3`: a music bed. It follows the plan's `sound` cues (`in`, `bed`, `lift`, `stop`, `out` at their seconds; none written: it plays throughout), fades in and out, and is lowered by a fixed `--duck-db` (default 12) wherever clip sound or the voiceover is heard. It is not looped.
+- `--voice narration.wav`: a voiceover from 0 s; clip sound is lowered by the same amount while it speaks. `--subs narration.srt --snap-to-subs` moves each cut to the nearest sentence boundary within 0.6 s.
+- `--snap-to-beats` (with `--music`): moves each cut to the nearest musical onset within 0.25 s. The onsets come from a plain loudness detector: it finds drum hits, plucks and clicks, misses soft entries, and knows nothing of bars or downbeats. Listen to the result.
+- Every move is printed, and the plan with the moved cuts is written next to the film (`<name>_plan.json`): give that one to `verify.py` and `export.py`.
+- With music or a voiceover the mix is normalised to −16 LUFS integrated, true peak −1.5 dBTP (two-pass ffmpeg `loudnorm`; `--lufs`, `--true-peak`), and the measured result is printed. −16 is Apple Podcasts' spoken-word target and sits between the platforms that turn loud files down to about −14 (Spotify, YouTube) and AES's −18 for speech; for broadcast use `--lufs -23` (EBU R128). Sources: [Apple Podcasts audio requirements](https://podcasters.apple.com/support/893-audio-requirements), [Spotify loudness normalization](https://support.spotify.com/artists/article/loudness-normalization/), [EBU R128](https://tech.ebu.ch/docs/r/r128-2014.pdf), [AES TD1008 summary](https://productionadvice.co.uk/td1008/), [ffmpeg loudnorm](https://ffmpeg.org/ffmpeg-filters.html#loudnorm).
+
+To adjust, change the shot order, in points and start/end seconds (seconds stay continuous), pass `plan.py --check`, then cut again.
+
+**Timeline export** (`export.py`): the same plan as an editable timeline. FCPXML 1.8 for Final Cut Pro (DaVinci Resolve imports it too): media by absolute file URL, dissolves as Cross Dissolve, a dip to black as two dissolves through a gap, sound-leads as a split edit, a marker at every beat start named after the beat. CMX3600 EDL for Premiere, Resolve and Avid: clips relink by name (`* FROM CLIP NAME`), dissolves are `D` events, black goes through `BL`, beats are `* LOC:` comments. Frame rate and source timecode come from ffprobe (`--fps` to override). The FCPXML is checked against Apple's 1.8 DTD during development; it has not been opened in Final Cut Pro or Resolve by the test suite.
+- CapCut desktop: version 9.9 lists "Import AAF, XML, and FCPXML files" in its interface and bundles converters for FCPXML 1.8 and Premiere XML; it has no EDL importer. Its FCPXML reader has no transition handling, so dissolves probably do not come across (inference from the bundled code). Its own help page still says third-party projects cannot be imported ([CapCut help](https://www.capcut.com/help/how-to-export-pro-project)), so check your version. JianYing Pro (剪映专业版): no official statement found that it imports FCPXML, EDL or Premiere XML.
+- fit.py can later take `footage.json`'s `usable_ranges` as the in and out points it may choose from (not wired yet).
 
 ## After the cut: verify (needs ffmpeg)
 
@@ -146,6 +163,8 @@ python3 verify.py final.mp4 /somewhere/plan.json
 ```
 
 Measures the real cuts, how many shots each beat really has and how long, where the first cut falls, the longest uncut stretch, and where sound drops out; then reports against the plan: planned cuts that are missing, exposed seams (a cut where the plan joins without one), extra cuts, unplanned silences, planned stops that did not stop, rhythm trends reversed, and a total length more than 1 second off. That is all it can measure; whether the picture shows what it should still needs a person to watch the whole film.
+
+**Blind read of the cut**: does the finished cut still tell the story? `verify.py final.mp4 plan.json --frames /somewhere/cut_frames` takes a frame near the start, one in the middle of every beat and one near the end, and writes a question for a reader who knows nothing of the plan (exit code 2). Give frames and question to a sub-agent that can see images, save its answer, then `--answer answer.json` prints the judge's question: the reader's answer against the intent (`opening_question`, `ending_answer`, `idea`, `feeling`, and each beat's `should_achieve`; add `--sheet beats.json` when the plan lacks them). Give that to another sub-agent, then `--answer answer.json --judge verdict.json` prints each item as matching or not (exit 0 when all match), the same way `blindread.py` does for the beat sheet. You may not be the reader or the judge.
 
 ## Borrowing from a reference: teardown (needs ffmpeg)
 

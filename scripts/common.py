@@ -286,3 +286,191 @@ def speech_units(text, language):
     digit_runs = [re.sub(r"[^0-9０-９]", "", m) for m in re.findall(r"[0-9０-９][0-9０-９.,]*", text)]
     if language == "en": return words + sum((len(d) + 1) // 2 for d in digit_runs if d)
     return len(re.findall(f"[{_HAN}{_KANA}]", text)) + words + sum(len(d) for d in digit_runs)
+
+# ---- editing: probing media, the joins of a plan, subtitles, onsets, loudness (rough cut, timeline export, footage check) ----
+STANDARD_RATES = [(24000, 1001), (24, 1), (25, 1), (30000, 1001), (30, 1), (48, 1), (50, 1), (60000, 1001), (60, 1)]
+
+def standard_rate(num, den):
+    """A frame rate as a fraction; snapped to the usual rates when within 0.05 % (29.97 -> 30000/1001)."""
+    if not num or not den: return (30, 1)
+    x = num / den
+    for n, d in STANDARD_RATES:
+        if abs(x - n / d) <= n / d * 0.0005: return (n, d)
+    return (int(round(x)), 1) if abs(x - round(x)) < 0.01 else (num, den)
+
+def _ratio(s):
+    try: n, d = (int(v) for v in str(s).split("/")); return (n, d) if n > 0 and d > 0 else None
+    except ValueError: return None
+
+def tc_to_seconds(tc, rate):
+    """'01:00:00:00' (';' for drop frame) -> seconds at the (num, den) rate. Drop-frame counting is applied for 29.97 and 59.94."""
+    m = re.match(r"^(\d+):(\d+):(\d+)[:;.](\d+)$", str(tc or "").strip())
+    if not m: return 0.0
+    h, mi, s, f = map(int, m.groups()); fps = round(rate[0] / rate[1])
+    frames = (h * 3600 + mi * 60 + s) * fps + f
+    if ";" in tc and rate[1] == 1001:      # drop frame: 2 (4 at 59.94) frame numbers skipped every minute except every tenth
+        minutes = h * 60 + mi; frames -= (fps // 15) * (minutes - minutes // 10)
+    return frames * rate[1] / rate[0]
+
+def probe_media(path):
+    """What ffprobe says about a media file: seconds, width, height, rate (num, den), fps, has_video, has_audio, audio_rate, audio_channels, timecode, timecode_seconds."""
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration:format_tags=timecode:stream=codec_type,width,height,r_frame_rate,avg_frame_rate,sample_rate,channels:stream_tags=timecode",
+                        "-of", "json", str(path)], capture_output=True, text=True, encoding="utf-8", errors="replace")
+    try: d = json.loads(r.stdout or "{}")
+    except ValueError: d = {}
+    streams = d.get("streams") or []; fmt = d.get("format") or {}
+    v = next((s for s in streams if s.get("codec_type") == "video"), None); a = next((s for s in streams if s.get("codec_type") == "audio"), None)
+    rate = None
+    if v:
+        avg, real = _ratio(v.get("avg_frame_rate")), _ratio(v.get("r_frame_rate"))
+        rate = avg if avg and (not real or real[0] / real[1] <= 2 * avg[0] / avg[1]) else real      # phones: r_frame_rate can be a timebase, not the rate
+    rate = standard_rate(*rate) if rate else (30, 1)
+    tc = (fmt.get("tags") or {}).get("timecode") or next(((s.get("tags") or {}).get("timecode") for s in streams if (s.get("tags") or {}).get("timecode")), None)
+    try: seconds = float(fmt.get("duration"))
+    except (TypeError, ValueError): seconds = 0.0
+    return {"seconds": seconds, "width": (v or {}).get("width"), "height": (v or {}).get("height"), "rate": rate, "fps": round(rate[0] / rate[1], 3),
+            "has_video": v is not None, "has_audio": a is not None, "audio_rate": int((a or {}).get("sample_rate") or 48000), "audio_channels": int((a or {}).get("channels") or 2),
+            "timecode": tc, "timecode_seconds": tc_to_seconds(tc, rate) if tc else 0.0}
+
+def edit_joins(shots, transition_seconds=0.5, lead_seconds=0.5, hard_cuts_only=False):
+    """How each shot joins the one before it, from its cut_in: [{"kind": cut|dissolve|black|sound-leads, "seconds": d, "cut_in": code}], one per shot (the first is a cut).
+    hard-cut, match-cut, jump-cut, whip-cut and no-cut are cuts. A dissolve is centred on the edit and at most half of either shot; a dip to black
+    fades out over d before the edit and in over d after it; sound-leads starts the next shot's sound `lead_seconds` before its picture.
+    Nothing changes length: transitions overlap, they add no time."""
+    out = []
+    for i, m in enumerate(shots):
+        how = m.get("cut_in") or "hard-cut"; kind, d = "cut", 0.0
+        if i and not hard_cuts_only and how in ("dissolve", "black", "sound-leads"):
+            a, b = shots[i - 1]["end"] - shots[i - 1]["start"], m["end"] - m["start"]
+            d = round(min(transition_seconds, a / 2, b / 2) if how != "sound-leads" else min(lead_seconds, max(0.0, a - 0.2)), 3)
+            kind = how if d > 0 else "cut"
+        out.append({"kind": kind, "seconds": d if kind != "cut" else 0.0, "cut_in": how})
+    return out
+
+def resolve_footage_paths(shots, plan_path):
+    """Relative footage paths written by hand are looked up from the plan's folder (as roughcut does). Returns the files that do not exist."""
+    base = pathlib.Path(plan_path).resolve().parent
+    for m in shots:
+        if m.get("footage") and not pathlib.Path(m["footage"]).is_absolute() and (base / m["footage"]).exists(): m["footage"] = str((base / m["footage"]).resolve())
+    return [m["footage"] for m in shots if m.get("footage") and not pathlib.Path(m["footage"]).exists()]
+
+def read_srt_cues(path):
+    """Subtitle cues as [(start, end, text)] in seconds (UTF-8, UTF-16 with a BOM, or GBK). None if the file cannot be read."""
+    try: raw = pathlib.Path(path).read_bytes()
+    except OSError: return None
+    text = None
+    for enc in (["utf-16"] if raw[:2] in (b"\xff\xfe", b"\xfe\xff") else ["utf-8-sig", "gb18030"]):
+        try: text = raw.decode(enc); break
+        except UnicodeDecodeError: continue
+    if text is None: text = raw.decode("utf-8", errors="replace")
+    out = []
+    for block in re.split(r"\n\s*\n", text.replace("\r\n", "\n")):
+        m = re.search(r"(\d+):(\d+):(\d+)[,.](\d+)\s*-->\s*(\d+):(\d+):(\d+)[,.](\d+)", block)
+        if not m: continue
+        g = [int(x) for x in m.groups()]
+        start = g[0] * 3600 + g[1] * 60 + g[2] + g[3] / 10 ** len(m[4]); end = g[4] * 3600 + g[5] * 60 + g[6] + g[7] / 10 ** len(m[8])
+        lines = block.split("\n"); words = " ".join(l.strip() for l in lines[next(i for i, l in enumerate(lines) if "-->" in l) + 1:] if l.strip())
+        out.append((round(start, 3), round(end, 3), words))
+    return sorted(out)
+
+SENTENCE_END = tuple(".!?。！？…\"'”」")      # . ! ? and their full-width forms, an ellipsis, closing quotes
+
+def sentence_boundaries(cues):
+    """Where sentences start and end in a narration's subtitles. A cue whose text does not end a sentence runs on into the next one.
+    If no cue ends with sentence punctuation (common in Chinese subtitles), every cue counts as a sentence."""
+    if not cues: return []
+    ends = [w.rstrip().endswith(SENTENCE_END) for _, _, w in cues]
+    if not any(ends): ends = [True] * len(cues)
+    points = [cues[0][0]]
+    for i, (_, e, _) in enumerate(cues):
+        if ends[i]:
+            points.append(e)
+            if i + 1 < len(cues): points.append(cues[i + 1][0])
+    return sorted(set(round(p, 3) for p in points))
+
+def snap_cuts(shots, targets, tolerance, min_shot=0.5):
+    """Move each cut between shots to the nearest target time within `tolerance` seconds. The shot after the cut keeps its picture in step
+    with its footage (its in_point moves with the cut), so the total length never changes; no shot gets shorter than `min_shot`.
+    Changes `shots` in place; returns [(shot_no, old, new)] for the cuts that moved."""
+    moved = []
+    targets = sorted(targets)
+    for i in range(1, len(shots)):
+        prev, cur = shots[i - 1], shots[i]; at = cur["start"]
+        near = [x for x in targets if abs(x - at) <= tolerance + 1e-9]
+        if not near: continue
+        new = round(min(near, key=lambda x: abs(x - at)), 3); delta = round(new - at, 3)
+        if abs(delta) < 0.01 or new - prev["start"] < min_shot or cur["end"] - new < min_shot: continue
+        if isinstance(cur.get("in_point"), (int, float)):
+            if cur["in_point"] + delta < 0: continue
+            cur["in_point"] = round(cur["in_point"] + delta, 3)
+        prev["end"] = new; cur["start"] = new
+        if isinstance(prev.get("in_point"), (int, float)) and "out_point" in prev: prev["out_point"] = round(prev["in_point"] + new - prev["start"], 3)
+        moved.append((cur.get("shot_no", i + 1), at, new))
+    return moved
+
+def decode_mono(path, rate=8000):
+    """A media file's sound as mono 16-bit samples at `rate` Hz, read through an ffmpeg pipe."""
+    import array
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-i", str(path), "-vn", "-ac", "1", "-ar", str(rate), "-f", "s16le", "-"], capture_output=True)
+    samples = array.array("h"); samples.frombytes(r.stdout[: len(r.stdout) // 2 * 2])
+    if sys.byteorder == "big": samples.byteswap()
+    return samples
+
+def audio_onsets(path, hop=0.01, rate=8000, min_gap=0.1):
+    """Onsets (sudden rises in loudness) in a piece of music, in seconds. A plain energy detector: loudness every 10 ms in dB, the rise from
+    one step to the next, kept where it is a local peak standing well above the local median rise. It finds drum hits, plucks and clicks;
+    it misses soft entries (pads, strings, slow fades) and knows nothing of tempo, bars or downbeats."""
+    import math
+    x = decode_mono(path, rate); n = max(1, int(hop * rate)); energy = []
+    for k in range(0, len(x) - n + 1, n):
+        energy.append(10 * math.log10(sum(v * v for v in x[k:k + n]) / n + 1.0))
+    if len(energy) < 3: return []
+    top = max(energy); rise = [0.0] + [max(0.0, energy[k] - energy[k - 1]) for k in range(1, len(energy))]
+    out, w = [], 50
+    for k in range(1, len(rise) - 1):
+        r = rise[k]
+        if r < 3 or energy[k] < top - 45 or r < rise[k - 1] or r < rise[k + 1]: continue
+        local = sorted(rise[max(0, k - w):k + w]); med = local[len(local) // 2]
+        if r >= med + 6 and (not out or k * hop - out[-1] >= min_gap): out.append(round(k * hop, 3))
+    return out
+
+def measure_loudness(path, chain=""):
+    """Integrated loudness and true peak of a file's sound (ffmpeg loudnorm, first pass): a dict with input_i, input_tp, input_lra, input_thresh, target_offset; or None."""
+    af = (chain + "," if chain else "") + "loudnorm=print_format=json"
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(path), "-vn", "-af", af, "-f", "null", "-"], capture_output=True, text=True, encoding="utf-8", errors="replace")
+    m = re.findall(r"\{[^{}]*\"input_i\"[^{}]*\}", r.stderr)
+    try: return json.loads(m[-1]) if m else None
+    except ValueError: return None
+
+def gain_expr(points):
+    """A volume over time as an ffmpeg expression in t: [(seconds, gain)] joined by straight lines, flat before the first and after the last.
+    Written as a sum of pieces, not nested ifs, so long envelopes stay parseable."""
+    pts = sorted(points, key=lambda p: p[0])      # by time only: two points at the same second keep their order (a step)
+    if not pts: return "1"
+    terms = [f"lt(t,{pts[0][0]:.3f})*{pts[0][1]:.4f}"]
+    for (t0, g0), (t1, g1) in zip(pts, pts[1:]):
+        if t1 <= t0: continue
+        seg = f"{g0:.4f}" if abs(g1 - g0) < 1e-6 else f"({g0:.4f}+({g1 - g0:.4f})*(t-{t0:.3f})/{t1 - t0:.3f})"
+        terms.append(f"gte(t,{t0:.3f})*lt(t,{t1:.3f})*{seg}")
+    terms.append(f"gte(t,{pts[-1][0]:.3f})*{pts[-1][1]:.4f}")
+    return "+".join(terms)
+
+def merge_ranges(ranges, gap=0.0):
+    """[(start, end)] sorted and merged; ranges closer than `gap` seconds become one."""
+    out = []
+    for s, e in sorted(ranges):
+        if out and s <= out[-1][1] + gap: out[-1] = (out[-1][0], max(out[-1][1], e))
+        else: out.append((s, e))
+    return out
+
+def subtract_ranges(whole, bad):
+    """The parts of the ranges `whole` not covered by any range in `bad`."""
+    out, bad = [], merge_ranges(bad)
+    for s, e in whole:
+        cur = s
+        for bs, be in bad:
+            if be <= cur or bs >= e: continue
+            if bs > cur: out.append((cur, bs))
+            cur = max(cur, be)
+        if cur < e: out.append((cur, e))
+    return out

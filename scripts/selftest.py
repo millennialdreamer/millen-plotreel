@@ -485,4 +485,144 @@ with tempfile.TemporaryDirectory() as d:
     check("a local/local.json with Chinese keys is read at start-up, and its language is used", r.returncode == 0 and "片长" in r.stdout, r.stderr[-300:])
 check("selftest never read the local config or carried an outside model command",
       CLEAN_ENV.get("PLOTREEL_NO_LOCAL") == "1" and not any(k.startswith("PLOTREEL_") and k != "PLOTREEL_NO_LOCAL" for k in CLEAN_ENV))
+
+# ---------- editing: transitions, music and voiceover, snapping, timeline export, footage check, blind read of a cut (needs ffmpeg) ----------
+def ed_make(path, video, seconds, tone=None, rate=24):
+    cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi", "-t", str(seconds), "-i", video + (":" if "=" in video else "=") + f"s=320x240:r={rate}"]
+    if tone: cmd += ["-f", "lavfi", "-t", str(seconds), "-i", f"sine=frequency={tone}"]
+    subprocess.run(cmd + ["-c:v", "libx264", "-pix_fmt", "yuv420p"] + (["-c:a", "aac", "-shortest"] if tone else []) + [str(path)], capture_output=True)
+def ed_audio(path, expr, seconds):
+    subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi", "-t", str(seconds), "-i", f"aevalsrc={expr}:s=44100", str(path)], capture_output=True)
+def ed_yavg(video, at):
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-ss", str(at), "-i", str(video), "-frames:v", "1", "-vf", "signalstats,metadata=print:key=lavfi.signalstats.YAVG:file=-", "-f", "null", "-"],
+                       capture_output=True, text=True, encoding="utf-8", errors="replace")
+    m = re.findall(r"YAVG=([\d.]+)", r.stdout); return float(m[0]) if m else -1.0
+def ed_power(samples, start, end, freq, rate=8000):
+    """Goertzel: how strong one frequency is in a stretch of mono samples, in dB."""
+    import math
+    x = samples[int(start * rate):int(end * rate)]; k = 2 * math.cos(2 * math.pi * freq / rate); s1 = s2 = 0.0
+    for v in x: s1, s2 = v + k * s1 - s2, s1
+    return 10 * math.log10((s1 * s1 + s2 * s2 - k * s1 * s2) / max(len(x), 1) ** 2 + 1e-9)
+def ed_seconds(tv):
+    """FCPXML time ("3/2s", "4s") -> Fraction of a second."""
+    from fractions import Fraction
+    return Fraction(tv[:-1]) if tv and tv.endswith("s") else Fraction(0)
+if HAS_FFMPEG:
+    from common import decode_mono, duration as media_seconds
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = pathlib.Path(tmp)
+        ed_make(tmp / "c1.mp4", "testsrc2", 8, 330); ed_make(tmp / "c2.mp4", "smptebars", 8); ed_make(tmp / "c3.mp4", "mandelbrot", 8, 880)
+        shots = [{"shot_no": 1, "beat": "Setup", "start": 0, "end": 4, "cut_in": "opening", "footage": "c1.mp4", "in_point": 1},
+                 {"shot_no": 2, "beat": "Setup", "start": 4, "end": 8, "cut_in": "dissolve", "footage": "c2.mp4", "in_point": 1},
+                 {"shot_no": 3, "beat": "Turn", "start": 8, "end": 11, "cut_in": "black", "footage": "c3.mp4", "in_point": 0},
+                 {"shot_no": 4, "beat": "End", "start": 11, "end": 15, "cut_in": "sound-leads", "footage": "c1.mp4", "in_point": 2}]
+        ed_plan = {"seconds": 15, "skeleton": "C1", "idea": "A pattern turns into a fractal", "opening_question": "What will the pattern become?", "ending_answer": "It comes back to the start",
+                   "shots": shots, "sound": []}
+        pf = tmp / "plan.json"; write_json(pf, ed_plan)
+        out = tmp / "rough.mp4"; r = run("roughcut.py", pf, "--out", out); length = media_seconds(out)
+        check(f"roughcut: a dissolve, a dip to black and a J-cut keep the plan's length ({length:.2f} s of 15)", r.returncode == 0 and abs(length - 15) < 0.1 and "1 dissolve(s)" in r.stdout, r.stdout[-300:] + r.stderr[-300:])
+        y_mid, y_left, y_right = ed_yavg(out, 4.0), ed_yavg(out, 3.0), ed_yavg(out, 5.0)
+        check(f"roughcut: the dissolve mixes the two shots at the edit (brightness {y_left:.0f} / {y_mid:.0f} / {y_right:.0f})", min(y_left, y_right) - 3 < y_mid < max(y_left, y_right) + 3 and abs(y_mid - y_left) > 2 and abs(y_mid - y_right) > 2)
+        y_black, y_after = ed_yavg(out, 8.0), ed_yavg(out, 9.5)
+        check(f"roughcut: the dip to black goes dark at the edit (brightness {y_black:.0f}, then {y_after:.0f})", 0 <= y_black < 45 and y_after > 60)
+        pcm = decode_mono(out)
+        lead, before = ed_power(pcm, 10.6, 10.9, 330) - ed_power(pcm, 10.6, 10.9, 880), ed_power(pcm, 10.0, 10.3, 880) - ed_power(pcm, 10.0, 10.3, 330)
+        check(f"roughcut: sound-leads starts the next shot's sound before its picture (330 Hz over 880 Hz at 10.6-10.9 s: {lead:.0f} dB; before: {before:.0f} dB)", lead > 20 and before > 20)
+        r = run("roughcut.py", pf, "--out", tmp / "hard.mp4", "--hard-cuts-only")
+        check("roughcut --hard-cuts-only: no dip to black, same length", r.returncode == 0 and ed_yavg(tmp / "hard.mp4", 8.0) > 60 and abs(media_seconds(tmp / "hard.mp4") - 15) < 0.1 and "hard cuts only" in r.stdout, r.stdout[-300:])
+        hard = dict(ed_plan, shots=[dict(m, cut_in="opening" if i == 0 else "hard-cut") for i, m in enumerate(shots)]); hf = tmp / "hard.json"; write_json(hf, hard)
+        r = run("roughcut.py", hf, "--out", tmp / "plain.mp4"); check("roughcut: a plan with only hard cuts prints what it always did", r.returncode == 0 and "hard cuts only)" in r.stdout and "1 dissolve" not in r.stdout, r.stdout[-300:])
+        # music bed: 1 kHz under a shot with sound (330 Hz) and a shot without
+        ed_audio(tmp / "music.wav", "0.3*sin(2*PI*1000*t)", 10)
+        two = dict(ed_plan, shots=[dict(shots[0], end=4), dict(shots[1], start=4, end=8, cut_in="hard-cut")], seconds=8); tf = tmp / "two.json"; write_json(tf, two)
+        r = run("roughcut.py", tf, "--out", tmp / "music.mp4", "--music", tmp / "music.wav"); pcm = decode_mono(tmp / "music.mp4")
+        under, alone = ed_power(pcm, 1.5, 2.5, 1000), ed_power(pcm, 5.5, 6.5, 1000)
+        m = re.search(r"Measured after: (-?[\d.]+) LUFS", r.stdout); lufs = float(m[1]) if m else 0
+        check(f"roughcut --music: the bed is there and ducked under clip sound ({alone - under:.1f} dB lower), the mix normalised ({lufs} LUFS)",
+              r.returncode == 0 and 8 <= alone - under <= 16 and alone > ed_power(pcm, 5.5, 6.5, 1700) + 30 and abs(lufs + 16) < 1, r.stdout[-400:] + r.stderr[-300:])
+        cued = dict(two, sound=[{"seconds": 0, "music": "none"}, {"seconds": 2, "music": "in"}, {"seconds": 5, "music": "stop"}]); cf = tmp / "cued.json"; write_json(cf, cued)
+        r = run("roughcut.py", cf, "--out", tmp / "cued.mp4", "--music", tmp / "music.wav"); pcm = decode_mono(tmp / "cued.mp4")
+        check("roughcut --music: follows the plan's cues (silent before in at 2 s, stops at 5 s)",
+              r.returncode == 0 and ed_power(pcm, 0.5, 1.5, 1000) < ed_power(pcm, 3.5, 4.0, 1000) - 30 and ed_power(pcm, 6.0, 7.0, 1000) < ed_power(pcm, 3.5, 4.0, 1000) - 30, r.stdout[-300:] + r.stderr[-300:])
+        # voiceover and subtitles: the cut at 4 s moves to the sentence boundary at 4.2 s
+        ed_audio(tmp / "voice.wav", "0.5*sin(2*PI*500*t)*(between(t\\,1\\,4.2)+between(t\\,6\\,9)+between(t\\,11.4\\,13.5))", 15)
+        (tmp / "voice.srt").write_text("1\n00:00:01,000 --> 00:00:02,500\nHere is the first\n\n2\n00:00:02,500 --> 00:00:04,200\nsentence.\n\n3\n00:00:06,000 --> 00:00:09,000\nA second one.\n\n"
+                                       "4\n00:00:11,400 --> 00:00:13,500\nAnd the last.\n", encoding="utf-8")
+        out = tmp / "voice.mp4"; r = run("roughcut.py", pf, "--out", out, "--voice", tmp / "voice.wav", "--subs", tmp / "voice.srt", "--snap-to-subs"); snapped = read_json(tmp / "voice_plan.json")
+        s2 = (snapped.get("shots") or [{}, {}])[1]
+        check("roughcut --snap-to-subs: a cut moves to the nearest sentence boundary, is reported, and the moved plan is written",
+              r.returncode == 0 and "cut before shot 2: 4.00 s -> 4.20 s" in r.stdout and s2.get("start") == 4.2 and s2.get("in_point") == 1.2 and abs(media_seconds(out) - 15) < 0.1, r.stdout[-400:] + r.stderr[-300:])
+        check("roughcut --snap-to-subs: a run-on cue is not a sentence end (2.5 s is not a boundary)", "-> 2.50" not in r.stdout)
+        # cut on the beat: clicks at 0.6 + 0.7 k s; the cut at 4 s moves to 4.1 s, the one at 11 s to 11.1 s, the one at 8 s stays (nearest click 0.3 s away)
+        ed_audio(tmp / "clicks.wav", "0.6*sin(2*PI*1000*t)*lt(mod(t+0.1\\,0.7)\\,0.03)", 16)
+        r = run("roughcut.py", hf, "--out", tmp / "beats.mp4", "--music", tmp / "clicks.wav", "--snap-to-beats")
+        check("roughcut --snap-to-beats: cuts move onto the clicks of a click track and the limits are stated",
+              r.returncode == 0 and "4.00 s -> 4.10 s" in r.stdout and "11.00 s -> 11.10 s" in r.stdout and "8.00 s ->" not in r.stdout and "knows nothing of bars" in r.stdout, r.stdout[-400:] + r.stderr[-300:])
+        r = run("roughcut.py", hf, "--out", tmp / "x.mp4", "--snap-to-beats"); check("roughcut --snap-to-beats without --music gets a plain message", r.returncode != 0 and "Traceback" not in r.stderr)
+        # timeline export
+        r = run("export.py", pf, "--out", tmp / "timeline"); fx, ed = tmp / "timeline.fcpxml", tmp / "timeline.edl"
+        try: root = __import__("xml.etree.ElementTree", fromlist=["x"]).parse(fx).getroot()
+        except Exception as e: root = None; print("    (FCPXML does not parse:", e, ")")
+        ok = root is not None and root.tag == "fcpxml" and root.get("version") == "1.8" and all(root.find(x) is not None for x in ("resources/format", "resources/asset", "resources/effect", "library/event/project/sequence/spine"))
+        check("export: the FCPXML parses and has the elements the 1.8 DTD requires", r.returncode == 0 and ok, r.stdout[-300:] + r.stderr[-300:])
+        if ok:
+            seq = root.find("library/event/project/sequence"); spine = seq.find("spine"); fr = {f.get("id"): f.get("frameDuration") for f in root.iter("format")}
+            items = [x for x in spine if x.tag in ("asset-clip", "gap")]
+            ends = [ed_seconds(x.get("offset")) + ed_seconds(x.get("duration")) for x in items]
+            contiguous = all(ed_seconds(b.get("offset")) == e for b, e in zip(items[1:], ends))
+            check("export FCPXML: clips and gaps lie end to end and add up to the sequence (15 s)", contiguous and ends[-1] == ed_seconds(seq.get("duration")) == 15, str([(x.get("offset"), x.get("duration")) for x in items]))
+            urls = [a.get("src") for a in root.iter("asset")]; from urllib.parse import urlparse, unquote
+            check("export FCPXML: media are absolute file URLs that exist; 3 transitions (1 dissolve, 2 for the dip); a marker per beat; a split edit for sound-leads",
+                  all(u.startswith("file:///") and pathlib.Path(unquote(urlparse(u).path)).exists() for u in urls) and len(spine.findall("transition")) == 3
+                  and [m.get("value") for m in spine.iter("marker")] == ["Setup", "Turn", "End"] and any(x.get("audioStart") for x in spine.findall("asset-clip")), str(urls))
+        edl = ed.read_text(encoding="utf-8") if ed.exists() else ""
+        events = [l for l in edl.splitlines() if re.match(r"^\d{3}  ", l)]
+        cmx = re.compile(r"^\d{3}  [A-Z0-9]{1,8} {0,7} (V|AA|AA/V) {0,4} (C   |D   ) (   |\d{3}) (\d\d:\d\d:\d\d:\d\d ){3}\d\d:\d\d:\d\d:\d\d$")
+        check("export EDL: title, FCM, and every event line in CMX3600 columns (event, reel, track, transition, duration, 4 timecodes)",
+              edl.startswith("TITLE: ") and "FCM: NON-DROP FRAME" in edl and events and all(cmx.match(l) and len(l) == 76 for l in events), "\n".join(l for l in events if not cmx.match(l) or len(l) != 76)[:300])
+        video = [l for l in events if l[14:19].strip() == "V"]
+        check("export EDL: a D 012 dissolve, a dip through BL, the last picture event ending at 00:00:15:00, clip names for relinking",
+              any(" D    012 " in l for l in video) and any(l[5:13].strip() == "BL" for l in video) and video[-1].endswith("00:00:15:00") and "* FROM CLIP NAME: c1.mp4" in edl, edl[:600])
+        # footage check: black 3-4.5 s and a frozen grey 4.5-6.5 s injected into a clip
+        fdir = tmp / "clips"; fdir.mkdir()
+        subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi", "-t", "3", "-i", "testsrc2=s=320x240:r=25", "-f", "lavfi", "-t", "1.5", "-i", "color=c=black:s=320x240:r=25",
+                        "-f", "lavfi", "-t", "2", "-i", "color=c=gray:s=320x240:r=25", "-f", "lavfi", "-t", "3", "-i", "mandelbrot=s=320x240:r=25",
+                        "-filter_complex", "[0:v][1:v][2:v][3:v]concat=n=4:v=1:a=0[v]", "-map", "[v]", "-c:v", "libx264", "-pix_fmt", "yuv420p", str(fdir / "flawed.mp4")], capture_output=True)
+        r = run("footage.py", fdir, "--out", tmp / "health"); fj = read_json(tmp / "health" / "footage.json"); c = (fj.get("footage") or [{}])[0]
+        near = lambda ranges, s, e: any(abs(x - s) < 0.3 and abs(y - e) < 0.3 for x, y in ranges or [])
+        check("footage: finds the injected black and the freeze, and leaves them out of the usable ranges",
+              r.returncode == 0 and near(c.get("black_stretches"), 3, 4.5) and near(c.get("frozen_stretches"), 4.5, 6.5) and near(c.get("usable_ranges"), 0, 3) and near(c.get("usable_ranges"), 6.5, 9.5)
+              and c.get("has_audio") is False and (tmp / "health" / "footage_report.txt").exists(), r.stdout[-400:] + r.stderr[-300:])
+        # blind read of the cut
+        frames = tmp / "frames"; r = run("verify.py", tmp / "rough.mp4", pf, "--frames", frames)
+        prompt = (frames / "prompt.txt").read_text(encoding="utf-8") if (frames / "prompt.txt").exists() else ""
+        check("verify --frames: frames at the beats, a question for a reader without the plan's intent, next step said",
+              r.returncode == 2 and len(list(frames.glob("*.jpg"))) == 5 and "per_frame" in prompt and "What will the pattern become" not in prompt and "--answer" in r.stdout, r.stdout[-300:] + r.stderr[-300:])
+        reader = {"per_frame": [], "first_three_seconds": "colour test pattern", "question_after_three_seconds": "what is this", "turns": "it goes black, then a fractal", "ending": "the pattern again",
+                  "story_in_one_sentence": "a test pattern becomes a fractal and back", "feeling_after": "cannot tell", "confusing_parts": []}
+        ans = tmp / "reader.json"; write_json(ans, reader)
+        r = run("verify.py", tmp / "rough.mp4", pf, "--frames", frames, "--answer", ans)
+        check("verify --answer: prints the judge's question with the plan's intent (hook, ending, story: 3 items without a beat sheet)",
+              r.returncode == 2 and "What will the pattern become" in r.stdout and "--judge" in r.stderr and len(re.findall(r"^\d+\. ", r.stdout, re.M)) == 3, r.stdout[-300:] + r.stderr[-300:])
+        bsheet = tmp / "bsheet.json"; write_json(bsheet, {"beats": [{"name": n, "should_achieve": f"{n} does its job"} for n in ("Setup", "Turn", "End")]})
+        r = run("verify.py", tmp / "rough.mp4", pf, "--frames", frames, "--answer", ans, "--sheet", bsheet)
+        n_items = len(re.findall(r"^\d+\. ", r.stdout, re.M)); judge = tmp / "verdict.json"
+        check("verify --answer --sheet: each beat's should_achieve becomes an item", n_items == 6 and "Turn does its job" in r.stdout, r.stdout[-300:])
+        write_json(judge, [{"item": f"item {i}", "matches": True, "difference": ""} for i in range(n_items)])
+        r = run("verify.py", tmp / "rough.mp4", pf, "--frames", frames, "--answer", ans, "--sheet", bsheet, "--judge", judge); ok_all = r.returncode == 0 and "matches" in r.stdout
+        write_json(judge, [{"item": f"item {i}", "matches": i != 1, "difference": "no" if i == 1 else ""} for i in range(n_items)])
+        r = run("verify.py", tmp / "rough.mp4", pf, "--frames", frames, "--answer", ans, "--sheet", bsheet, "--judge", judge)
+        check(f"verify --judge: {n_items} items all matching pass, one mismatch fails", ok_all and r.returncode == 1 and "no match" in r.stdout, r.stdout[-300:])
+        # Chinese mode
+        r = run("roughcut.py", pf, "--out", tmp / "zh.mp4", "--lang", "zh"); check("zh: roughcut with transitions reports in Chinese", r.returncode == 0 and "粗剪已出" in r.stdout and "叠化" in r.stdout, r.stdout[-200:])
+        r = run("roughcut.py", tf, "--out", tmp / "zh_music.mp4", "--music", tmp / "music.wav", "--lang", "zh"); check("zh: roughcut --music reports loudness in Chinese", r.returncode == 0 and "响度" in r.stdout, r.stdout[-200:] + r.stderr[-200:])
+        r = run("roughcut.py", hf, "--out", tmp / "zh_beats.mp4", "--music", tmp / "clicks.wav", "--snap-to-beats", "--lang", "zh"); check("zh: roughcut --snap-to-beats in Chinese", r.returncode == 0 and "第 2 镜前的切点" in r.stdout, r.stdout[-200:])
+        r = run("export.py", pf, "--out", tmp / "zh_tl", "--lang", "zh"); check("zh: export in Chinese", r.returncode == 0 and "时间线已出" in r.stdout and (tmp / "zh_tl.edl").exists(), r.stdout[-200:] + r.stderr[-200:])
+        r = run("footage.py", fdir, "--out", tmp / "zh_health", "--lang", "zh"); zj = read_json(tmp / "zh_health" / "素材体检.json")
+        check("zh: footage writes Chinese keys and a Chinese report", r.returncode == 0 and "黑屏段" in ((zj.get("素材") or [{}])[0]) and "能用的段" in r.stdout, r.stdout[-200:] + r.stderr[-200:])
+        zh_plan = tmp / "zh_plan.json"; write_json(zh_plan, {"秒": 15, "骨架": "C1", "镜头": [{"镜号": m["shot_no"], "拍": m["beat"], "起": m["start"], "止": m["end"], "进切法": {"opening": "开场", "dissolve": "叠化", "black": "黑场", "sound-leads": "声音先入"}[m["cut_in"]],
+                                                                                     "素材": m["footage"], "入点": m["in_point"]} for m in shots]})
+        r = run("roughcut.py", zh_plan, "--out", tmp / "zh2.mp4"); check("cross-language: a Chinese-keyed plan with 叠化 / 黑场 / 声音先入 gets the same transitions", r.returncode == 0 and "1 dissolve(s)" in r.stdout and "1 J-cut" in r.stdout, r.stdout[-300:] + r.stderr[-200:])
+        r = run("verify.py", tmp / "rough.mp4", pf, "--frames", tmp / "zh_frames", "--lang", "zh"); check("zh: verify --frames writes a Chinese question (题.txt)", r.returncode == 2 and (tmp / "zh_frames" / "题.txt").exists() and "每图" in (tmp / "zh_frames" / "题.txt").read_text(encoding="utf-8"), r.stdout[-200:])
+else: print("  skip  editing (no ffmpeg)")
 print(f"\n{'All passed' if not failures else f'{len(failures)} failed'}"); sys.exit(1 if failures else 0)

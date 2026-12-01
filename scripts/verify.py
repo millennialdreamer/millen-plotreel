@@ -1,15 +1,98 @@
 #!/usr/bin/env python3
 """After a video is cut, measure its real cuts and silences and compare them with the production sheet (or beat sheet): where the hook and the turns landed, whether the rhythm is right, whether the sound broke.
-Usage: verify.py video.mp4 plan.json [--threshold 0.08]     Exit code 0 = it matches. Besides cuts, shot lengths and silences, a total length more than 1 second off the plan also counts as a mismatch."""
-import argparse, sys
+Usage: verify.py video.mp4 plan.json [--threshold 0.08]     Exit code 0 = it matches. Besides cuts, shot lengths and silences, a total length more than 1 second off the plan also counts as a mismatch.
+
+Blind read of the cut (does the finished cut still tell the story?), with a reader and a judge who know nothing of the plan:
+  verify.py cut.mp4 plan.json --frames DIR                  takes a frame at the middle of every beat (and one at 1 s), writes the reader's question into DIR
+  verify.py cut.mp4 plan.json --frames DIR --answer a.json  prints the judge's question: the reader's answer against the plan's intent
+  verify.py cut.mp4 plan.json --frames DIR --answer a.json --judge v.json   prints the comparison item by item; exit code 0 = everything matches
+  The intent (opening_question, ending_answer, idea, feeling, each beat's should_achieve) comes from the plan, or from --sheet beats.json when the plan lacks it."""
+import argparse, json, pathlib, subprocess, sys
 from common import LANG, load_library, read_json, duration, find_cuts, find_silences, trend_ok, rhythm_driven, require_ffmpeg, add_lang_arg, t, join, label
+from common import KEY_TO_ZH, ask_model, dump_json, extract_json, read_answer, short_name, to_en
 CUTTING = {"hard-cut", "match-cut", "jump-cut", "whip-cut", "black"}      # cut-ins that must show up as a real cut in the video
+# ---- blind read of a cut: frames at the beats, a reader with no context, a judge comparing with the plan's intent ----
+CUT_KEYS = ["per_frame", "first_three_seconds", "question_after_three_seconds", "turns", "ending", "story_in_one_sentence", "feeling_after", "confusing_parts"]
+def plan_beats(plan):
+    """The plan's beats in order: [{"name", "start", "end"}] (from its shots, or a beat sheet's beats)."""
+    if plan.get("shots"):
+        order = list(dict.fromkeys(m["beat"] for m in plan["shots"]))
+        return [{"name": n, "start": min(m["start"] for m in plan["shots"] if m["beat"] == n), "end": max(m["end"] for m in plan["shots"] if m["beat"] == n)} for n in order]
+    return [{"name": x["name"], "start": x["start"], "end": x["end"]} for x in plan.get("beats") or []]
+def cut_frames(video, beats, total, folder):
+    """A frame at 1 s (the hook) and one in the middle of every beat: [(n, seconds, label, path)]."""
+    folder = pathlib.Path(folder); folder.mkdir(parents=True, exist_ok=True)
+    for f in folder.glob("[0-9][0-9]_*s.jpg"): f.unlink()      # only the frames this program took last time
+    times = [(min(1.0, total / 2), t("verify.frame_opening"))] + [((x["start"] + x["end"]) / 2, x["name"]) for x in beats if (x["start"] + x["end"]) / 2 < total] + [(max(total - 1.0, 0.0), t("verify.frame_ending"))]
+    out = []
+    for i, (x, name) in enumerate(sorted(times), 1):
+        f = folder / f"{i:02d}_{x:.1f}s.jpg"
+        subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-ss", f"{x:.2f}", "-i", str(video), "-frames:v", "1", "-vf", "scale=640:-2", "-q:v", "4", "-y", str(f)], capture_output=True)
+        if f.exists(): out.append((i, round(x, 1), name, str(f)))
+    return out
+def cut_prompt(frames, total):
+    keys = [KEY_TO_ZH.get(k, k) for k in CUT_KEYS] if LANG == "zh" else CUT_KEYS
+    listing = "\n".join(t("verify.frame_line", n=n, x=x, file=pathlib.Path(f).name) for n, x, _, f in frames)
+    return t("verify.cut_prompt", seconds=round(total, 1), frames=listing, keys=json.dumps(keys, ensure_ascii=False))
+def cut_intent(plan, sheet, skel, beats):
+    """What the author meant, and the items the judge rules on: hook, each beat that says what it should achieve, ending, whole story, feeling."""
+    src = lambda k: (plan.get(k) or (sheet or {}).get(k) or "")
+    by_name = {x.get("name"): x for x in (sheet or {}).get("beats") or [] if isinstance(x, dict)}
+    lib = {short_name(b["name"]): b.get("function", "") for b in skel.get("beats") or []}
+    intent = {"hook_and_owed_question": src("opening_question"), "what_the_ending_answers": src("ending_answer"), "idea": src("idea")}
+    items = [t("blindread.item_hook")]
+    for x in beats:
+        goal = (by_name.get(x["name"]) or {}).get("should_achieve") or lib.get(short_name(x["name"]), "")
+        if goal: items.append(t("verify.item_beat", name=x["name"], start=x["start"], end=x["end"], goal=goal))
+    items += [t("blindread.item_ending"), t("blindread.item_story")]
+    feeling = src("feeling")
+    if len(str(feeling)) >= 2 and not any(m in str(feeling).lower() for m in ("\u76f2\u8bfb\u4f1a\u62ff\u5b83\u5bf9", "the blind read will be checked against it")):
+        intent["intended_feeling"] = feeling; items.append(t("blindread.item_feeling"))
+    missing = [k for k in ("opening_question", "ending_answer", "idea") if not src(k)]
+    return intent, items, missing
+def blind_read(a, plan, skel):
+    total = duration(a.video) or sys.exit(t("verify.no_duration"))
+    beats = plan_beats(plan); sheet = read_json(a.sheet, "verify.what_sheet") if a.sheet else None
+    folder = pathlib.Path(a.frames) if a.frames else None
+    if a.answer: answer = read_answer(a.answer, dict, [k for k in CUT_KEYS if k != "per_frame"])
+    else:
+        frames = cut_frames(a.video, beats, total, folder)
+        if not frames: sys.exit(t("verify.no_frames", video=a.video))
+        prompt = cut_prompt(frames, total)
+        answer = to_en(extract_json(ask_model(prompt, [f for *_, f in frames]), dict))
+        if not isinstance(answer, dict):
+            pf = folder / t("verify.file_prompt"); pf.write_text(prompt, encoding="utf-8")
+            print(t("verify.frames_done", count=len(frames), folder=folder, prompt=pf, video=a.video, plan=a.plan)); sys.exit(2)
+    intent, items, missing = cut_intent(plan, sheet, skel, beats)
+    if missing: print(t("verify.intent_missing", fields=join(missing)), file=sys.stderr)
+    judge_q = t("verify.judge_prompt", intent=dump_json(intent), answer=dump_json({k: v for k, v in answer.items() if k != "per_frame"}), count=len(items), items="\n".join(f"{i}. {x}" for i, x in enumerate(items, 1)))
+    if a.verdict: verdict = read_answer(a.verdict, list)
+    else:
+        verdict = to_en(extract_json(ask_model(judge_q), list))
+        if not isinstance(verdict, list):
+            print(judge_q); print(t("verify.give_to_judge", video=a.video, plan=a.plan, frames=a.frames or "DIR", answer=a.answer or "answer.json"), file=sys.stderr); sys.exit(2)
+    if len(verdict) != len(items) or not all(isinstance(x, dict) and isinstance(x.get("matches"), bool) for x in verdict): sys.exit(t("blindread.bad_verdict", count=len(items), got=len(verdict)))
+    print(t("blindread.reader_header"))
+    for k in CUT_KEYS[1:-1]: print(t("blindread.reader_line", key=t("blindread.q_" + k), value=answer.get(k, "")))
+    print(t("blindread.vs_intent")); bad = 0
+    for x in verdict:
+        ok = bool(x.get("matches")); bad += not ok
+        print(t("blindread.item_ok" if ok else "blindread.item_bad", item=x.get("item", ""), diff=x.get("difference", "")))
+    confusing = answer.get("confusing_parts") or []
+    if confusing:
+        print(t("blindread.confusing_header", n=len(confusing)))
+        for x in confusing[:8]: print(t("blindread.confusing_line", text=x))
+    print(t("verify.cut_some_mismatch", bad=bad) if bad else t("verify.cut_all_match"))
+    sys.exit(1 if bad else 0)
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("video"); p.add_argument("plan"); p.add_argument("--threshold", "--阈值", dest="threshold", type=float, default=0.08)
+    p.add_argument("--frames", "--抽帧", dest="frames"); p.add_argument("--answer", "--答", dest="answer"); p.add_argument("--judge", "--verdict", "--判", dest="verdict")
+    p.add_argument("--sheet", "--节拍稿", dest="sheet")
     add_lang_arg(p)
     a = p.parse_args(); require_ffmpeg()
     plan = read_json(a.plan, "verify.what_plan"); library = {x["id"]: x for x in load_library()}; skel = library.get(plan.get("skeleton"), {})
+    if a.frames or a.answer: blind_read(a, plan, skel); return
     total = duration(a.video) or sys.exit(t("verify.no_duration"))
     cuts = find_cuts(a.video, a.threshold); edges = [0.0] + cuts + [round(total, 2)]
     segs = [(edges[i], edges[i + 1]) for i in range(len(edges) - 1)]

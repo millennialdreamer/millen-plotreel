@@ -225,7 +225,18 @@
   "问题": "questions",
   "提出于": "opened_at",
   "回答于": "answered_at",
-  "句": "sentences"
+  "句": "sentences",
+  "宽": "width",
+  "高": "height",
+  "帧率": "fps",
+  "有声音": "has_audio",
+  "黑屏段": "black_stretches",
+  "定格段": "frozen_stretches",
+  "过暗段": "dark_stretches",
+  "过亮段": "bright_stretches",
+  "能用的段": "usable_ranges",
+  "能用秒": "usable_seconds",
+  "没量的": "not_measured"
  },
  "values": {
   "types": {

@@ -4,6 +4,16 @@
 
 **Narration for voiceover films.** New `narrate.py`: a beat sheet becomes a narration sheet timed sentence by sentence at speaking speed (English 2.5 words/s, Chinese 5.2 and Japanese 4.8 characters/s, sourced in `data/narration.json`); `--check` tests length, the first line, owed questions, breath, and notes unchanged pictures and slide-announcing words. `blindread.py` reads a narration sheet; `teardown.py --narration` (with `--subs`) measures a reference's narration rhythm; `fit.py` points voiceover scripts to the new step. Worked example `examples/moon-drift` (and `examples/zh/moon-drift`).
 
+**Explainer skeletons.** 14 new entries in a new `X` series (137 → 151): inverted pyramid, anecdote–nut graf–kicker, SCQA, Monroe's motivated sequence, mystery-first, misconception-first, competing explanations, five whys, scale shift, follow the object, reinforcing loop, controlled comparison, evidence ladder, and the question-relay add-on. Each beat says what the viewer learns and which question it opens or answers, so it can be laid out as narration.
+
+**Editing.** The rough cut becomes something you can edit from.
+- `roughcut.py` follows each shot's `cut_in`: cross-dissolves, dips to black and J-cuts (`sound-leads`), overlapping so the length stays the plan's; `--hard-cuts-only` keeps the old behaviour, and a plan with only hard cuts is cut exactly as before.
+- `roughcut.py --music` lays a music bed that follows the plan's sound cues and is lowered a fixed amount under clip sound and voiceover; `--voice` lays a voiceover; `--snap-to-subs` (with the narration's `.srt`) and `--snap-to-beats` move cuts to sentence boundaries or musical onsets and say what moved. The mix is normalised to −16 LUFS, −1.5 dBTP with two-pass `loudnorm`.
+- New `export.py`: the plan as an FCPXML 1.8 (Final Cut Pro, Resolve) and a CMX3600 EDL (Premiere, Resolve, Avid), with transitions, split edits and a marker per beat.
+- New `footage.py`: per clip, black, frozen, very dark or bright stretches, silences, scene cuts, and the usable ranges (`footage.json`).
+- `verify.py --frames / --answer / --judge`: a blind read of the finished cut, compared item by item with the plan's intent.
+- Printed text that changed for existing commands without new flags: `roughcut.py` on a plan containing `dissolve`, `black` or `sound-leads` now reports those transitions instead of "hard cuts only", and a plan with `no-cut` shots gets a note that they are cut; its `-h` text describes the new options. `verify.py -h` lists the new options. Nothing else.
+
 **English first.** English is now the main language; Chinese stays complete.
 - Programs print English by default; `--lang zh`, `PLOTREEL_LANG=zh` or `"language": "zh"` in `local/local.json` switches messages, questions for sub-agents and written files to Chinese. Field names, fixed values and flags are accepted in either language, so files written in one language work in the other.
 - Inside the code everything is English: identifiers, field names (`scripts/terms.json`), fixed values as codes (`no-dialogue`, `hard-cut`, `bed` …). Every printed sentence lives in `scripts/messages.json` in both languages.

@@ -11,7 +11,7 @@ English is the default. For a user working in Chinese, add `--lang zh` to every 
 ## Installing it for a user
 
 1. Put the repo where the user's agent loads skills from. For Claude Code that is `~/.claude/skills/millen-plotreel`; for Codex it is `~/.agents/skills/millen-plotreel`. Install the whole folder, not only `SKILL.md`: the programs and the data must sit next to it.
-2. Python 3.9 or newer. Nothing to `pip install`. `ffmpeg` and `ffprobe` on `PATH` are needed only for footage, `roughcut`, `verify` and `teardown`.
+2. Python 3.9 or newer. Nothing to `pip install`. `ffmpeg` and `ffprobe` on `PATH` are needed only for fitting footage, `footage`, `roughcut`, `export`, `verify` and `teardown`.
 3. Run `python3 scripts/selftest.py` in the skill folder. It needs no network and no model, and ends with `All passed` when the install works.
 4. Do not set `PLOTREEL_LLM_CMD` for the user. Without it the programs write their questions to a file and the agent hands them to a sub-agent with no context; with it, they call whatever command the user configured.
 
