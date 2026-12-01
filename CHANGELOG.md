@@ -12,6 +12,7 @@
 - New `export.py`: the plan as an FCPXML 1.8 (Final Cut Pro, Resolve) and a CMX3600 EDL (Premiere, Resolve, Avid), with transitions, split edits and a marker per beat.
 - New `footage.py`: per clip, black, frozen, very dark or bright stretches, silences, scene cuts, and the usable ranges (`footage.json`). Frozen stretches stay usable unless `--exclude-frozen` (a still shot and a stuck recording look the same). `fit.py --footage … --health footage.json` puts the usable ranges into the question and moves any chosen stretch that falls on bad footage into a usable range, printing each move.
 - `verify.py --frames / --answer / --judge`: a blind read of the finished cut, compared item by item with the plan's intent.
+- `verify.py` on a plan cut from footage: an unplanned cut that comes from the source footage is named with its shot and source second; other unplanned cuts are flagged as likely flashes or light changes.
 - Printed text that changed for existing commands without new flags: `roughcut.py` on a plan containing `dissolve`, `black` or `sound-leads` now reports those transitions instead of "hard cuts only", and a plan with `no-cut` shots gets a note that they are cut; its `-h` text describes the new options. `verify.py -h` lists the new options. Nothing else.
 
 **English first.** English is now the main language; Chinese stays complete.

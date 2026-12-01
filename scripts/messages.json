@@ -2442,5 +2442,17 @@
  "footage.frozen_kept": {
   "en": "    Frozen stretches are kept in the usable ranges: a still shot and a stuck recording look the same to ffmpeg. Look at them; add --exclude-frozen to leave them out.",
   "zh": "    定格段留在了能用的段里：静止镜头和录卡住的画面，ffmpeg 分不出来。请自己看一眼；要剔掉就加 --剔除定格。"
+ },
+ "verify.extra_in_source_item": {
+  "en": "{at} s (shot {no}: a cut inside {name} at {src:.2f} s)",
+  "zh": "{at} 秒（第 {no} 镜：{name} 自己在 {src:.2f} 秒有一刀）"
+ },
+ "verify.extra_in_source": {
+  "en": "Cuts the plan does not have, coming from the footage itself: {items}. If they should not be there, move that shot's in point or shorten it so it stays inside one shot of the source",
+  "zh": "计划里没有、来自素材本身的切点：{items}。不该有的话，挪那一镜的入点或缩短它，让它落在素材的同一个镜头里"
+ },
+ "verify.extra_footage": {
+  "en": "Cuts in the video that the plan does not have: {items} (not at a cut in the source footage: often a flash or a sudden change of light read as a cut; look at each one)",
+  "zh": "片里多出来、计划里没有的切点：{items}（不在素材自带的剪点上：常是闪光或光线突变被当成了切点，逐个看）"
  }
 }

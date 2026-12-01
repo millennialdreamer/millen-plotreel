@@ -125,7 +125,18 @@ def main():
     for at, n, c in showing: fails.append(t("verify.seam_showing", n=n, at=at, cut=c))
     extra = [c for c in cuts if planned_cuts and not any(abs(c - at) <= 1.0 for at, how, _ in planned_cuts if how != "no-cut") and not any(abs(c - at) <= 1.0 for at, _, _ in showing)]
     if missed: notes.append(t("verify.missed", items=join(t("verify.missed_item", n=n, at=at) for at, _, n in missed[:8])))
-    if extra: notes.append(t("verify.extra", items=join(t("verify.at_seconds", at=c) for c in extra[:8])))
+    with_footage = "shots" in plan and all(m.get("footage") and isinstance(m.get("in_point"), (int, float)) for m in plan["shots"])
+    if extra and with_footage:      # a cut-together film: an unplanned cut is usually a cut inside the source footage
+        source_cuts, inside, other = {}, [], []
+        for c in extra:
+            m = next((m for m in plan["shots"] if m["start"] <= c < m["end"]), None)
+            src = m["in_point"] + (c - m["start"]) if m else None
+            if m and m["footage"] not in source_cuts: source_cuts[m["footage"]] = find_cuts(m["footage"], a.threshold) if pathlib.Path(m["footage"]).exists() else []
+            if m and any(abs(src - k) <= 0.5 for k in source_cuts[m["footage"]]): inside.append(t("verify.extra_in_source_item", at=c, no=m["shot_no"], src=src, name=pathlib.Path(m["footage"]).name))
+            else: other.append(t("verify.at_seconds", at=c))
+        if inside: notes.append(t("verify.extra_in_source", items=join(inside[:8])))
+        if other: notes.append(t("verify.extra_footage", items=join(other[:8])))
+    elif extra: notes.append(t("verify.extra", items=join(t("verify.at_seconds", at=c) for c in extra[:8])))
     soft = [(at, how) for at, how, _ in planned_cuts if how in ("dissolve", "sound-leads")]
     if soft: notes.append(t("verify.soft", items=join(t("verify.at_seconds", at=at) for at, _ in soft)))
     longest = max(segs, key=lambda d: d[1] - d[0])

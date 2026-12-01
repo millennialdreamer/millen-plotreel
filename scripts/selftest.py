@@ -528,6 +528,14 @@ if HAS_FFMPEG:
         pcm = decode_mono(out)
         lead, before = ed_power(pcm, 10.6, 10.9, 330) - ed_power(pcm, 10.6, 10.9, 880), ed_power(pcm, 10.0, 10.3, 880) - ed_power(pcm, 10.0, 10.3, 330)
         check(f"roughcut: sound-leads starts the next shot's sound before its picture (330 Hz over 880 Hz at 10.6-10.9 s: {lead:.0f} dB; before: {before:.0f} dB)", lead > 20 and before > 20)
+        two = tmp / "two_shots.mp4"
+        subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi", "-t", "4", "-i", "testsrc2=s=320x240:r=25", "-f", "lavfi", "-t", "4", "-i", "mandelbrot=s=320x240:r=25",
+                        "-filter_complex", "[0:v][1:v]concat=n=2:v=1:a=0[v]", "-map", "[v]", "-c:v", "libx264", "-pix_fmt", "yuv420p", str(two)], capture_output=True)
+        sp = tmp / "source_cut.json"; write_json(sp, {"seconds": 8, "skeleton": "C1", "shots": [{"shot_no": 1, "beat": "Setup", "start": 0, "end": 4, "cut_in": "opening", "footage": str(two), "in_point": 2},
+                                                                                              {"shot_no": 2, "beat": "End", "start": 4, "end": 8, "cut_in": "hard-cut", "footage": "c2.mp4", "in_point": 0}]})
+        run("roughcut.py", sp, "--out", tmp / "source_cut.mp4"); r = run("verify.py", tmp / "source_cut.mp4", sp)
+        check("verify on a cut-together film: an unplanned cut that comes from the source footage is named as such, with the shot and the source second",
+              "coming from the footage itself" in r.stdout and "shot 1" in r.stdout and "4.0" in r.stdout, r.stdout[-500:])
         late = dict(ed_plan, shots=[dict(m, cut_in=c) for m, c in zip(shots, ["opening", "hard-cut", "dissolve", "hard-cut"])]); lf = tmp / "late.json"; write_json(lf, late)
         r = run("roughcut.py", lf, "--out", tmp / "late.mp4"); y_late = ed_yavg(tmp / "late.mp4", 8.0) if (tmp / "late.mp4").exists() else -1
         check("roughcut: a dissolve after a hard cut works (time bases match after concat) and keeps the length",
