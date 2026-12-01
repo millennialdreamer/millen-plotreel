@@ -2442,5 +2442,49 @@
  "footage.frozen_kept": {
   "en": "    Frozen stretches are kept in the usable ranges: a still shot and a stuck recording look the same to ffmpeg. Look at them; add --exclude-frozen to leave them out.",
   "zh": "    定格段留在了能用的段里：静止镜头和录卡住的画面，ffmpeg 分不出来。请自己看一眼；要剔掉就加 --剔除定格。"
+ },
+ "roughcut.music_line_duck": {
+  "en": "Music: {music}, entering at {start} s{cues}; ducked by up to {duck} dB {how}.",
+  "zh": "音乐：{music}，{start} 秒进{cues}；{how}，最多压低 {duck} dB。"
+ },
+ "roughcut.music_line_noduck": {
+  "en": "Music: {music}, entering at {start} s{cues}; never ducked (--duck-under none).",
+  "zh": "音乐：{music}，{start} 秒进{cues}；不压低（--压低于 none）。"
+ },
+ "roughcut.duck_voice": {
+  "en": "under the voiceover (a sidechain compressor keyed by the voice: attack {attack} ms, release {release} ms, so it dips while words are spoken and comes back between sentences)",
+  "zh": "旁白说话时压（用旁白触发的侧链压缩：起压 {attack} 毫秒、恢复 {release} 毫秒，说话时让开，句子之间回来）"
+ },
+ "roughcut.duck_clip": {
+  "en": "where the clip sound stands clearly above its own background ({n} stretch(es), {seconds} s in all; steady ambience does not count), with smooth ramps",
+  "zh": "片段原声明显高出它自己的底噪时压（{n} 段，共 {seconds} 秒；持续的环境声不算），平滑过渡"
+ },
+ "roughcut.duck_clip_none": {
+  "en": "where the clip sound stands clearly above its own background (none found: steady ambience does not count, so the music is never lowered)",
+  "zh": "片段原声明显高出它自己的底噪时压（这条没找到：持续的环境声不算，所以音乐没压）"
+ },
+ "roughcut.duck_none": {
+  "en": "nowhere",
+  "zh": "不压"
+ },
+ "roughcut.duck_voice_no_voice": {
+  "en": "Note: --duck-under voice/both needs --voice; without a voiceover the music is only ducked under the clip sound (both) or not at all (voice).",
+  "zh": "提醒：--压低于 voice/both 要配 --旁白；没有旁白，both 只在片段原声处压，voice 就不压。"
+ },
+ "roughcut.tempo_line": {
+  "en": "Tempo: {bpm} BPM (confidence {conf}, weaker half {half}: a steady pulse). It may be half or double the felt tempo; either way the beats fall on the pulse.",
+  "zh": "速度：{bpm} BPM（可信度 {conf}，较弱的半首 {half}：节拍稳定）。可能是听感速度的一半或两倍，但拍点都落在节拍上。"
+ },
+ "roughcut.moved_head_grid": {
+  "en": "Cuts moved onto beats (within ±{tol} s, at most half a beat; {n} beats where the music plays):",
+  "zh": "按音乐的拍点挪了切点（±{tol} 秒以内，最多半拍；音乐响着的地方有 {n} 个拍点）："
+ },
+ "roughcut.beats_unsteady": {
+  "en": "Tempo: no steady pulse found (best guess {bpm} BPM, confidence {conf}, weaker half {half}; cutting on the beat needs at least {need} and {need_half}). The music is probably ambient, rubato or free-time, so no cut was moved: snapping to it would be snapping to noise. Cut by ear, or use --snap-to-subs.",
+  "zh": "速度：没找到稳定的节拍（最可能 {bpm} BPM，可信度 {conf}，较弱的半首 {half}；对齐节拍至少要 {need} 和 {need_half}）。这段音乐多半是氛围、自由节奏或速度时快时慢，所以一个切点也没挪：硬对齐就是对齐噪声。凭耳朵剪，或者用 --对齐句子。"
+ },
+ "roughcut.beat_limits": {
+  "en": "  The beats come from a tempo estimate (spectral flux, autocorrelation, dynamic-programming beat tracking). It can lock to half or double the tempo, or to off-beats in swung or syncopated music, and it does not know bars or downbeats. Listen to the cuts.",
+  "zh": "  拍点是估速度再跟拍得来的（频谱通量、自相关、动态规划跟拍）。可能锁在一半或两倍速度上，摇摆和切分节奏里可能落在反拍上，也不懂小节和强拍。切点要自己听一遍。"
  }
 }

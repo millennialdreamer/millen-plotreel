@@ -10,15 +10,25 @@ next shot's sound starting --lead-seconds (default 0.5) before its picture. Tran
 
 Sound (optional):
   --music song.mp3      a music bed under the cut: follows the plan's sound cues (in / bed / lift / stop / out) where it has them, otherwise
-                        plays from the start; fades in and out; lowered --duck-db (default 12) wherever clip sound or the voiceover is heard
+                        plays from the start; fades in and out; ducked by up to --duck-db (default 12) under what --duck-under names:
+  --duck-under voice    (default with --voice) a sidechain compressor keyed by the voiceover: attack 20 ms, release 400 ms
+  --duck-under clip     (default without) only where the clip sound stands clearly above its own background, e.g. dialogue; steady
+                        ambience (wind, traffic, a soundtrack) does not hold the music down. Smooth ramps, no steps
+  --duck-under both | none
   --voice narration.wav a voiceover laid from 0 s; clip sound is lowered by --duck-db while it speaks
   --subs narration.srt  the voiceover's timing; with --snap-to-subs each cut moves to the nearest sentence boundary within 0.6 s
-  --snap-to-beats       with --music: each cut moves to the nearest musical onset within 0.25 s
+  --snap-to-beats       with --music: estimates the tempo and the beats, prints the BPM and a confidence, and moves each cut to the nearest
+                        beat (within half a beat, at most 0.4 s). Without a steady pulse (ambient, rubato) it says so and moves nothing
 With --music or --voice the mix is normalised to --lufs (default -16 LUFS integrated, true peak -1.5 dBTP) with two-pass ffmpeg loudnorm."""
 import argparse, json, pathlib, shutil, subprocess, sys, tempfile
-from common import (require_ffmpeg, read_json, duration, join, t, add_lang_arg, edit_joins, read_srt_cues, sentence_boundaries, snap_cuts, audio_onsets,
-                    find_silences, measure_loudness, gain_expr, merge_ranges, subtract_ranges, probe_media, dump_json, labels)
-SUBS_TOLERANCE, BEATS_TOLERANCE = 0.6, 0.25
+from common import (require_ffmpeg, read_json, duration, join, t, add_lang_arg, edit_joins, read_srt_cues, sentence_boundaries, snap_cuts, track_beats,
+                    BEAT_MIN_CONFIDENCE, BEAT_MIN_HALF, momentary_loudness, find_silences, measure_loudness, gain_expr, merge_ranges, subtract_ranges, probe_media, dump_json, labels)
+SUBS_TOLERANCE, BEATS_TOLERANCE = 0.6, 0.4      # beats: half a beat, at most 0.4 s, so every cut can reach a beat
+# Ducking the music under the voiceover: ffmpeg sidechaincompress keyed by the voice (normalised to -16 LUFS). Threshold 0.01 with the key
+# raised 4x (12 dB) puts the knee about 52 dB under full scale, far under speech and over a clean recording's room tone; ratio 20 then
+# reduces fully while words are spoken and `mix` caps the reduction at --duck-db. Attack 20 ms, release 400 ms (the music comes back
+# between sentences, not between words); the key runs 50 ms early so the music makes room before the first syllable.
+DUCK_THRESHOLD, DUCK_KEY_GAIN, DUCK_ATTACK_MS, DUCK_RELEASE_MS, DUCK_LOOKAHEAD = 0.01, 4, 20, 400, 0.05
 MUSIC_LUFS, VOICE_LUFS = -20.0, -16.0      # levels the music bed and the voiceover are brought to before mixing (the bed sits 4 LU under the voice before ducking)
 def probe(path):
     """(width, height, has_audio) of a video file."""
@@ -107,6 +117,34 @@ def duck_points(active, duck_db, ramp=0.3):
         pts += [(max(s - ramp, pts[-1][0]), 1.0), (max(s, pts[-1][0]), low), (e, low), (e + ramp, 1.0)]
     return pts
 
+def clip_foreground(picture, shots, rise=8.0, floor=-45.0, spread=6.0, min_len=0.3, gap=0.5):
+    """Stretches where the clip sound stands clearly above its own background (dialogue, a shout, a door), not merely where it is not silent.
+    Per shot, from EBU R128 momentary loudness every 0.1 s: the background is the shot's 20th percentile; a stretch counts where the
+    loudness is at least `rise` LU above it and above `floor` LUFS. A shot whose sound hardly varies (80th minus 20th percentile under
+    `spread` LU: wind, traffic, a steady score, a tone) has no foreground, so steady ambience never holds the music down.
+    Limit: a shot that talks (or plays loud music) from its first frame to its last, with no pause, has no quieter background to stand
+    out from, so it is not ducked. Returns [(start, end)] in seconds of the cut."""
+    m = [(x - 0.2, v) for x, v in momentary_loudness(picture) if x >= 0.4]      # each value covers the 0.4 s before it: date it by its centre
+    hits = []
+    for s in shots:
+        vals = [(x, v) for x, v in m if s["start"] <= x < s["end"]]
+        if len(vals) < 5: continue
+        lv = sorted(v for _, v in vals); bg, p80 = lv[len(lv) // 5], lv[len(lv) * 4 // 5]
+        if p80 - bg < spread: continue
+        hits += [(x - 0.05, x + 0.05) for x, v in vals if v >= max(bg + rise, floor)]      # the 0.4 s window already widens each stretch
+    return [(round(a, 2), round(b, 2)) for a, b in merge_ranges(hits, gap) if b - a >= min_len]
+
+def smooth_duck_points(active, duck_db, down=0.15, up=0.6, steps=6):
+    """Gain points that lower a track by duck_db inside the `active` ranges: the fall starts `down` s before each range (the sound is known in
+    advance, so the music makes room before the first word) and the rise takes `up` s after it, both straight in dB, not in gain, so there is no step."""
+    def ramp(t0, t1, db0, db1):
+        return [(t0 + (t1 - t0) * k / steps, 10 ** (-(db0 + (db1 - db0) * k / steps) / 20)) for k in range(steps + 1)]
+    pts = [(0.0, 1.0)]
+    for s, e in merge_ranges(active, down + up):
+        s0 = max(s - down, pts[-1][0])
+        pts += ramp(s0, max(s, s0 + 0.01), 0.0, duck_db) + ramp(e, e + up, duck_db, 0.0)
+    return pts
+
 def loud_gain(path, target):
     """dB to bring a file's integrated loudness to target (0 if it cannot be measured, or it is silent)."""
     m = measure_loudness(path)
@@ -117,8 +155,8 @@ def loud_gain(path, target):
 def mix_sound(picture, total, plan, a, tmp, notes):
     """Lay the music and the voiceover under the cut, normalise the loudness, write a.out. Returns lines to print."""
     lines, fmt = [], "aformat=sample_rates=48000:channel_layouts=stereo"
-    clip_quiet = find_silences(picture) or []
-    clip_active = subtract_ranges([(0.0, total)], [(s, e) for s, e in clip_quiet])
+    under = a.duck_under or ("voice" if a.voice else "clip")
+    if under in ("voice", "both") and not a.voice: notes.append(t("roughcut.duck_voice_no_voice")); under = "clip" if under == "both" else "none"
     inputs, f, mix = ["-i", str(picture)], [], []
     voice_active = []
     if a.voice:
@@ -126,7 +164,9 @@ def mix_sound(picture, total, plan, a, tmp, notes):
         voice_active = merge_ranges(subtract_ranges([(0.0, min(vlen, total))], quiet), 0.5)
         if vlen > total + 0.1: notes.append(t("roughcut.voice_long", length=round(vlen, 2), total=total))
         inputs += ["-i", a.voice]; k = len(inputs) // 2 - 1
-        f.append(f"[{k}:a]{fmt},volume={loud_gain(a.voice, VOICE_LUFS)}dB,atrim=0:{total},apad,atrim=0:{total}[vo]"); mix.append("[vo]")
+        key = "[vk]" if a.music and under in ("voice", "both") else ""
+        f.append(f"[{k}:a]{fmt},volume={loud_gain(a.voice, VOICE_LUFS)}dB,atrim=0:{total},apad,atrim=0:{total}" + (f",asplit=2[vo][vk0];[vk0]atrim=start={DUCK_LOOKAHEAD},asetpts=PTS-STARTPTS,apad,atrim=0:{total}{key}" if key else "[vo]"))
+        mix.append("[vo]")
         lines.append(t("roughcut.voice_line", voice=a.voice, duck=a.duck_db))
     clip = f"[0:a]{fmt}"
     if voice_active: clip += f",volume='{gain_expr(duck_points(voice_active, a.duck_db))}':eval=frame"
@@ -134,12 +174,24 @@ def mix_sound(picture, total, plan, a, tmp, notes):
     if a.music:
         gate, start, used = music_gate(plan.get("sound"), total); mlen = duration(a.music)
         if start + mlen < total - 0.1: notes.append(t("roughcut.music_short", length=round(mlen, 2)))
-        fg = merge_ranges(clip_active + voice_active, 1.0)
+        fg = clip_foreground(picture, plan.get("shots") or []) if under in ("clip", "both") else []
         inputs += ["-i", a.music]; k = len(inputs) // 2 - 1
-        f.append(f"[{k}:a]{fmt},volume={loud_gain(a.music, MUSIC_LUFS)}dB,atrim=0:{max(total - start, 0.1):.3f},adelay=delays={int(start * 1000)}:all=1,apad,atrim=0:{total},"
-                 f"volume='{gain_expr(gate)}':eval=frame,volume='{gain_expr(duck_points(fg, a.duck_db))}':eval=frame[mu]"); mix.append("[mu]")
-        under = t("roughcut.under_both") if clip_active and voice_active else t("roughcut.under_voice") if voice_active else t("roughcut.under_clip") if clip_active else t("roughcut.under_none")
-        lines.append(t("roughcut.music_line", music=a.music, start=round(start, 2), cues=t("roughcut.music_cues", cues=join(labels("music", used))) if used else t("roughcut.music_no_cues"), duck=a.duck_db, under=under))
+        chain = (f"[{k}:a]{fmt},volume={loud_gain(a.music, MUSIC_LUFS)}dB,atrim=0:{max(total - start, 0.1):.3f},adelay=delays={int(start * 1000)}:all=1,apad,atrim=0:{total},"
+                 f"asetnsamples=n=480,volume='{gain_expr(gate)}':eval=frame")      # 10 ms frames: volume is evaluated once a frame, so ramps move in 10 ms steps
+        if fg: chain += f",volume='{gain_expr(smooth_duck_points(fg, a.duck_db))}':eval=frame"
+        if under in ("voice", "both"):      # sidechain compressor keyed by the voice; `mix` caps the reduction at --duck-db however loud the voice gets
+            wet = 1 - 10 ** (-a.duck_db / 20)
+            chain += (f"[mu0];[mu0][vk]sidechaincompress=threshold={DUCK_THRESHOLD}:ratio=20:attack={DUCK_ATTACK_MS}:release={DUCK_RELEASE_MS}"
+                      f":knee=6:detection=rms:level_sc={DUCK_KEY_GAIN}:mix={wet:.4f}")
+        f.append(chain + "[mu]"); mix.append("[mu]")
+        fg_secs = round(sum(e - s for s, e in fg), 1)
+        how = {"voice": t("roughcut.duck_voice", attack=DUCK_ATTACK_MS, release=DUCK_RELEASE_MS),
+               "clip": t("roughcut.duck_clip", n=len(fg), seconds=fg_secs) if fg else t("roughcut.duck_clip_none"),
+               "both": t("roughcut.duck_voice", attack=DUCK_ATTACK_MS, release=DUCK_RELEASE_MS) + "; " + (t("roughcut.duck_clip", n=len(fg), seconds=fg_secs) if fg else t("roughcut.duck_clip_none")),
+               "none": t("roughcut.duck_none")}[under]
+        lines.append(t("roughcut.music_line_duck", music=a.music, start=round(start, 2), cues=t("roughcut.music_cues", cues=join(labels("music", used))) if used else t("roughcut.music_no_cues"),
+                       duck=a.duck_db, how=how) if under != "none" else t("roughcut.music_line_noduck", music=a.music, start=round(start, 2),
+                       cues=t("roughcut.music_cues", cues=join(labels("music", used))) if used else t("roughcut.music_no_cues")))
     f.append("".join(mix) + f"amix=inputs={len(mix)}:normalize=0:duration=first[mix]")
     wav = pathlib.Path(tmp) / "mix.wav"
     r = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y"] + inputs + ["-filter_complex", ";".join(f), "-map", "[mix]", "-c:a", "pcm_s16le", str(wav)], capture_output=True, text=True, encoding="utf-8", errors="replace")
@@ -165,6 +217,7 @@ def main():
     p.add_argument("--music", "--音乐", dest="music"); p.add_argument("--voice", "--旁白", dest="voice"); p.add_argument("--subs", "--字幕", dest="subs")
     p.add_argument("--snap-to-subs", "--对齐句子", dest="snap_to_subs", action="store_true"); p.add_argument("--snap-to-beats", "--对齐节拍", dest="snap_to_beats", action="store_true")
     p.add_argument("--duck-db", "--压低", dest="duck_db", type=float, default=12.0)
+    p.add_argument("--duck-under", "--压低于", dest="duck_under", choices=["voice", "clip", "both", "none"])
     p.add_argument("--lufs", "--响度", dest="lufs", type=float, default=-16.0); p.add_argument("--true-peak", "--峰值", dest="true_peak", type=float, default=-1.5)
     add_lang_arg(p)
     a = p.parse_args(); require_ffmpeg()
@@ -190,10 +243,16 @@ def main():
         moved_lines += [t("roughcut.moved_head_subs", tol=SUBS_TOLERANCE)] + [t("roughcut.moved_line", no=n, old=o, new=x, diff=x - o) for n, o, x in moved] + ([] if moved else [t("roughcut.moved_none", tol=SUBS_TOLERANCE)])
     if a.snap_to_beats:
         gate, start, _ = music_gate(plan.get("sound"), total)
-        onsets = [round(start + x, 3) for x in audio_onsets(a.music)]; onsets = [x for x in onsets if x < total and gain_at(gate, x) > 0.05]
-        moved = snap_cuts(shots, onsets, BEATS_TOLERANCE); any_moved |= bool(moved)
-        moved_lines += [t("roughcut.moved_head_beats", tol=BEATS_TOLERANCE, n=len(onsets))] + [t("roughcut.moved_line", no=n, old=o, new=x, diff=x - o) for n, o, x in moved]
-        moved_lines += ([] if moved else [t("roughcut.moved_none", tol=BEATS_TOLERANCE)]) + [t("roughcut.onset_limits")]
+        bt = track_beats(a.music)
+        if not bt["steady"]:
+            moved_lines += [t("roughcut.beats_unsteady", bpm=bt["bpm"], conf=bt["confidence"], half=bt["half_confidence"], need=BEAT_MIN_CONFIDENCE, need_half=BEAT_MIN_HALF)]
+        else:
+            beats = [round(start + x, 3) for x in bt["beats"]]; beats = [x for x in beats if x < total and gain_at(gate, x) > 0.05]
+            tol = round(min(0.5 * 60 / bt["bpm"], BEATS_TOLERANCE), 2)
+            moved = snap_cuts(shots, beats, tol); any_moved |= bool(moved)
+            moved_lines += [t("roughcut.tempo_line", bpm=bt["bpm"], conf=bt["confidence"], half=bt["half_confidence"]), t("roughcut.moved_head_grid", tol=tol, n=len(beats))]
+            moved_lines += [t("roughcut.moved_line", no=n, old=o, new=x, diff=x - o) for n, o, x in moved]
+            moved_lines += ([] if moved else [t("roughcut.moved_none", tol=tol)]) + [t("roughcut.beat_limits")]
     too_short = [m.get("shot_no") for m in shots if m["in_point"] + (m["end"] - m["start"]) > duration(m["footage"]) + 0.05]
     w0, h0, _ = probe(shots[0]["footage"]); W, H = a.width or w0 or 1280, a.height or h0 or 720; W -= W % 2; H -= H % 2
     joins = edit_joins(shots, a.transition_seconds, a.lead_seconds, a.hard_cuts_only)
