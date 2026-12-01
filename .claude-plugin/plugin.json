@@ -1,6 +1,6 @@
 {
   "name": "millen-plotreel",
-  "description": "Story-structure toolchain for AI agents: fit an idea, script or footage to one of 151 narrative structures, then turn it into a shot list, AI clip plan and rough cut, and measure the finished cut against the plan.",
+  "description": "Story-structure toolchain for AI agents: structure voiceover explainers and write their narration line by line, check and rough-cut real footage and export it to Final Cut Pro, Resolve or Premiere, or plan a short film; 151 structures, verified against the finished cut.",
   "version": "0.1.0",
   "author": {
     "name": "millennialdreamer",

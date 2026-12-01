@@ -7,13 +7,17 @@
 <img src="https://img.shields.io/badge/dependencies-none-2f7d4f" alt="no dependencies">
 </p>
 
-<p align="center"><b>English</b> · <a href="README.zh.md">中文</a> · <a href="docs/STRUCTURES.md">151 structures</a> · <a href="examples/veranda-rain">Worked example</a> · <a href="CONTRIBUTING.md">Contributing</a></p>
+<p align="center"><b>English</b> · <a href="README.zh.md">中文</a> · <a href="docs/STRUCTURES.md">151 structures</a> · <a href="examples/moon-drift">Voiceover example</a> · <a href="examples/veranda-rain">Short-film example</a> · <a href="CONTRIBUTING.md">Contributing</a></p>
 
 # millen-plotreel
 
-A story-structure skill for AI agents (Claude Code and similar): **take a one-line idea all the way to a production plan you can shoot, cut, and verify.**
+A story-structure skill for AI agents (Claude Code and similar). Three jobs, one chain:
 
-Most story-structure tools stop at a beat sheet. The real work comes after: splitting each beat into shots, deciding how each one cuts in, breaking the film into AI-generated clips, working out where every clip's first frame comes from, and checking whether the final cut matches what you planned. This skill connects those steps. Form and numbers are checked by programs; whether the writing actually reads the way you meant is checked by a reader who has no idea what you intended.
+- **Voiceover explainers** (news pieces, code-animation videos, 30–90 s): pick a structure, write the narration sentence by sentence at speaking speed, and check that a question is always left open and the opening question gets answered.
+- **Editing real footage**: check which stretches of the clips are usable, fit them to a structure, rough-cut with dissolves, music and voiceover, and open the result as a timeline in Final Cut Pro, DaVinci Resolve or Premiere.
+- **Short films** (live action or AI video): from a one-line idea to a shot list and a clip plan.
+
+Most story-structure tools stop at a beat sheet. The real work comes after: the sentences, the shots, the cut, and checking whether the finished film still says what you meant. This skill connects those steps. Form and numbers are checked by programs; whether the writing actually reads the way you meant is checked by a reader who has no idea what you intended.
 
 > **Languages.** English and Chinese. Everything — the structure library, program messages, questions for sub-agents, field names and the files written — exists in both; English is the default, `--lang zh` (or `PLOTREEL_LANG=zh`) switches to Chinese, and files written in either language are read by both. Your agent can relay the results in any other language.
 
@@ -25,14 +29,32 @@ Most story-structure tools stop at a beat sheet. The real work comes after: spli
 |---|---|
 | Which structure fits what I have? | **Fit** (`fit.py`): give it a one-line idea, a script, or a folder of footage. It matches the best two or three skeletons, lays your content into every beat, and tells you which beats are still missing |
 | Is the beat sheet sound? | **Check** (`check.py`) verifies timing, missing beats, writing no camera can film, "and then" joins, and setups that never pay off |
-| Did I write what I meant? | **Blind read** (`blindread.py`): a reader with no context says what they got from the pictures alone; a judge compares it with your stated intent |
-| How do I shoot and cut it? | **Plan** (`plan.py`): a shot list with shot size, camera move, duration, how each shot cuts in, where music enters and stops |
-| How do I make it with AI video? | Key-image list, screen geography, clips within your model's length limit, where each clip's first frame comes from, its end frame, and its likely failure |
-| What can this footage become? | Fit assigns each shot a piece of footage with in and out points; **roughcut** (`roughcut.py`) assembles them into a hard-cut edit |
-| Does the final cut match? | **Verify** (`verify.py`): measures real cuts and silences. Missed cuts, a visible seam where clips should join, dropped ambience |
-| Why does that video work? Can I borrow it? | **Teardown** (`teardown.py`): its skeleton, beat timings, shot lengths, and hook, rescaled to your own length |
+| Did I write what I meant? | **Blind read** (`blindread.py`): a reader with no context says what they got from the pictures (or, for a voiceover, the narration) alone; a judge compares it with your stated intent |
+| What does the narrator say, line by line? | **Narrate** (`narrate.py`): every sentence timed at speaking speed (English, Chinese, Japanese), with the question it leaves open and the one it answers; the check fails a slow first line, a stretch with nothing left open, an opening question never answered, a sentence too long for one breath |
+| Which stretches of my footage are usable? | **Footage check** (`footage.py`): black, frozen, too dark or too bright stretches, silences and scene cuts, and the usable ranges; fit then keeps in and out points inside them |
+| What can this footage become? | Fit assigns each shot a piece of footage with in and out points; **roughcut** (`roughcut.py`) assembles them with the plan's dissolves, dips to black and J-cuts, optionally a music bed and a voiceover, cuts snapped to sentences or beats, loudness normalised |
+| Can I finish it in my editor? | **Export** (`export.py`): the same plan as FCPXML (Final Cut Pro, Resolve) and CMX3600 EDL (Premiere, Resolve, Avid), with a marker at every beat |
+| How do I shoot it? | **Plan** (`plan.py`): a shot list with shot size, camera move, duration, how each shot cuts in, where music enters and stops; for AI video, the clips, where each first frame comes from, its end frame and its likely failure |
+| Does the final cut match? | **Verify** (`verify.py`): measures real cuts and silences (missed cuts, a visible seam, dropped sound); with `--frames`, a blind read of the finished cut |
+| Why does that video work? Can I borrow it? | **Teardown** (`teardown.py`): its skeleton, beat timings, shot lengths and hook, rescaled to your own length; with subtitles, its narration rhythm too |
 
-## A one-minute example
+## Example: a 60-second voiceover explainer
+
+Idea: *the Moon drifts 3.8 cm a year away from Earth; one day it will be too small for total solar eclipses, so go and see the 2027 one.* Skeleton F7, And–But–Therefore. A typical first draft of the narration:
+
+```
+  L1 0.0–6.0 s [And] Scientists have discovered something surprising about the Moon that most people have never heard of.  ? What did they discover?
+  L2 6.0–10.4 s [And] In this video, let's take a look at how we know.
+  L3 10.4–15.2 s [And] Every year the Moon drifts about 3.8 centimetres further away from Earth.  -> answers L1
+  …
+  FAIL  The first line is said within 3 s and opens a question or states a fact: the first line takes about 6.0 s to say (15 words); keep it within 3 s
+  FAIL  A question is always open (no stretch over 8 s without one), and the first question is answered: from 15.2 s to 69.2 s (54.0 s, lines L4, L5, L6, L7, L8, L9, L10, L11, L12, L13, L14) no question is open; leave something unanswered there
+  · L2 announces instead of telling (in this video, let's take a look); say the thing itself
+```
+
+Rewritten, it opens with *"The Moon is leaving. It's taking something."*, opens a new question every few lines and answers the first one in the last line; the check passes, and a reader who sees only the narration gets the hook, the ending, the whole story and the feeling. All files, both blind-read rounds and the sources for every fact: [`examples/moon-drift`](examples/moon-drift).
+
+## Example: a 60-second silent short
 
 Idea: *Summer. A little girl waits out a thunderstorm on the porch of her grandmother's house. 60 seconds, no dialogue, AI video.*
 
@@ -92,9 +114,9 @@ npx skills add millennialdreamer/millen-plotreel
 git clone https://github.com/millennialdreamer/millen-plotreel ~/.claude/skills/millen-plotreel
 ```
 
-Python 3.9+, no third-party packages. Footage fitting, `roughcut`, `verify` and `teardown` need `ffmpeg` and `ffprobe`. To check the install, run `python3 scripts/selftest.py` in the skill folder: it needs no network and no model, and its last line is `All passed`.
+Python 3.9+, no third-party packages. The footage check, footage fitting, `roughcut`, `export`, `verify` and `teardown` need `ffmpeg` and `ffprobe`. To check the install, run `python3 scripts/selftest.py` in the skill folder: it needs no network and no model, and its last line is `All passed`.
 
-Then just talk to your agent: *"60-second silent short, a girl waiting out a thunderstorm on her grandmother's porch. Build me a structure."* See [SKILL.md](SKILL.md) for the commands.
+Then just talk to your agent: *"A 60-second explainer on why the Moon is drifting away. Structure it and write the narration."* or *"Here is a folder of clips from my trip. What can they be cut into?"* See [SKILL.md](SKILL.md) for the commands.
 
 ## How a run goes
 
@@ -111,11 +133,11 @@ The same settings can go in `local/local.json` (`{"model_command": "…", "risk_
 
 ## What is in the library
 
-151 entries, one file each, in [`data/structures/`](data/structures): 66 skeletons (three-act, story circle, seven-point, kishōtenketsu, jo-ha-kyū, short-drama payoff loop, motif variation, Rashomon-style, trailer three-part …), 54 add-on techniques (dramatic irony, Chekhov's gun, But/Therefore, paywall cliffhangers, J and L cuts …), and 31 archetypes. Each beat carries its function, a scene from a real film, conventional shot and cut choices and where AI video tends to fail; each entry adds how to compress it to 60 or 15 seconds and its common mistakes.
+151 entries, one file each, in [`data/structures/`](data/structures): 66 skeletons (three-act, story circle, seven-point, kishōtenketsu, jo-ha-kyū, short-drama payoff loop, motif variation, Rashomon-style, trailer three-part, and explainer structures such as the inverted pyramid, SCQA, mystery-first, misconception-first, follow the object …), 54 add-on techniques (dramatic irony, Chekhov's gun, But/Therefore, paywall cliffhangers, J and L cuts …), and 31 archetypes. Each beat carries its function (for explainers: what the viewer learns, which question it opens or answers), a scene from a real film, conventional shot and cut choices and where AI video tends to fail; each entry adds how to compress it to 60 or 15 seconds and its common mistakes.
 
 ## What has and has not been verified
 
-The library was researched by AI and spot-checked by a human. 133 entries cite sources (14 of those were not opened and checked during research; `docs/STRUCTURES.md` marks them), and 4 follow common usage without a source. Entries numbered `N…` were added later and their type tags are unreviewed, so `fit.py` and `teardown.py` do not pick them on their own; name them explicitly to use them. 311 of 320 beats have a film example; a second pass corrected 37 of them, but **nobody has watched every film**. Default shot and cut suggestions are conventions, mostly marked as rules of thumb. Cut detection misses dissolves and can miss hard cuts in dark, low-contrast footage, so check the shot count against the extracted frames. The blind reader and judge are models and can be wrong. The programs check form and numbers. **They cannot tell whether your film is good.**
+The library was researched by AI and spot-checked by a human. 147 entries cite sources (19 of those have a source that was not opened and checked during research; `docs/STRUCTURES.md` marks them), and 4 follow common usage without a source. Entries numbered `N…` were added later and their type tags are unreviewed, so `fit.py` and `teardown.py` do not pick them on their own; name them explicitly to use them. 311 of 388 beats have a film example (the 14 explainer entries numbered `X…` have none yet: no example could be checked beat by beat); a second pass corrected 37 of them, but **nobody has watched every film**. Default shot and cut suggestions are conventions, mostly marked as rules of thumb. Speaking times in the narration sheet are estimates from word counts, not a recording. The beat detector for snapping cuts to music is a plain loudness-onset detector. The exported timelines were checked against the format specifications but not opened in Final Cut Pro, Resolve or Premiere by the test suite. Cut detection misses dissolves and can miss hard cuts in dark, low-contrast footage, so check the shot count against the extracted frames. The blind reader and judge are models and can be wrong. The programs check form and numbers. **They cannot tell whether your film is good.**
 
 ## Contributing
 

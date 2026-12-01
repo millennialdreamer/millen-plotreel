@@ -55,7 +55,7 @@ def cut_with_joins(shots, joins, W, H, out):
         if jin["kind"] == "black": fades += f",fade=t=in:st=0:d={jin['seconds']}"
         if jout["kind"] == "black": fades += f",fade=t=out:st={v_total - jout['seconds']:.3f}:d={jout['seconds']}"
         f.append(f"[{i}:v]trim=start={max(rel_v, 0):.3f},setpts=PTS-STARTPTS,scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2,setsar=1,fps=30,format=yuv420p,"
-                 f"tpad=start_mode=clone:start_duration={max(-rel_v, 0):.3f}:stop_mode=clone:stop_duration={v_total:.3f},trim=duration={v_total:.3f},setpts=PTS-STARTPTS{fades}[v{i}]")
+                 f"tpad=start_mode=clone:start_duration={max(-rel_v, 0):.3f}:stop_mode=clone:stop_duration={v_total:.3f},trim=duration={v_total:.3f},setpts=PTS-STARTPTS{fades},settb=AVTB[v{i}]")      # one time base everywhere: xfade refuses inputs whose time bases differ (concat changes it)
         afades = ""
         if jin["kind"] == "black": afades += f",afade=t=in:st=0:d={jin['seconds']}"
         if jout["kind"] == "black": afades += f",afade=t=out:st={a_total - jout['seconds']:.3f}:d={jout['seconds']}"
@@ -67,10 +67,10 @@ def cut_with_joins(shots, joins, W, H, out):
     for i in range(1, n):
         j = joins[i]
         if j["kind"] == "dissolve":
-            f.append(f"[{v}][v{i}]xfade=transition=fade:duration={j['seconds']}:offset={vt_len - j['seconds']:.3f}[vx{i}]")
+            f.append(f"[{v}][v{i}]xfade=transition=fade:duration={j['seconds']}:offset={vt_len - j['seconds']:.3f},settb=AVTB[vx{i}]")
             f.append(f"[{a}][a{i}]acrossfade=d={j['seconds']}[ax{i}]"); vt_len += vlen[i] - j["seconds"]
         else:
-            f.append(f"[{v}][v{i}]concat=n=2:v=1:a=0[vx{i}]"); f.append(f"[{a}][a{i}]concat=n=2:v=0:a=1[ax{i}]"); vt_len += vlen[i]
+            f.append(f"[{v}][v{i}]concat=n=2:v=1:a=0,settb=AVTB[vx{i}]"); f.append(f"[{a}][a{i}]concat=n=2:v=0:a=1[ax{i}]"); vt_len += vlen[i]
         v, a = f"vx{i}", f"ax{i}"
     return subprocess.run(cmd + ["-filter_complex", ";".join(f), "-map", f"[{v}]", "-map", f"[{a}]", "-t", f"{shots[-1]['end']:.3f}", "-c:v", "libx264", "-c:a", "aac", str(out)], capture_output=True, text=True, encoding="utf-8", errors="replace")
 
@@ -210,7 +210,7 @@ def main():
         for k, msg in (("dissolve", "roughcut.n_dissolve"), ("black", "roughcut.n_black"), ("sound-leads", "roughcut.n_lead")):
             if kinds.count(k): parts.append(t(msg, n=kinds.count(k), seconds=a.lead_seconds if k == "sound-leads" else a.transition_seconds))
         parts.append(t("roughcut.rest_cuts") if parts else t("roughcut.all_cuts"))
-        print(t("roughcut.done_edit", out=out, count=len(shots), seconds=total, joins=join(parts), plan=a.plan))
+        print(t("roughcut.done_edit", out=out, count=len(shots), seconds=total, joins=join(parts), plan=out.with_name(out.stem + "_plan.json") if any_moved else a.plan))
     no_cut = [m.get("shot_no") for i, m in enumerate(shots) if i and m.get("cut_in") == "no-cut"]
     if no_cut: print(t("roughcut.no_cut_note", nos=join(no_cut)))
     for x in moved_lines: print(x)

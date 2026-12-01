@@ -528,6 +528,10 @@ if HAS_FFMPEG:
         pcm = decode_mono(out)
         lead, before = ed_power(pcm, 10.6, 10.9, 330) - ed_power(pcm, 10.6, 10.9, 880), ed_power(pcm, 10.0, 10.3, 880) - ed_power(pcm, 10.0, 10.3, 330)
         check(f"roughcut: sound-leads starts the next shot's sound before its picture (330 Hz over 880 Hz at 10.6-10.9 s: {lead:.0f} dB; before: {before:.0f} dB)", lead > 20 and before > 20)
+        late = dict(ed_plan, shots=[dict(m, cut_in=c) for m, c in zip(shots, ["opening", "hard-cut", "dissolve", "hard-cut"])]); lf = tmp / "late.json"; write_json(lf, late)
+        r = run("roughcut.py", lf, "--out", tmp / "late.mp4"); y_late = ed_yavg(tmp / "late.mp4", 8.0) if (tmp / "late.mp4").exists() else -1
+        check("roughcut: a dissolve after a hard cut works (time bases match after concat) and keeps the length",
+              r.returncode == 0 and abs(media_seconds(tmp / "late.mp4") - 15) < 0.1 and min(ed_yavg(tmp / "late.mp4", 7.0), ed_yavg(tmp / "late.mp4", 9.0)) - 3 < y_late < max(ed_yavg(tmp / "late.mp4", 7.0), ed_yavg(tmp / "late.mp4", 9.0)) + 3, r.stdout[-300:] + r.stderr[-400:])
         r = run("roughcut.py", pf, "--out", tmp / "hard.mp4", "--hard-cuts-only")
         check("roughcut --hard-cuts-only: no dip to black, same length", r.returncode == 0 and ed_yavg(tmp / "hard.mp4", 8.0) > 60 and abs(media_seconds(tmp / "hard.mp4") - 15) < 0.1 and "hard cuts only" in r.stdout, r.stdout[-300:])
         hard = dict(ed_plan, shots=[dict(m, cut_in="opening" if i == 0 else "hard-cut") for i, m in enumerate(shots)]); hf = tmp / "hard.json"; write_json(hf, hard)
@@ -588,11 +592,28 @@ if HAS_FFMPEG:
         subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi", "-t", "3", "-i", "testsrc2=s=320x240:r=25", "-f", "lavfi", "-t", "1.5", "-i", "color=c=black:s=320x240:r=25",
                         "-f", "lavfi", "-t", "2", "-i", "color=c=gray:s=320x240:r=25", "-f", "lavfi", "-t", "3", "-i", "mandelbrot=s=320x240:r=25",
                         "-filter_complex", "[0:v][1:v][2:v][3:v]concat=n=4:v=1:a=0[v]", "-map", "[v]", "-c:v", "libx264", "-pix_fmt", "yuv420p", str(fdir / "flawed.mp4")], capture_output=True)
-        r = run("footage.py", fdir, "--out", tmp / "health"); fj = read_json(tmp / "health" / "footage.json"); c = (fj.get("footage") or [{}])[0]
+        r = run("footage.py", fdir, "--out", tmp / "health", "--exclude-frozen"); fj = read_json(tmp / "health" / "footage.json"); c = (fj.get("footage") or [{}])[0]
         near = lambda ranges, s, e: any(abs(x - s) < 0.3 and abs(y - e) < 0.3 for x, y in ranges or [])
-        check("footage: finds the injected black and the freeze, and leaves them out of the usable ranges",
+        check("footage --exclude-frozen: finds the injected black and the freeze, and leaves them out of the usable ranges",
               r.returncode == 0 and near(c.get("black_stretches"), 3, 4.5) and near(c.get("frozen_stretches"), 4.5, 6.5) and near(c.get("usable_ranges"), 0, 3) and near(c.get("usable_ranges"), 6.5, 9.5)
               and c.get("has_audio") is False and (tmp / "health" / "footage_report.txt").exists(), r.stdout[-400:] + r.stderr[-300:])
+        r = run("footage.py", fdir, "--out", tmp / "health_default"); dc = ((read_json(tmp / "health_default" / "footage.json") or {}).get("footage") or [{}])[0]
+        check("footage by default: the freeze is listed but stays usable (a still shot looks the same), with a note; black is still left out",
+              r.returncode == 0 and near(dc.get("frozen_stretches"), 4.5, 6.5) and near(dc.get("usable_ranges"), 0, 3) and any(x <= 4.6 and y >= 6.4 for x, y in dc.get("usable_ranges") or []) and "--exclude-frozen" in r.stdout, r.stdout[-400:])
+        # fit --health: usable ranges go into the question, and chosen stretches are kept inside them
+        fh = tmp / "fit_health"; r = run("fit.py", "--footage", fdir, "--out", fh, "--seconds", "15", "--health", tmp / "health" / "footage.json")
+        hp = (fh / "prompt.txt").read_text(encoding="utf-8") if (fh / "prompt.txt").exists() else ""
+        check("fit --health: each clip's usable stretches and the extra rule are in the question", r.returncode == 2 and re.search(r"\(usable: 0–3 s, 6\.5\d?–9\.5\d? s\)", hp) and "Extra rule" in hp, hp[:600] + r.stderr[-300:])
+        hans = tmp / "health_answer.json"; write_json(hans, {"footage": [{"no": 1, "seen": "pattern", "shot_size": "full"}], "types": ["no-dialogue"], "seconds": 8, "feeling": "x", "story_in_one_line": "one flawed clip",
+                            "candidates": [candidate("C1", [{"name": QI, "use": [{"footage": 1, "in": 0, "out": 2}], "content": "a", "origin": "in-footage"},
+                                                            {"name": CHENG, "use": [{"footage": 1, "in": 3.2, "out": 5.2}], "content": "b", "origin": "in-footage"},
+                                                            {"name": ZHUAN, "use": [{"footage": 1, "in": 5.5, "out": 7.5}], "content": "c", "origin": "in-footage"},
+                                                            {"name": HE, "use": [{"footage": 1, "in": 7, "out": 9}], "content": "d", "origin": "in-footage"}])]})
+        r = run("fit.py", "--footage", fdir, "--out", fh, "--seconds", "15", "--health", tmp / "health" / "footage.json", "--answer", hans); hplan = read_json(fh / "plan_A.json") or {"shots": []}
+        inside = all(any(x - 0.01 <= m["in_point"] and m["out_point"] <= y + 0.01 for x, y in c.get("usable_ranges") or []) for m in hplan["shots"])
+        check("fit --health: stretches over black or frozen footage are moved into a usable range, and each move is printed",
+              r.returncode == 0 and len(hplan["shots"]) == 4 and inside and r.stdout.count("moved from") == 2, r.stdout[-600:] + r.stderr[-300:])
+        r = run("fit.py", "--idea", "x", "--out", fh, "--health", tmp / "health" / "footage.json"); check("fit --health without --footage is refused", r.returncode != 0 and "--footage" in r.stderr, r.stderr[-200:])
         # blind read of the cut
         frames = tmp / "frames"; r = run("verify.py", tmp / "rough.mp4", pf, "--frames", frames)
         prompt = (frames / "prompt.txt").read_text(encoding="utf-8") if (frames / "prompt.txt").exists() else ""

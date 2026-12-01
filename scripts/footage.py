@@ -3,8 +3,9 @@
 Usage: footage.py CLIPS_DIR --out DIR        writes footage.json and a readable report (footage_report.txt) into DIR, and prints the report
 For each clip: length, frame size, frame rate, whether it has sound; black stretches (blackdetect), frozen stretches (freezedetect: frames
 that do not change at all), very dark or very bright stretches (average brightness, signalstats YAVG), silences, and scene cuts inside the clip.
-The usable ranges are the clip minus the black, frozen, dark and bright stretches, split at its scene cuts, keeping pieces of at least
---min-usable seconds (default 1). Silence is listed but does not make a stretch unusable.
+The usable ranges are the clip minus the black, dark and bright stretches, split at its scene cuts, keeping pieces of at least
+--min-usable seconds (default 1). Frozen stretches are listed but stay usable unless --exclude-frozen is given: a locked-off shot with
+nothing moving (common in animation, slides and screen recordings) is exactly as frozen as a stuck recording. Silence is listed only.
 Not measured: camera shake and focus/blur. ffmpeg has no shake measure without extra libraries, and its blur score depends on what is in
 the frame (a clear sky reads as blurry), so neither is reported rather than guessed.
 fit.py --footage can take these ranges as the in and out points it may choose from (footage.json, "usable_ranges")."""
@@ -54,6 +55,7 @@ def main():
     p.add_argument("--dark", dest="dark", type=float, default=30.0, help="average brightness (0-255) below which a stretch counts as very dark (default 30)")
     p.add_argument("--bright", dest="bright", type=float, default=230.0, help="average brightness (0-255) above which a stretch counts as very bright (default 230)")
     p.add_argument("--threshold", "--阈值", dest="threshold", type=float, default=0.08)
+    p.add_argument("--exclude-frozen", "--剔除定格", dest="exclude_frozen", action="store_true", help=t("footage.help_exclude_frozen"))
     add_lang_arg(p)
     a = p.parse_args(); require_ffmpeg()
     folder = pathlib.Path(a.folder)
@@ -70,7 +72,7 @@ def main():
         dark = subtract_ranges(dark, black); frozen = [x for x in subtract_ranges(frozen, black) if x[1] - x[0] >= a.freeze_seconds]      # black is reported once, as black
         silences = find_silences(v) if info["has_audio"] else None
         cuts = find_cuts(v, a.threshold)
-        bad = merge_ranges(black + frozen + dark + bright)
+        bad = merge_ranges(black + (frozen if a.exclude_frozen else []) + dark + bright)
         pieces = subtract_ranges([(0.0, length)], bad); usable = []
         for s, e in pieces:
             edges = [s] + [c for c in cuts if s < c < e] + [e]
@@ -85,6 +87,7 @@ def main():
         lines.append(t("footage.stretches_line", black=fmt_ranges(black), frozen=fmt_ranges(frozen), dark=fmt_ranges(dark), bright=fmt_ranges(bright)))
         lines.append(t("footage.sound_line", silences=fmt_ranges(silences) if silences is not None else t("footage.no_audio"), cuts=join(cuts) if cuts else t("footage.none")))
         lines.append(t("footage.usable_line", ranges=fmt_ranges(usable), seconds=clip["usable_seconds"]))
+        if frozen and not a.exclude_frozen: lines.append(t("footage.frozen_kept"))
         if not ok: lines.append(t("footage.partial", name=v.name))
     if not clips: sys.exit("\n".join(lines))
     lines += ["", t("footage.not_measured")]

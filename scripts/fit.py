@@ -60,12 +60,38 @@ def measure_footage(path, out_dir):
     if not out: sys.exit(t("fit.footage_no_duration", path=path, n=len(videos), names=join(p.name for p in videos[:5])))
     if len(out) < len(videos): print(t("fit.footage_skipped", names=join(p.name for p in videos if p.name not in {c["name"] for c in out})), file=sys.stderr)
     return out, images
+def fmt_ranges(ranges):
+    return join(t("fit.range", a=f"{a:g}", b=f"{b:g}") for a, b in ranges)
+def usable_note(c):
+    if "usable_ranges" not in c: return ""
+    return t("fit.clip_usable", ranges=fmt_ranges(c["usable_ranges"])) if c["usable_ranges"] else t("fit.clip_unusable")
+def attach_health(clips, health_file):
+    """Copy footage.py's usable ranges onto the measured clips (matched by full path, then by file name)."""
+    try: data = to_en(json.loads(pathlib.Path(health_file).read_text(encoding="utf-8")))
+    except (OSError, ValueError): sys.exit(t("fit.cannot_read_health", path=health_file))
+    items = data.get("footage") if isinstance(data, dict) else None
+    if not isinstance(items, list): sys.exit(t("fit.cannot_read_health", path=health_file))
+    by_file = {str(x.get("file")): x for x in items if isinstance(x, dict)}; by_name = {x.get("name"): x for x in items if isinstance(x, dict)}
+    missing = []
+    for c in clips:
+        h = by_file.get(c["file"]) or by_name.get(c["name"])
+        if h is None: missing.append(c["name"]); continue
+        c["usable_ranges"] = [[round(float(a), 2), round(float(b), 2)] for a, b in h.get("usable_ranges") or []]
+    if missing: print(t("fit.health_unmatched", names=join(missing)), file=sys.stderr)
+def keep_usable(t_in, length, ranges):
+    """Move a stretch [t_in, t_in+length] into the usable range that overlaps it most (or the nearest); shorten it if the range is shorter."""
+    if not ranges: return None
+    if any(a - 0.01 <= t_in and t_in + length <= b + 0.01 for a, b in ranges): return t_in, length
+    def overlap(r): return min(r[1], t_in + length) - max(r[0], t_in)
+    best = max(ranges, key=lambda r: (overlap(r), -abs(r[0] - t_in)))
+    length = max(1, min(length, int(best[1] - best[0])))
+    return round(min(max(t_in, best[0]), best[1] - length), 2), length
 def footage_prompt(clips, skeletons, seconds, types):
-    lines = "\n".join(t("fit.clip_line", no=c["no"], name=c["name"], seconds=c["seconds"], cuts=t("fit.clip_cuts", cuts=c["internal_cuts"]) if c["internal_cuts"] else "",
+    lines = "\n".join(t("fit.clip_line", no=c["no"], name=c["name"], seconds=c["seconds"], cuts=(t("fit.clip_cuts", cuts=c["internal_cuts"]) if c["internal_cuts"] else "") + usable_note(c),
                         frames=join(t("fit.frame_at", n=n, sec=sec) for n, sec in c["frames"])) for c in clips)
     total = sum(c["seconds"] for c in clips)
     return t("fit.prompt_footage", count=len(clips), total=f"{total:.0f}", clips=lines, shot_sizes=join(labels("shot_size", SHOT_SIZES)), **type_hints(types),
-             seconds_note=t("fit.footage_seconds_fixed", seconds=str(seconds)) if seconds else t("fit.footage_seconds_free"), catalog=catalog_text(skeletons))
+             seconds_note=t("fit.footage_seconds_fixed", seconds=str(seconds)) if seconds else t("fit.footage_seconds_free"), catalog=catalog_text(skeletons)) + (t("fit.usable_rule") if any("usable_ranges" in c for c in clips) else "")
 def make_draft(s, seconds, out_file, like=None):
     r = subprocess.run([sys.executable, str(HERE / "beats.py"), s["id"], "--seconds", str(seconds), "--out", str(out_file)] + (["--like", str(like)] if like else []) + ["--lang", LANG],
                        capture_output=True, text=True, encoding="utf-8", errors="replace")
@@ -86,9 +112,11 @@ def main():
     p.add_argument("--type", "--类型", dest="types", action="extend", nargs="+", default=[], metavar=t("fit.metavar_type"), help=t("fit.help_type", allowed=join(labels("types", TYPES))))
     p.add_argument("--out", "--出", dest="out", required=True, metavar=t("fit.metavar_out")); p.add_argument("--answer", "--答", dest="answer", metavar=t("fit.metavar_answer"))
     p.add_argument("--like", "--照", dest="like", metavar=t("fit.metavar_like"), help=t("fit.help_like"))
+    p.add_argument("--health", "--体检", dest="health", metavar=t("fit.metavar_health"), help=t("fit.help_health"))
     add_lang_arg(p)
     a = p.parse_args()
     if a.like and a.footage: sys.exit(t("fit.like_with_footage"))
+    if a.health and not a.footage: sys.exit(t("fit.health_needs_footage"))
     if a.seconds is not None and a.seconds < 3: sys.exit(t("fit.too_short"))
     a.types = parse_vocab("types", a.types)
     out_dir = pathlib.Path(a.out); out_dir.mkdir(parents=True, exist_ok=True); library = load_library(); by_id = {s["id"]: s for s in library}
@@ -96,7 +124,10 @@ def main():
     if a.footage:
         cache = out_dir / t("fit.file_footage")
         if a.answer and cache.exists(): clips = to_en(json.loads(cache.read_text(encoding="utf-8")))      # when merging an answer, reuse what was measured when the prompt was made
-        else: clips, images = measure_footage(a.footage, out_dir); cache.write_text(dump_json(clips, indent=1), encoding="utf-8")
+        else:
+            clips, images = measure_footage(a.footage, out_dir)
+            if a.health: attach_health(clips, a.health)
+            cache.write_text(dump_json(clips, indent=1), encoding="utf-8")
         sec_guess = a.seconds or int(sum(c["seconds"] for c in clips) * 0.7); skeletons = candidates(library, sec_guess, a.types); prompt = footage_prompt(clips, skeletons, a.seconds, a.types)
     else:
         if a.script:
@@ -148,7 +179,7 @@ def main():
     print(t("fit.header", story=report["story_in_one_line"], seconds=seconds, types=join(labels("types", types)) or t("fit.undecided")))
     for i, r in enumerate(results[:3]):
         v = "ABC"[i]; s = r["skeleton"]; c = r["c"]; draft_f = out_dir / t("fit.file_draft", v=v)
-        shots = []
+        shots, moves = [], []
         if clips is not None:      # footage: each beat lasts as long as the footage actually used in it
             clock = 0
             for n in [b["name"] for b in s["beats"]]:
@@ -157,6 +188,12 @@ def main():
                     if not k or not isinstance(t_in, (int, float)) or not isinstance(t_out, (int, float)): continue
                     t_in = max(0.0, min(float(t_in), k["seconds"] - 1)); length = max(1, int(round(min(float(t_out), k["seconds"]) - t_in)))
                     if t_in + length > k["seconds"]: length = max(1, int(k["seconds"] - t_in))
+                    if "usable_ranges" in k:
+                        kept = keep_usable(t_in, length, k["usable_ranges"])
+                        if kept is None: moves.append(t("fit.no_usable_for_shot", no=len(shots) + 1, name=k["name"]))
+                        elif kept != (t_in, length):
+                            moves.append(t("fit.moved_into_usable", no=len(shots) + 1, name=k["name"], old=t("fit.range", a=f"{t_in:g}", b=f"{t_in + length:g}"), new=t("fit.range", a=f"{kept[0]:g}", b=f"{kept[0] + kept[1]:g}")))
+                            t_in, length = kept
                     size = (seen.get(k["no"]) or {}).get("shot_size"); size = size if size in SHOT_SIZES else "medium"
                     shots.append({"shot_no": len(shots) + 1, "beat": n, "start": clock, "end": clock + length, "shot_size": size, "camera": "static", "cut_in": "opening" if not shots else "hard-cut",
                                   "picture": (seen.get(k["no"]) or {}).get("seen", ""), "sfx": "", "long_shot_reason": "", "footage": k["file"], "in_point": round(t_in, 2), "out_point": round(t_in + length, 2)})
@@ -186,6 +223,7 @@ def main():
                 matched="" if a.idea else t("fit.version_matched", matched=row["matched"], total=row["total"]),
                 shots=t("fit.version_shots", n=row["shot_count"], seconds=row["final_seconds"]) if shots else ""))
         print(t("fit.why", why=r["why"]))
+        for x in moves: print(x)
         if a.idea:
             for x in draft["beats"]: print(t("fit.beat_line", name=x["name"], start=x["start"], end=x["end"], picture=x["picture"]))
         elif r["to_add"]: print(t("fit.to_add", beats=join(r["to_add"]), key=t("fit.to_add_key", beats=join(r["key_missing"])) if r["key_missing"] else ""))

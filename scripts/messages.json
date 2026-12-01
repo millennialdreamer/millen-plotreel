@@ -2320,8 +2320,8 @@
   "zh": "    提醒：ffmpeg 读 {name} 中途出错，上面的数可能只覆盖了一部分。"
  },
  "footage.not_measured": {
-  "en": "Not measured: camera shake and focus. ffmpeg has no shake measure without extra libraries, and its blur score depends on what is in the frame (a clear sky reads as blurry), so they are left to the eye. Frozen means frames that do not change at all (a stuck recording or a still image), not a calm shot.",
-  "zh": "没量：画面抖动和虚焦。ffmpeg 不装额外的库量不了抖动，它的模糊分又跟画面内容有关（一片晴空也会被判成糊），所以这两项留给人眼看。「定格」指画面完全不变（录制卡住或一张静帧），不是安静的镜头。"
+  "en": "Not measured: camera shake and focus. ffmpeg has no shake measure without extra libraries, and its blur score depends on what is in the frame (a clear sky reads as blurry), so they are left to the eye. Frozen means frames that do not change at all: a stuck recording, a still image, or a locked-off shot where nothing moves (common in animation); a shot with slight movement is not frozen.",
+  "zh": "没量：画面抖动和虚焦。ffmpeg 不装额外的库量不了抖动，它的模糊分又跟画面内容有关（一片晴空也会被判成糊），所以这两项留给人眼看。「定格」指画面完全不变：录制卡住、一张静帧，或者机位不动、画里也什么都没动的镜头（动画里常见）；稍微有点动的镜头不算。"
  },
  "footage.file_json": {
   "en": "footage.json",
@@ -2390,5 +2390,57 @@
  "verify.frame_ending": {
   "en": "ending",
   "zh": "结尾"
+ },
+ "fit.help_health": {
+  "en": "footage.json written by footage.py: in and out points are kept inside each clip's usable ranges",
+  "zh": "footage.py 写的体检文件：入点、出点只落在每条素材能用的段里"
+ },
+ "fit.metavar_health": {
+  "en": "FOOTAGE_JSON",
+  "zh": "体检文件"
+ },
+ "fit.health_needs_footage": {
+  "en": "--health only goes with --footage.",
+  "zh": "--health 只能和 --footage 一起用。"
+ },
+ "fit.cannot_read_health": {
+  "en": "Cannot read the footage check {path}: give the footage.json that footage.py wrote.",
+  "zh": "读不了体检文件 {path}：请给 footage.py 写出的那份。"
+ },
+ "fit.health_unmatched": {
+  "en": "Note: the footage check has no entry for {names}; their in and out points are not limited.",
+  "zh": "提醒：体检文件里没有 {names}，这几条的入点、出点不受限。"
+ },
+ "fit.clip_usable": {
+  "en": " (usable: {ranges})",
+  "zh": "（能用：{ranges}）"
+ },
+ "fit.clip_unusable": {
+  "en": " (no usable stretch: black, frozen or too dark throughout)",
+  "zh": "（没有能用的段：整条黑屏、定格或太暗）"
+ },
+ "fit.usable_rule": {
+  "en": "\nExtra rule: take in and out points only from the usable stretches listed after each clip; the rest is black, frozen, too dark or too bright.",
+  "zh": "\n另加一条规矩：入点、出点只从每条素材后面写的「能用」段里取；其余是黑屏、定格、太暗或太亮。"
+ },
+ "fit.range": {
+  "en": "{a}–{b} s",
+  "zh": "{a}–{b} 秒"
+ },
+ "fit.moved_into_usable": {
+  "en": "  Shot {no} ({name}): moved from {old} to {new} to stay inside a usable stretch",
+  "zh": "  第 {no} 镜（{name}）：从 {old} 挪到 {new}，避开不能用的段"
+ },
+ "fit.no_usable_for_shot": {
+  "en": "  Shot {no} ({name}): the clip has no usable stretch; kept as the reader chose, check it",
+  "zh": "  第 {no} 镜（{name}）：这条素材没有能用的段，照读者选的留着，请自己看一眼"
+ },
+ "footage.help_exclude_frozen": {
+  "en": "also leave frozen stretches out of the usable ranges (use for footage that should always move, such as handheld or recorded live)",
+  "zh": "把定格段也从能用的段里剔掉（素材本该一直在动时用，比如手持实拍、现场录制）"
+ },
+ "footage.frozen_kept": {
+  "en": "    Frozen stretches are kept in the usable ranges: a still shot and a stuck recording look the same to ffmpeg. Look at them; add --exclude-frozen to leave them out.",
+  "zh": "    定格段留在了能用的段里：静止镜头和录卡住的画面，ffmpeg 分不出来。请自己看一眼；要剔掉就加 --剔除定格。"
  }
 }
