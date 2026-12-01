@@ -550,8 +550,9 @@ if HAS_FFMPEG:
         r = run("roughcut.py", tf, "--out", tmp / "music.mp4", "--music", tmp / "music.wav"); pcm = decode_mono(tmp / "music.mp4")
         under, alone = ed_power(pcm, 1.5, 2.5, 1000), ed_power(pcm, 5.5, 6.5, 1000)
         m = re.search(r"Measured after: (-?[\d.]+) LUFS", r.stdout); lufs = float(m[1]) if m else 0
-        check(f"roughcut --music: the bed is there and ducked under clip sound ({alone - under:.1f} dB lower), the mix normalised ({lufs} LUFS)",
-              r.returncode == 0 and 8 <= alone - under <= 16 and alone > ed_power(pcm, 5.5, 6.5, 1700) + 30 and abs(lufs + 16) < 1, r.stdout[-400:] + r.stderr[-300:])
+        # changed on purpose: a steady clip sound (here a constant tone, like wind or traffic) no longer holds the music down
+        check(f"roughcut --music: the bed is there, not ducked under steady clip sound ({alone - under:.1f} dB difference), the mix normalised ({lufs} LUFS)",
+              r.returncode == 0 and abs(alone - under) <= 2 and alone > ed_power(pcm, 5.5, 6.5, 1700) + 30 and abs(lufs + 16) < 1 and "none found" in r.stdout, r.stdout[-400:] + r.stderr[-300:])
         cued = dict(two, sound=[{"seconds": 0, "music": "none"}, {"seconds": 2, "music": "in"}, {"seconds": 5, "music": "stop"}]); cf = tmp / "cued.json"; write_json(cf, cued)
         r = run("roughcut.py", cf, "--out", tmp / "cued.mp4", "--music", tmp / "music.wav"); pcm = decode_mono(tmp / "cued.mp4")
         check("roughcut --music: follows the plan's cues (silent before in at 2 s, stops at 5 s)",
@@ -565,12 +566,58 @@ if HAS_FFMPEG:
         check("roughcut --snap-to-subs: a cut moves to the nearest sentence boundary, is reported, and the moved plan is written",
               r.returncode == 0 and "cut before shot 2: 4.00 s -> 4.20 s" in r.stdout and s2.get("start") == 4.2 and s2.get("in_point") == 1.2 and abs(media_seconds(out) - 15) < 0.1, r.stdout[-400:] + r.stderr[-300:])
         check("roughcut --snap-to-subs: a run-on cue is not a sentence end (2.5 s is not a boundary)", "-> 2.50" not in r.stdout)
-        # cut on the beat: clicks at 0.6 + 0.7 k s; the cut at 4 s moves to 4.1 s, the one at 11 s to 11.1 s, the one at 8 s stays (nearest click 0.3 s away)
+        # cut on the beat: clicks at 0.6 + 0.7 k s (85.7 BPM); the cut at 4 s moves to 4.1 s, the one at 11 s to 11.1 s, and (changed on purpose:
+        # beats now reach half a beat, 0.35 s) the one at 8 s to 8.3 s
         ed_audio(tmp / "clicks.wav", "0.6*sin(2*PI*1000*t)*lt(mod(t+0.1\\,0.7)\\,0.03)", 16)
         r = run("roughcut.py", hf, "--out", tmp / "beats.mp4", "--music", tmp / "clicks.wav", "--snap-to-beats")
-        check("roughcut --snap-to-beats: cuts move onto the clicks of a click track and the limits are stated",
-              r.returncode == 0 and "4.00 s -> 4.10 s" in r.stdout and "11.00 s -> 11.10 s" in r.stdout and "8.00 s ->" not in r.stdout and "knows nothing of bars" in r.stdout, r.stdout[-400:] + r.stderr[-300:])
+        check("roughcut --snap-to-beats: the tempo is found (85.7 BPM), cuts move onto the clicks of a click track and the limits are stated",
+              r.returncode == 0 and "Tempo: 85.7 BPM" in r.stdout and "4.00 s -> 4.10 s" in r.stdout and "11.00 s -> 11.10 s" in r.stdout and "8.00 s -> 8.30 s" in r.stdout
+              and "does not know bars" in r.stdout, r.stdout[-400:] + r.stderr[-300:])
         r = run("roughcut.py", hf, "--out", tmp / "x.mp4", "--snap-to-beats"); check("roughcut --snap-to-beats without --music gets a plain message", r.returncode != 0 and "Traceback" not in r.stderr)
+        # beat tracking: an odd tempo, beatless sounds, and (only if the machine has a music file) a click under real music
+        from common import track_beats
+        ed_audio(tmp / "click97.wav", "0.6*sin(2*PI*1000*t)*lt(mod(t-0.23\\,60/97)\\,0.03)*gte(t\\,0.23)", 30)
+        bt = track_beats(tmp / "click97.wav"); per = 60 / 97
+        off = [abs(b - (0.23 + round((b - 0.23) / per) * per)) for b in bt["beats"] if b > 0.5]
+        check(f"beats: a click track at 97 BPM is found ({bt['bpm']} BPM, confidence {bt['confidence']}), every beat within 15 ms of a click",
+              abs(bt["bpm"] - 97) < 0.5 and bt["steady"] and len(off) > 40 and max(off) < 0.015, str({k: v for k, v in bt.items() if k != "beats"}) + f" {max(off or [1]):.3f}")
+        subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi", "-t", "20", "-i", "anoisesrc=color=pink:amplitude=0.3:seed=7", str(tmp / "pink.wav")], capture_output=True)
+        ed_audio(tmp / "pad.wav", "0.15*sin(2*PI*220*t)+0.12*sin(2*PI*277.2*t)+0.1*sin(2*PI*329.6*t)+0.05*sin(2*PI*440.7*t)", 20)
+        pink, pad = track_beats(tmp / "pink.wav"), track_beats(tmp / "pad.wav")
+        check(f"beats: pink noise and a sustained chord have no steady pulse (confidence {pink['confidence']} and {pad['confidence']})", not pink["steady"] and not pad["steady"] and not pink["beats"])
+        r = run("roughcut.py", hf, "--out", tmp / "noise.mp4", "--music", tmp / "pink.wav", "--snap-to-beats")
+        check("roughcut --snap-to-beats on beatless music: says there is no steady pulse and moves nothing",
+              r.returncode == 0 and "no steady pulse" in r.stdout and " -> " not in r.stdout and not (tmp / "noise_plan.json").exists(), r.stdout[-400:] + r.stderr[-300:])
+        real = os.environ.get("MUSIC_FOR_SELFTEST")      # optional: a real song on this machine; CI has none and skips this check
+        if real and pathlib.Path(real).is_file():
+            ed_audio(tmp / "click97l.wav", "0.7*sin(2*PI*1000*t)*lt(mod(t-0.23\\,60/97)\\,0.03)*gte(t\\,0.23)", 60)
+            subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-t", "60", "-i", real, "-i", str(tmp / "click97l.wav"), "-filter_complex",
+                            "[0:a]aresample=44100,pan=mono|c0=0.5*c0+0.5*c1[m];[m][1:a]amix=inputs=2:normalize=0:duration=first", str(tmp / "under.wav")], capture_output=True)
+            bt = track_beats(tmp / "under.wav"); off = [abs(b - (0.23 + round((b - 0.23) / per) * per)) for b in bt["beats"] if 1 < b < 59]
+            check(f"beats: a 97 BPM click under real music is recovered ({bt['bpm']} BPM, {sum(x < 0.03 for x in off)}/{len(off)} beats within 30 ms)",
+                  abs(bt["bpm"] - 97) < 1 and off and sum(x < 0.03 for x in off) >= 0.9 * len(off), str({k: v for k, v in bt.items() if k != "beats"}))
+        else: print("  skip  beats under real music (set MUSIC_FOR_SELFTEST to a song file to run it)")
+        # ducking under the voiceover: sidechain compression, depth near --duck-db, a gradual release, nothing before the voice
+        ed_make(tmp / "mute.mp4", "smptebars", 8)
+        mute = dict(two, shots=[dict(m, footage="mute.mp4") for m in two["shots"]]); mf = tmp / "mute.json"; write_json(mf, mute)
+        ed_audio(tmp / "vo500.wav", "0.5*sin(2*PI*500*t)*between(t\\,2\\,4)", 8)      # the music fades in over 0-1 s and out over 6-8 s
+        r = run("roughcut.py", mf, "--out", tmp / "duckv.mp4", "--music", tmp / "music.wav", "--voice", tmp / "vo500.wav"); pcm = decode_mono(tmp / "duckv.mp4")
+        lv = lambda a, b: ed_power(pcm, a, b, 1000)
+        depth, before = lv(5.2, 5.9) - lv(2.6, 3.8), lv(5.2, 5.9) - lv(1.2, 1.8)
+        rel = [lv(4.0 + 0.05 * k, 4.05 + 0.05 * k) for k in range(16)]      # the 0.8 s after the voice stops, in 50 ms steps
+        steps = max(abs(b - a) for a, b in zip(rel, rel[1:]))
+        check(f"roughcut --voice: the music dips {depth:.1f} dB under the voice (sidechain, at most --duck-db 12), {before:.1f} dB before it",
+              r.returncode == 0 and 9 <= depth <= 12.5 and abs(before) < 1.5 and "sidechain" in r.stdout, r.stdout[-400:] + r.stderr[-300:])
+        check(f"roughcut --voice: the music comes back gradually (largest 50 ms step {steps:.1f} dB of {depth:.1f})", 0 < steps < 0.6 * depth and rel[0] < rel[-1] - 6)
+        # ducking under clip sound that stands out: bursts (like lines of dialogue) over a quiet bed are ducked under, with ramps
+        subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi", "-t", "8", "-i", "testsrc2=s=320x240:r=24", "-f", "lavfi", "-t", "8", "-i",
+                        "aevalsrc=0.01*sin(2*PI*200*t)+0.5*sin(2*PI*330*t)*lt(mod(t\\,4)\\,1):s=44100", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", "-shortest", str(tmp / "burst.mp4")], capture_output=True)
+        bp = dict(two, shots=[dict(two["shots"][0], footage="burst.mp4"), two["shots"][1]]); bf = tmp / "burst.json"; write_json(bf, bp)
+        r = run("roughcut.py", bf, "--out", tmp / "duckc.mp4", "--music", tmp / "music.wav"); pcm = decode_mono(tmp / "duckc.mp4")
+        depth = lv(1.2, 2.2) - lv(3.3, 3.8)      # burst in footage 4-5 s = film 3-4 s (in point 1)
+        fall = [lv(2.4 + 0.02 * k, 2.42 + 0.02 * k) for k in range(29)]; steps      # stop before 3 s: the 330 Hz burst's overtones blur 1 kHz = max(abs(b - a) for a, b in zip(fall, fall[1:]))
+        check(f"roughcut --music: ducked {depth:.1f} dB under clip sound that stands out from its background, with a ramp (largest 20 ms step {steps:.1f} dB)",
+              r.returncode == 0 and 9 <= depth <= 13 and steps < 4 and "1 stretch(es)" in r.stdout, r.stdout[-400:] + r.stderr[-300:])
         # timeline export
         r = run("export.py", pf, "--out", tmp / "timeline"); fx, ed = tmp / "timeline.fcpxml", tmp / "timeline.edl"
         try: root = __import__("xml.etree.ElementTree", fromlist=["x"]).parse(fx).getroot()

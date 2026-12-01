@@ -505,3 +505,105 @@ def speech_activity(path, min_pause=0.15, hop=0.01, rate=8000):
     return {"seconds": round(len(x) / rate, 3), "speech": [(round(s, 2), round(e, 2)) for s, e in merged],
             "pauses": [(round(a[1], 2), round(b[0], 2)) for a, b in zip(merged, merged[1:])],
             "floor_db": round(floor, 1), "peak_db": round(peak, 1), "threshold_db": round(thr, 1)}
+
+# ---- Beat tracking (roughcut --snap-to-beats). Standard library + ffmpeg; about 1-3 s for a 3-minute song. ----
+BEAT_FPS = 100                         # onset envelope frames per second (10 ms)
+BEAT_MIN_CONFIDENCE, BEAT_MIN_HALF = 0.2, 0.1     # below these there is no steady pulse to cut to (calibrated on real music: see CHANGELOG)
+
+def band_envelopes(path, fps=BEAT_FPS):
+    """Energy over time in four bands (below 150 Hz, around 400 Hz, around 1.6 kHz, above 3.5 kHz) at `fps` frames a second.
+    ffmpeg does the work: squares each band, smooths it below 20 Hz and resamples, so Python only sees a few thousand numbers a minute."""
+    import array
+    sq = "aeval=val(0)*val(0),lowpass=f=20,lowpass=f=20"
+    fc = (f"[0:a]aresample=11025,pan=mono|c0=0.5*c0+0.5*c1,asplit=4[a][b][c][d];[a]lowpass=f=150,{sq}[A];[b]bandpass=f=400:width_type=q:w=1,{sq}[B];"
+          f"[c]bandpass=f=1600:width_type=q:w=1,{sq}[C];[d]highpass=f=3500,{sq}[D];[A][B][C][D]amerge=inputs=4,aresample={fps}[o]")
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-filter_complex_threads", "4", "-i", str(path), "-vn", "-filter_complex", fc, "-map", "[o]", "-f", "f32le", "-"], capture_output=True)
+    x = array.array("f"); x.frombytes(r.stdout[: len(r.stdout) // 16 * 16])
+    if sys.byteorder == "big": x.byteswap()
+    return [list(x[b::4]) for b in range(4)]
+
+def onset_envelope(bands, fps=BEAT_FPS, dead_zone=1.0):
+    """Spectral flux in four bands: per band the rise in dB over 20 ms, less a 1 dB dead zone (so the slow ripple of a sustained sound counts
+    for nothing), summed; then a 1 s moving average is taken off and the result scaled to unit spread. All zeros if nothing rises."""
+    import math
+    n = len(bands[0]) if bands else 0; o = [0.0] * n
+    for e in bands:
+        eps = 1e-3 * sum(e) / max(n, 1) + 1e-12
+        L = [10 * math.log10(max(v, 0.0) + eps) for v in e]
+        for k in range(2, n):
+            d = L[k] - L[k - 2] - dead_zone
+            if d > 0: o[k] += d
+    w, cs = fps // 2, [0.0]
+    for v in o: cs.append(cs[-1] + v)
+    h = [o[k] - (cs[min(n, k + w)] - cs[max(0, k - w)]) / (min(n, k + w) - max(0, k - w)) for k in range(n)]
+    sd = math.sqrt(sum(v * v for v in h) / max(n, 1))
+    return [v / sd for v in h] if sd > 1e-9 else [0.0] * n
+
+def _autocorr(o, lags):
+    return {l: sum(a * b for a, b in zip(o, o[l:])) / max(len(o) - l, 1) for l in lags}
+
+def estimate_tempo(o, fps=BEAT_FPS, lo=60, hi=180):
+    """Tempo from the autocorrelation of an onset envelope, between lo and hi BPM. Each lag is weighted by a log-normal preference
+    around 120 BPM (one octave wide) and helped by its double, which steers away from half- or two-thirds-tempo answers.
+    Returns (bpm, confidence, lag in frames); confidence is the autocorrelation at that lag over the one at 0 (1 = a metronome, ~0 = no pulse)."""
+    import math
+    lmin, lmax = int(60 * fps / hi), int(math.ceil(60 * fps / lo))
+    if len(o) < 4 * lmax: return 0.0, 0.0, 0.0
+    r = _autocorr(o, [0] + list(range(lmin - 1, 2 * lmax + 3)))
+    if r[0] <= 0: return 0.0, 0.0, 0.0
+    def score(l): return (r[l] + 0.5 * r[2 * l] + 0.25 * (r[2 * l - 1] + r[2 * l + 1])) * math.exp(-0.5 * math.log2(60 * fps / l / 120) ** 2)
+    best = max(range(lmin, lmax + 1), key=score)
+    a, b, c = r[best - 1], r[best], r[best + 1]; den = a - 2 * b + c
+    lag = best + (max(-0.5, min(0.5, 0.5 * (a - c) / den)) if den < 0 else 0.0)
+    return 60 * fps / lag, r[best] / r[0], lag
+
+def _dp_beats(o, period, tightness=100.0):
+    """Beat times (frames) by dynamic programming (Ellis 2007): each beat is an onset peak, and the gap to the previous beat is pulled
+    towards `period` by a log-squared penalty, so the beats follow small tempo drift without jumping to every loud note."""
+    import math
+    n, P = len(o), period; sd = max(1.0, P / 32); half = int(3 * sd)
+    if not n: return []
+    win = [math.exp(-0.5 * (k / sd) ** 2) for k in range(-half, half + 1)]
+    loc = [sum(o[k + j - half] * win[j] for j in range(len(win)) if 0 <= k + j - half < n) for k in range(n)]
+    dmin, dmax = max(1, int(round(P / 2))), int(round(2 * P))
+    pen = {d: tightness * math.log(d / P) ** 2 for d in range(dmin, dmax + 1)}
+    C, back = loc[:], [-1] * n
+    for t in range(dmin, n):
+        best, bd = -1e18, -1
+        for d in range(dmin, min(dmax, t) + 1):
+            v = C[t - d] - pen[d]
+            if v > best: best, bd = v, d
+        if best > 0: C[t] = loc[t] + best; back[t] = t - bd
+    t = max(range(max(0, n - int(P) - 1), n), key=lambda k: C[k]); beats = []
+    while t >= 0: beats.append(t); t = back[t]
+    return beats[::-1]
+
+def track_beats(path, fps=BEAT_FPS):
+    """Tempo and beats of a piece of music: {"bpm", "confidence", "half_confidence", "steady", "beats": [seconds]}.
+    Onset envelope from four-band spectral flux (ffmpeg does the filtering), tempo by autocorrelation (60-180 BPM), beats by dynamic
+    programming. `half_confidence` is the weaker of the two halves' autocorrelation at that same tempo, so a pulse that holds in only
+    part of the song does not count. `steady` is False when there is no pulse worth cutting to (ambient, rubato, free time): then do not snap."""
+    o = onset_envelope(band_envelopes(path, fps), fps)
+    bpm, conf, lag = estimate_tempo(o, fps)
+    if not bpm: return {"bpm": 0.0, "confidence": 0.0, "half_confidence": 0.0, "steady": False, "beats": []}
+    L, h, halves = int(round(lag)), len(o) // 2, []
+    for part in (o[:h], o[h:]):
+        r = _autocorr(part, [0, L - 1, L, L + 1]); halves.append(max(r[L - 1], r[L], r[L + 1]) / r[0] if r[0] > 0 else 0.0)
+    steady = conf >= BEAT_MIN_CONFIDENCE and min(halves) >= BEAT_MIN_HALF
+    beats = [round(max(0.0, b / fps - 0.007), 3) for b in _dp_beats(o, lag)] if steady else []      # 7 ms: the smoothing filters' delay, measured on click tracks
+    return {"bpm": round(bpm, 1), "confidence": round(conf, 2), "half_confidence": round(min(halves), 2), "steady": steady, "beats": beats}
+
+def momentary_loudness(path):
+    """EBU R128 momentary loudness (400 ms window) every 0.1 s of a file's sound: [(seconds, LUFS)], from ffmpeg ebur128. [] without sound."""
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(path), "-vn", "-af", "ebur128=metadata=1,ametadata=mode=print:key=lavfi.r128.M:file=-", "-f", "null", "-"],
+                       capture_output=True, text=True, encoding="utf-8", errors="replace")
+    out, at = [], None
+    for line in r.stdout.splitlines():
+        m = re.search(r"pts_time:([\d.]+)", line)
+        if m: at = float(m[1]); continue
+        m = re.search(r"lavfi\.r128\.M=(-?[\d.]+|-inf|nan)", line)
+        if m and at is not None:
+            try: v = float(m[1])
+            except ValueError: v = -120.0
+            out.append((round(at, 2), max(v, -120.0) if v == v else -120.0)); at = None
+    return out
