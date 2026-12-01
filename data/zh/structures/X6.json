@@ -41,6 +41,12 @@
     15
    ],
    "function": "公平地说出那个错但自然的想法，并请观众先下注：你觉得会怎样？留下：我对吗？",
+   "example": {
+    "film": "Veritasium 德里克·穆勒《关于下落物体的误解》（2011）",
+    "what_happens": "开头：街头路人看一个重球和一个轻球，猜哪个先落地；答案有「同时」「重的先」「匀速下落」。",
+    "source_url": "https://rosetta.to/u/veritasium/misconceptions-about-falling-objects",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "medium-close"
@@ -68,6 +74,12 @@
     35
    ],
    "function": "一个演示、实验或事实，常见想法在这里预测错了。留下：我为什么错？",
+   "example": {
+    "film": "Veritasium 德里克·穆勒《关于下落物体的误解》（2011）",
+    "what_happens": "预测之后：倒数三二一，两个球一起放手，同时落地。",
+    "source_url": "https://rosetta.to/u/veritasium/misconceptions-about-falling-objects",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full",
@@ -96,6 +108,12 @@
     55
    ],
    "function": "指出常见想法在哪一步听着合理、实际出了错。",
+   "example": {
+    "film": "Veritasium 德里克·穆勒《关于下落物体的误解》（2011）",
+    "what_happens": "中段：穆勒点出误解：以为物体匀速下落，以为两个球受到的重力一样大。",
+    "source_url": "https://rosetta.to/u/veritasium/misconceptions-about-falling-objects",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -123,6 +141,12 @@
     80
    ],
    "function": "正确的模型，一句话加一张图。",
+   "example": {
+    "film": "Veritasium 德里克·穆勒《关于下落物体的误解》（2011）",
+    "what_happens": "字幕结尾：重球受力确实更大，但惯性也更大，要这份额外的力才能达到同样的加速度。",
+    "source_url": "https://rosetta.to/u/veritasium/misconceptions-about-falling-objects",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -189,12 +213,12 @@
   {
    "title": "Muller and Sharma: Tackling misconceptions in introductory physics using multimedia presentations (UniServe Science proceedings, 2007 symposium)",
    "url": "https://openjournals.library.sydney.edu.au/IISME/article/view/6345",
-   "checked": false
+   "checked": true
   },
   {
    "title": "Muller, Bewes, Sharma and Reimann: Saying the wrong thing: improving learning with multimedia by including misconceptions (Journal of Computer Assisted Learning 24(2), 2008)",
    "url": "https://doi.org/10.1111/j.1365-2729.2007.00248.x",
-   "checked": false
+   "checked": true
   }
  ]
 }

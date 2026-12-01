@@ -40,6 +40,12 @@
     20
    ],
    "function": "In one or two sentences: what happened, to whom, when, where, and why it matters now. A viewer who stops here still has the news. Opens: how big is it, and is it true?",
+   "example": {
+    "film": "NPR, Scott Horsley: The Federal Reserve starts cutting interest rates (18 Sep 2024)",
+    "what_happens": "Paras 1–2: the Fed cut rates more sharply than usual as its focus shifts from inflation to jobs, which makes car loans, business loans and card balances cheaper.",
+    "source_url": "https://www.npr.org/2024/09/18/nx-s1-5115909/federal-reserve-interest-rate-cut-inflation",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full",
@@ -68,6 +74,12 @@
     45
    ],
    "function": "The one figure or source that makes the lead credible and gives it scale. Answers: how big, says who? Opens: how did it come to this?",
+   "example": {
+    "film": "NPR, Scott Horsley: The Federal Reserve starts cutting interest rates (18 Sep 2024)",
+    "what_happens": "Para 3: a half-point cut, the first since 2020, with another half point expected this year and a full point next year.",
+    "source_url": "https://www.npr.org/2024/09/18/nx-s1-5115909/federal-reserve-interest-rate-cut-inflation",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "close-up"
@@ -95,6 +107,12 @@
     70
    ],
    "function": "What came before and what trend this fits into. Answers: how did it come to this? Opens: what do the people involved say?",
+   "example": {
+    "film": "NPR, Scott Horsley: The Federal Reserve starts cutting interest rates (18 Sep 2024)",
+    "what_happens": "Paras 4, 5 and 7: the two-and-a-half-year fight against inflation since the March 2022 hikes; rates peaked at 5.25–5.5%, inflation fell from 9.1% to 2.5%, unemployment rose to 4.2%.",
+    "source_url": "https://www.npr.org/2024/09/18/nx-s1-5115909/federal-reserve-interest-rate-cut-inflation",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -122,6 +140,12 @@
     88
    ],
    "function": "One line from someone involved or an expert, so the fact has a human stake.",
+   "example": {
+    "film": "NPR, Scott Horsley: The Federal Reserve starts cutting interest rates (18 Sep 2024)",
+    "what_happens": "Paras 6 and 8: Powell, after the decision, says it is no 'mission accomplished' but the economy is in a good place and the cut is meant to keep it there.",
+    "source_url": "https://www.npr.org/2024/09/18/nx-s1-5115909/federal-reserve-interest-rate-cut-inflation",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "medium-close"
@@ -149,6 +173,12 @@
     100
    ],
    "function": "The least essential detail, cut first when time is short; in video, close on what happens next so the piece does not just stop.",
+   "example": {
+    "film": "NPR, Scott Horsley: The Federal Reserve starts cutting interest rates (18 Sep 2024)",
+    "what_happens": "Last paras: the pace of further cuts is uncertain (one member wanted only a quarter point), savers will earn less, and the move lands under seven weeks before the presidential election.",
+    "source_url": "https://www.npr.org/2024/09/18/nx-s1-5115909/federal-reserve-interest-rate-cut-inflation",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full",

@@ -41,6 +41,12 @@
     15
    ],
    "function": "State the wrong but natural belief fairly, and ask the viewer to commit: what do you think will happen? Opens: am I right?",
+   "example": {
+    "film": "Veritasium, Derek Muller: Misconceptions About Falling Objects (2011)",
+    "what_happens": "Opening: people on the street are shown a heavy and a light ball and asked which lands first; answers include 'same time', 'the heavy one' and 'constant speed'.",
+    "source_url": "https://rosetta.to/u/veritasium/misconceptions-about-falling-objects",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "medium-close"
@@ -68,6 +74,12 @@
     35
    ],
    "function": "A demonstration, experiment or fact where the common idea predicts wrongly. Opens: why was I wrong?",
+   "example": {
+    "film": "Veritasium, Derek Muller: Misconceptions About Falling Objects (2011)",
+    "what_happens": "After the predictions: the two balls are dropped on a countdown and land at the same moment.",
+    "source_url": "https://rosetta.to/u/veritasium/misconceptions-about-falling-objects",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full",
@@ -96,6 +108,12 @@
     55
    ],
    "function": "Name the reasonable-sounding step where the common idea goes wrong.",
+   "example": {
+    "film": "Veritasium, Derek Muller: Misconceptions About Falling Objects (2011)",
+    "what_happens": "Middle: Muller names the misconceptions: falling at constant speed, and the belief that both balls feel the same gravitational force.",
+    "source_url": "https://rosetta.to/u/veritasium/misconceptions-about-falling-objects",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -123,6 +141,12 @@
     80
    ],
    "function": "The correct model, in one sentence and one picture.",
+   "example": {
+    "film": "Veritasium, Derek Muller: Misconceptions About Falling Objects (2011)",
+    "what_happens": "End of the transcript: the heavy ball does feel more force, but it has more inertia, so it needs that extra force to reach the same acceleration.",
+    "source_url": "https://rosetta.to/u/veritasium/misconceptions-about-falling-objects",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -189,12 +213,12 @@
   {
    "title": "Muller and Sharma: Tackling misconceptions in introductory physics using multimedia presentations (UniServe Science proceedings, 2007 symposium)",
    "url": "https://openjournals.library.sydney.edu.au/IISME/article/view/6345",
-   "checked": false
+   "checked": true
   },
   {
    "title": "Muller, Bewes, Sharma and Reimann: Saying the wrong thing: improving learning with multimedia by including misconceptions (Journal of Computer Assisted Learning 24(2), 2008)",
    "url": "https://doi.org/10.1111/j.1365-2729.2007.00248.x",
-   "checked": false
+   "checked": true
   }
  ]
 }

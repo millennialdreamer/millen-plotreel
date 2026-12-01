@@ -40,6 +40,12 @@
     20
    ],
    "function": "一两句话说清：发生了什么、涉及谁、何时何地、为什么现在重要。观众看到这里就走也拿到了新闻。留下的问题：有多大？可靠吗？",
+   "example": {
+    "film": "NPR 斯科特·霍斯利《美联储开始降息》（2024-09-18）",
+    "what_happens": "第 1–2 段：美联储降息幅度比平常大，重心从压通胀转向保就业；车贷、企业贷款和信用卡欠款都会变便宜。",
+    "source_url": "https://www.npr.org/2024/09/18/nx-s1-5115909/federal-reserve-interest-rate-cut-inflation",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full",
@@ -68,6 +74,12 @@
     45
    ],
    "function": "给导语撑腰的那一个数字或来源，交代规模。回答：多大、谁说的？留下：怎么走到这一步的？",
+   "example": {
+    "film": "NPR 斯科特·霍斯利《美联储开始降息》（2024-09-18）",
+    "what_happens": "第 3 段：降半个百分点，2020 年以来第一次；预计今年再降半个点，明年再降一个点。",
+    "source_url": "https://www.npr.org/2024/09/18/nx-s1-5115909/federal-reserve-interest-rate-cut-inflation",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "close-up"
@@ -95,6 +107,12 @@
     70
    ],
    "function": "之前发生过什么、这件事属于哪股趋势。回答：怎么走到这一步？留下：当事人怎么说？",
+   "example": {
+    "film": "NPR 斯科特·霍斯利《美联储开始降息》（2024-09-18）",
+    "what_happens": "第 4、5、7 段：从 2022 年 3 月加息开始的两年半抗通胀；利率最高到 5.25–5.5%，通胀从 9.1% 降到 2.5%，失业率升到 4.2%。",
+    "source_url": "https://www.npr.org/2024/09/18/nx-s1-5115909/federal-reserve-interest-rate-cut-inflation",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -122,6 +140,12 @@
     88
    ],
    "function": "当事人或专家的一句话，让事实落到人身上。",
+   "example": {
+    "film": "NPR 斯科特·霍斯利《美联储开始降息》（2024-09-18）",
+    "what_happens": "第 6、8 段：鲍威尔在决议后说还不到宣告胜利的时候，但经济状况良好，这次降息是为了让它保持下去。",
+    "source_url": "https://www.npr.org/2024/09/18/nx-s1-5115909/federal-reserve-interest-rate-cut-inflation",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "medium-close"
@@ -149,6 +173,12 @@
     100
    ],
    "function": "最次要的细节，时间不够先删它；视频里用「接下来会怎样」收尾，免得戛然而止。",
+   "example": {
+    "film": "NPR 斯科特·霍斯利《美联储开始降息》（2024-09-18）",
+    "what_happens": "最后几段：之后降多快还不确定（有一位委员只想降四分之一个点），储户利息会变少，而且这一步离总统大选不到七周。",
+    "source_url": "https://www.npr.org/2024/09/18/nx-s1-5115909/federal-reserve-interest-rate-cut-inflation",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full",

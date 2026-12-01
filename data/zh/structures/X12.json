@@ -41,6 +41,12 @@
     20
    ],
    "function": "两个案例像双胞胎：规模、起点、条件都一样。留下：那为什么结果差这么多？",
+   "example": {
+    "film": "阿西莫格鲁与罗宾逊《国家为什么会失败》（2012）第 1 章「格兰德河的经济学」一节（两个诺加莱斯）",
+    "what_happens": "第 1 段：一道围栏把诺加莱斯城切成两半，北边是亚利桑那州的诺加莱斯，南边是索诺拉州的诺加莱斯。",
+    "source_url": "https://www.nybooks.com/articles/2012/06/07/what-makes-countries-rich-or-poor/",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -68,6 +74,12 @@
     35
    ],
    "function": "结果的差距，各给一个数字。",
+   "example": {
+    "film": "阿西莫格鲁与罗宾逊《国家为什么会失败》（2012）第 1 章「格兰德河的经济学」一节（两个诺加莱斯）",
+    "what_happens": "第 1–3 段：南边家庭收入约为北边的三分之一；学历低、健康差、路差、治安差，2000 年前一直是一党统治。",
+    "source_url": "https://www.nybooks.com/articles/2012/06/07/what-makes-countries-rich-or-poor/",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "close-up"
@@ -95,6 +107,12 @@
     60
    ],
    "function": "两者唯一不同的因素，以及它怎么起作用。",
+   "example": {
+    "film": "阿西莫格鲁与罗宾逊《国家为什么会失败》（2012）第 1 章「格兰德河的经济学」一节（两个诺加莱斯）",
+    "what_happens": "第 6 段：显而易见的差别就是边界本身：两半城市处在不同的经济和政治制度下。书里是先排除其他解释，再点出这一处。",
+    "source_url": "https://www.nybooks.com/articles/2012/06/07/what-makes-countries-rich-or-poor/",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full",
@@ -123,6 +141,12 @@
     85
    ],
    "function": "说出怀疑者会提的其他差异，并说明它们为什么解释不了差距。",
+   "example": {
+    "film": "阿西莫格鲁与罗宾逊《国家为什么会失败》（2012）第 1 章「格兰德河的经济学」一节（两个诺加莱斯）",
+    "what_happens": "第 4–5 段：地理、气候、疾病都一样；两边居民祖先、饮食、音乐和文化相同，这块地在 1853 年加兹登购地之前一直属于墨西哥。",
+    "source_url": "https://www.nybooks.com/articles/2012/06/07/what-makes-countries-rich-or-poor/",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -150,6 +174,12 @@
     100
    ],
    "function": "结论，并按证据大小说话：两个案例只能说明倾向，不能定论。",
+   "example": {
+    "film": "阿西莫格鲁与罗宾逊《国家为什么会失败》（2012）第 1 章「格兰德河的经济学」一节（两个诺加莱斯）",
+    "what_happens": "第 6 段末和第 7 段：不同的制度带来不同的激励，这才是差距的根源；随后把问题扩大到美国和拉丁美洲。",
+    "source_url": "https://www.nybooks.com/articles/2012/06/07/what-makes-countries-rich-or-poor/",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "medium"
@@ -188,7 +218,7 @@
   {
    "title": "John Stuart Mill, A System of Logic, Ratiocinative and Inductive (Project Gutenberg), Book III, chapter VIII: Of the Four Methods of Experimental Inquiry",
    "url": "https://www.gutenberg.org/ebooks/27942",
-   "checked": false
+   "checked": true
   }
  ]
 }

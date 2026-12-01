@@ -41,6 +41,12 @@
     15
    ],
    "function": "观众已知或认可的事实，还没有新闻。留下：那变了什么？",
+   "example": {
+    "film": "TED 演讲，比尔·盖茨《下一次疫情？我们还没准备好》（2015）",
+    "what_happens": "0:05：他小时候大家最怕的灾难是核战争，家里地下室放着一桶食物和水。",
+    "source_url": "https://www.ted.com/talks/bill_gates_the_next_outbreak_we_re_not_ready/transcript",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -68,6 +74,12 @@
     35
    ],
    "function": "打破情境的变化、新闻或麻烦。要具体到只引出一个问题。",
+   "example": {
+    "film": "TED 演讲，比尔·盖茨《下一次疫情？我们还没准备好》（2015）",
+    "what_happens": "0:25–4:27：如今最大的风险是传播很快的病毒，可我们把钱投在核威慑上，防疫几乎没投；埃博拉说明根本没有应对体系。",
+    "source_url": "https://www.ted.com/talks/bill_gates_the_next_outbreak_we_re_not_ready/transcript",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "medium-close",
@@ -123,6 +135,12 @@
     60
    ],
    "function": "先用一句话给答案，证明放后面。",
+   "example": {
+    "film": "TED 演讲，比尔·盖茨《下一次疫情？我们还没准备好》（2015）",
+    "what_happens": "4:52：我们能用手机、卫星地图和生物学进展建起一套好的应对体系。问题没有明说，答案也放在埃博拉的证据之后，而不是之前。",
+    "source_url": "https://www.ted.com/talks/bill_gates_the_next_outbreak_we_re_not_ready/transcript",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "medium",
@@ -151,6 +169,12 @@
     100
    ],
    "function": "两到三条理由或事实，每条都是其下证据的概括，按清楚的顺序排（时间、结构或重要性）；最后复述答案收尾。",
+   "example": {
+    "film": "TED 演讲，比尔·盖茨《下一次疫情？我们还没准备好》（2015）",
+    "what_happens": "5:29–7:57：学军队怎么备战；四块（穷国的卫生体系、医疗后备队、疫情演习、研发）；成本远小于 3 万亿美元的损失；收尾：现在就开始。",
+    "source_url": "https://www.ted.com/talks/bill_gates_the_next_outbreak_we_re_not_ready/transcript",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full",
@@ -190,7 +214,7 @@
   {
    "title": "Monash University: Business paper using the Minto approach",
    "url": "https://www.monash.edu/student-academic-success/excel-at-writing/how-to-write/business-paper-using-the-minto-approach",
-   "checked": false
+   "checked": true
   },
   {
    "title": "芭芭拉·明托《The Pyramid Principle: Logic in Writing and Thinking》（第 3 版，FT Prentice Hall），开头一章"

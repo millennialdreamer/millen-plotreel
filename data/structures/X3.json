@@ -41,6 +41,12 @@
     15
    ],
    "function": "A fact the audience already knows or accepts; no news yet. Opens: so what has changed?",
+   "example": {
+    "film": "TED talk, Bill Gates: The next outbreak? We're not ready (2015)",
+    "what_happens": "0:05: as a child, the disaster everyone feared was nuclear war; his family kept a barrel of food and water in the basement.",
+    "source_url": "https://www.ted.com/talks/bill_gates_the_next_outbreak_we_re_not_ready/transcript",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -68,6 +74,12 @@
     35
    ],
    "function": "The change, the news, or the problem that disturbs the situation. Should be specific enough to raise exactly one question.",
+   "example": {
+    "film": "TED talk, Bill Gates: The next outbreak? We're not ready (2015)",
+    "what_happens": "0:25–4:27: today the greatest risk is a fast-spreading virus, yet we invested in nuclear deterrence and almost nothing in stopping epidemics; Ebola showed there was no system at all.",
+    "source_url": "https://www.ted.com/talks/bill_gates_the_next_outbreak_we_re_not_ready/transcript",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "medium-close",
@@ -123,6 +135,12 @@
     60
    ],
    "function": "The answer in one sentence, before any proof.",
+   "example": {
+    "film": "TED talk, Bill Gates: The next outbreak? We're not ready (2015)",
+    "what_happens": "4:52: we can build a really good response system with phones, satellite maps and advances in biology. The question is never said aloud, and the answer comes after the Ebola evidence rather than before it.",
+    "source_url": "https://www.ted.com/talks/bill_gates_the_next_outbreak_we_re_not_ready/transcript",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "medium",
@@ -151,6 +169,12 @@
     100
    ],
    "function": "Two or three reasons or facts, each a summary of the evidence under it, in a clear order (time, structure, or importance); close by restating the answer.",
+   "example": {
+    "film": "TED talk, Bill Gates: The next outbreak? We're not ready (2015)",
+    "what_happens": "5:29–7:57: learn from how armies prepare; four pieces (health systems in poor countries, a medical reserve corps, germ games, research); the cost is small next to a $3 trillion loss; close: start now.",
+    "source_url": "https://www.ted.com/talks/bill_gates_the_next_outbreak_we_re_not_ready/transcript",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full",
@@ -190,7 +214,7 @@
   {
    "title": "Monash University: Business paper using the Minto approach",
    "url": "https://www.monash.edu/student-academic-success/excel-at-writing/how-to-write/business-paper-using-the-minto-approach",
-   "checked": false
+   "checked": true
   },
   {
    "title": "Barbara Minto, The Pyramid Principle: Logic in Writing and Thinking (3rd ed., FT Prentice Hall), chapter on the introduction"

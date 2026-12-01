@@ -41,6 +41,12 @@
     12
    ],
    "function": "一件清楚、核实过的事。留下：原因是什么？",
+   "example": {
+    "film": "TED 演讲，拉塞尔·福斯特《我们为什么睡觉？》（2013）",
+    "what_happens": "0:13：人生约 36% 在睡觉，活到 90 岁就是 32 年，可大多数人从不在意睡眠。",
+    "source_url": "https://www.ted.com/talks/russell_foster_why_do_we_sleep/transcript",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "close-up"
@@ -68,6 +74,12 @@
     25
    ],
    "function": "一次列出两到四种解释，每种都公平表述。留下：到底是哪个？",
+   "example": {
+    "film": "TED 演讲，拉塞尔·福斯特《我们为什么睡觉？》（2013）",
+    "what_happens": "5:06：科学家对为什么睡觉没有共识；说法有几十种，他挑三种讲。",
+    "source_url": "https://www.ted.com/talks/russell_foster_why_do_we_sleep/transcript",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -95,6 +107,12 @@
     75
    ],
    "function": "每个候选面对一条证据：站住、变弱或出局。每次检验回答「是它吗？」，留下「那是哪个？」。",
+   "example": {
+    "film": "TED 演讲，拉塞尔·福斯特《我们为什么睡觉？》（2013）",
+    "what_happens": "5:31–7:40：修复说（只在睡眠中开启的修复基因：有支持）；省能量说（一晚只省约 110 卡：站不住）；大脑处理与记忆说（缺觉学得差，睡一觉解新问题的能力约提高两倍：有支持）。",
+    "source_url": "https://www.ted.com/talks/russell_foster_why_do_we_sleep/transcript",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full",
@@ -123,6 +141,12 @@
     90
    ],
    "function": "最符合全部证据的解释或组合，以及有多大把握。",
+   "example": {
+    "film": "TED 演讲，拉塞尔·福斯特《我们为什么睡觉？》（2013）",
+    "what_happens": "7:40：三种说法里修复和大脑处理站得住；我们睡觉很可能出于好几个原因。",
+    "source_url": "https://www.ted.com/talks/russell_foster_why_do_we_sleep/transcript",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "medium",
@@ -151,6 +175,12 @@
     100
    ],
    "function": "尚未解决的问题，或者什么新证据能定案。",
+   "example": {
+    "film": "TED 演讲，拉塞尔·福斯特《我们为什么睡觉？》（2013）",
+    "what_happens": "5:06 和 7:40：至今没有共识，细节还会变。",
+    "source_url": "https://www.ted.com/talks/russell_foster_why_do_we_sleep/transcript",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "full"

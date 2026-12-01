@@ -7,7 +7,7 @@
  ],
  "kind": "skeleton",
  "summary": "Open on something common sense cannot explain, rule out the obvious answers, hand over the clues, then solve it and show what else the answer explains.",
- "originator": "Robert B. Cialdini, who teaches and writes social psychology as mystery stories (Journal of Social and Clinical Psychology, 2005; his textbook opens each chapter with a mystery); popularised for communicators by Chip and Dan Heath's Made to Stick (2007); the beat order here is compiled by hand",
+ "originator": "Robert B. Cialdini, who teaches and writes social psychology as mystery stories (Journal of Social and Clinical Psychology, 2005; his textbook opens each chapter with a mystery); popularised for communicators by Chip and Dan Heath's Made to Stick (2007). The six beats follow the six steps of that 2005 article as quoted by a secondary source (pose the mystery, deepen it, rule out alternatives with evidence, give a clue, resolve it, draw the implications); the article itself could not be opened",
  "drivers": [
   "surprise",
   "desire"
@@ -42,6 +42,12 @@
     15
    ],
    "function": "A real, checkable event that common sense cannot explain, and a promise that the viewer will be able to solve it by the end. Opens: why?",
+   "example": {
+    "film": "Scientific American, Phil Plait: Why Is the Sky Dark at Night? You Can Thank the Big Bang (2024)",
+    "what_happens": "Opening paras: a simple question with a deep answer: why is the sky dark at night?",
+    "source_url": "https://www.scientificamerican.com/article/why-is-the-night-sky-dark-olbers/",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "close-up"
@@ -69,6 +75,12 @@
     30
    ],
    "function": "Show why it is stranger than it looks: the obvious explanation should apply, but the facts say otherwise.",
+   "example": {
+    "film": "Scientific American, Phil Plait: Why Is the Sky Dark at Night? You Can Thank the Big Bang (2024)",
+    "what_happens": "Early to middle paras: the obvious answer (not enough stars) is wrong; in an infinite, unchanging universe evenly filled with stars, each shell of stars is as bright as the last, so every line of sight should end on a star and the sky should blaze.",
+    "source_url": "https://www.scientificamerican.com/article/why-is-the-night-sky-dark-olbers/",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "medium",
@@ -97,6 +109,12 @@
     55
    ],
    "function": "Take the one or two explanations the viewer is likely to offer and show, with evidence, why each fails. Each failure narrows the question.",
+   "example": {
+    "film": "Scientific American, Phil Plait: Why Is the Sky Dark at Night? You Can Thank the Big Bang (2024)",
+    "what_happens": "Middle paras: dust and gas clouds blocking the light does not work, because absorbed light heats them until they glow too.",
+    "source_url": "https://www.scientificamerican.com/article/why-is-the-night-sky-dark-olbers/",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full",
@@ -125,6 +143,12 @@
     75
    ],
    "function": "The concept, mechanism or data needed to solve it, given just before the reveal so the viewer can almost solve it alone.",
+   "example": {
+    "film": "Scientific American, Phil Plait: Why Is the Sky Dark at Night? You Can Thank the Big Bang (2024)",
+    "what_happens": "Paras on Poe and Kelvin: in 1848 Edgar Allan Poe proposed a finite universe with light that has not reached us yet; Kelvin later did the math.",
+    "source_url": "https://www.scientificamerican.com/article/why-is-the-night-sky-dark-olbers/",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -152,6 +176,12 @@
     90
    ],
    "function": "The answer, stated plainly and checked against the original mystery.",
+   "example": {
+    "film": "Scientific American, Phil Plait: Why Is the Sky Dark at Night? You Can Thank the Big Bang (2024)",
+    "what_happens": "Near the end: the universe had a beginning and is expanding, so light from far enough away has not reached us; the author notes expansion alone would also darken the sky.",
+    "source_url": "https://www.scientificamerican.com/article/why-is-the-night-sky-dark-olbers/",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "medium",
@@ -180,6 +210,12 @@
     100
    ],
    "function": "One other case the answer explains, ideally from the viewer's own world or back to today's news.",
+   "example": {
+    "film": "Scientific American, Phil Plait: Why Is the Sky Dark at Night? You Can Thank the Big Bang (2024)",
+    "what_happens": "Last paras: the 13.8-billion-year age, redshift and stars burning out also mean the sky will keep getting darker; closes with Kelvin's line that paradoxes fall away as understanding grows.",
+    "source_url": "https://www.scientificamerican.com/article/why-is-the-night-sky-dark-olbers/",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "medium"
@@ -216,7 +252,14 @@
    "checked": true
   },
   {
-   "title": "Robert B. Cialdini, What's the best secret device for engaging student interest? The answer is in the title, Journal of Social and Clinical Psychology 24(1), 2005, pp. 22–29"
+   "title": "Robert B. Cialdini, What's the best secret device for engaging student interest? The answer is in the title, Journal of Social and Clinical Psychology 24(1), 2005, pp. 22–29",
+   "url": "https://doi.org/10.1521/jscp.24.1.22.59166",
+   "checked": false
+  },
+  {
+   "title": "Anecdote (2008): Why should we care about mystery stories, listing the six steps from Cialdini's 2005 article",
+   "url": "https://www.anecdote.com/2008/04/why-should-we-care-about-mystery-stories/",
+   "checked": true
   },
   {
    "title": "Stanford GSB: Made to Stick: Why Some Ideas Survive and Others Die (Chip Heath and Dan Heath, 2007)",

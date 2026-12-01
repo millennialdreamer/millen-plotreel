@@ -36,6 +36,12 @@
     10
    ],
    "function": "A striking fact, question or image tied to the topic. Opens: why should I care?",
+   "example": {
+    "film": "TED talk, Jamie Oliver: Teach every child about food (2010)",
+    "what_happens": "0:00: in the 18 minutes of this talk, four Americans will die from the food they eat.",
+    "source_url": "https://www.ted.com/talks/jamie_oliver_teach_every_child_about_food/transcript",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "close-up"
@@ -63,6 +69,12 @@
     35
    ],
    "function": "Show the problem and that it touches the viewer: an example, a number, and 'this means you'. Opens: so what can be done?",
+   "example": {
+    "film": "TED talk, Jamie Oliver: Teach every child about food (2010)",
+    "what_happens": "1:05–13:52: children will live shorter lives than their parents, diet-related disease is the top killer; families in Huntington, West Virginia; fast food, supermarkets and labels; kids who cannot name vegetables; flavoured milk.",
+    "source_url": "https://www.ted.com/talks/jamie_oliver_teach_every_child_about_food/transcript",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "medium",
@@ -91,6 +103,12 @@
     65
    ],
    "function": "The solution, how it works, and why it answers the need; meet the main objection.",
+   "example": {
+    "film": "TED talk, Jamie Oliver: Teach every child about food (2010)",
+    "what_happens": "13:53–16:46: 'this is preventable': a food ambassador in every supermarket, fast-food chains cutting sugar and fat, honest labels, fresh school food, every child leaving school able to cook ten recipes.",
+    "source_url": "https://www.ted.com/talks/jamie_oliver_teach_every_child_about_food/transcript",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -118,6 +136,12 @@
     85
    ],
    "function": "Let the viewer picture the future with the solution (or without it). Concrete and sensory.",
+   "example": {
+    "film": "TED talk, Jamie Oliver: Teach every child about food (2010)",
+    "what_happens": "17:26–18:30: if one person teaches three to cook and it repeats 25 times, that is all of America; Huntington's Kitchen already reaches a tenth of the town a year. The future is pictured mostly through results already achieved.",
+    "source_url": "https://www.ted.com/talks/jamie_oliver_teach_every_child_about_food/transcript",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "medium",
@@ -146,6 +170,12 @@
     100
    ],
    "function": "One specific thing to do now, and how.",
+   "example": {
+    "film": "TED talk, Jamie Oliver: Teach every child about food (2010)",
+    "what_happens": "18:30–21:09: businesses should back Michelle Obama's effort and fund the people already doing this; then his wish: help build a lasting movement to teach every child about food.",
+    "source_url": "https://www.ted.com/talks/jamie_oliver_teach_every_child_about_food/transcript",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "close-up"

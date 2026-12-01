@@ -41,6 +41,12 @@
     15
    ],
    "function": "观众能用身体感知的东西：一只手、一个房间、一条街、一天。留下：退一步看呢？",
+   "example": {
+    "film": "《十的次方》（Powers of Ten，查尔斯与蕾·伊姆斯，1977）",
+    "what_happens": "开场：一米见方的俯拍，一对男女在芝加哥湖滨的毯子上野餐；男人睡着了，女人在看书。",
+    "source_url": "https://en.wikipedia.org/wiki/Powers_of_Ten_(film)",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "medium"
@@ -68,6 +74,12 @@
     45
    ],
    "function": "等距的步子，每步一个参照物，每次节奏相同；观众学会步子后会开始预测。",
+   "example": {
+    "film": "《十的次方》（Powers of Ten，查尔斯与蕾·伊姆斯，1977）",
+    "what_happens": "向外拉：每 10 秒一个十倍：10 米、100 米（士兵球场旁的公园）、1 公里（整个芝加哥），一路往外。",
+    "source_url": "https://en.wikipedia.org/wiki/Powers_of_Ten_(film)",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "wide",
@@ -96,6 +108,12 @@
     55
    ],
    "function": "论点需要的最大（或最小）尺度：主题在这里显出真实大小。",
+   "example": {
+    "film": "《十的次方》（Powers of Ten，查尔斯与蕾·伊姆斯，1977）",
+    "what_happens": "最远处：10^24 米，视野约一亿光年宽。",
+    "source_url": "https://en.wikipedia.org/wiki/Powers_of_Ten_(film)",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "extreme-wide"
@@ -123,6 +141,12 @@
     85
    ],
    "function": "沿原路更快地回来；如果论点在微小处，就继续往反方向走。",
+   "example": {
+    "film": "《十的次方》（Powers of Ten，查尔斯与蕾·伊姆斯，1977）",
+    "what_happens": "回程：镜头每 2 秒退回一个十倍，比出去时快得多。",
+    "source_url": "https://en.wikipedia.org/wiki/Powers_of_Ten_(film)",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "wide",
@@ -151,6 +175,12 @@
     100
    ],
    "function": "回到起点，但看法已经不同；一句话说出结论。",
+   "example": {
+    "film": "《十的次方》（Powers of Ten，查尔斯与蕾·伊姆斯，1977）",
+    "what_happens": "回到野餐处，在男人的手上放慢到原速，接着继续往里，到白细胞，直到 10^-16 米的夸克；位置按文中给出的速度推算，不是看着时间轴核的。",
+    "source_url": "https://en.wikipedia.org/wiki/Powers_of_Ten_(film)",
+    "check_note": "新补"
+   },
    "craft": {
     "shot_size": [
      "medium"

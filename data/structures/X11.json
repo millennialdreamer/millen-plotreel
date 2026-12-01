@@ -40,6 +40,12 @@
     15
    ],
    "function": "A small, specific change. Opens: why did something so small matter?",
+   "example": {
+    "film": "NOAA Arctic Zone, Mark Serreze: Why is the Arctic So Sensitive to Climate Change and Why Do We Care?",
+    "what_happens": "Para 3: suppose the Earth's surface starts to warm a little.",
+    "source_url": "https://pmel.noaa.gov/arctic-zone/essay_serreze.html",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "close-up"
@@ -67,6 +73,12 @@
     35
    ],
    "function": "A causes B; B feeds back into A. Draw the loop once, slowly.",
+   "example": {
+    "film": "NOAA Arctic Zone, Mark Serreze: Why is the Arctic So Sensitive to Climate Change and Why Do We Care?",
+    "what_happens": "Para 3: some reflective snow and ice melt, exposing darker ocean and land that absorb more sunlight, so the Arctic warms a little more.",
+    "source_url": "https://pmel.noaa.gov/arctic-zone/essay_serreze.html",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -94,6 +106,12 @@
     55
    ],
    "function": "Go round again with bigger numbers; the viewer now predicts each link before it is said.",
+   "example": {
+    "film": "NOAA Arctic Zone, Mark Serreze: Why is the Arctic So Sensitive to Climate Change and Why Do We Care?",
+    "what_happens": "Paras 3–4: warmer means more melt and more dark surface; the melt season starts earlier and ends later, and the open ocean stores summer heat and releases it in autumn and winter.",
+    "source_url": "https://pmel.noaa.gov/arctic-zone/essay_serreze.html",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -121,6 +139,12 @@
     75
    ],
    "function": "Project the loop forward: what happens if nothing stops it.",
+   "example": {
+    "film": "NOAA Arctic Zone, Mark Serreze: Why is the Arctic So Sensitive to Climate Change and Why Do We Care?",
+    "what_happens": "Para 5: 'Arctic amplification' is already showing and should grow, with possible effects on storm tracks, rainfall and cold outbreaks farther south.",
+    "source_url": "https://pmel.noaa.gov/arctic-zone/essay_serreze.html",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full",
@@ -149,6 +173,12 @@
     90
    ],
    "function": "The balancing force that slows it, or the lack of one. Answers: will it go on forever?",
+   "example": {
+    "film": "NOAA Arctic Zone, Mark Serreze: Why is the Arctic So Sensitive to Climate Change and Why Do We Care?",
+    "what_happens": "Para 4: in winter there is little or no sunlight, so the feedback cannot act directly then; a stable atmosphere keeps the heating near the surface.",
+    "source_url": "https://pmel.noaa.gov/arctic-zone/essay_serreze.html",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full"

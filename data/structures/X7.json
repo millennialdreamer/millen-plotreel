@@ -41,6 +41,12 @@
     12
    ],
    "function": "One clear, checked fact. Opens: what caused it?",
+   "example": {
+    "film": "TED talk, Russell Foster: Why do we sleep? (2013)",
+    "what_happens": "0:13: about 36% of life, 32 years if you live to 90, is spent asleep, yet most of us give sleep no thought.",
+    "source_url": "https://www.ted.com/talks/russell_foster_why_do_we_sleep/transcript",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "close-up"
@@ -68,6 +74,12 @@
     25
    ],
    "function": "Name two to four explanations at once and give each a fair statement. Opens: which one is it?",
+   "example": {
+    "film": "TED talk, Russell Foster: Why do we sleep? (2013)",
+    "what_happens": "5:06: scientists have no consensus on why we sleep; there are dozens of ideas, and he will outline three.",
+    "source_url": "https://www.ted.com/talks/russell_foster_why_do_we_sleep/transcript",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full"
@@ -95,6 +107,12 @@
     75
    ],
    "function": "Each candidate meets one piece of evidence: it survives, weakens or is out. Each test answers 'is it this one?' and opens 'then which?'.",
+   "example": {
+    "film": "TED talk, Russell Foster: Why do we sleep? (2013)",
+    "what_happens": "5:31–7:40: restoration (genes for repair switch on only in sleep: supported); energy saving (only about 110 calories a night: weak); brain processing and memory (sleep-deprived people learn worse, sleep triples novel problem solving: supported).",
+    "source_url": "https://www.ted.com/talks/russell_foster_why_do_we_sleep/transcript",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full",
@@ -123,6 +141,12 @@
     90
    ],
    "function": "The explanation or combination that best fits all the evidence, and how sure we can be.",
+   "example": {
+    "film": "TED talk, Russell Foster: Why do we sleep? (2013)",
+    "what_happens": "7:40: of the three, restoration and brain processing hold; we probably sleep for several reasons.",
+    "source_url": "https://www.ted.com/talks/russell_foster_why_do_we_sleep/transcript",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "medium",
@@ -151,6 +175,12 @@
     100
    ],
    "function": "The open question, or what new evidence would settle it.",
+   "example": {
+    "film": "TED talk, Russell Foster: Why do we sleep? (2013)",
+    "what_happens": "5:06 and 7:40: there is still no consensus, and the details will vary.",
+    "source_url": "https://www.ted.com/talks/russell_foster_why_do_we_sleep/transcript",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "full"

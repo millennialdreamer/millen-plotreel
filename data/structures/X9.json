@@ -41,6 +41,12 @@
     15
    ],
    "function": "Something the viewer knows by body: a hand, a room, a city block, a day. Opens: and if we step back?",
+   "example": {
+    "film": "Powers of Ten, Charles and Ray Eames (1977)",
+    "what_happens": "Start: a one-metre overhead view of a couple picnicking on a blanket by the Chicago lakefront; the man falls asleep, the woman reads.",
+    "source_url": "https://en.wikipedia.org/wiki/Powers_of_Ten_(film)",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "medium"
@@ -68,6 +74,12 @@
     45
    ],
    "function": "Equal steps, one marker each, same rhythm each time; the viewer learns the step and starts predicting.",
+   "example": {
+    "film": "Powers of Ten, Charles and Ray Eames (1977)",
+    "what_happens": "The zoom-out: one power of ten every 10 seconds: 10 m, 100 m (the park near Soldier Field), 1 km (all of Chicago), and on.",
+    "source_url": "https://en.wikipedia.org/wiki/Powers_of_Ten_(film)",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "wide",
@@ -96,6 +108,12 @@
     55
    ],
    "function": "The largest (or smallest) scale the point needs: where the subject finally shows its real size.",
+   "example": {
+    "film": "Powers of Ten, Charles and Ray Eames (1977)",
+    "what_happens": "The farthest view: 10^24 m, a field about 100 million light years across.",
+    "source_url": "https://en.wikipedia.org/wiki/Powers_of_Ten_(film)",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "extreme-wide"
@@ -123,6 +141,12 @@
     85
    ],
    "function": "Return faster through the same steps, or carry on into the opposite direction if the point is about the small.",
+   "example": {
+    "film": "Powers of Ten, Charles and Ray Eames (1977)",
+    "what_happens": "The return: the camera comes back at one power of ten every 2 seconds, much faster than it went out.",
+    "source_url": "https://en.wikipedia.org/wiki/Powers_of_Ten_(film)",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "wide",
@@ -151,6 +175,12 @@
     100
    ],
    "function": "Back at the starting point, now seen differently; state the takeaway in one sentence.",
+   "example": {
+    "film": "Powers of Ten, Charles and Ray Eames (1977)",
+    "what_happens": "Back at the picnic, it slows to the original rate at the man's hand, then carries on inward to a white blood cell and quarks at 10^-16 m; positions come from the stated rates, not a timeline.",
+    "source_url": "https://en.wikipedia.org/wiki/Powers_of_Ten_(film)",
+    "check_note": "added"
+   },
    "craft": {
     "shot_size": [
      "medium"
