@@ -2,7 +2,7 @@
 
 <p align="center">
 <a href="https://github.com/millennialdreamer/millen-plotreel/actions/workflows/selftest.yml"><img src="https://github.com/millennialdreamer/millen-plotreel/actions/workflows/selftest.yml/badge.svg" alt="selftest"></a>
-<a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-24292f" alt="MIT + CC BY 4.0"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0%20%2B%20CC%20BY%204.0-24292f" alt="Apache-2.0 + CC BY 4.0"></a>
 <a href="SKILL.md"><img src="https://img.shields.io/badge/agent%20skill-SKILL.md-d1462f" alt="Agent skill"></a>
 <img src="https://img.shields.io/badge/dependencies-none-2f7d4f" alt="no dependencies">
 </p>
@@ -153,4 +153,4 @@ Not a script generator, not an image or video generator, not a template that mak
 
 ## License
 
-Code: [MIT](LICENSE). Content under `data/`, `docs/`, and `examples/`: [CC BY 4.0](LICENSE-DATA). Structure methods mentioned here, including trademarked names, belong to their authors and rights holders. This project is not affiliated with them; it paraphrases and links to the originals. To really learn a method, read the book.
+Code: [Apache-2.0](LICENSE). Content under `data/`, `docs/`, and `examples/`: [CC BY 4.0](LICENSE-DATA). Structure methods mentioned here, including trademarked names, belong to their authors and rights holders. This project is not affiliated with them; it paraphrases and links to the originals. To really learn a method, read the book.

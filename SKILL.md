@@ -1,7 +1,7 @@
 ---
 name: millen-plotreel
 description: Story-structure toolchain for voiceover explainers, editing real footage and short films. From a one-line idea, a script or a folder of footage it fits the closest structure (151 in the library, explainers included) and lays the content into every beat; then it writes a voiceover sentence by sentence at speaking speed and checks that a question is always left open, or finds the usable stretches of footage, rough-cuts them with dissolves, music and voiceover and exports a timeline for Final Cut Pro, Resolve or Premiere, or plans shots and AI clips. It also checks a finished cut against the plan and takes reference videos apart. Use when the user asks how to structure an idea, script or explainer, to write or time narration, what footage can be cut into, for a rough cut or editable timeline, for a beat sheet or shot list, or says the story feels flat. Chinese: 这个想法怎么排、口播稿怎么写、这些素材怎么剪、导出剪辑工程、排节拍、出分镜、故事太平了. It does not generate video.
-license: MIT
+license: Apache-2.0
 compatibility: Needs Python 3.9+ (standard library only). Footage fitting, the footage check, rough cuts, timeline export, verify and teardown need ffmpeg and ffprobe. No network and no outside model unless the user configures one.
 ---
 

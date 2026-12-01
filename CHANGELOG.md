@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+**Licence.** Code is now Apache-2.0 (was MIT), the same as the other millen skills (millen-vfreel, millen-tunereel); it adds an explicit patent grant. Content under `data/`, `docs/` and `examples/` stays CC BY 4.0.
+
 **Narration for voiceover films.** New `narrate.py`: a beat sheet becomes a narration sheet timed sentence by sentence at speaking speed (English 2.5 words/s, Chinese 5.2 and Japanese 4.8 characters/s, sourced in `data/narration.json`); `--check` tests length, the first line, owed questions, breath, and notes unchanged pictures and slide-announcing words. `blindread.py` reads a narration sheet; `teardown.py --narration` (with `--subs`) measures a reference's narration rhythm; `fit.py` points voiceover scripts to the new step. Worked example `examples/moon-drift` (and `examples/zh/moon-drift`).
 
 **Explainer skeletons.** 14 new entries in a new `X` series (137 → 151): inverted pyramid, anecdote–nut graf–kicker, SCQA, Monroe's motivated sequence, mystery-first, misconception-first, competing explanations, five whys, scale shift, follow the object, reinforcing loop, controlled comparison, evidence ladder, and the question-relay add-on. Each beat says what the viewer learns and which question it opens or answers, so it can be laid out as narration.

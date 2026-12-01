@@ -2,7 +2,7 @@
 
 <p align="center">
 <a href="https://github.com/millennialdreamer/millen-plotreel/actions/workflows/selftest.yml"><img src="https://github.com/millennialdreamer/millen-plotreel/actions/workflows/selftest.yml/badge.svg" alt="selftest"></a>
-<a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-24292f" alt="MIT + CC BY 4.0"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0%20%2B%20CC%20BY%204.0-24292f" alt="Apache-2.0 + CC BY 4.0"></a>
 <a href="SKILL.md"><img src="https://img.shields.io/badge/agent%20skill-SKILL.md-d1462f" alt="Agent skill"></a>
 <img src="https://img.shields.io/badge/dependencies-none-2f7d4f" alt="no dependencies">
 </p>
@@ -190,6 +190,6 @@ python3 scripts/build.py && python3 scripts/selftest.py
 
 ## 许可与声明
 
-代码用 [MIT](LICENSE)；`data/`、`docs/`、`examples/` 里的内容用 [CC BY 4.0](LICENSE-DATA)。
+代码用 [Apache-2.0](LICENSE)；`data/`、`docs/`、`examples/` 里的内容用 [CC BY 4.0](LICENSE-DATA)。
 
 库里提到的各种结构方法（包括带商标的名称）版权和商标归各自的作者和权利人。本项目与他们没有关联，只是用自己的话转述并给出出处；想真正学会某个方法，请去读原书。
