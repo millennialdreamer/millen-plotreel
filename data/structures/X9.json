@@ -1,0 +1,198 @@
+{
+ "id": "X9",
+ "name": "Powers of Ten Scale Shift",
+ "aliases": [
+  "Zoom out, zoom in",
+  "Scale ladder"
+ ],
+ "kind": "skeleton",
+ "summary": "Start from a human-scale anchor and change scale in equal steps (each ten times larger or smaller), naming one marker per step, then return to the anchor.",
+ "originator": "Charles and Ray Eames, Powers of Ten (1977), adapted from Kees Boeke's book Cosmic View (1957); used here as an explainer pattern, not a fixed beat template",
+ "drivers": [
+  "rhythm-mood",
+  "desire"
+ ],
+ "length_range_seconds": [
+  30,
+  600
+ ],
+ "type_tags": [
+  "voiceover",
+  "documentary"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "making a big number feel real",
+  "science explainer",
+  "how-big-is-it news"
+ ],
+ "not_for": "Topics without a single dimension to scale along; mixing units between steps breaks the effect.",
+ "must_keep": [
+  "Anchor"
+ ],
+ "rhythm_trend": "even",
+ "first_shot_max_seconds": 3,
+ "beats_source": "Compiled by hand from the sources; positions are rules of thumb",
+ "beats": [
+  {
+   "name": "Anchor",
+   "position": [
+    0,
+    15
+   ],
+   "function": "Something the viewer knows by body: a hand, a room, a city block, a day. Opens: and if we step back?",
+   "craft": {
+    "shot_size": [
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "ambient",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "A familiar scale, with the size labelled.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Steps Out",
+   "position": [
+    15,
+    45
+   ],
+   "function": "Equal steps, one marker each, same rhythm each time; the viewer learns the step and starts predicting.",
+   "craft": {
+    "shot_size": [
+     "wide",
+     "extreme-wide"
+    ],
+    "camera": "pull-out",
+    "cut_in": "no-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "a tick per step",
+    "ai_failure": "Generated zooms lose continuity and scale",
+    "ai_workaround": "Build the zoom in code animation; AI only for still textures at each step",
+    "why": "One continuous pull-out with a scale counter in the corner.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "The Far Edge",
+   "position": [
+    45,
+    55
+   ],
+   "function": "The largest (or smallest) scale the point needs: where the subject finally shows its real size.",
+   "craft": {
+    "shot_size": [
+     "extreme-wide"
+    ],
+    "camera": "static",
+    "cut_in": "no-cut",
+    "music": "stop",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": true,
+    "sfx": "silence",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Stop the motion and the music; let the size register.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Steps Back",
+   "position": [
+    55,
+    85
+   ],
+   "function": "Return faster through the same steps, or carry on into the opposite direction if the point is about the small.",
+   "craft": {
+    "shot_size": [
+     "wide",
+     "medium"
+    ],
+    "camera": "push-in",
+    "cut_in": "no-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "ticks speed up",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Faster than the way out: the viewer already knows the road.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Anchor Again",
+   "position": [
+    85,
+    100
+   ],
+   "function": "Back at the starting point, now seen differently; state the takeaway in one sentence.",
+   "craft": {
+    "shot_size": [
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "no-cut",
+    "music": "out",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "ambient returns",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "The same framing as the opening, so the change is in the viewer, not the picture.",
+    "basis": "rule of thumb"
+   }
+  }
+ ],
+ "how_to_compress": "60 s: anchor, four or five steps out, the far edge, a quick return, one line. 30 s: anchor, three steps in one move, the edge, cut back to the anchor. Keep the step size constant; never skip the anchor.",
+ "common_mistakes": [
+  "Steps of unequal size, so the scale stops meaning anything",
+  "Too many markers per step",
+  "No return, so the viewer is left at the edge with no takeaway"
+ ],
+ "ai_video_notes": "A continuous scale move is hard for AI video; build it in code animation.",
+ "related": "D2 Circular Structure also returns to its start; D8 Motif and Variation repeats one unit with change. X10 Follow the Object moves through places rather than scales.",
+ "sources": [
+  {
+   "title": "Library of Congress: The Work of Charles and Ray Eames, Powers of Ten",
+   "url": "https://www.loc.gov/exhibits/eames/science.html",
+   "checked": true
+  },
+  {
+   "title": "Powers of Ten (film), Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Powers_of_Ten_(film)",
+   "checked": true
+  },
+  {
+   "title": "Kees Boeke, Cosmic View: The Universe in 40 Jumps (John Day, 1957)"
+  }
+ ]
+}

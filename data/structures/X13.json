@@ -1,0 +1,219 @@
+{
+ "id": "X13",
+ "name": "Evidence Ladder",
+ "aliases": [
+  "From anecdote to trial",
+  "Weakest to strongest source"
+ ],
+ "kind": "skeleton",
+ "summary": "Take one claim and climb the evidence for it rung by rung, from anecdote to observational data to experiments to reviews, then give a verdict sized to the highest rung reached.",
+ "originator": "Hierarchies of evidence from evidence-based medicine, e.g. the Oxford Centre for Evidence-Based Medicine Levels of Evidence (2011); its use as a fact-check video structure is a practitioner pattern",
+ "drivers": [
+  "desire"
+ ],
+ "length_range_seconds": [
+  45,
+  900
+ ],
+ "type_tags": [
+  "voiceover",
+  "documentary"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "health or diet claim check",
+  "viral claim fact-check",
+  "science news"
+ ],
+ "not_for": "Questions not answered by studies (values, taste, policy choices); the ladder suggests a precision they cannot have.",
+ "must_keep": [
+  "Verdict"
+ ],
+ "rhythm_trend": "lengthening",
+ "first_shot_max_seconds": 3,
+ "beats_source": "Compiled by hand from the sources; positions are rules of thumb",
+ "beats": [
+  {
+   "name": "The Claim",
+   "position": [
+    0,
+    12
+   ],
+   "function": "The claim exactly as it circulates, with where it comes from. Opens: is it true?",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "notification sound",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "The claim as a quote card; the ladder appears empty beside it.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Anecdote",
+   "position": [
+    12,
+    28
+   ],
+   "function": "The stories people tell: real but weakest. Say why: no comparison, chance, memory.",
+   "craft": {
+    "shot_size": [
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "rung click",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Light up the bottom rung.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Observational Data",
+   "position": [
+    28,
+    50
+   ],
+   "function": "Studies that compare groups as they are; what they show, and the confounder that could explain it.",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     4
+    ],
+    "pause": false,
+    "sfx": "rung click",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "A simple chart, then the confounder drawn over it.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Experiment",
+   "position": [
+    50,
+    70
+   ],
+   "function": "Randomised or controlled tests, if any: do they hold up?",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     4
+    ],
+    "pause": false,
+    "sfx": "rung click",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Two groups side by side; the music rises toward the top rung.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Review of Many Studies",
+   "position": [
+    70,
+    85
+   ],
+   "function": "What systematic reviews say when all the trials are put together; or say plainly that this rung is missing.",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "rung click",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Light the top rung, or leave it visibly dark.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Verdict",
+   "position": [
+    85,
+    100
+   ],
+   "function": "The answer sized to the highest rung reached: true, likely, unproven or false; and what that means for the viewer.",
+   "craft": {
+    "shot_size": [
+     "medium-close"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": true,
+    "sfx": "none",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "The ladder in full with the verdict beside the highest lit rung.",
+    "basis": "rule of thumb"
+   }
+  }
+ ],
+ "how_to_compress": "60 s: claim, anecdote, the best study available, verdict. 30 s: claim, 'the strongest evidence is…', verdict. Never give a verdict stronger than the top rung.",
+ "common_mistakes": [
+  "Skipping to the top rung without showing why lower rungs mislead",
+  "Treating one study as a review",
+  "Verdict worded more strongly than the evidence"
+ ],
+ "ai_video_notes": "Never generate charts, study titles or journal pages; show real sources and draw summaries in code animation.",
+ "related": "N40 Investigative Documentary Evidence Chain revises an explanation as evidence arrives; this ranks the evidence for one claim. X7 compares explanations rather than grades of evidence.",
+ "sources": [
+  {
+   "title": "Oxford Centre for Evidence-Based Medicine: OCEBM Levels of Evidence",
+   "url": "https://www.cebm.ox.ac.uk/resources/levels-of-evidence/ocebm-levels-of-evidence",
+   "checked": false
+  },
+  {
+   "title": "Oxford Centre for Evidence-Based Medicine: Explanation of the 2011 OCEBM Levels of Evidence",
+   "url": "https://www.cebm.ox.ac.uk/resources/levels-of-evidence/explanation-of-the-2011-ocebm-levels-of-evidence",
+   "checked": false
+  }
+ ]
+}

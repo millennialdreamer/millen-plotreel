@@ -1,0 +1,193 @@
+{
+ "id": "X4",
+ "name": "Monroe's Motivated Sequence",
+ "aliases": [
+  "Attention–Need–Satisfaction–Visualization–Action"
+ ],
+ "kind": "skeleton",
+ "summary": "Catch attention, show a need the audience feels, offer the way to satisfy it, let them picture the result, then ask for one action.",
+ "originator": "Alan H. Monroe, Principles and Types of Speech (1935), a standard of US public-speaking courses",
+ "drivers": [
+  "desire"
+ ],
+ "length_range_seconds": [
+  30,
+  600
+ ],
+ "type_tags": [
+  "voiceover",
+  "ad"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "public-interest explainer",
+  "safety or health message",
+  "persuasive short"
+ ],
+ "not_for": "Pieces that only inform and ask nothing of the viewer; an action step tacked on there feels like an ad.",
+ "rhythm_trend": "long-then-short",
+ "first_shot_max_seconds": 3,
+ "beats_source": "Compiled by hand from the sources; positions are rules of thumb",
+ "beats": [
+  {
+   "name": "Attention",
+   "position": [
+    0,
+    10
+   ],
+   "function": "A striking fact, question or image tied to the topic. Opens: why should I care?",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.5,
+     3
+    ],
+    "pause": false,
+    "sfx": "hit",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "One arresting image or number, no context yet.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Need",
+   "position": [
+    10,
+    35
+   ],
+   "function": "Show the problem and that it touches the viewer: an example, a number, and 'this means you'. Opens: so what can be done?",
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "low pulse",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Move from the general number to one viewer-like case.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Satisfaction",
+   "position": [
+    35,
+    65
+   ],
+   "function": "The solution, how it works, and why it answers the need; meet the main objection.",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "click per step",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "A clear step diagram: the solution should be seen working.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Visualization",
+   "position": [
+    65,
+    85
+   ],
+   "function": "Let the viewer picture the future with the solution (or without it). Concrete and sensory.",
+   "craft": {
+    "shot_size": [
+     "medium",
+     "full"
+    ],
+    "camera": "track",
+    "cut_in": "dissolve",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "music swells",
+    "ai_failure": "Idealised people look plastic and generic",
+    "ai_workaround": "Show objects and places, not faces; keep it simple",
+    "why": "The one place in the piece for a warmer, moving picture.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Action",
+   "position": [
+    85,
+    100
+   ],
+   "function": "One specific thing to do now, and how.",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": true,
+    "sfx": "none",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "The action as text on screen, held long enough to read twice.",
+    "basis": "rule of thumb"
+   }
+  }
+ ],
+ "how_to_compress": "60 s: one line of attention, need with one number, solution in one step diagram, one line of visualization, one action. 30 s: attention, need, solution and action; visualization becomes a single image under the action.",
+ "common_mistakes": [
+  "A need that is general, not the viewer's",
+  "Several actions at once",
+  "Skipping visualization so the action has no pull"
+ ],
+ "ai_video_notes": "Not specific; avoid generated idealised crowds in the visualization step.",
+ "related": "F6 AIDA and F5 PAS are close relatives from advertising; Monroe adds the visualization step and comes from public speaking. F9 TED-Style Talk informs without asking for action.",
+ "sources": [
+  {
+   "title": "James Madison University Communication Center: Monroe's Motivated Sequence",
+   "url": "https://www.jmu.edu/commcenter/_files/Monroes-Motivated-Sequence-2.pdf",
+   "checked": true
+  },
+  {
+   "title": "Towson University Center for Public Communication: Elements of Monroe's Motivated Sequence",
+   "url": "https://www.towson.edu/cofac/centers/public-communication/elements-monroe-motivated-sequence.html",
+   "checked": true
+  },
+  {
+   "title": "Alan H. Monroe, Principles and Types of Speech (Scott, Foresman, 1935)"
+  }
+ ]
+}

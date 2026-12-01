@@ -9,7 +9,7 @@
 
 <p align="center">
 <a href="README.md">English</a> · <b>中文</b> ·
-<a href="docs/STRUCTURES.zh.md">137 种结构</a> ·
+<a href="docs/STRUCTURES.zh.md">151 种结构</a> ·
 <a href="examples/zh/veranda-rain">完整示例</a> ·
 <a href="zh/CONTRIBUTING.zh.md">参与</a>
 </p>
@@ -114,7 +114,7 @@ git clone https://github.com/millennialdreamer/millen-plotreel ~/.claude/skills/
 
 ## 库里有什么
 
-137 条，一条一个文件，中文在 [`data/zh/structures/`](data/zh/structures)，英文在 [`data/structures/`](data/structures)；给人看的版本是 [`docs/STRUCTURES.zh.md`](docs/STRUCTURES.zh.md)（英文 [`docs/STRUCTURES.md`](docs/STRUCTURES.md)）。
+151 条，一条一个文件，中文在 [`data/zh/structures/`](data/zh/structures)，英文在 [`data/structures/`](data/structures)；给人看的版本是 [`docs/STRUCTURES.zh.md`](docs/STRUCTURES.zh.md)（英文 [`docs/STRUCTURES.md`](docs/STRUCTURES.md)）。
 
 | 种类 | 数量 | 举例 |
 |---|---|---|

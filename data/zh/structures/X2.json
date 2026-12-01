@@ -1,0 +1,173 @@
+{
+ "id": "X2",
+ "name": "华尔街日报体",
+ "aliases": [
+  "小故事开头—核心段—结尾回扣",
+  "特稿导语加核心段"
+ ],
+ "kind": "skeleton",
+ "summary": "从一个具体的人或事讲起，挑明它代表的大问题和为什么重要，摆出证据和分析，最后回到开头那个人或事。",
+ "originator": "《华尔街日报》特稿版的写法，因此得名；威廉·布伦德尔（William E. Blundell）《The Art and Craft of Feature Writing》（1988）有系统讲解，新闻院系普遍教授；是行规，不是固定节拍模板",
+ "drivers": [
+  "desire",
+  "motif"
+ ],
+ "length_range_seconds": [
+  30,
+  600
+ ],
+ "type_tags": [
+  "voiceover",
+  "documentary"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "新闻解读",
+  "社会议题短片",
+  "带一个具体人物的数据故事"
+ ],
+ "not_for": "事实本身就是全部的突发新闻（用 X1）；找不到真实个案开头的题目，编一个小故事会误导人。",
+ "must_keep": [
+  "核心段",
+  "结尾回扣"
+ ],
+ "rhythm_trend": "even",
+ "first_shot_max_seconds": 3,
+ "beats_source": "据出处人工归纳；位置是经验值",
+ "beats": [
+  {
+   "name": "小故事开头",
+   "position": [
+    0,
+    15
+   ],
+   "function": "新闻里的一个人、一个场景或一个瞬间，把大问题缩成一个小样本。留下的问题：为什么看这个？",
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "现场一个真实声音",
+    "ai_failure": "生成的「真人」被当成当事人本人",
+    "ai_workaround": "用真实素材，或明显是插画的示意",
+    "why": "从具体细节起，不从总结起，观众先进到个案里，再被告知意义。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "核心段",
+   "position": [
+    15,
+    30
+   ],
+   "function": "一两句话挑明：这个个案是哪件大事的缩影，为什么现在跟观众有关。回答开头的问题；留下：为什么会这样？",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "pull-out",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     3,
+     4
+    ],
+    "pause": false,
+    "sfx": "音乐落到人声下面",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "从个案拉开到全局，镜头运动本身就在说「这只是其中之一」。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "证据与分析",
+   "position": [
+    30,
+    80
+   ],
+   "function": "数据、成因、其他声音。每一点回答上一个问题、再抛出一个更窄的问题；一般结论和具体例子交替出现。",
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "每个新论点一个小提示音",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "全图和数字特写交替，让论证有看得见的节奏。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "结尾回扣",
+   "position": [
+    80,
+    100
+   ],
+   "function": "回到开头那个人或场景，观众带着刚学到的东西重看一眼，留下一句能带走的结论。",
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": true,
+    "sfx": "开头那个声音再出现",
+    "ai_failure": "回扣画面和开头对不上",
+    "ai_workaround": "直接复用开头的真实画面或同一张插画",
+    "why": "匹配剪回开头的画面，让回扣被感觉到，然后比全片任何地方都多停一拍。",
+    "basis": "经验"
+   }
+  }
+ ],
+ "how_to_compress": "60 秒：一句小故事、两句核心段、两条证据、一句回到小故事的结尾。30 秒：小故事加核心段共三句、一条证据、结尾回扣。核心段和回扣不能删。",
+ "common_mistakes": [
+  "小故事其实代表不了要讲的大问题",
+  "省掉核心段，观众始终不知道为什么在看",
+  "结尾开了新话题，没有回扣"
+ ],
+ "ai_video_notes": "没有特别之处，只有一条：开头个案要么是真实素材、要么一看就是插画，不能拿生成的人冒充当事人。",
+ "related": "D2 环形结构也回到开头，但为的是情绪；这里的回扣负责交代结论。X1 倒金字塔是硬新闻的另一种写法；F9 TED 式是长篇演讲版。",
+ "sources": [
+  {
+   "title": "Poynter: The Nut Graf, Part I (2003)",
+   "url": "https://www.poynter.org/archive/2003/the-nut-graf-part-i/",
+   "checked": false
+  },
+  {
+   "title": "NPR Training: Nut graf and lead duos that point readers in the right direction (2025)",
+   "url": "https://www.npr.org/sections/npr-training/2025/05/29/g-s1-64764/nut-graf-and-lead-duos-that-point-readers-in-the-right-direction",
+   "checked": true
+  },
+  {
+   "title": "威廉·布伦德尔（William E. Blundell）《The Art and Craft of Feature Writing: Based on The Wall Street Journal Guide》（Plume，1988）"
+  }
+ ]
+}

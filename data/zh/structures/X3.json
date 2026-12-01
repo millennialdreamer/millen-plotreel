@@ -1,0 +1,199 @@
+{
+ "id": "X3",
+ "name": "情境—冲突—疑问—回答（SCQA）",
+ "aliases": [
+  "SCQA",
+  "明托式开头"
+ ],
+ "kind": "skeleton",
+ "summary": "从观众已经认可的情况说起，加上打破它的变化，替观众问出那个问题，然后给出答案和支撑它的几点理由。",
+ "originator": "芭芭拉·明托（Barbara Minto）《金字塔原理》（The Pyramid Principle，1987 年初版），源于她在麦肯锡的工作；支撑部分沿用她的「答案在上」金字塔",
+ "drivers": [
+  "conflict",
+  "desire"
+ ],
+ "length_range_seconds": [
+  20,
+  300
+ ],
+ "type_tags": [
+  "voiceover"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "新闻分析",
+  "商业或政策解读",
+  "回答观众提问"
+ ],
+ "not_for": "观众没有共同出发点的题目，或者要靠悬念而不是明确答案的故事。",
+ "must_keep": [
+  "冲突",
+  "回答"
+ ],
+ "rhythm_trend": "even",
+ "first_shot_max_seconds": 3,
+ "beats_source": "据出处人工归纳；位置是经验值",
+ "beats": [
+  {
+   "name": "情境",
+   "position": [
+    0,
+    15
+   ],
+   "function": "观众已知或认可的事实，还没有新闻。留下：那变了什么？",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "环境底",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "平静、熟悉的画面立起基线，后面的变化才有东西可打破。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "冲突",
+   "position": [
+    15,
+    35
+   ],
+   "function": "打破情境的变化、新闻或麻烦。要具体到只引出一个问题。",
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "短促重音",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "基线被打破的那一刻切近并停音乐。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "疑问",
+   "position": [
+    35,
+    45
+   ],
+   "function": "把观众此刻心里的问题说出来（该怎么办 / 为什么 / 意味着什么）。一句话。",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "none",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.5,
+     2.5
+    ],
+    "pause": true,
+    "sfx": "静音",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "问题单独上屏、配静音，是全片的轴。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "回答",
+   "position": [
+    45,
+    60
+   ],
+   "function": "先用一句话给答案，证明放后面。",
+   "craft": {
+    "shot_size": [
+     "medium",
+     "full"
+    ],
+    "camera": "pull-out",
+    "cut_in": "hard-cut",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "音乐回来",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "拉开，答案以一句话或一张图出现。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "支撑理由",
+   "position": [
+    60,
+    100
+   ],
+   "function": "两到三条理由或事实，每条都是其下证据的概括，按清楚的顺序排（时间、结构或重要性）；最后复述答案收尾。",
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "每条一个提示音",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "屏上给要点编号，观众知道一共几条、何时结束。",
+    "basis": "经验"
+   }
+  }
+ ],
+ "how_to_compress": "60 秒：情境、冲突、疑问各一句，答案，两条理由。30 秒：用明托的「答案先行」顺序：答案、让它要紧的冲突、一条理由。冲突不能删。",
+ "common_mistakes": [
+  "情境不是观众共有的，冲突无处着力",
+  "冲突一下子引出好几个问题",
+  "理由之间互相重叠，或不是同一层级"
+ ],
+ "ai_video_notes": "没有特别之处，它是稿子的顺序。问题和答案用代码动画上屏文字。",
+ "related": "F7 ABT 开头形状相同（And=情境，But=冲突，Therefore≈回答），但不把问题说出来，也不搭支撑理由。X1 倒金字塔先给新闻，这里先给观众的问题。",
+ "sources": [
+  {
+   "title": "Barbara Minto: The Pyramid Principle (official site)",
+   "url": "https://www.barbaraminto.com/",
+   "checked": true
+  },
+  {
+   "title": "Monash University: Business paper using the Minto approach",
+   "url": "https://www.monash.edu/student-academic-success/excel-at-writing/how-to-write/business-paper-using-the-minto-approach",
+   "checked": false
+  },
+  {
+   "title": "芭芭拉·明托《The Pyramid Principle: Logic in Writing and Thinking》（第 3 版，FT Prentice Hall），开头一章"
+  }
+ ]
+}

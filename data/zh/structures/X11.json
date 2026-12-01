@@ -1,0 +1,218 @@
+{
+ "id": "X11",
+ "name": "越滚越大的回路",
+ "aliases": [
+  "恶性或良性循环",
+  "反馈回路讲解"
+ ],
+ "kind": "skeleton",
+ "summary": "给一个小变化，它的结果又反过来加强它自己的原因；绕两圈让观众看到它在变大，再说明什么会限制它、在哪里能打断它。",
+ "originator": "系统思考；德内拉·梅多斯（Donella H. Meadows）《系统之美》（Thinking in Systems: A Primer，2008）给出增强回路与调节回路的定义；节拍顺序为从业者做法，人工归纳",
+ "drivers": [
+  "rhythm-mood",
+  "desire"
+ ],
+ "length_range_seconds": [
+  30,
+  600
+ ],
+ "type_tags": [
+  "voiceover"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "经济或市场解读",
+  "社交媒体或注意力趋势",
+  "气候与生态"
+ ],
+ "not_for": "只有单向原因的变化；没有回路硬画一个会误导。",
+ "must_keep": [
+  "第二圈"
+ ],
+ "rhythm_trend": "shortening",
+ "first_shot_max_seconds": 3,
+ "beats_source": "据出处人工归纳；位置是经验值",
+ "beats": [
+  {
+   "name": "起头的一下",
+   "position": [
+    0,
+    15
+   ],
+   "function": "一个小而具体的变化。留下：这么小的事为什么要紧？",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "一下轻敲",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "让起始变化看起来确实很小。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "第一圈",
+   "position": [
+    15,
+    35
+   ],
+   "function": "A 导致 B，B 又反过来推动 A。慢慢画出一圈。",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "每个箭头一个音",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "旁白每说一环，就画出一个箭头。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "第二圈，更大",
+   "position": [
+    35,
+    55
+   ],
+   "function": "用更大的数字再绕一圈；观众此时能抢在旁白前猜出每一环。",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     1.5,
+     3
+    ],
+    "pause": false,
+    "sfx": "音越来越密",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "同一张图，更快，数字变大：加速本身就是论点。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "会走向哪里",
+   "position": [
+    55,
+    75
+   ],
+   "function": "把回路往前推：没有东西拦着会怎样。",
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
+    ],
+    "camera": "pull-out",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "上扬音",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "回路旁边画一条向上弯的曲线。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "刹车在哪",
+   "position": [
+    75,
+    90
+   ],
+   "function": "让它慢下来的调节力量，或者说明缺少这样的力量。回答：会一直下去吗？",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": true,
+    "sfx": "静音",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "刹车出现处停音乐。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "在哪里打断",
+   "position": [
+    90,
+    100
+   ],
+   "function": "改动哪一环最有用，作为结论；或者回到引出这条片的那则新闻。",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "无",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "推近那关键的一环。",
+    "basis": "经验"
+   }
+  }
+ ],
+ "how_to_compress": "60 秒：起头、一圈、更快的第二圈、刹车、打断点。30 秒：起头、快速画一圈、「然后又绕一圈」、刹车。第二圈不能省：一圈只是原因，两圈才是回路。",
+ "common_mistakes": [
+  "一张图里画太多回路",
+  "不讲刹车，听起来像末日预言",
+  "把单向链条说成回路"
+ ],
+ "ai_video_notes": "没有特别之处；回路和曲线用代码动画，好让每一圈复用同一张图。",
+ "related": "D6 时间循环为戏剧重复事件；G3 荒诞递进为喜剧逐步加码。X8 连问五个为什么沿单链往回追。",
+ "sources": [
+  {
+   "title": "Thinking In Systems: A Primer (Donella H. Meadows, 2008), Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thinking_In_Systems:_A_Primer",
+   "checked": true
+  },
+  {
+   "title": "德内拉·梅多斯《Thinking in Systems: A Primer》（Chelsea Green，2008），第一章增强与调节回路"
+  }
+ ]
+}

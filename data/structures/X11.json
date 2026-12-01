@@ -1,0 +1,218 @@
+{
+ "id": "X11",
+ "name": "Reinforcing Loop",
+ "aliases": [
+  "Vicious or virtuous circle",
+  "Feedback loop explainer"
+ ],
+ "kind": "skeleton",
+ "summary": "Show a small change whose effect feeds back into its own cause, go round the loop twice so the viewer sees it grow, then show what limits it and where it could be broken.",
+ "originator": "Systems thinking; Donella H. Meadows, Thinking in Systems: A Primer (2008) defines reinforcing and balancing loops; the beat order is a practitioner pattern compiled by hand",
+ "drivers": [
+  "rhythm-mood",
+  "desire"
+ ],
+ "length_range_seconds": [
+  30,
+  600
+ ],
+ "type_tags": [
+  "voiceover"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "economy or market explainer",
+  "social media or attention trend",
+  "climate and ecology"
+ ],
+ "not_for": "Changes with a simple one-way cause; drawing a loop where there is none misleads.",
+ "must_keep": [
+  "Second Round"
+ ],
+ "rhythm_trend": "shortening",
+ "first_shot_max_seconds": 3,
+ "beats_source": "Compiled by hand from the sources; positions are rules of thumb",
+ "beats": [
+  {
+   "name": "The Nudge",
+   "position": [
+    0,
+    15
+   ],
+   "function": "A small, specific change. Opens: why did something so small matter?",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "a single tap",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Make the starting change visibly small.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "First Round",
+   "position": [
+    15,
+    35
+   ],
+   "function": "A causes B; B feeds back into A. Draw the loop once, slowly.",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "one tone per arrow",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Draw the loop arrow by arrow while the voice names each link.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Second Round, Bigger",
+   "position": [
+    35,
+    55
+   ],
+   "function": "Go round again with bigger numbers; the viewer now predicts each link before it is said.",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     1.5,
+     3
+    ],
+    "pause": false,
+    "sfx": "tones speed up",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Same diagram, faster, numbers growing: the speed-up is the point.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Where It Leads",
+   "position": [
+    55,
+    75
+   ],
+   "function": "Project the loop forward: what happens if nothing stops it.",
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
+    ],
+    "camera": "pull-out",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "rising tone",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "A curve bending upward next to the loop.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "The Limit",
+   "position": [
+    75,
+    90
+   ],
+   "function": "The balancing force that slows it, or the lack of one. Answers: will it go on forever?",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": true,
+    "sfx": "silence",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "The music stops where the brake appears.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Where to Break It",
+   "position": [
+    90,
+    100
+   ],
+   "function": "The link where a change would matter most, as the takeaway; or back to the news that prompted the piece.",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "none",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Push in on the one link that matters.",
+    "basis": "rule of thumb"
+   }
+  }
+ ],
+ "how_to_compress": "60 s: nudge, one round, a faster second round, the limit, where to break it. 30 s: nudge, one round drawn quickly, 'and it goes round again', the limit. Never skip the second round: one round is just a cause, two make a loop.",
+ "common_mistakes": [
+  "Drawing too many loops in one diagram",
+  "No limit or balancing force, so it sounds like doom",
+  "Calling a one-way chain a loop"
+ ],
+ "ai_video_notes": "Not specific; loops and curves should be code-animated so the same diagram can be re-used each round.",
+ "related": "D6 Time Loop repeats events for drama; G3 Absurd Heightening escalates step by step for comedy. X8 Five Whys follows a single chain backward.",
+ "sources": [
+  {
+   "title": "Thinking In Systems: A Primer (Donella H. Meadows, 2008), Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thinking_In_Systems:_A_Primer",
+   "checked": true
+  },
+  {
+   "title": "Donella H. Meadows, Thinking in Systems: A Primer (Chelsea Green, 2008), chapter 1 on reinforcing and balancing feedback loops"
+  }
+ ]
+}

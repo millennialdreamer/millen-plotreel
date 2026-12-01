@@ -1,0 +1,193 @@
+{
+ "id": "X4",
+ "name": "门罗激励序列",
+ "aliases": [
+  "注意—需要—满足—想象—行动"
+ ],
+ "kind": "skeleton",
+ "summary": "抓住注意，点出观众自己感到的需要，给出解决办法，让人想象做到之后的样子，最后请他做一件事。",
+ "originator": "艾伦·门罗（Alan H. Monroe）《Principles and Types of Speech》（1935），美国演讲课的标准内容",
+ "drivers": [
+  "desire"
+ ],
+ "length_range_seconds": [
+  30,
+  600
+ ],
+ "type_tags": [
+  "voiceover",
+  "ad"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "公益科普",
+  "安全或健康提示",
+  "说服类短片"
+ ],
+ "not_for": "只做告知、不要求观众做什么的片子；硬加行动号召会像广告。",
+ "rhythm_trend": "long-then-short",
+ "first_shot_max_seconds": 3,
+ "beats_source": "据出处人工归纳；位置是经验值",
+ "beats": [
+  {
+   "name": "注意",
+   "position": [
+    0,
+    10
+   ],
+   "function": "一个和主题有关的惊人事实、问题或画面。留下：跟我有什么关系？",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     1.5,
+     3
+    ],
+    "pause": false,
+    "sfx": "重音",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "一个抓人的画面或数字，先不给背景。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "需要",
+   "position": [
+    10,
+    35
+   ],
+   "function": "说明问题，并说明它落在观众身上：一个例子、一个数字、一句「这关乎你」。留下：那怎么办？",
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "低频律动",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "从总数落到一个像观众自己的个案。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "满足",
+   "position": [
+    35,
+    65
+   ],
+   "function": "解决办法、它怎么起作用、为什么正好对上需要；回应最主要的疑虑。",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "每步一个点击声",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "清楚的步骤图：让办法被看到在起作用。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "想象",
+   "position": [
+    65,
+    85
+   ],
+   "function": "让观众想象用了办法之后（或不用的后果）的样子。要具体、有画面感。",
+   "craft": {
+    "shot_size": [
+     "medium",
+     "full"
+    ],
+    "camera": "track",
+    "cut_in": "dissolve",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": false,
+    "sfx": "音乐抬起",
+    "ai_failure": "理想化的人物显得塑料、千人一面",
+    "ai_workaround": "拍物和场景，不拍脸；保持简单",
+    "why": "全片唯一可以用更暖、带运动画面的地方。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "行动",
+   "position": [
+    85,
+    100
+   ],
+   "function": "一件现在就能做的具体事，以及怎么做。",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": true,
+    "sfx": "无",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "行动以文字上屏，停留到能读两遍。",
+    "basis": "经验"
+   }
+  }
+ ],
+ "how_to_compress": "60 秒：一句抓注意、带一个数字的需要、一张步骤图讲办法、一句想象、一个行动。30 秒：注意、需要、办法、行动；想象变成行动下面的一张图。",
+ "common_mistakes": [
+  "需要说得很泛，不是观众自己的",
+  "一次要求好几个行动",
+  "跳过想象，行动没有吸引力"
+ ],
+ "ai_video_notes": "没有特别之处；想象那一段别用生成的理想人群。",
+ "related": "F6 AIDA、F5 PAS 是广告里的近亲；门罗多了「想象」一步，出身演讲。F9 TED 式只讲不要求行动。",
+ "sources": [
+  {
+   "title": "James Madison University Communication Center: Monroe's Motivated Sequence",
+   "url": "https://www.jmu.edu/commcenter/_files/Monroes-Motivated-Sequence-2.pdf",
+   "checked": true
+  },
+  {
+   "title": "Towson University Center for Public Communication: Elements of Monroe's Motivated Sequence",
+   "url": "https://www.towson.edu/cofac/centers/public-communication/elements-monroe-motivated-sequence.html",
+   "checked": true
+  },
+  {
+   "title": "艾伦·门罗《Principles and Types of Speech》（Scott, Foresman，1935）"
+  }
+ ]
+}

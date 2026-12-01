@@ -1,0 +1,54 @@
+{
+ "id": "X14",
+ "name": "问题接力",
+ "aliases": [
+  "一两句留一个问号",
+  "信息缺口"
+ ],
+ "kind": "addon",
+ "summary": "旁白里每一两句话回答上一句留下的问题，同时打开一个更窄的新问题，到结尾全部合上。",
+ "originator": "乔治·勒文施泰因（George Loewenstein）的好奇心信息缺口理论（《Psychological Bulletin》，1994）；奇普·希思与丹·希思《让创意更有黏性》（2007）推广给了传播者；「一两句一个」的间距是从业者经验",
+ "drivers": [
+  "desire"
+ ],
+ "length_range_seconds": [
+  15,
+  600
+ ],
+ "type_tags": [
+  "voiceover",
+  "documentary"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "口播解读",
+  "代码动画讲解",
+  "新闻分析"
+ ],
+ "not_for": "情绪片、需要观众歇一歇的段落；句句设问会让人喘不过气。不要打开片子回答不了的问题。",
+ "how_to_compress": "60 秒：大约两句一个问题，在接下来两句内回答；主问题第一句打开、临近结尾回答。30 秒：一个主问题加一两个小问题。打开的问题都要合上。",
+ "common_mistakes": [
+  "观众还不在乎的问题：好奇需要先有一点了解",
+  "只开不合",
+  "句句都用问句，而不是在信息里留缺口"
+ ],
+ "ai_video_notes": "和 AI 视频无关；把当下的问题作为文字在屏上停一拍，用代码动画画。",
+ "related": "F11 黄金三秒加小钩子讲的是用钩子抓注意力；这里讲的是旁白的逻辑，每个回答引出下一个问题。C3 回末钩子是在一集结尾做同样的事。可叠在 X1–X13 上用。",
+ "sources": [
+  {
+   "title": "George Loewenstein, The Psychology of Curiosity: A Review and Reinterpretation (Psychological Bulletin 116(1), 1994)",
+   "url": "https://www.cmu.edu/dietrich/sds/docs/loewenstein/PsychofCuriosity.pdf",
+   "checked": true
+  },
+  {
+   "title": "PBS NOVA: How to Stimulate Curiosity",
+   "url": "https://www.pbs.org/wgbh/nova/article/how-to-stimulate-curiosity/",
+   "checked": true
+  },
+  {
+   "title": "Stanford GSB: Made to Stick: Why Some Ideas Survive and Others Die (Chip Heath and Dan Heath, 2007)",
+   "url": "https://www.gsb.stanford.edu/faculty-research/books/made-stick-why-some-ideas-survive-others-die",
+   "checked": true
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "id": "X5",
+ "name": "Mystery-First Explainer",
+ "aliases": [
+  "Mystery story explanation",
+  "Puzzle, false leads, solution"
+ ],
+ "kind": "skeleton",
+ "summary": "Open on something common sense cannot explain, rule out the obvious answers, hand over the clues, then solve it and show what else the answer explains.",
+ "originator": "Robert B. Cialdini, who teaches and writes social psychology as mystery stories (Journal of Social and Clinical Psychology, 2005; his textbook opens each chapter with a mystery); popularised for communicators by Chip and Dan Heath's Made to Stick (2007); the beat order here is compiled by hand",
+ "drivers": [
+  "surprise",
+  "desire"
+ ],
+ "length_range_seconds": [
+  30,
+  900
+ ],
+ "type_tags": [
+  "voiceover",
+  "documentary"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "science explainer",
+  "why-did-this-happen news",
+  "history puzzle"
+ ],
+ "not_for": "Topics with no genuine puzzle; manufactured mystery around a plain fact feels like clickbait.",
+ "must_keep": [
+  "False Answers Ruled Out",
+  "Solution"
+ ],
+ "rhythm_trend": "long-then-short",
+ "first_shot_max_seconds": 3,
+ "beats_source": "Compiled by hand from the sources; positions are rules of thumb",
+ "beats": [
+  {
+   "name": "The Mystery",
+   "position": [
+    0,
+    15
+   ],
+   "function": "A real, checkable event that common sense cannot explain, and a promise that the viewer will be able to solve it by the end. Opens: why?",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "a single odd sound",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Show the strange fact itself, not a narrator saying it is strange.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Deepen It",
+   "position": [
+    15,
+    30
+   ],
+   "function": "Show why it is stranger than it looks: the obvious explanation should apply, but the facts say otherwise.",
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "low drone",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Set the expected result beside the actual one.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "False Answers Ruled Out",
+   "position": [
+    30,
+    55
+   ],
+   "function": "Take the one or two explanations the viewer is likely to offer and show, with evidence, why each fails. Each failure narrows the question.",
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "cross-out stroke",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Strike each false answer visibly on screen so progress is felt.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "The Clues",
+   "position": [
+    55,
+    75
+   ],
+   "function": "The concept, mechanism or data needed to solve it, given just before the reveal so the viewer can almost solve it alone.",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "push-in",
+    "cut_in": "hard-cut",
+    "music": "lift",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "rising tone",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Build the mechanism step by step in the diagram; music rises toward the reveal.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Solution",
+   "position": [
+    75,
+    90
+   ],
+   "function": "The answer, stated plainly and checked against the original mystery.",
+   "craft": {
+    "shot_size": [
+     "medium",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": true,
+    "sfx": "silence then a soft hit",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Match back to the opening image, now explained; a beat of silence on the answer.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "What It Explains",
+   "position": [
+    90,
+    100
+   ],
+   "function": "One other case the answer explains, ideally from the viewer's own world or back to today's news.",
+   "craft": {
+    "shot_size": [
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "none",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "A quick second case shows the idea travels.",
+    "basis": "rule of thumb"
+   }
+  }
+ ],
+ "how_to_compress": "60 s: mystery, one false answer ruled out, one clue, solution, one line on what else it explains. 30 s: mystery, the obvious answer and why it fails in one sentence, solution. Never cut the ruled-out answer: without it the solution is just a fact.",
+ "common_mistakes": [
+  "A mystery that is not really mysterious, or that the title already answers",
+  "Giving clues after the solution",
+  "A straw-man false answer nobody would actually give"
+ ],
+ "ai_video_notes": "Not specific; draw the mechanism in code animation, since generated diagrams invent details.",
+ "related": "D1 Flashback also opens on an effect before its cause, but for drama; X7 Competing Explanations keeps several answers alive and scores them; E7 Red Herring is the fiction cousin of the false answer. F11 adds hooks between beats.",
+ "sources": [
+  {
+   "title": "APS Observer: Those Who Can, Teach (2004), quoting Robert Cialdini on teaching each class as a mystery",
+   "url": "https://www.psychologicalscience.org/observer/those-who-can-teach",
+   "checked": true
+  },
+  {
+   "title": "Robert B. Cialdini, What's the best secret device for engaging student interest? The answer is in the title, Journal of Social and Clinical Psychology 24(1), 2005, pp. 22–29"
+  },
+  {
+   "title": "Stanford GSB: Made to Stick: Why Some Ideas Survive and Others Die (Chip Heath and Dan Heath, 2007)",
+   "url": "https://www.gsb.stanford.edu/faculty-research/books/made-stick-why-some-ideas-survive-others-die",
+   "checked": true
+  }
+ ]
+}

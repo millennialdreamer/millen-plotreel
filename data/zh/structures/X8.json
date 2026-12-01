@@ -1,0 +1,218 @@
+{
+ "id": "X8",
+ "name": "连问五个为什么",
+ "aliases": [
+  "5 Why 分析",
+  "追根链"
+ ],
+ "kind": "skeleton",
+ "summary": "从一个结果出发连续追问为什么，每个回答都变成下一个问题，一直问到一个真能动手改的原因。",
+ "originator": "丰田的大野耐一（Taiichi Ohno）《丰田生产方式》（1978；英文版 1988），书中把连问五次为什么称为丰田解决问题的基础；五是参考数，不是规定",
+ "drivers": [
+  "desire"
+ ],
+ "length_range_seconds": [
+  30,
+  300
+ ],
+ "type_tags": [
+  "voiceover",
+  "documentary"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "事故或失误解读",
+  "新闻背后的原因",
+  "流程讲解"
+ ],
+ "not_for": "由许多原因交织造成的结果；单链会把它说简单了（改用 X7 或 X11）。",
+ "must_keep": [
+  "根因"
+ ],
+ "rhythm_trend": "shortening",
+ "first_shot_max_seconds": 3,
+ "beats_source": "据出处人工归纳；位置是经验值",
+ "beats": [
+  {
+   "name": "结果",
+   "position": [
+    0,
+    15
+   ],
+   "function": "以事实陈述事件或问题。留下：为什么？",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "重音",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "结果是一个画面，也是将要往下长的链条的顶端。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "第一个为什么",
+   "position": [
+    15,
+    30
+   ],
+   "function": "直接原因，同时引出下一个为什么。",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "track",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "链环扣上的声音",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "每个答案作为新的一环挂到上一环下面。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "第二个为什么",
+   "position": [
+    30,
+    45
+   ],
+   "function": "原因背后的原因，更不显眼。",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "track",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     1.5,
+     3
+    ],
+    "pause": false,
+    "sfx": "链环扣上的声音",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "同样的运动，稍快一点：链条在加速。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "继续追问",
+   "position": [
+    45,
+    70
+   ],
+   "function": "再问一到三次，答案越来越短，直到不再是表面症状。",
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
+    ],
+    "camera": "track",
+    "cut_in": "jump-cut",
+    "music": "lift",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "扣环声变密",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "越往深处切得越快。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "根因",
+   "position": [
+    70,
+    85
+   ],
+   "function": "改了它，结果就不会再发生的那个原因。",
+   "craft": {
+    "shot_size": [
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "stop",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": true,
+    "sfx": "静音",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "停住，定在链条最底端的根因上。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "怎么改",
+   "position": [
+    85,
+    100
+   ],
+   "function": "拉开看整条链：改掉根因会怎样一路影响回最初的结果。",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "pull-out",
+    "cut_in": "hard-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "无",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "整条链一屏看完，观众一眼拿走整个论证。",
+    "basis": "经验"
+   }
+  }
+ ],
+ "how_to_compress": "60 秒：结果、三个为什么、根因、一句怎么改。30 秒：结果、两个为什么、根因。链条要一直看得见；不能跳过中间步骤直接给根因。",
+ "common_mistakes": [
+  "停在「某人的错」，而不是流程上的原因",
+  "不管需不需要，硬凑满五个",
+  "前后几步之间其实没有因果"
+ ],
+ "ai_video_notes": "没有特别之处；链条图用代码动画，环环保持一致。",
+ "related": "和 F3 但是/所以方向相反，F3 从原因往后推结果。D5 倒序也往回走，但走的是事件而不是原因。X7 适合同时有几个原因。",
+ "sources": [
+  {
+   "title": "Institute for Healthcare Improvement: 5 Whys: Finding the Root Cause",
+   "url": "https://www.ihi.org/library/tools/5-whys-finding-root-cause",
+   "checked": true
+  },
+  {
+   "title": "大野耐一《丰田生产方式》（英文版 Toyota Production System: Beyond Large-Scale Production，Productivity Press，1988）"
+  }
+ ]
+}

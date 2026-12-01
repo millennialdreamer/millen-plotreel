@@ -1,0 +1,173 @@
+{
+ "id": "X2",
+ "name": "Anecdote, Nut Graf, Kicker (WSJ Formula)",
+ "aliases": [
+  "Wall Street Journal formula",
+  "Feature lede and nut graf"
+ ],
+ "kind": "skeleton",
+ "summary": "Open on one concrete case, say plainly what larger story it stands for and why it matters, lay out the evidence, then return to the opening case.",
+ "originator": "The feature desk of The Wall Street Journal, hence the name; described in William E. Blundell's The Art and Craft of Feature Writing (1988) and taught in journalism courses; a convention, not a fixed beat template",
+ "drivers": [
+  "desire",
+  "motif"
+ ],
+ "length_range_seconds": [
+  30,
+  600
+ ],
+ "type_tags": [
+  "voiceover",
+  "documentary"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "news explainer",
+  "social issue piece",
+  "data story with one face"
+ ],
+ "not_for": "Breaking news where the facts themselves are the story (use X1); pieces with no concrete case to open on, where an invented anecdote would mislead.",
+ "must_keep": [
+  "Nut Graf",
+  "Kicker"
+ ],
+ "rhythm_trend": "even",
+ "first_shot_max_seconds": 3,
+ "beats_source": "Compiled by hand from the sources; positions are rules of thumb",
+ "beats": [
+  {
+   "name": "Anecdotal Lead",
+   "position": [
+    0,
+    15
+   ],
+   "function": "One person, scene or moment from the news that carries the larger issue in miniature. Opens: why are we looking at this?",
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "push-in",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "one real sound from the scene",
+    "ai_failure": "A generated 'real person' passes as the actual subject",
+    "ai_workaround": "Use real footage or a clearly drawn illustration of the case",
+    "why": "Start on a concrete detail, not a summary, so the viewer is inside the case before being told what it means.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Nut Graf",
+   "position": [
+    15,
+    30
+   ],
+   "function": "Say in one or two sentences what this case is an example of and why it matters to the viewer now. Answers the lead's question; opens: why is this happening?",
+   "craft": {
+    "shot_size": [
+     "full"
+    ],
+    "camera": "pull-out",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "previous-last-frame",
+    "shot_seconds": [
+     3,
+     4
+    ],
+    "pause": false,
+    "sfx": "music settles under the voice",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Pull out from the case to the whole picture: the camera move says 'this is one of many'.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Evidence and Analysis",
+   "position": [
+    30,
+    80
+   ],
+   "function": "Numbers, causes and other voices. Each point answers the open question and opens a narrower one; alternate the general with a specific example.",
+   "craft": {
+    "shot_size": [
+     "full",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "hard-cut",
+    "music": "bed",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "small ticks on each new point",
+    "ai_failure": "Generated numbers, labels and charts come out garbled",
+    "ai_workaround": "Draw text, numbers and charts in code animation; use AI only for illustrative background",
+    "why": "Alternate wide diagrams and close numbers so the argument has a visible pulse.",
+    "basis": "rule of thumb"
+   }
+  },
+  {
+   "name": "Kicker",
+   "position": [
+    80,
+    100
+   ],
+   "function": "Return to the person or scene from the opening, now seen with what the viewer has learned, and leave one takeaway they can carry.",
+   "craft": {
+    "shot_size": [
+     "medium-close",
+     "close-up"
+    ],
+    "camera": "static",
+    "cut_in": "match-cut",
+    "music": "out",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     3,
+     5
+    ],
+    "pause": true,
+    "sfx": "the opening's sound returns",
+    "ai_failure": "The returned frame does not match the opening one",
+    "ai_workaround": "Reuse the opening's real frame or the same illustration",
+    "why": "Match-cut back to the opening frame so the return is felt, then hold a beat longer than anywhere else.",
+    "basis": "rule of thumb"
+   }
+  }
+ ],
+ "how_to_compress": "60 s: one-line anecdote, two-sentence nut graf, two pieces of evidence, a one-line kicker that returns to the anecdote. 30 s: anecdote and nut graf in three sentences, one piece of evidence, kicker. Never cut the nut graf or the return.",
+ "common_mistakes": [
+  "An anecdote that does not actually stand for the larger point",
+  "Leaving out the nut graf, so viewers never learn why they are watching",
+  "A kicker that is a new topic instead of a return"
+ ],
+ "ai_video_notes": "Not specific beyond the usual rule: the opening case must be real or plainly illustrated, never a generated person presented as the subject.",
+ "related": "D2 Circular Structure also returns to its opening, but for feeling; here the return carries the takeaway. X1 Inverted Pyramid is the hard-news alternative; F9 TED-Style Talk is the long-form talk version.",
+ "sources": [
+  {
+   "title": "Poynter: The Nut Graf, Part I (2003)",
+   "url": "https://www.poynter.org/archive/2003/the-nut-graf-part-i/",
+   "checked": false
+  },
+  {
+   "title": "NPR Training: Nut graf and lead duos that point readers in the right direction (2025)",
+   "url": "https://www.npr.org/sections/npr-training/2025/05/29/g-s1-64764/nut-graf-and-lead-duos-that-point-readers-in-the-right-direction",
+   "checked": true
+  },
+  {
+   "title": "William E. Blundell, The Art and Craft of Feature Writing: Based on The Wall Street Journal Guide (Plume, 1988)"
+  }
+ ]
+}

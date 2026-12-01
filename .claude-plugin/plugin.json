@@ -1,6 +1,6 @@
 {
   "name": "millen-plotreel",
-  "description": "Story-structure toolchain for AI agents: fit an idea, script or footage to one of 137 narrative structures, then turn it into a shot list, AI clip plan and rough cut, and measure the finished cut against the plan.",
+  "description": "Story-structure toolchain for AI agents: fit an idea, script or footage to one of 151 narrative structures, then turn it into a shot list, AI clip plan and rough cut, and measure the finished cut against the plan.",
   "version": "0.1.0",
   "author": {
     "name": "millennialdreamer",

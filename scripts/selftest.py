@@ -361,7 +361,7 @@ check(f"the English library is English: Han characters outside parentheses {han}
 from common import load_library
 library = load_library(); skeletons = [s for s in library if s["kind"] == "skeleton"]
 check(f"data: {len(library)} entries, {len(skeletons)} skeletons, every skeleton has beats, a length range and drivers",
-      len(library) >= 137 and all(s.get("beats") and s.get("length_range_seconds") and s.get("drivers") for s in skeletons))
+      len(library) >= 151 and all(s.get("beats") and s.get("length_range_seconds") and s.get("drivers") for s in skeletons))
 # A machine with its own local/local.json (Chinese key names, as people write them) must still start, and follow its language
 with tempfile.TemporaryDirectory() as d:
     d = pathlib.Path(d); shutil.copytree(HERE, d / "scripts", ignore=shutil.ignore_patterns("__pycache__")); shutil.copytree(HERE.parent / "data", d / "data")

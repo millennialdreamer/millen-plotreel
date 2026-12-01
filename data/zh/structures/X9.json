@@ -1,0 +1,198 @@
+{
+ "id": "X9",
+ "name": "十倍缩放",
+ "aliases": [
+  "拉远再推近",
+  "尺度阶梯"
+ ],
+ "kind": "skeleton",
+ "summary": "从一个人眼尺度的起点出发，按相同倍数（每步十倍）放大或缩小，每一步只点出一个参照物，最后回到起点。",
+ "originator": "查尔斯与蕾·伊姆斯（Charles and Ray Eames）的短片《十的次方》（Powers of Ten，1977），改编自基斯·比克（Kees Boeke）的书《Cosmic View》（1957）；这里当讲解模式用，不是固定节拍模板",
+ "drivers": [
+  "rhythm-mood",
+  "desire"
+ ],
+ "length_range_seconds": [
+  30,
+  600
+ ],
+ "type_tags": [
+  "voiceover",
+  "documentary"
+ ],
+ "types_reviewed": true,
+ "suits": [
+  "让大数字有体感",
+  "科学科普",
+  "规模类新闻"
+ ],
+ "not_for": "没有一个可以沿着缩放的维度的题目；每步单位不统一，效果就没了。",
+ "must_keep": [
+  "起点"
+ ],
+ "rhythm_trend": "even",
+ "first_shot_max_seconds": 3,
+ "beats_source": "据出处人工归纳；位置是经验值",
+ "beats": [
+  {
+   "name": "起点",
+   "position": [
+    0,
+    15
+   ],
+   "function": "观众能用身体感知的东西：一只手、一个房间、一条街、一天。留下：退一步看呢？",
+   "craft": {
+    "shot_size": [
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "opening",
+    "music": "in",
+    "ai_join": "new-first-frame",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "环境声",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "熟悉的尺度，标出大小。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "一步步放大",
+   "position": [
+    15,
+    45
+   ],
+   "function": "等距的步子，每步一个参照物，每次节奏相同；观众学会步子后会开始预测。",
+   "craft": {
+    "shot_size": [
+     "wide",
+     "extreme-wide"
+    ],
+    "camera": "pull-out",
+    "cut_in": "no-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     2,
+     3
+    ],
+    "pause": false,
+    "sfx": "每步一个滴答",
+    "ai_failure": "生成的缩放会断、尺度会乱",
+    "ai_workaround": "缩放用代码动画做；AI 只出每一步的静态贴图",
+    "why": "一次连贯的拉远，角落里有尺度计数。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "到头",
+   "position": [
+    45,
+    55
+   ],
+   "function": "论点需要的最大（或最小）尺度：主题在这里显出真实大小。",
+   "craft": {
+    "shot_size": [
+     "extreme-wide"
+    ],
+    "camera": "static",
+    "cut_in": "no-cut",
+    "music": "stop",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": true,
+    "sfx": "静音",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "停住运动和音乐，让大小沉下去。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "一步步回来",
+   "position": [
+    55,
+    85
+   ],
+   "function": "沿原路更快地回来；如果论点在微小处，就继续往反方向走。",
+   "craft": {
+    "shot_size": [
+     "wide",
+     "medium"
+    ],
+    "camera": "push-in",
+    "cut_in": "no-cut",
+    "music": "lift",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     1,
+     2
+    ],
+    "pause": false,
+    "sfx": "滴答变快",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "比去时快：路观众已经认识了。",
+    "basis": "经验"
+   }
+  },
+  {
+   "name": "回到起点",
+   "position": [
+    85,
+    100
+   ],
+   "function": "回到起点，但看法已经不同；一句话说出结论。",
+   "craft": {
+    "shot_size": [
+     "medium"
+    ],
+    "camera": "static",
+    "cut_in": "no-cut",
+    "music": "out",
+    "ai_join": "video-extend",
+    "shot_seconds": [
+     2,
+     4
+    ],
+    "pause": false,
+    "sfx": "环境声回来",
+    "ai_failure": "生成的数字、标签和图表会乱码",
+    "ai_workaround": "文字、数字、图表用代码动画画，AI 只出示意背景",
+    "why": "和开头同样的构图，变化在观众心里，不在画面上。",
+    "basis": "经验"
+   }
+  }
+ ],
+ "how_to_compress": "60 秒：起点、四五步放大、到头、快速返回、一句结论。30 秒：起点、一个镜头走三步、到头、切回起点。步长保持一致；起点不能省。",
+ "common_mistakes": [
+  "步长不一致，尺度就失去意义",
+  "每步塞太多参照物",
+  "不回来，观众停在尽头拿不到结论"
+ ],
+ "ai_video_notes": "连贯的尺度运动 AI 视频很难做好，用代码动画做。",
+ "related": "D2 环形结构也回到起点；D8 母题变奏重复一个单元并变化。X10 跟着一件东西走是穿过地点，不是穿过尺度。",
+ "sources": [
+  {
+   "title": "Library of Congress: The Work of Charles and Ray Eames, Powers of Ten",
+   "url": "https://www.loc.gov/exhibits/eames/science.html",
+   "checked": true
+  },
+  {
+   "title": "Powers of Ten (film), Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Powers_of_Ten_(film)",
+   "checked": true
+  },
+  {
+   "title": "基斯·比克《Cosmic View: The Universe in 40 Jumps》（John Day，1957）"
+  }
+ ]
+}
