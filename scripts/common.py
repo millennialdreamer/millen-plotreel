@@ -474,3 +474,34 @@ def subtract_ranges(whole, bad):
             cur = max(cur, be)
         if cur < e: out.append((cur, e))
     return out
+
+def speech_activity(path, min_pause=0.15, hop=0.01, rate=8000):
+    """Where a recording is speaking and where it pauses, from its loudness every 10 ms (one voice, nothing under it).
+    The threshold sits a quarter of the way from the quiet floor (3rd percentile) to the loud level (95th percentile), so it follows the
+    recording's own noise. Returns {"seconds", "speech": [(start, end)], "pauses": [(start, end)] between speech runs, at least `min_pause`
+    long, "floor_db", "peak_db", "threshold_db"}; None if there is no sound. Music or room noise under the voice hides the pauses."""
+    import math
+    x = decode_mono(path, rate); n = max(1, int(hop * rate))
+    if len(x) < n * 3: return None
+    db = []
+    for k in range(0, len(x) - n + 1, n):
+        seg = x[k:k + n]; db.append(10 * math.log10(sum(v * v for v in seg) / n + 1.0))
+    order = sorted(db); floor = order[len(order) * 3 // 100]; peak = order[min(len(order) - 1, len(order) * 95 // 100)]
+    if peak - floor < 6: return None
+    thr = floor + 0.25 * (peak - floor); loud = [v >= thr for v in db]
+    runs, k = [], 0      # loud runs, dropping clicks shorter than 30 ms
+    while k < len(loud):
+        if loud[k]:
+            j = k
+            while j < len(loud) and loud[j]: j += 1
+            if (j - k) * hop >= 0.03: runs.append((k * hop, j * hop))
+            k = j
+        else: k += 1
+    if not runs: return None
+    merged = [runs[0]]
+    for s, e in runs[1:]:
+        if s - merged[-1][1] < min_pause: merged[-1] = (merged[-1][0], e)
+        else: merged.append((s, e))
+    return {"seconds": round(len(x) / rate, 3), "speech": [(round(s, 2), round(e, 2)) for s, e in merged],
+            "pauses": [(round(a[1], 2), round(b[0], 2)) for a, b in zip(merged, merged[1:])],
+            "floor_db": round(floor, 1), "peak_db": round(peak, 1), "threshold_db": round(thr, 1)}

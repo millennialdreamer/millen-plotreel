@@ -2454,5 +2454,253 @@
  "verify.extra_footage": {
   "en": "Cuts in the video that the plan does not have: {items} (not at a cut in the source footage: often a flash or a sudden change of light read as a cut; look at each one)",
   "zh": "片里多出来、计划里没有的切点：{items}（不在素材自带的剪点上：常是闪光或光线突变被当成了切点，逐个看）"
+ },
+ "narrate.help_recording": {
+  "en": "the voiceover as recorded (TTS or a person): time every line from it",
+  "zh": "录好的旁白（配音合成或真人）：按它给每句定真实时间"
+ },
+ "narrate.help_subs": {
+  "en": "with --recording: the recording's subtitles (.srt), matched to the lines by their text",
+  "zh": "配 --录音：这段录音的字幕（.srt），按文字对到每一句"
+ },
+ "narrate.help_save_rate": {
+  "en": "with --recording: keep the measured speaking rate under this name in local/local.json",
+  "zh": "配 --录音：把量出来的语速按这个名字存进 local/local.json"
+ },
+ "narrate.help_voice_name": {
+  "en": "use a speaking rate kept with --save-rate (--rate still wins)",
+  "zh": "用 --存语速 存下的语速（--语速 仍然优先）"
+ },
+ "narrate.help_plan": {
+  "en": "write a production plan (one shot per line) that roughcut.py, export.py and verify.py accept, and the narration as an SRT",
+  "zh": "写一份 roughcut.py、export.py、verify.py 都认的制作单（一句一个镜头），并把旁白写成 SRT 字幕"
+ },
+ "narrate.help_footage_map": {
+  "en": "with --plan: a JSON map from line id or \"shows\" text to a clip (and its in point)",
+  "zh": "配 --出制作单：一个 JSON 表，按句子编号或“画面上”的文字指到素材（可带入点）"
+ },
+ "narrate.help_footage": {
+  "en": "with --plan: a folder of clips named after line ids (L3.mp4) or shot numbers (03.mp4)",
+  "zh": "配 --出制作单：素材文件夹，文件按句子编号（L3.mp4）或镜号（03.mp4）命名"
+ },
+ "narrate.help_srt": {
+  "en": "with --plan: where to write the narration's SRT (default: next to the plan)",
+  "zh": "配 --出制作单：旁白 SRT 写到哪（默认和制作单放一起）"
+ },
+ "narrate.subs_needs_recording": {
+  "en": "--subs goes with --recording: the subtitles of that recording",
+  "zh": "--字幕 要和 --录音 一起给：是那段录音的字幕"
+ },
+ "narrate.save_needs_recording": {
+  "en": "--save-rate keeps the rate measured from a recording: add --recording voice.wav",
+  "zh": "--存语速 存的是从录音量出来的语速：加上 --录音 旁白.wav"
+ },
+ "narrate.footage_needs_plan": {
+  "en": "--footage, --footage-map and --srt go with --plan",
+  "zh": "--素材、--素材表、--srt 要和 --出制作单 一起用"
+ },
+ "narrate.footage_one_way": {
+  "en": "Give either --footage or --footage-map, not both",
+  "zh": "--素材 和 --素材表 二选一"
+ },
+ "narrate.unknown_voice": {
+  "en": "No speaking rate kept under the name \"{name}\" (kept: {names}). Keep one with --recording voice.wav --save-rate {name}",
+  "zh": "没有存过叫“{name}”的语速（已存：{names}）。用 --录音 旁白.wav --存语速 {name} 存一个"
+ },
+ "narrate.needs_lines_sheet": {
+  "en": "--recording and --plan work on a narration sheet (lines.json), not a beat sheet: draft one with --out first",
+  "zh": "--录音 和 --出制作单 用在口播稿（lines.json）上，不是节拍稿：先用 --出 起一份口播稿"
+ },
+ "narrate.no_recording": {
+  "en": "Cannot find the recording {path}",
+  "zh": "找不到录音 {path}"
+ },
+ "narrate.recording_unreadable": {
+  "en": "Cannot read the recording {path} (ffprobe finds no length)",
+  "zh": "读不了录音 {path}（ffprobe 量不出长度）"
+ },
+ "narrate.recording_silent": {
+  "en": "The recording {path} has no speech that can be told from its quiet parts",
+  "zh": "录音 {path} 里分不出说话和安静的地方"
+ },
+ "narrate.calibrate_needs_text": {
+  "en": "Every line needs its text before it can be timed from a recording; still empty: {ids}",
+  "zh": "每句都写了字才能按录音定时；还空着：{ids}"
+ },
+ "narrate.subs_empty": {
+  "en": "No subtitle cues found in {path}",
+  "zh": "{path} 里读不到字幕"
+ },
+ "narrate.cal_head_subs": {
+  "en": "Timed from the recording {file} by its subtitles {subs}: {n} lines, {cues} cues",
+  "zh": "按录音 {file} 的字幕 {subs} 定时：{n} 句，{cues} 条字幕"
+ },
+ "narrate.cal_lines_unmatched": {
+  "en": "  No subtitle matches lines {ids}: placed between their neighbours by text length; check them",
+  "zh": "  这几句在字幕里对不上：{ids}，按字数放在前后两句之间；请核对"
+ },
+ "narrate.cal_cues_unmatched": {
+  "en": "  Subtitle cues not in the narration ({n}): {items}",
+  "zh": "  口播稿里没有的字幕（{n} 条）：{items}"
+ },
+ "narrate.cue_item": {
+  "en": "#{no} \"{text}\"",
+  "zh": "第 {no} 条“{text}”"
+ },
+ "narrate.cal_shared": {
+  "en": "  Lines sharing a cue with another line: {ids}; the boundary inside the cue is placed by character count (to the nearest few tenths of a second)",
+  "zh": "  和别的句子共用一条字幕的：{ids}；字幕内部的分界按字数分，误差可能有零点几秒"
+ },
+ "narrate.cal_head_pauses": {
+  "en": "Timed from the recording {file} by its pauses (no subtitles): {n} lines need {need} boundaries; {pauses} pauses found; speech from {start} s to {end} s",
+  "zh": "按录音 {file} 的停顿定时（没给字幕）：{n} 句要 {need} 个分界；找到 {pauses} 处停顿；说话从 {start} 秒到 {end} 秒"
+ },
+ "narrate.cal_failed": {
+  "en": "Could not lay {n} lines over {pauses} pauses; give the subtitles with --subs",
+  "zh": "{n} 句排不进 {pauses} 处停顿；请用 --字幕 给出字幕"
+ },
+ "narrate.cal_too_few": {
+  "en": "  Fewer pauses ({pauses}) than boundaries ({need}): some lines run on into the next and are split by text length",
+  "zh": "  停顿（{pauses} 处）比分界（{need} 个）少：有的句子连着说，只能按字数切开"
+ },
+ "narrate.cal_unsure_line": {
+  "en": "  uncertain: {a} | {b} at {at} s: {why}",
+  "zh": "  没把握：{a} | {b} 在 {at} 秒：{why}"
+ },
+ "narrate.why_no_pause": {
+  "en": "no pause there; placed by text length",
+  "zh": "这里没有停顿，按字数放的"
+ },
+ "narrate.why_close": {
+  "en": "the pause at {alt} s fits almost as well",
+  "zh": "{alt} 秒处的停顿也差不多合适"
+ },
+ "narrate.why_short": {
+  "en": "the pause is very short",
+  "zh": "停顿很短"
+ },
+ "narrate.cal_sure": {
+  "en": "  {n} of {total} boundaries are clear",
+  "zh": "  {total} 个分界里 {n} 个清楚"
+ },
+ "narrate.cal_advice": {
+  "en": "; for exact timings give the recording's subtitles (--subs): most TTS tools can write them, or transcribe the recording",
+  "zh": "；要准就给录音的字幕（--字幕）：多数配音合成工具能导出，也可以先转写"
+ },
+ "narrate.cal_rate": {
+  "en": "This voice speaks {rate} {unit} a second (the sheet assumed {old}): speaking {say_real} s against {say_est} s estimated; the narration runs {real} s against {est} s estimated ({pct}%). To draft or re-time at this speed: --rate {rate}",
+  "zh": "这个声音每秒说 {rate} {unit}（口播稿原按 {old}）：说话 {say_real} 秒，估计是 {say_est} 秒；旁白全长 {real} 秒，估计是 {est} 秒（{pct}%）。按这个速度起稿或重估：--语速 {rate}"
+ },
+ "narrate.rate_save_hint": {
+  "en": "To use this rate again on this machine: add --save-rate NAME now, then --voice-name NAME (rate {rate})",
+  "zh": "想在这台机器上再用这个语速：这次加 --存语速 名字，以后用 --声音 名字（语速 {rate}）"
+ },
+ "narrate.rate_saved": {
+  "en": "Kept as \"{name}\": {rate} {unit} a second, in {path} (this machine only). Use it with --voice-name {name}",
+  "zh": "已存为“{name}”：每秒 {rate} {unit}，在 {path}（只在这台机器上）。以后用 --声音 {name}"
+ },
+ "narrate.local_broken": {
+  "en": "{path} is not valid JSON; fix it before keeping a rate there",
+  "zh": "{path} 不是合法的 JSON；先修好再存语速"
+ },
+ "narrate.header_recorded": {
+  "en": "Narration sheet: {id} {name}, target {target} s, {n} lines, timed from the recording {file}: {total} s in all",
+  "zh": "口播稿：{id} {name}，目标 {target} 秒，{n} 句，按录音 {file} 定时：共 {total} 秒"
+ },
+ "narrate.recording_kept": {
+  "en": "The timings from the recording {file} still hold (no text changed): --check and --plan use them",
+  "zh": "录音 {file} 定的时间还有效（文字没改）：--查 和 --出制作单 用的是它"
+ },
+ "narrate.recording_stale": {
+  "en": "Text changed since the sheet was timed from {file}: using estimates again; record again and re-run --recording",
+  "zh": "口播稿按 {file} 定时以后文字改过：现在又用估计时间；重录后再跑一次 --录音"
+ },
+ "narrate.plan_rhythm_reason": {
+  "en": "Voiceover film: shot lengths follow the narration's sentences",
+  "zh": "口播片：镜头长短跟着旁白的句子走"
+ },
+ "narrate.plan_next_fill": {
+  "en": "Fill \"footage\" and \"in_point\" for shots {nos} (or run narrate.py again with --footage-map / --footage), then roughcut.py with --voice and --subs",
+  "zh": "给第 {nos} 镜填上“素材”和“入点”（或者带 --素材表 / --素材 再跑一次 narrate.py），然后用 roughcut.py 加 --旁白 和 --字幕 粗剪"
+ },
+ "narrate.plan_next_cut": {
+  "en": "Every shot has footage: cut it with roughcut.py --voice and --subs --snap-to-subs",
+  "zh": "每镜都有素材了：用 roughcut.py 加 --旁白、--字幕、--对齐句子 粗剪"
+ },
+ "narrate.plan_written": {
+  "en": "Plan written to {plan}: {n} shots for {lines} lines, {seconds} s, timings {how}. Narration subtitles: {srt}",
+  "zh": "制作单已写到 {plan}：{lines} 句排成 {n} 个镜头，{seconds} 秒，时间{how}。旁白字幕：{srt}"
+ },
+ "narrate.timed_recording": {
+  "en": "from the recording",
+  "zh": "来自录音"
+ },
+ "narrate.timed_estimate": {
+  "en": "estimated from the text",
+  "zh": "是按字数估的"
+ },
+ "narrate.plan_estimate_warning": {
+  "en": "  The timings are estimates: a real voice can run 20-30% faster or slower, and then cuts miss the words. Record first and run --recording voice.wav, then --plan again.",
+  "zh": "  时间是估的：真实声音可能快或慢 20%–30%，切点就对不上话。先录音，跑 --录音 旁白.wav，再出一次制作单。"
+ },
+ "narrate.plan_filled": {
+  "en": "  Footage laid in for {n} of {total} shots",
+  "zh": "  {total} 个镜头里 {n} 个填上了素材"
+ },
+ "narrate.footage_unused": {
+  "en": "  Clips not named after a line or a shot, not used ({n}): {names}",
+  "zh": "  没按句子编号或镜号命名、没用上的素材（{n} 个）：{names}"
+ },
+ "narrate.plan_missing": {
+  "en": "  {n} shot(s) still without footage: {nos}. Fill \"footage\" and \"in_point\" by hand, or give --footage-map map.json ({{\"L3\": {{\"footage\": \"clip.mp4\", \"in_point\": 12.5}}}}) or --footage DIR",
+  "zh": "  还有 {n} 个镜头没有素材：第 {nos} 镜。手填“素材”和“入点”，或给 --素材表 map.json（{{\"L3\": {{\"素材\": \"clip.mp4\", \"入点\": 12.5}}}}）或 --素材 文件夹"
+ },
+ "narrate.plan_cut_hint": {
+  "en": "  Next: python3 roughcut.py {plan} --out {out} --voice {voice} --subs {srt} --snap-to-subs",
+  "zh": "  下一步：python3 roughcut.py {plan} --出 {out} --旁白 {voice} --字幕 {srt} --对齐句子"
+ },
+ "narrate.plan_short_footage": {
+  "en": "  Footage too short for shots {nos} from their in point: the last frame will be held",
+  "zh": "  第 {nos} 镜的素材从入点起不够长：粗剪时会定在最后一帧"
+ },
+ "narrate.map_unreadable": {
+  "en": "Cannot read the footage map {path}",
+  "zh": "读不到素材表 {path}"
+ },
+ "narrate.map_bad": {
+  "en": "The footage map {path} is not valid JSON (near line {line})",
+  "zh": "素材表 {path} 不是合法的 JSON（第 {line} 行附近）"
+ },
+ "narrate.footage_not_dir": {
+  "en": "{path} is not a folder",
+  "zh": "{path} 不是文件夹"
+ },
+ "teardown.narration_audio_summary": {
+  "en": "Narration from the sound alone (no subtitles): {phrases} phrases, {average} s each on average, {pauses} pause(s) longer than 0.5 s, speaking {ratio}% of the time. Phrases are stretches of speech between pauses of {min_pause} s or more, not sentences; the speaking rate needs the text (--subs).",
+  "zh": "只从声音量旁白（没给字幕）：{phrases} 段，平均每段 {average} 秒，超过 0.5 秒的停顿 {pauses} 处，说话时间占 {ratio}%。“段”是两次 {min_pause} 秒以上停顿之间的一段话，不是句子；语速要有文字才能量（--字幕）。"
+ },
+ "teardown.narration_audio_none": {
+  "en": "Narration: no speech could be told apart from the quiet in the sound; with music under the voice, pauses cannot be measured from the sound. Give the subtitles with --subs.",
+  "zh": "旁白：声音里分不出说话和安静；旁白下面垫着音乐时，量不出停顿。请用 --字幕 给出字幕。"
+ },
+ "teardown.narration_audio_music": {
+  "en": "  Few pauses for this length: if music or sound runs under the voice, the phrase count is too low. Give --subs for sentences.",
+  "zh": "  这么长的片子停顿太少：要是旁白下面有音乐或环境声，段数会偏少。要按句量就给 --字幕。"
+ },
+ "teardown.narration_audio_no_questions": {
+  "en": "  Without the text, where questions open and close cannot be asked; give --subs for that.",
+  "zh": "  没有文字，就问不了问题在哪里留下、在哪里回答；要问就给 --字幕。"
+ },
+ "teardown.narration_phrase_beat_line": {
+  "en": "  {name}: {phrases} phrases, {average} s each",
+  "zh": "  {name}：{phrases} 段，平均每段 {average} 秒"
+ },
+ "narrate.cal_snapped": {
+  "en": "  Moved to the nearest pause in the recording: the start of {ids}",
+  "zh": "  已挪到录音里最近的停顿：{ids} 的开头"
+ },
+ "narrate.ok_length_recorded": {
+  "en": "Recorded length within {pct}% of the target",
+  "zh": "录音总长和目标差不到 {pct}%"
  }
 }

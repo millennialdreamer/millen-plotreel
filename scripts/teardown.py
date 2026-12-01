@@ -8,10 +8,12 @@ The result can be laid straight onto your own idea: beats.py <skeleton> --second
   teardown.py reference.mp4 --out teardown.json --answer answer.json    merge the answer in
   Optional: --cuts-only (only the cut data)  --skeleton C2 (break it down by this skeleton)  --subs film.srt (add the dialogue; give it for films driven by dialogue)
   --narration (with --subs, for voiceover films): also measure the narration from the subtitles: sentences per beat, seconds per sentence,
-              speaking rate, pauses over 0.5 s; and ask where questions are opened and answered. Written under "narration"."""
+              speaking rate, pauses over 0.5 s; and ask where questions are opened and answered. Written under "narration".
+  --narration without --subs: measured from the sound alone: phrases (speech between pauses of 0.3 s or more; not sentences), seconds per
+              phrase, pauses over 0.5 s, share of time speaking. No speaking rate and no questions without the text; music under the voice hides pauses."""
 import argparse, json, pathlib, re, shlex, subprocess, sys
 from common import (load_library, duration, find_cuts, find_silences, ask_model, extract_json, read_answer, require_ffmpeg,
-                    to_en, dump_json, t, join, add_lang_arg, beat_names_other_lang, speech_language, speech_units)
+                    to_en, dump_json, t, join, add_lang_arg, beat_names_other_lang, speech_language, speech_units, speech_activity)
 def extract_frames(video, segments, length, folder, most=28):
     """Sample times: 0.5 s and 2.5 s at the start always (to see the hook); the middle of every shot; inside long shots, one more about every 4 seconds."""
     times = {0.5, min(2.5, length / 2)}
@@ -82,9 +84,27 @@ def measure_narration(spans):
             "rate": round(units / speaking, 2) if speaking else 0, "sentence_count": len(sentences),
             "average_sentence_seconds": round(sum(e - s for s, e, _ in sentences) / len(sentences), 2) if sentences else 0,
             "pauses": pauses, "sentences": [{"start": round(s, 2), "end": round(e, 2), "text": w} for s, e, w in sentences], "questions": []}
+PHRASE_PAUSE = 0.3      # without subtitles, a phrase is speech between pauses at least this long
+def measure_narration_audio(video):
+    """No subtitles: phrases from the sound alone (speech between pauses of PHRASE_PAUSE s or more), pauses over 0.5 s, the share of time
+    spent speaking. Phrases are not sentences, and without text there is no speaking rate. None if no speech can be told from quiet."""
+    act = speech_activity(video, min_pause=PHRASE_PAUSE)
+    if not act: return None
+    phrases = act["speech"]; speaking = sum(e - s for s, e in phrases)
+    return {"measured_from": "sound", "phrase_count": len(phrases), "average_phrase_seconds": round(speaking / len(phrases), 2) if phrases else 0,
+            "speaking_seconds": round(speaking, 2), "speaking_ratio": round(speaking / act["seconds"], 2) if act["seconds"] else 0,
+            "pauses": [[s, e] for s, e in act["pauses"] if e - s > 0.5], "phrases": [{"start": s, "end": e} for s, e in phrases]}
+def phrases_by_beat(result):
+    n = result.get("narration")
+    if not n or "phrases" not in n: return
+    for x in result.get("beats") or []:
+        mine = [y for y in n["phrases"] if x["start"] <= (y["start"] + y["end"]) / 2 < x["end"]]
+        x["phrase_count"] = len(mine); x["average_phrase_seconds"] = round(sum(y["end"] - y["start"] for y in mine) / len(mine), 2) if mine else 0
+        print(t("teardown.narration_phrase_beat_line", name=x["name"][:10], phrases=x["phrase_count"], average=x["average_phrase_seconds"]))
 def narration_by_beat(result, answer):
     """After the skeleton is merged: sentences per beat and seconds per sentence; the questions the model found."""
     n = result.get("narration")
+    if n and "phrases" in n: phrases_by_beat(result); return
     if not n: return
     n["questions"] = [q for q in (answer or {}).get("questions") or [] if isinstance(q, dict)]
     for x in result.get("beats") or []:
@@ -134,7 +154,6 @@ def main():
     p.add_argument("--narration", "--口播", dest="narration", action="store_true")
     add_lang_arg(p)
     a = p.parse_args()
-    if a.narration and not a.subs: sys.exit(t("teardown.narration_needs_subs"))
     require_ffmpeg()
     length = duration(a.video) or sys.exit(t("teardown.no_duration"))
     out = pathlib.Path(a.out); old = {}
@@ -146,9 +165,17 @@ def main():
     result = {"from": pathlib.Path(a.video).name, "seconds": round(length, 2), "cuts": cuts, "shot_count": len(segments), "average_shot_seconds": round(length / len(segments), 2), "first_cut": cuts[0] if cuts else None,
               "longest_uncut": round(max(b - x for x, b in segments), 2), "shot_lengths_all": [round(b - x, 2) for x, b in segments], "silences": find_silences(a.video)}
     print(t("teardown.summary", name=result["from"], seconds=length, shots=len(segments), average=result["average_shot_seconds"], first=result["first_cut"], longest=result["longest_uncut"]))
-    if a.narration:
+    if a.narration and a.subs:
         n = result["narration"] = measure_narration(read_subtitle_spans(a.subs))
         print(t("teardown.narration_summary", lang=n["language"], sentences=n["sentence_count"], average=n["average_sentence_seconds"], rate=n["rate"], unit=t("narrate.unit_" + n["unit"]), pauses=len(n["pauses"])))
+    elif a.narration:
+        n = measure_narration_audio(a.video)
+        if n is None: print(t("teardown.narration_audio_none"))
+        else:
+            result["narration"] = n
+            print(t("teardown.narration_audio_summary", phrases=n["phrase_count"], average=n["average_phrase_seconds"], pauses=len(n["pauses"]), ratio=round(n["speaking_ratio"] * 100), min_pause=PHRASE_PAUSE))
+            if n["phrase_count"] < length / 15: print(t("teardown.narration_audio_music"))
+            print(t("teardown.narration_audio_no_questions"))
     out.parent.mkdir(parents=True, exist_ok=True); library = load_library()
     if len(segments) <= length / 12: print(t("teardown.few_shots"))
     if a.answer:
@@ -158,7 +185,7 @@ def main():
         if a.skeleton and not any(s["id"] == a.skeleton and s["kind"] == "skeleton" for s in library): sys.exit(t("teardown.not_a_skeleton", sid=a.skeleton))
         skeletons = [s for s in library if s["kind"] == "skeleton" and (s["id"] == a.skeleton if a.skeleton else not s["id"].startswith("N"))]
         frames = extract_frames(a.video, segments, length, out.with_suffix(".frames")); prompt = make_prompt(frames, length, cuts, skeletons, a.skeleton, read_subtitles(a.subs) if a.subs else [])
-        if a.narration: prompt += t("teardown.narration_ask")
+        if a.narration and a.subs: prompt += t("teardown.narration_ask")
         answer = extract_json(ask_model(prompt, [f for *_, f in frames]), dict)
         if isinstance(answer, dict):
             merge(result, to_en(answer), library, segments, length)

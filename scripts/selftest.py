@@ -416,7 +416,7 @@ with tempfile.TemporaryDirectory() as tmp:
     r = run("fit.py", "--script", script, "--type", "voiceover", "--out", tmp / "fit", "--answer", fa)
     check("fit: a voiceover script names narrate.py as the next step", r.returncode == 0 and "narrate.py" in r.stdout, r.stdout[-300:] + r.stderr[-200:])
     r = run("fit.py", "--script", script, "--out", tmp / "fit2", "--answer", fa); check("fit: without --type voiceover the hint is not printed", r.returncode == 0 and "narrate.py" not in r.stdout)
-    r = run("teardown.py", "missing.mp4", "--out", tmp / "td.json", "--narration"); check("teardown --narration without --subs gets a plain message", r.returncode != 0 and "--subs" in r.stderr and "Traceback" not in r.stderr, r.stderr[-200:])
+    r = run("teardown.py", "missing.mp4", "--out", tmp / "td.json", "--narration"); check("teardown --narration on a missing video gets a plain message", r.returncode != 0 and "Traceback" not in r.stderr, r.stderr[-200:])
     from teardown import measure_narration, read_subtitle_spans
     srt = tmp / "vo.srt"
     srt.write_text("1\n00:00:00,500 --> 00:00:02,500\nThe Moon is leaving us.\n\n2\n00:00:02,600 --> 00:00:04,000\nEvery year it drifts\n\n3\n00:00:04,000 --> 00:00:05,500\nfour centimetres away.\n\n"
@@ -654,4 +654,114 @@ if HAS_FFMPEG:
         r = run("roughcut.py", zh_plan, "--out", tmp / "zh2.mp4"); check("cross-language: a Chinese-keyed plan with 叠化 / 黑场 / 声音先入 gets the same transitions", r.returncode == 0 and "1 dissolve(s)" in r.stdout and "1 J-cut" in r.stdout, r.stdout[-300:] + r.stderr[-200:])
         r = run("verify.py", tmp / "rough.mp4", pf, "--frames", tmp / "zh_frames", "--lang", "zh"); check("zh: verify --frames writes a Chinese question (题.txt)", r.returncode == 2 and (tmp / "zh_frames" / "题.txt").exists() and "每图" in (tmp / "zh_frames" / "题.txt").read_text(encoding="utf-8"), r.stdout[-200:])
 else: print("  skip  editing (no ffmpeg)")
+
+# ---------- narration timed from a recording, narration -> plan, teardown --narration without subtitles (synthetic voice: tone bursts) ----------
+def tone_voice(path, bursts, length, noise=0.003):
+    """A stand-in for a recorded voice: a 330 Hz tone during each (start, end) burst, faint pink noise everywhere."""
+    gate = "+".join(f"between(t,{s},{e})" for s, e in bursts)
+    subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi", "-t", str(length), "-i", f"aevalsrc='0.4*sin(2*PI*330*t)*({gate})':s=16000",
+                    "-f", "lavfi", "-t", str(length), "-i", f"anoisesrc=color=pink:seed=7:amplitude={noise}:r=16000",
+                    "-filter_complex", "[0:a][1:a]amix=inputs=2:duration=first:normalize=0", "-c:a", "pcm_s16le", str(path)], capture_output=True)
+# five lines, 0.4 s between lines, 0.15 s pauses at the commas inside line 2; (start, end) of each line's speech is the ground truth
+VOICE_LINES = [(0.5, 2.9), (3.3, 5.9), (6.3, 7.3), (7.7, 10.3), (10.7, 13.5)]; VOICE_LENGTH = 14.3
+VOICE_BURSTS = [(0.5, 2.9), (3.3, 4.3), (4.45, 4.95), (5.1, 5.9), (6.3, 7.3), (7.7, 10.3), (10.7, 13.5)]
+def voice_sheet(lang="en"):
+    texts = (["Every one of us looks up at night.", "The Moon is leaving, slowly, every year.", "Lasers measure it.", "It drifts four centimetres further away from us.",
+              "So go and see an eclipse while you still can."] if lang == "en" else
+             ["我们每个人夜里都会抬头看", "月亮在离开，很慢，每年都走", "激光量它", "它每年往外飘四厘米远一点点", "所以趁现在还能看去看一次日食"])
+    beats = ["And", "And", "But", "But", "Therefore"]; shows = ["The Moon over a dark field", "", "A laser leaves a dome", "A laser leaves a dome", "An eclipse map"]
+    lines = [{"id": f"L{k + 1}", "beat": beats[k], "text": texts[k], "opens": "What is the Moon taking with it?" if k == 0 else "", "answers": "L1" if k == 4 else "", "shows": shows[k], "pause_after": 0}
+             for k in range(5)]
+    return {"idea": "The Moon is leaving", "seconds": 14, "skeleton": "F7", "skeleton_name": "ABT", "language": lang, "rate": 2.5 if lang == "en" else 5.2, "lines": lines}
+def off(d, k): return max(abs(d["lines"][k]["start"] - VOICE_LINES[k][0]), abs(d["lines"][k]["end"] - VOICE_LINES[k][1]))
+if HAS_FFMPEG:
+    from common import read_srt_cues, probe_media, to_lang
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = pathlib.Path(tmp); voice = tmp / "voice.wav"; tone_voice(voice, VOICE_BURSTS, VOICE_LENGTH)
+        lf = tmp / "lines.json"; write_json(lf, voice_sheet())
+        r = run("narrate.py", lf, "--recording", voice); d = read_json(lf); worst = max(off(d, k) for k in range(5)) if all("start" in x for x in d.get("lines", [])) else 99
+        check(f"narrate --recording (pauses): five lines cut at the right pauses, the commas inside line 2 skipped (worst boundary {worst:.2f} s < 0.15)",
+              r.returncode == 0 and worst < 0.15 and "4 of 4 boundaries are clear" in r.stdout and d["recording"]["timed_by"] == "pauses", r.stdout[-500:] + r.stderr[-300:])
+        units = sum(len(x["text"].split()) for x in voice_sheet()["lines"]); want = units / sum(e - s for s, e in VOICE_LINES)
+        check(f"narrate --recording: the measured rate ({d.get('recording', {}).get('rate')}) is the words over the speaking time ({want:.2f}), and the --rate to use is printed",
+              abs(d.get("recording", {}).get("rate", 0) - want) < 0.05 * want and "--rate " in r.stdout and "spoken_seconds" in d["lines"][0], r.stdout[-300:])
+        check("narrate --recording: the check is printed on the recorded timings", "timed from the recording voice.wav" in r.stdout and "Recorded length within 10%" in r.stdout and "All passed" in r.stdout, r.stdout[-400:])
+        r = run("narrate.py", lf, "--check"); check("narrate --check after --recording uses the recorded timings", r.returncode == 0 and "L5 10.7–13.5 s" in r.stdout, r.stdout[-400:])
+        stale = read_json(lf); stale["lines"][2]["text"] = "Lasers measure it every night."; write_json(tmp / "stale.json", stale)
+        r = run("narrate.py", tmp / "stale.json", "--check"); check("narrate --check: text changed after the recording -> says so and goes back to estimates", "Text changed since" in r.stdout and "L5 10.7–13.5 s" not in r.stdout, r.stdout[-300:])
+        # a recording with too few pauses for the lines: placed by text length and flagged
+        run_on = tmp / "run_on.wav"; tone_voice(run_on, [(0.5, 2.9), (3.3, 7.3), (7.7, 10.3), (10.7, 13.5)], VOICE_LENGTH)
+        g = tmp / "run_on.json"; write_json(g, voice_sheet()); r = run("narrate.py", g, "--recording", run_on)
+        check("narrate --recording: lines run together with no pause between them are split by text length and listed as uncertain",
+              "Fewer pauses (3) than boundaries (4)" in r.stdout and "uncertain: L2 | L3" in r.stdout and "no pause there" in r.stdout, r.stdout[-400:])
+        # subtitles: line 2 split over two cues, lines 3 and 4 in one cue, one cue not in the narration
+        srt = tmp / "voice.srt"
+        srt.write_text("1\n00:00:00,500 --> 00:00:02,900\nEvery one of us looks up at night.\n\n2\n00:00:03,300 --> 00:00:04,300\nThe Moon is leaving,\n\n3\n00:00:04,450 --> 00:00:05,900\nslowly, every year.\n\n"
+                       "4\n00:00:06,300 --> 00:00:10,300\nLasers measure it. It drifts four centimetres further away from us.\n\n5\n00:00:10,700 --> 00:00:13,500\nSo go and see an eclipse while you still can.\n\n"
+                       "6\n00:00:13,600 --> 00:00:14,200\nThanks for watching\n", encoding="utf-8")
+        s = tmp / "subs.json"; write_json(s, voice_sheet()); r = run("narrate.py", s, "--recording", voice, "--subs", srt); d = read_json(s)
+        worst = max(off(d, k) for k in range(5)) if all("start" in x for x in d.get("lines", [])) else 99
+        check(f"narrate --recording --subs: split and merged cues matched by text, the boundary inside a cue moved to the pause (worst {worst:.2f} s), the extra cue listed",
+              r.returncode == 0 and worst < 0.15 and "Thanks for watching" in r.stdout and "L3, L4" in r.stdout and d["recording"]["timed_by"] == "subtitles", r.stdout[-500:] + r.stderr[-200:])
+        # keeping a rate and using it again
+        env = dict(CLEAN_ENV, PLOTREEL_LOCAL_FILE=str(tmp / "local.json"))
+        r = subprocess.run([sys.executable, "narrate.py", str(lf), "--recording", str(voice), "--save-rate", "tone"], capture_output=True, text=True, cwd=HERE, env=env)
+        kept = read_json(tmp / "local.json").get("speech_rates", {}).get("tone", {})
+        re_t = tmp / "retime.json"; write_json(re_t, voice_sheet())
+        r2 = subprocess.run([sys.executable, "narrate.py", str(re_t), "--voice-name", "tone"], capture_output=True, text=True, cwd=HERE, env=env)
+        r3 = subprocess.run([sys.executable, "narrate.py", str(re_t), "--voice-name", "nobody"], capture_output=True, text=True, cwd=HERE, env=env)
+        check("narrate --save-rate keeps the rate in the local file; --voice-name re-times at it; an unknown name gets a plain message",
+              r.returncode == 0 and kept.get("language") == "en" and kept.get("rate") == read_json(lf)["recording"]["rate"] and read_json(re_t).get("rate") == kept.get("rate")
+              and r3.returncode != 0 and "tone" in r3.stderr and "Traceback" not in r3.stderr, r.stdout[-200:] + r2.stderr[-200:] + r3.stderr[-200:])
+        # narration -> plan, SRT, rough cut, timeline
+        clips = tmp / "clips"; clips.mkdir()
+        for name, src in (("01.mp4", "testsrc2"), ("L3.mp4", "smptebars"), ("shot3.mp4", "mandelbrot"), ("notes.mp4", "testsrc")):
+            subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi", "-t", "8", "-i", f"{src}=s=320x240:r=24", "-f", "lavfi", "-t", "8", "-i", "sine=frequency=550",
+                            "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", str(clips / name)], capture_output=True)
+        plan = tmp / "plan.json"; r = run("narrate.py", lf, "--plan", plan, "--footage", clips); pl = read_json(plan); shots = pl.get("shots") or []
+        check("narrate --plan: one shot per run of lines showing the same thing in a beat, cut where its first line starts, timed from the recording",
+              r.returncode == 0 and [x["line_ids"] for x in shots] == [["L1", "L2"], ["L3", "L4"], ["L5"]] and abs(shots[1]["start"] - 6.3) < 0.15 and abs(shots[2]["start"] - 10.7) < 0.15
+              and shots[0]["start"] == 0 and abs(shots[-1]["end"] - VOICE_LENGTH) < 0.05 and pl["timed_by"] == "recording" and [x["cut_in"] for x in shots] == ["opening", "hard-cut", "hard-cut"], r.stdout[-400:] + r.stderr[-300:])
+        check("narrate --plan --footage: clips named after a shot number or a line id are laid in, others listed as unused",
+              all(x["footage"] and x["in_point"] == 0 for x in shots) and "notes.mp4" in r.stdout and "roughcut.py" in r.stdout, r.stdout[-400:])
+        cues = read_srt_cues(plan.with_suffix(".srt")) if plan.with_suffix(".srt").exists() else []
+        check("narrate --plan writes the narration as an SRT, one cue per line at the recorded times", len(cues) == 5 and abs(cues[2][0] - 6.3) < 0.15 and cues[4][2].startswith("So go and see"), str(cues)[:300])
+        r = run("roughcut.py", plan, "--out", tmp / "rough.mp4", "--voice", voice, "--subs", plan.with_suffix(".srt"), "--snap-to-subs")
+        check("roughcut accepts the narration plan with --voice --subs --snap-to-subs", r.returncode == 0 and (tmp / "rough.mp4").exists() and abs(probe_media(tmp / "rough.mp4")["seconds"] - VOICE_LENGTH) < 0.2, r.stdout[-300:] + r.stderr[-300:])
+        r = run("export.py", plan, "--out", tmp / "tl"); check("export accepts the narration plan", r.returncode == 0 and (tmp / "tl.fcpxml").exists() and (tmp / "tl.edl").exists(), r.stdout[-300:] + r.stderr[-300:])
+        r = run("verify.py", tmp / "rough.mp4", plan); check("verify reads the narration plan (its beats, from the shots)", "Therefore" in r.stdout and "Traceback" not in r.stderr, r.stdout[-300:] + r.stderr[-300:])
+        bare = tmp / "bare.json"; r = run("narrate.py", lf, "--plan", bare); r2 = run("roughcut.py", bare, "--out", tmp / "x.mp4")
+        check("narrate --plan without footage: says which shots need it; roughcut then names them plainly",
+              r.returncode == 0 and "3 shot(s) still without footage" in r.stdout and r2.returncode != 0 and "Traceback" not in r2.stderr, r.stdout[-300:] + r2.stderr[-200:])
+        fmap = tmp / "map.json"; write_json(fmap, {"L3": {"footage": "clips/L3.mp4", "in_point": 1.5}, "an eclipse map": "clips/shot3.mp4"})
+        r = run("narrate.py", lf, "--plan", tmp / "mapped.json", "--footage-map", fmap); ms = read_json(tmp / "mapped.json").get("shots") or []
+        check("narrate --plan --footage-map: by line id (with an in point) or by \"shows\" text; relative paths from the map's folder",
+              r.returncode == 0 and not ms[0]["footage"] and ms[1]["in_point"] == 1.5 and ms[1]["footage"].endswith("L3.mp4") and ms[2]["footage"].endswith("shot3.mp4") and "1 shot(s) still without footage" in r.stdout, r.stdout[-300:])
+        est = tmp / "est.json"; write_json(est, voice_sheet()); r = run("narrate.py", est, "--plan", tmp / "est_plan.json")
+        check("narrate --plan on a sheet never recorded: estimated timings, with a warning", r.returncode == 0 and "timings are estimates" in r.stdout and read_json(tmp / "est_plan.json").get("timed_by") == "estimate", r.stdout[-300:])
+        r = run("narrate.py", lf, "--footage", clips); check("narrate --footage without --plan gets a plain message", r.returncode != 0 and "--plan" in r.stderr and "Traceback" not in r.stderr, r.stderr[-200:])
+        # teardown --narration without subtitles
+        vid = tmp / "vo.mp4"
+        subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi", "-t", str(VOICE_LENGTH), "-i", "testsrc2=s=320x240:r=24", "-i", str(voice), "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", str(vid)], capture_output=True)
+        r = run("teardown.py", vid, "--out", tmp / "td.json", "--narration", "--cuts-only"); n = read_json(tmp / "td.json").get("narration") or {}
+        check("teardown --narration without --subs: phrases from the sound (the 0.15 s comma pauses do not split one), pauses over 0.5 s, share of time speaking; says phrases are not sentences",
+              r.returncode == 0 and n.get("phrase_count") == 5 and n.get("pauses") == [] and 0.7 < n.get("speaking_ratio", 0) < 0.85 and "not sentences" in r.stdout and "needs the text" in r.stdout, r.stdout[-400:] + r.stderr[-200:])
+        # Chinese mode
+        zf = tmp / "zh_lines.json"; zs = voice_sheet("zh"); write_json(zf, to_lang(zs, "zh"))
+        r = run("narrate.py", zf, "--录音", voice, "--lang", "zh"); z = read_json(zf); zl = z.get("口播句") or []
+        check("zh: narrate --录音 prints in Chinese, writes 起 / 止 / 实说秒 and 录音, cuts at the right pauses",
+              r.returncode == 0 and "按录音 voice.wav 的停顿定时" in r.stdout and "每秒说" in r.stdout and all("实说秒" in x for x in zl) and "录音" in z
+              and max(abs(x["起"] - VOICE_LINES[k][0]) for k, x in enumerate(zl)) < 0.15, r.stdout[-400:] + r.stderr[-200:])
+        zp = tmp / "zh_plan.json"; r = run("narrate.py", zf, "--出制作单", zp, "--素材", clips, "--lang", "zh"); zpl = read_json(zp)
+        check("zh: narrate --出制作单 writes a Chinese-keyed plan and a subtitle file", r.returncode == 0 and "镜头" in zpl and "制作单已写到" in r.stdout and zp.with_suffix(".srt").exists(), r.stdout[-300:] + r.stderr[-200:])
+        r = run("roughcut.py", zp, "--out", tmp / "zh_rough.mp4", "--旁白", voice, "--字幕", zp.with_suffix(".srt"), "--对齐句子", "--lang", "zh")
+        check("zh: roughcut accepts the Chinese narration plan", r.returncode == 0 and "粗剪" in r.stdout, r.stdout[-300:] + r.stderr[-300:])
+        r = run("export.py", zp, "--out", tmp / "zh_tl", "--lang", "zh"); check("zh: export accepts the Chinese narration plan", r.returncode == 0 and (tmp / "zh_tl.edl").exists(), r.stdout[-200:] + r.stderr[-200:])
+        zsrt = tmp / "zh.srt"; zsrt.write_bytes("1\n00:00:00,500 --> 00:00:02,900\n我们每个人夜里都会抬头看\n\n2\n00:00:03,300 --> 00:00:05,900\n月亮在离开 很慢 每年都走\n\n3\n00:00:06,300 --> 00:00:10,300\n激光量它 它每年往外飘四厘米远一点点\n\n4\n00:00:10,700 --> 00:00:13,500\n所以趁现在还能看去看一次日食\n".encode("gbk"))
+        zf2 = tmp / "zh_subs.json"; write_json(zf2, to_lang(zs, "zh")); r = run("narrate.py", zf2, "--录音", voice, "--字幕", zsrt, "--lang", "zh"); zl = read_json(zf2).get("口播句") or []
+        check("zh: --字幕 with GBK subtitles without punctuation, two lines in one cue",
+              r.returncode == 0 and "按录音 voice.wav 的字幕" in r.stdout and max(abs(x["起"] - VOICE_LINES[k][0]) for k, x in enumerate(zl)) < 0.15, r.stdout[-400:] + r.stderr[-200:])
+        r = run("teardown.py", vid, "--out", tmp / "zh_td.json", "--口播", "--只切", "--lang", "zh")
+        check("zh: teardown --口播 without subtitles reports phrases in Chinese", r.returncode == 0 and "5 段" in r.stdout and "不是句子" in r.stdout, r.stdout[-300:] + r.stderr[-200:])
+else: print("  skip  narration timed from a recording (no ffmpeg)")
 print(f"\n{'All passed' if not failures else f'{len(failures)} failed'}"); sys.exit(1 if failures else 0)

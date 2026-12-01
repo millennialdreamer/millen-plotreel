@@ -1,0 +1,263 @@
+{
+ "idea": "The Moon drifts 3.8 cm a year away from Earth; one day it will be too small for total solar eclipses, so go and see the 2027 one.",
+ "seconds": 57.52,
+ "target_seconds": 60,
+ "skeleton": "F7",
+ "skeleton_name": "And–But–Therefore (ABT)",
+ "types": [
+  "voiceover"
+ ],
+ "feeling": "Wonder at a slow, measurable change, then a small push to go and see something before it is gone",
+ "opening_question": "The Moon is leaving us: what do we lose as it goes?",
+ "ending_answer": "Total solar eclipses; the longest one until 2114 happens on 2 August 2027 near Luxor, so go and see it while the Moon is still close enough",
+ "language": "en",
+ "timed_by": "recording",
+ "rhythm_trend": "free",
+ "rhythm_reason": "Voiceover film: shot lengths follow the narration's sentences",
+ "voice": "voice.wav",
+ "subs": "plan.srt",
+ "sound": [],
+ "shots": [
+  {
+   "shot_no": 1,
+   "beat": "And",
+   "start": 0.0,
+   "end": 2.79,
+   "cut_in": "opening",
+   "picture": "The Moon in a black sky; a thin line joins it to Earth",
+   "line_ids": [
+    "L1"
+   ],
+   "narration": "The Moon is leaving. It's taking something.",
+   "footage": "",
+   "in_point": null,
+   "out_point": null
+  },
+  {
+   "shot_no": 2,
+   "beat": "And",
+   "start": 2.79,
+   "end": 6.74,
+   "cut_in": "hard-cut",
+   "picture": "The line stretches; a counter reads +3.8 cm per year",
+   "line_ids": [
+    "L2"
+   ],
+   "narration": "Every year it drifts about 3.8 centimetres further away.",
+   "footage": "",
+   "in_point": null,
+   "out_point": null
+  },
+  {
+   "shot_no": 3,
+   "beat": "And",
+   "start": 6.74,
+   "end": 11.42,
+   "cut_in": "hard-cut",
+   "picture": "A small mirror panel on grey lunar dust",
+   "line_ids": [
+    "L3"
+   ],
+   "narration": "In 1969, Apollo 11 left a small mirror on the Moon.",
+   "footage": "",
+   "in_point": null,
+   "out_point": null
+  },
+  {
+   "shot_no": 4,
+   "beat": "And",
+   "start": 11.42,
+   "end": 15.3,
+   "cut_in": "hard-cut",
+   "picture": "A laser beam leaves an observatory dome, hits the panel and flashes back",
+   "line_ids": [
+    "L4"
+   ],
+   "narration": "Observatories fire lasers at it and time the light's round trip.",
+   "footage": "",
+   "in_point": null,
+   "out_point": null
+  },
+  {
+   "shot_no": 5,
+   "beat": "And",
+   "start": 15.3,
+   "end": 19.21,
+   "cut_in": "hard-cut",
+   "picture": "A tape measure unrolls past two metres beside the Earth-Moon line",
+   "line_ids": [
+    "L5"
+   ],
+   "narration": "Since then, the Moon has moved more than two metres further out.",
+   "footage": "",
+   "in_point": null,
+   "out_point": null
+  },
+  {
+   "shot_no": 6,
+   "beat": "But",
+   "start": 19.21,
+   "end": 22.34,
+   "cut_in": "hard-cut",
+   "picture": "Earth's ocean bulge leads the Moon and pulls it ahead; the orbit widens",
+   "line_ids": [
+    "L6"
+   ],
+   "narration": "Earth's tides pull ahead of the Moon and drag it outward.",
+   "footage": "",
+   "in_point": null,
+   "out_point": null
+  },
+  {
+   "shot_no": 7,
+   "beat": "But",
+   "start": 22.34,
+   "end": 24.76,
+   "cut_in": "hard-cut",
+   "picture": "The Moon's disc in the sky shrinks a little",
+   "line_ids": [
+    "L7"
+   ],
+   "narration": "And a Moon that drifts away looks smaller.",
+   "footage": "",
+   "in_point": null,
+   "out_point": null
+  },
+  {
+   "shot_no": 8,
+   "beat": "But",
+   "start": 24.76,
+   "end": 27.83,
+   "cut_in": "hard-cut",
+   "picture": "The Moon's disc slides over the Sun's disc and covers it exactly",
+   "line_ids": [
+    "L8"
+   ],
+   "narration": "Right now it is just big enough to cover the Sun.",
+   "footage": "",
+   "in_point": null,
+   "out_point": null
+  },
+  {
+   "shot_no": 9,
+   "beat": "But",
+   "start": 27.83,
+   "end": 31.2,
+   "cut_in": "hard-cut",
+   "picture": "Totality: the corona around a black disc",
+   "line_ids": [
+    "L9"
+   ],
+   "narration": "That lucky fit is why we get total solar eclipses.",
+   "footage": "",
+   "in_point": null,
+   "out_point": null
+  },
+  {
+   "shot_no": 10,
+   "beat": "But",
+   "start": 31.2,
+   "end": 35.26,
+   "cut_in": "hard-cut",
+   "picture": "A timeline runs forward; the Moon's disc no longer covers the Sun",
+   "line_ids": [
+    "L10"
+   ],
+   "narration": "In about 620 million years, it will be too small.",
+   "footage": "",
+   "in_point": null,
+   "out_point": null
+  },
+  {
+   "shot_no": 11,
+   "beat": "Therefore",
+   "start": 35.26,
+   "end": 39.11,
+   "cut_in": "hard-cut",
+   "picture": "A bright ring of sunlight around a dark disc",
+   "line_ids": [
+    "L11"
+   ],
+   "narration": "Eclipses will leave a ring of sunlight, never full darkness.",
+   "footage": "",
+   "in_point": null,
+   "out_point": null
+  },
+  {
+   "shot_no": 12,
+   "beat": "Therefore",
+   "start": 39.11,
+   "end": 41.08,
+   "cut_in": "hard-cut",
+   "picture": "An empty desert horizon under a ring-eclipsed Sun",
+   "line_ids": [
+    "L12"
+   ],
+   "narration": "You won't be here to see that.",
+   "footage": "",
+   "in_point": null,
+   "out_point": null
+  },
+  {
+   "shot_no": 13,
+   "beat": "Therefore",
+   "start": 41.08,
+   "end": 45.1,
+   "cut_in": "hard-cut",
+   "picture": "A map of the eclipse path across Spain, North Africa and Egypt",
+   "line_ids": [
+    "L13"
+   ],
+   "narration": "But you can be in Egypt on 2 August 2027.",
+   "footage": "",
+   "in_point": null,
+   "out_point": null
+  },
+  {
+   "shot_no": 14,
+   "beat": "Therefore",
+   "start": 45.1,
+   "end": 49.55,
+   "cut_in": "hard-cut",
+   "picture": "A timer counts 6:22 over Luxor as the sky goes dark",
+   "line_ids": [
+    "L14"
+   ],
+   "narration": "Near Luxor, day turns to night for six minutes 22 seconds.",
+   "footage": "",
+   "in_point": null,
+   "out_point": null
+  },
+  {
+   "shot_no": 15,
+   "beat": "Therefore",
+   "start": 49.55,
+   "end": 54.0,
+   "cut_in": "hard-cut",
+   "picture": "A calendar strip runs on to 2114",
+   "line_ids": [
+    "L15"
+   ],
+   "narration": "No eclipse will last that long again until 2114.",
+   "footage": "",
+   "in_point": null,
+   "out_point": null
+  },
+  {
+   "shot_no": 16,
+   "beat": "Therefore",
+   "start": 54.0,
+   "end": 57.52,
+   "cut_in": "hard-cut",
+   "picture": "The Moon alone in a black sky, as at the start",
+   "line_ids": [
+    "L16"
+   ],
+   "narration": "The Moon takes ages to leave. That darkness takes six minutes.",
+   "footage": "",
+   "in_point": null,
+   "out_point": null
+  }
+ ],
+ "next_step": "Fill \"footage\" and \"in_point\" for shots 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, … (or run narrate.py again with --footage-map / --footage), then roughcut.py with --voice and --subs"
+}
