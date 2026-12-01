@@ -264,3 +264,25 @@ def trend_ok(avgs, trend):
     ok = {"shortening": x[-1] < x[0], "lengthening": x[-1] > x[0], "long-then-short": x[0] > x[-1], "short-then-long": x[0] < x[-1],
           "shortest-in-middle": len(x) >= 3 and min(x[1:-1]) <= min(x[0], x[-1]), "even": max(x) / min(x) <= 2}.get(trend, True)
     return ok, t("common.trend_explain", trend=label("rhythm_trend", trend), lengths=join((f"{v:.1f}" for v in x)))
+
+# ---- narration: how fast one narrator speaks, and how long a sentence takes to say (data/narration.json) ----
+_HAN = "㐀-鿿豈-﫿"; _KANA = "぀-ヿ"
+def narration_data():
+    """Speech rates per language and the words that announce slides: data/narration.json."""
+    return json.loads((ROOT / "data" / "narration.json").read_text(encoding="utf-8"))
+
+def speech_language(text):
+    """The language narration text is spoken in: "ja" if it has kana, "zh" if it has Han characters, otherwise "en"."""
+    text = str(text or "")
+    if re.search(f"[{_KANA}]", text): return "ja"
+    if re.search(f"[{_HAN}]", text): return "zh"
+    return "en"
+
+def speech_units(text, language):
+    """How much there is to say. English: words (a number counts one word per two digits). Chinese and Japanese: every Han
+    character and kana is one unit, a Latin word is one unit, a number is one unit per digit."""
+    text = str(text or "")
+    words = len(re.findall(r"[A-Za-z]+(?:['’][A-Za-z]+)*", text))
+    digit_runs = [re.sub(r"[^0-9０-９]", "", m) for m in re.findall(r"[0-9０-９][0-9０-９.,]*", text)]
+    if language == "en": return words + sum((len(d) + 1) // 2 for d in digit_runs if d)
+    return len(re.findall(f"[{_HAN}{_KANA}]", text)) + words + sum(len(d) for d in digit_runs)

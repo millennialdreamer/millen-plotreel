@@ -22,6 +22,7 @@ If the skill folder has a `local/` folder with a notes file in it, read that fir
 | Which structure fits what I have? | `fit.py` | an idea, a script, or a folder of footage | the two or three closest skeletons, with the content already laid into each beat; for footage, also a plan with in and out points |
 | Does the beat sheet follow the rules? | `check.py` | a beat sheet | timing, missing beats, invisible writing, "and then" joins, setups that never pay off |
 | Does it read the way I meant? | `blindread.py` | a beat sheet that passes the check | what a reader without context got, compared item by item with the intent |
+| What does the narrator say, sentence by sentence? (voiceover) | `narrate.py` | a beat sheet that passes the check | a narration sheet: every line timed at speaking speed, what it leaves open, what it answers, what is on screen; `--check` tests length, the first line, owed questions, breath |
 | How to shoot it, cut it, make it with AI? | `plan.py` | a beat sheet that passes the check | a plan: shot list, cuts and rhythm, sound and music, AI clips and how they join |
 | What does the footage look like cut? | `roughcut.py` | a plan with footage in points | a hard-cut rough cut |
 | Does the cut match the plan? | `verify.py` | a cut or rough cut, and its plan | real cuts and silences; missed cuts, exposed seams, sound dropouts |
@@ -83,6 +84,24 @@ Fixed values are English codes (Chinese words are accepted too):
    - If you cannot start sub-agents: give the user the printed question to answer in a new conversation or another model, or configure an outside model (see README). If neither works, skip this step and say "no blind read" when you deliver. Do not answer it yourself.
 
 6. **Let the user choose.** For each version say four things: the most gripping beat, the beat most likely to collapse, why this skeleton suits this idea, and whether it departs from the idea. Recommend one, with the reason; versions can be mixed, saying what was borrowed.
+
+## Voiceover films: the narration sheet
+
+For a film carried by one narrator (an explainer, a news piece, a 30–90 s code-animation video), the unit is the spoken sentence, not the shot. After the beat sheet passes the check:
+
+```
+python3 narrate.py /somewhere/version_A.json --out /somewhere/lines.json     # --speech en|zh|ja (guessed from the text), --rate to change the speed
+python3 narrate.py /somewhere/lines.json                                    # after writing the text: re-time every line
+python3 narrate.py /somewhere/lines.json --check
+python3 blindread.py /somewhere/lines.json --question                       # the blind read, on the narration alone; then --answer / --judge as above
+```
+
+- The draft has about one line per 4 seconds of each beat, sized at the default speech rate: English 2.5 words a second, Chinese 5.2 and Japanese 4.8 characters a second (sources in `data/narration.json`). A beat that already carries its part of a script in `narration` gets those sentences, kept as written.
+- For every line write `text`, `opens` (the question it leaves the viewer with), `answers` (the id of the earlier line whose question it answers), `shows` (what is on screen, in plain words), and `pause_after` if needed. A first line that states a surprising fact instead of asking gets `"states_fact": true`.
+- `--check` fails: an empty line; a total more than 10% off the length; a first line over 3 s, or one that neither opens a question nor states a fact; a stretch over 8 s with no question open; an opening question never answered; a line over 6 s (one breath). It notes: questions never answered, stretches with nothing new on screen, words that announce slides ("in this video", "let's take a look"). Each limit has a flag; a written `reason` on the line, or under `reasons` (`length`, `first_line`, `opening_answered`), passes a failure on purpose.
+- Limits: seconds are estimates from the word count, not a recording; read it aloud. The check cannot tell whether a question is interesting or a fact is true: source the facts, and do the blind read.
+- A reference voiceover film: `teardown.py film.mp4 --out t.json --subs film.srt --narration` also measures sentences per beat, seconds per sentence, speaking rate and pauses over 0.5 s, and asks where questions open and close.
+- `plan.py` still works on the beat sheet if you also want a shot list; `shows` in the narration sheet is the plainer alternative.
 
 ## After choosing: the plan
 

@@ -6,10 +6,12 @@ The result can be laid straight onto your own idea: beats.py <skeleton> --second
       with a model command configured: the model looks at the frames and answers, all in one step
       without one (the default): hand the frames and the question to an agent that can see images, save its answer as answer.json, then run the next line
   teardown.py reference.mp4 --out teardown.json --answer answer.json    merge the answer in
-  Optional: --cuts-only (only the cut data)  --skeleton C2 (break it down by this skeleton)  --subs film.srt (add the dialogue; give it for films driven by dialogue)"""
+  Optional: --cuts-only (only the cut data)  --skeleton C2 (break it down by this skeleton)  --subs film.srt (add the dialogue; give it for films driven by dialogue)
+  --narration (with --subs, for voiceover films): also measure the narration from the subtitles: sentences per beat, seconds per sentence,
+              speaking rate, pauses over 0.5 s; and ask where questions are opened and answered. Written under "narration"."""
 import argparse, json, pathlib, re, shlex, subprocess, sys
 from common import (load_library, duration, find_cuts, find_silences, ask_model, extract_json, read_answer, require_ffmpeg,
-                    to_en, dump_json, t, join, add_lang_arg, beat_names_other_lang)
+                    to_en, dump_json, t, join, add_lang_arg, beat_names_other_lang, speech_language, speech_units)
 def extract_frames(video, segments, length, folder, most=28):
     """Sample times: 0.5 s and 2.5 s at the start always (to see the hook); the middle of every shot; inside long shots, one more about every 4 seconds."""
     times = {0.5, min(2.5, length / 2)}
@@ -43,6 +45,55 @@ def read_subtitles(path):
             if words: out.append((int(m[1]) * 3600 + int(m[2]) * 60 + int(m[3]), words))
     if not out: print(t("teardown.subs_empty", path=path), file=sys.stderr)
     return out
+# ---- narration rhythm from subtitles (--narration) ----
+def read_subtitle_spans(path):
+    """Subtitles as [(start, end, text)] in seconds, with fractions (read_subtitles keeps whole start seconds only)."""
+    try: raw = pathlib.Path(path).read_bytes()
+    except OSError: sys.exit(t("teardown.cannot_read_subs", path=path))
+    encodings = ["utf-16"] if raw[:2] in (b"\xff\xfe", b"\xfe\xff") else ["utf-8-sig", "gb18030"]
+    for enc in encodings:
+        try: text = raw.decode(enc); break
+        except UnicodeDecodeError: continue
+    else: text = raw.decode("utf-8", errors="replace")
+    out = []
+    for block in re.split(r"\n\s*\n", text.replace("\r\n", "\n")):
+        rows = block.split("\n")
+        for i, row in enumerate(rows):
+            m = re.search(r"(\d+):(\d+):(\d+)[,.](\d+)\s*-->\s*(\d+):(\d+):(\d+)[,.](\d+)", row)
+            if not m: continue
+            def sec(h, mi, se, frac): return int(h) * 3600 + int(mi) * 60 + int(se) + int(frac) / 10 ** len(frac)
+            words = " ".join(l.strip() for l in rows[i + 1:] if l.strip())
+            if words: out.append((round(sec(*m.groups()[:4]), 3), round(sec(*m.groups()[4:]), 3), words))
+            break
+    return sorted(out)
+STOPS = r"[.!?\u3002\uff01\uff1f\u2026]['\"\u201d\u300d)]*\s*$"
+def measure_narration(spans):
+    """Sentences (subtitle cues joined until a full stop or a pause over 0.5 s; each cue is one if the text has no full stops), speaking rate, pauses."""
+    text = " ".join(w for *_, w in spans); lang = speech_language(text); stops = any(re.search(STOPS, w) for *_, w in spans)
+    glue = "" if lang in ("zh", "ja") else " "; sentences, cur = [], None
+    for s, e, w in spans:
+        if cur and (s - cur[1] > 0.5 or not stops): sentences.append(cur); cur = None
+        cur = [s, e, w] if cur is None else [cur[0], e, cur[2] + glue + w]
+        if stops and re.search(STOPS, w): sentences.append(cur); cur = None
+    if cur: sentences.append(cur)
+    speaking = sum(e - s for s, e, _ in spans); units = sum(speech_units(w, lang) for *_, w in spans)
+    pauses = [[round(a[1], 2), round(b[0], 2)] for a, b in zip(spans, spans[1:]) if b[0] - a[1] > 0.5]
+    return {"language": lang, "units": units, "unit": {"en": "words"}.get(lang, "characters"), "speaking_seconds": round(speaking, 2),
+            "rate": round(units / speaking, 2) if speaking else 0, "sentence_count": len(sentences),
+            "average_sentence_seconds": round(sum(e - s for s, e, _ in sentences) / len(sentences), 2) if sentences else 0,
+            "pauses": pauses, "sentences": [{"start": round(s, 2), "end": round(e, 2), "text": w} for s, e, w in sentences], "questions": []}
+def narration_by_beat(result, answer):
+    """After the skeleton is merged: sentences per beat and seconds per sentence; the questions the model found."""
+    n = result.get("narration")
+    if not n: return
+    n["questions"] = [q for q in (answer or {}).get("questions") or [] if isinstance(q, dict)]
+    for x in result.get("beats") or []:
+        mine = [y for y in n["sentences"] if x["start"] <= (y["start"] + y["end"]) / 2 < x["end"]]
+        x["sentence_count"] = len(mine); x["average_sentence_seconds"] = round(sum(y["end"] - y["start"] for y in mine) / len(mine), 2) if mine else 0
+        print(t("teardown.narration_beat_line", name=x["name"][:10], sentences=x["sentence_count"], average=x["average_sentence_seconds"]))
+    for q in n["questions"]:
+        print(t("teardown.narration_question_line", opened=q.get("opened_at", "?"), question=q.get("question", ""),
+                answered=t("teardown.narration_never") if q.get("answered_at") is None else q.get("answered_at")))
 def make_prompt(frames, length, cuts, skeletons, chosen, lines):
     catalog = "\n".join(t("teardown.catalog_line", id=s["id"], name=s["name"], summary=s["summary"], beats=" → ".join(b["name"] for b in s["beats"])) for s in skeletons)
     frame_list = join(t("teardown.frame_at", n=n, x=x) for n, x, _ in frames)
@@ -80,8 +131,11 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("video"); p.add_argument("--out", "--出", dest="out", required=True); p.add_argument("--cuts-only", "--只切", dest="cuts_only", action="store_true")
     p.add_argument("--answer", "--答", dest="answer"); p.add_argument("--skeleton", "--骨架", dest="skeleton"); p.add_argument("--subs", "--字幕", dest="subs"); p.add_argument("--threshold", "--阈值", dest="threshold", type=float, default=0.08)
+    p.add_argument("--narration", "--口播", dest="narration", action="store_true")
     add_lang_arg(p)
-    a = p.parse_args(); require_ffmpeg()
+    a = p.parse_args()
+    if a.narration and not a.subs: sys.exit(t("teardown.narration_needs_subs"))
+    require_ffmpeg()
     length = duration(a.video) or sys.exit(t("teardown.no_duration"))
     out = pathlib.Path(a.out); old = {}
     if a.answer and out.exists():
@@ -92,15 +146,23 @@ def main():
     result = {"from": pathlib.Path(a.video).name, "seconds": round(length, 2), "cuts": cuts, "shot_count": len(segments), "average_shot_seconds": round(length / len(segments), 2), "first_cut": cuts[0] if cuts else None,
               "longest_uncut": round(max(b - x for x, b in segments), 2), "shot_lengths_all": [round(b - x, 2) for x, b in segments], "silences": find_silences(a.video)}
     print(t("teardown.summary", name=result["from"], seconds=length, shots=len(segments), average=result["average_shot_seconds"], first=result["first_cut"], longest=result["longest_uncut"]))
+    if a.narration:
+        n = result["narration"] = measure_narration(read_subtitle_spans(a.subs))
+        print(t("teardown.narration_summary", lang=n["language"], sentences=n["sentence_count"], average=n["average_sentence_seconds"], rate=n["rate"], unit=t("narrate.unit_" + n["unit"]), pauses=len(n["pauses"])))
     out.parent.mkdir(parents=True, exist_ok=True); library = load_library()
     if len(segments) <= length / 12: print(t("teardown.few_shots"))
-    if a.answer: merge(result, read_answer(a.answer, dict, ["skeleton", "beats"]), library, segments, length)
+    if a.answer:
+        answer = read_answer(a.answer, dict, ["skeleton", "beats"]); merge(result, answer, library, segments, length)
+        if a.narration: narration_by_beat(result, answer)
     elif not a.cuts_only:
         if a.skeleton and not any(s["id"] == a.skeleton and s["kind"] == "skeleton" for s in library): sys.exit(t("teardown.not_a_skeleton", sid=a.skeleton))
         skeletons = [s for s in library if s["kind"] == "skeleton" and (s["id"] == a.skeleton if a.skeleton else not s["id"].startswith("N"))]
         frames = extract_frames(a.video, segments, length, out.with_suffix(".frames")); prompt = make_prompt(frames, length, cuts, skeletons, a.skeleton, read_subtitles(a.subs) if a.subs else [])
+        if a.narration: prompt += t("teardown.narration_ask")
         answer = extract_json(ask_model(prompt, [f for *_, f in frames]), dict)
-        if isinstance(answer, dict): merge(result, to_en(answer), library, segments, length)
+        if isinstance(answer, dict):
+            merge(result, to_en(answer), library, segments, length)
+            if a.narration: narration_by_beat(result, to_en(answer))
         else:
             prompt_file = out.with_suffix(t("teardown.prompt_suffix")); prompt_file.write_text(prompt, encoding="utf-8")
             print(t("teardown.no_model", count=len(frames), frames_dir=out.with_suffix(".frames"), prompt_file=prompt_file, video=shlex.quote(a.video), out=shlex.quote(a.out)))

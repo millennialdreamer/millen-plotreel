@@ -1,0 +1,2 @@
+口播稿已写到 ../examples/zh/moon-drift/lines_draft.json：60 秒的片，15 句，按 zh 每秒 5.2 字估。
+下一步：每句写「文字」、它留下的问题（「留下的问题」）、它回答了前面哪一句（「回答了」）、这时画面上是什么（「画面上」）；再跑 python3 narrate.py ../examples/zh/moon-drift/lines_draft.json 重新估时，然后 python3 narrate.py ../examples/zh/moon-drift/lines_draft.json --查。

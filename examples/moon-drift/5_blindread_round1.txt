@@ -1,0 +1,23 @@
+What the reader read from the narration alone:
+  What the first sentence tells: It tells me the Moon is slowly moving away from Earth.
+  What the reader most wants to know after the first sentence: How fast is it leaving, how do we know, and should I care?
+  Where the situation reverses (and which reversal matters most): Sentence 7 turns the distance fact into a question about how the Moon looks (smaller), sentence 10 turns the 'perfect fit' into something that will end, and sentence 12 turns from deep time to one specific date for me; the turn that matters most is sentence 7, because it changes the topic from distance to eclipses.
+  Where it moves fastest, where it stops: It moves fastest through sentences 7 to 11, going from 'looks smaller' to 'perfect fit' to '620 million years' to 'no more totality', and it slows down at sentences 12 and 13, where it stops on one date and one place.
+  What it ends on, what it settles: It ends by telling me to go see the 2 August 2027 eclipse while the Moon is still close enough, and it settles on the Moon's drift as the reason to go now.
+  The story in one sentence: Because the Moon is drifting away, total solar eclipses will one day stop happening, so you should see the unusually long one near Luxor on 2 August 2027.
+  How it feels after hearing it: A mild urge to see something rare before it is gone, though 620 million years makes that urgency feel stretched.
+
+Checked against the author's intent, item by item:
+  no match  hook: The reader wanted to know how fast the Moon is leaving, how we know, and whether to care. The author's question is what we lose as it goes, and the reader did not ask about any loss.
+  matches   reversal
+  matches   ending
+  matches   whole story
+  no match  feeling: The reader felt only a mild urge to go, and said the 620-million-year timescale made it feel stretched. The author's intended wonder at a slow, measurable change is missing, and the push to go is weakened rather than landing.
+
+The reader also picked out 4 place(s) that were unclear or did not connect (these do not block; read each, and fix only those that affect the main line):
+  · Sentence 12, 'You have the second of August, 2027.', comes straight after a sentence about 620 million years from now, and I could not tell at first what 'you have' means or what the date is for until sentence 13.
+  · Sentence 6 says the Moon's own tides on Earth tug it forward onto a wider orbit, but it does not explain how tides on Earth can push the Moon, so I could not follow the mechanism.
+  · Sentence 11 says Earth will 'only get rings of fire', but it never says what a ring of fire is or how it differs from totality.
+  · Sentence 15 asks me to go now while the Moon is 'still close enough', but sentence 10 says that only ends in about 620 million years, so the urgency does not match the timescale; the real deadline is the 2114 date in sentence 14, and the ending does not connect to it.
+
+2 item(s) do not match. Change the pictures (do not bend the intent fields to fit). If what the reader read is what you really mean to say, or if the ending can never answer the question the opening raises, change the intent or the hook instead. After changing, rerun check.py and the blind read; at most two rounds, and if items still do not match after two rounds, tell the user exactly which ones.

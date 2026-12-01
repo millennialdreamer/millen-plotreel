@@ -1,0 +1,2 @@
+Narration sheet written to ../examples/moon-drift/lines_draft.json: 15 lines for a 60-second film, spoken in en at 2.5 words a second.
+Next: write each line's "text", what it leaves open ("opens"), which earlier line it answers ("answers") and what the picture shows ("shows"); then run python3 narrate.py ../examples/moon-drift/lines_draft.json to re-time it and python3 narrate.py ../examples/moon-drift/lines_draft.json --check.

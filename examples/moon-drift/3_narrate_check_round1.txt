@@ -1,0 +1,28 @@
+Narration sheet: F7 And–But–Therefore (ABT), target 60 s, 14 lines, en at 2.5 words a second, about 69.2 s in all
+  L1 0.0–6.0 s [And] Scientists have discovered something surprising about the Moon that most people have never heard of.  ? What did they discover?
+  L2 6.0–10.4 s [And] In this video, let's take a look at how we know.
+  L3 10.4–15.2 s [And] Every year the Moon drifts about 3.8 centimetres further away from Earth.  -> answers L1
+  L4 15.2–20.0 s [And] In 1969, Apollo 11 left a small mirror on the Moon.
+  L5 20.0–24.4 s [And] Observatories fire lasers at it and time the light's round trip.
+  L6 24.4–34.0 s [But] The cause is the tide the Moon raises in our oceans, which tugs it forward onto a wider and wider orbit around the Earth.
+  L7 34.0–38.8 s [But] Today the Moon is just big enough to cover the Sun completely.
+  L8 38.8–42.8 s [But] That perfect fit is what gives us total solar eclipses.
+  L9 42.8–47.2 s [But] In about 620 million years, it will look too small.
+  L10 47.2–51.2 s [Therefore] After that, Earth only gets rings of fire, never totality.
+  L11 51.2–54.8 s [Therefore] But you have the second of August, 2027.
+  L12 54.8–60.4 s [Therefore] Near Luxor, Egypt, the Moon will cover the Sun for six minutes 22 seconds.
+  L13 60.4–64.8 s [Therefore] No total eclipse will last that long again until 2114.
+  L14 64.8–69.2 s [Therefore] Go and see it while the Moon is still close enough.
+
+  pass  Every line has text
+  FAIL  Estimated length within 10% of the target: about 69.2 s against a target of 60 s (15% off, +9.2 s); cut or add words, or change the pauses
+  FAIL  The first line is said within 3 s and opens a question or states a fact: the first line takes about 6.0 s to say (15 words); keep it within 3 s
+  FAIL  A question is always open (no stretch over 8 s without one), and the first question is answered: from 15.2 s to 69.2 s (54.0 s, lines L4, L5, L6, L7, L8, L9, L10, L11, L12, L13, L14) no question is open; leave something unanswered there
+  FAIL  No line longer than 6 s: too long to say in one breath: L6 about 9.6 s; split them, or write a "reason"
+
+Notes (not blocking, look yourself):
+  · L1–L2: about 10.4 s with nothing new on screen ("shows" empty or the same); give the eye something new
+  · L7–L8: about 8.8 s with nothing new on screen ("shows" empty or the same); give the eye something new
+  · L2 announces instead of telling (in this video, let's take a look); say the thing itself
+
+4 item(s) failed. Fix them (or write a reason) and check again.

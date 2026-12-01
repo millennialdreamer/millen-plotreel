@@ -1,0 +1,24 @@
+Narration sheet: F7 And–But–Therefore (ABT), target 60 s, 15 lines, en at 2.5 words a second, about 62.4 s in all
+  L1 0.0–2.4 s [And] The Moon is slowly leaving us.  ? What do we lose as it goes?
+  L2 2.4–6.0 s [And] Every year it drifts about 3.8 centimetres further away.  ? How can anyone measure a few centimetres at that distance?
+  L3 6.0–10.8 s [And] In 1969, Apollo 11 left a small mirror on the Moon.  ? Why leave a mirror there?
+  L4 10.8–15.2 s [And] Observatories fire lasers at it and time the light's round trip.  -> answers L2, L3
+  L5 15.2–20.0 s [And] Since then, the Moon has moved more than two metres further out.  ? Why does it drift at all?
+  L6 20.0–24.8 s [But] Its own tides on Earth tug it forward, onto a wider orbit.  -> answers L5
+  L7 24.8–28.4 s [But] But a Moon that drifts away also looks smaller.  ? What does a smaller Moon cost us?
+  L8 28.4–32.8 s [But] Today it is just big enough to cover the Sun completely.
+  L9 32.8–36.8 s [But] That perfect fit is what gives us total solar eclipses.  ? How long will the fit last?  -> answers L7
+  L10 36.8–41.2 s [But] In about 620 million years, it will be too small.  -> answers L9
+  L11 41.2–45.2 s [Therefore] After that, Earth only gets rings of fire, never totality.  ? So when should you look?
+  L12 45.2–48.4 s [Therefore] You have the second of August, 2027.  ? What happens then?  -> answers L11
+  L13 48.4–53.6 s [Therefore] Near Luxor, the Moon will hide the Sun for six minutes 22 seconds.  -> answers L12
+  L14 53.6–58.0 s [Therefore] No total eclipse will last that long again until 2114.
+  L15 58.0–62.4 s [Therefore] Go and see it while the Moon is still close enough.  -> answers L1
+
+  pass  Every line has text
+  pass  Estimated length within 10% of the target
+  pass  The first line is said within 3 s and opens a question or states a fact
+  pass  A question is always open (no stretch over 8 s without one), and the first question is answered
+  pass  No line longer than 6 s
+
+All passed. The check tests form and timing only; read it aloud, and run the blind read: python3 blindread.py lines.json --question
