@@ -1,0 +1,13 @@
+Video: 57.6 s (plan: 57.52 s) · 29 shots measured · average 2.0 s per shot · first cut at 2.6 s
+
+  beat      plan       measured shots / average length   nearest real cut to the start of this beat
+  And       0.0–19.21 s   10 shots / 1.9 s (planned: 5)   —
+  But       19.21–35.26 s   8 shots / 2.0 s (planned: 5)   19.23 s (+0.0 off)
+  Therefore 35.26–57.52 s   11 shots / 2.0 s (planned: 6)   35.3 s (+0.0 off)
+
+
+Notes (not blocking, look yourself):
+  · Cuts in the video that the plan does not have: 4.07 s, 4.73 s, 9.43 s, 34.0 s, 44.07 s, 55.13 s, 55.93 s (a generated clip that cut by itself midway also shows up here; check each one)
+  · Longest stretch without a cut: 45.17–49.63 s, 4.5 s in all
+
+Matches the plan (the program only measures cuts, length and silence; whether the picture shows what you wanted still needs a full viewing)

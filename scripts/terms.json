@@ -236,7 +236,23 @@
   "过亮段": "bright_stretches",
   "能用的段": "usable_ranges",
   "能用秒": "usable_seconds",
-  "没量的": "not_measured"
+  "没量的": "not_measured",
+  "录音": "recording",
+  "实说秒": "spoken_seconds",
+  "定时方式": "timed_by",
+  "语速表": "speech_rates",
+  "文字指纹": "fingerprint",
+  "没把握": "uncertain",
+  "估计秒": "estimated_seconds",
+  "旁白录音": "voice",
+  "字幕文件": "subs",
+  "句编号": "line_ids",
+  "下一步": "next_step",
+  "语段": "phrases",
+  "语段数": "phrase_count",
+  "平均每段秒": "average_phrase_seconds",
+  "说话占比": "speaking_ratio",
+  "量法": "measured_from"
  },
  "values": {
   "types": {
