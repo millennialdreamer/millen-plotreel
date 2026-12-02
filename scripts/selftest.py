@@ -635,9 +635,9 @@ if HAS_FFMPEG:
             ends = [ed_seconds(x.get("offset")) + ed_seconds(x.get("duration")) for x in items]
             contiguous = all(ed_seconds(b.get("offset")) == e for b, e in zip(items[1:], ends))
             check("export FCPXML: clips and gaps lie end to end and add up to the sequence (15 s)", contiguous and ends[-1] == ed_seconds(seq.get("duration")) == 15, str([(x.get("offset"), x.get("duration")) for x in items]))
-            urls = [a.get("src") for a in root.iter("asset")]; from urllib.parse import urlparse, unquote
+            urls = [a.get("src") for a in root.iter("asset")]; from urllib.parse import urlparse; from urllib.request import url2pathname
             check("export FCPXML: media are absolute file URLs that exist; 3 transitions (1 dissolve, 2 for the dip); a marker per beat; a split edit for sound-leads",
-                  all(u.startswith("file:///") and pathlib.Path(unquote(urlparse(u).path)).exists() for u in urls) and len(spine.findall("transition")) == 3
+                  all(u.startswith("file:///") and pathlib.Path(url2pathname(urlparse(u).path)).exists() for u in urls) and len(spine.findall("transition")) == 3
                   and [m.get("value") for m in spine.iter("marker")] == ["Setup", "Turn", "End"] and any(x.get("audioStart") for x in spine.findall("asset-clip")), str(urls))
         edl = ed.read_text(encoding="utf-8") if ed.exists() else ""
         events = [l for l in edl.splitlines() if re.match(r"^\d{3}  ", l)]
