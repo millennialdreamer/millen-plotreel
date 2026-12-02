@@ -7,9 +7,11 @@
 <img src="https://img.shields.io/badge/dependencies-none-2f7d4f" alt="no dependencies">
 </p>
 
-<p align="center"><b>English</b> · <a href="README.zh.md">中文</a> · <a href="docs/STRUCTURES.md">151 structures</a> · <a href="examples/moon-drift">Voiceover example</a> · <a href="examples/veranda-rain">Short-film example</a> · <a href="CONTRIBUTING.md">Contributing</a></p>
+<p align="center"><b>English</b> · <a href="README.zh.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="docs/STRUCTURES.md">151 structures</a> · <a href="examples/moon-drift">Voiceover example</a> · <a href="examples/veranda-rain">Short-film example</a> · <a href="CONTRIBUTING.md">Contributing</a></p>
 
 # millen-plotreel
+
+> millen-plotreel is one of the three skills in [millen-reels](https://github.com/millennialdreamer/millen-reels), with [millen-vfreel](https://github.com/millennialdreamer/millen-vfreel) and [millen-tunereel](https://github.com/millennialdreamer/millen-tunereel). Each works on its own.
 
 A story-structure skill for AI agents (Claude Code and similar). Three jobs, one chain:
 
@@ -130,6 +132,15 @@ export PLOTREEL_RISKS=/path/to/my-risks.json  # optional: your own list of shots
 ```
 
 The same settings can go in `local/local.json` (`{"model_command": "…", "risk_file": "…", "language": "zh"}`). `local/` is ignored by git; it is for your own machine.
+
+## Use with millen-vfreel and millen-tunereel
+
+millen-plotreel works on its own; nothing here needs the other two.
+
+- **[millen-vfreel](https://github.com/millennialdreamer/millen-vfreel)** makes code-animation explainer videos. When millen-plotreel is installed next to it, millen-vfreel calls it before writing a script: `fit.py` picks a skeleton for the topic (with `--type voiceover`, explainer skeletons come first), `check.py` checks the beat sheet, `narrate.py --check` checks the narration, `blindread.py` reads it blind. The skeleton is recorded in the script as `plotreel:<id> <name>`. Without millen-plotreel, millen-vfreel makes its videos as before.
+- **[millen-tunereel](https://github.com/millennialdreamer/millen-tunereel)** chooses and lays the music. `roughcut.py --music` here only lays a bed under a rough cut so the rhythm can be judged; choosing the track, the levels and the final mix are millen-tunereel's job.
+
+The scripts millen-vfreel calls, their arguments and their exit codes (0 passed, 1 failed, 2 waiting for an answer) are kept stable; a change is announced before it is made.
 
 ## What is in the library
 

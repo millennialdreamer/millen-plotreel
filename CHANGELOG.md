@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+**Three skills, one family.** millen-plotreel is one of the three skills in millen-reels, with millen-vfreel and millen-tunereel; each works alone. README and SKILL gain a section on using them together; the scripts millen-vfreel calls keep their arguments and exit codes. `fit.py --type voiceover` (or `documentary`) now offers skeletons built for explainers first (the `X` series, F5, F7, F14 …) and general story shapes such as flashback last.
+
+**Japanese documents.** `README.ja.md`, `ja/SKILL.ja.md`, `ja/CONTRIBUTING.ja.md`: full copies of the English, like the Chinese ones. `scripts/check_docs.py` (also in CI) checks that the three languages have the same sections and tables.
+
 **Licence.** Code is now Apache-2.0 (was MIT), the same as the other millen skills (millen-vfreel, millen-tunereel); it adds an explicit patent grant. Content under `data/`, `docs/` and `examples/` stays CC BY 4.0.
 **Narration timed from the recording, and cut to it.** Estimated timings were 23% too long for one macOS voice and 31% too short for another.
 - `narrate.py lines.json --recording voice.wav [--subs voice.srt]` writes each line's real `start`, `end`, `spoken_seconds`, prints the voice's speaking rate and the `--rate` that matches it, and runs the check on the real timings; `--check` and `--plan` keep using them until a line's text changes. With subtitles, cues are matched to lines by text (split and merged cues fine, unmatched ones listed); without, the N−1 pauses that best fit the lines' word shares and inner punctuation are chosen, and close calls are listed as uncertain. On the moon-drift example read by macOS `say` (one take, 0.3 s between lines) all 15 boundaries were right in English and Chinese; with 0.25 s line breaks plus background noise the Chinese take went wrong, and every boundary was flagged.

@@ -37,6 +37,8 @@ jobs:
         run: choco install ffmpeg -y --no-progress
       - name: Check both libraries and rebuild docs/STRUCTURES.md and docs/STRUCTURES.zh.md
         run: python scripts/build.py
+      - name: English, Chinese and Japanese documents have the same shape
+        run: python scripts/check_docs.py
       - name: Self-test (English, plus a Chinese section)
         run: python scripts/selftest.py
       - name: Smoke test in Chinese mode

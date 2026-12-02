@@ -9,7 +9,7 @@ compatibility: Needs Python 3.9+ (standard library only). Footage fitting, the f
 
 From a one-line idea to a plan you can shoot, cut and verify. Programs choose and check what can be checked (structure, timing, rules); a reader who does not know the intent checks whether the writing reads as meant; what is on screen is yours to write.
 
-Language: this English file is authoritative; [`zh/SKILL.zh.md`](zh/SKILL.zh.md) says the same in Chinese. The programs print English by default. If the user works in Chinese, add `--lang zh` to every command (or set `PLOTREEL_LANG=zh`): messages, questions for sub-agents and the files written are then Chinese. Field names and fixed values are accepted in either language on input. For any other language, run in English and relay the results in the user's language.
+Language: this English file is authoritative; [`zh/SKILL.zh.md`](zh/SKILL.zh.md) and [`ja/SKILL.ja.md`](ja/SKILL.ja.md) say the same in Chinese and Japanese. The programs print English by default. If the user works in Chinese, add `--lang zh` to every command (or set `PLOTREEL_LANG=zh`): messages, questions for sub-agents and the files written are then Chinese. Field names and fixed values are accepted in either language on input. For any other language, run in English and relay the results in the user's language.
 
 The programs are in the skill's `scripts/` folder: `cd` there first. Put beat sheets and plans in the user's own project folder or a temporary folder, never inside the skill folder. Every program has `-h`.
 
@@ -207,6 +207,12 @@ python3 fit.py --idea "…" --seconds 60 --like /somewhere/teardown.json --out /
 Lay it into the closest skeleton as a beat sheet, run the check and the blind read. Then ask three questions: can it be said in one sentence; is there a beat in the middle where the situation turns; does the protagonist get out of the lowest point by their own action. For mood-driven films ask instead: does the feeling rise and fall; does the recurring thing mean something different each time it returns.
 
 Three remedies for flatness: replace every "and then" with "but" or "therefore" (F3); add something the audience knows and a character does not (E6); move the best image to the front and tell the rest as a flashback (D1).
+
+## Working with millen-vfreel and millen-tunereel
+
+This skill works alone. It is also one of three in millen-reels:
+- millen-vfreel (code-animation explainer videos) calls `fit.py --type voiceover`, `check.py`, `narrate.py --check` and `blindread.py` from its own episode folder before writing a script, and records the skeleton as `plotreel:<id> <name>`. Keep those scripts' arguments and exit codes (0 passed, 1 failed, 2 waiting for an answer) as they are.
+- millen-tunereel chooses and lays the music. If the user wants a track chosen for a film, that is its job; `roughcut.py --music` only lays a bed under a rough cut.
 
 ## Limits, honestly
 

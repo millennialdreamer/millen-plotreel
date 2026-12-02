@@ -16,6 +16,7 @@ from common import (short_name, load_library, TYPES, SHOT_SIZES, ask_model, extr
                     parse_vocab, dump_json, add_lang_arg, LANG, beat_names_other_lang)
 HERE = pathlib.Path(__file__).resolve().parent
 VIDEO_EXTS = {".mp4", ".mov", ".m4v", ".webm", ".mkv"}
+STRICT_TYPES = {"voiceover", "documentary"}
 def candidates(library, seconds, types, most=14):
     """Pick a batch of skeletons for the model to try, by length and type; with no length known, by type and how common they are."""
     out = []
@@ -25,10 +26,11 @@ def candidates(library, seconds, types, most=14):
         if seconds and not span[0] / 2 <= seconds <= span[1] * 2: continue
         if seconds and seconds / len(s["beats"]) < 2: continue
         hits = len(set(types) & set(s.get("type_tags") or []))
-        if types and not hits and not s.get("common_uses"): continue
-        out.append((hits * 2 + (2 if s.get("common_uses") else 0) + (1 if seconds and span[0] <= seconds <= span[1] else 0), s))
+        if types and not hits and (not s.get("common_uses") or STRICT_TYPES & set(types)): continue      # a voiceover or documentary asks for skeletons built for it, not general story shapes
+        built_for = 3 if STRICT_TYPES & set(types) & set(s.get("type_tags") or []) and "drama" not in (s.get("type_tags") or []) else 0      # explainers first, general story shapes after
+        out.append((hits * 2 + built_for + (2 if s.get("common_uses") else 0) + (1 if seconds and span[0] <= seconds <= span[1] else 0), s))
     out.sort(key=lambda x: -x[0])
-    return [s for _, s in out[:most]]
+    return [s for _, s in out[:most + (6 if STRICT_TYPES & set(types) else 0)]]      # the explainer family is larger; let all of it be considered
 def catalog_text(skeletons):
     return "\n".join(t("fit.catalog_entry", id=s["id"], name=s["name"], drivers=join(labels("drivers", s.get("drivers"))), summary=s["summary"],
                        beats=t("fit.semicolon").join(t("fit.catalog_beat", name=b["name"], function=b.get("function", "")) for b in s["beats"])) for s in skeletons)

@@ -9,11 +9,11 @@ compatibility: 需要 Python 3.9 以上（只用标准库）；拆片、对片�
 
 一句想法进来，一路做到能开拍、能剪、能验。该挑什么、排得合不合规矩由程序定和查；写出来读不读得懂由不知情的读者把关；画面写什么由你写。
 
-语言：英文版 [`SKILL.md`](../SKILL.md) 为准，这份是中文版，内容一样。**程序默认说英文**：照这份中文说明用时，每条命令加 `--lang zh`（或者先设环境变量 `PLOTREEL_LANG=zh`），提示、给子代理的题、写出来的稿子就都是中文，下面的文件名（`题.txt`、`版A.json`、`制作单A.json`）也是中文模式下的名字。字段名和取值中英文都认。
+语言：英文版 [`SKILL.md`](../SKILL.md) 为准，这份是中文版，内容一样；日文版是 [`ja/SKILL.ja.md`](../ja/SKILL.ja.md)。**程序默认说英文**：照这份中文说明用时，每条命令加 `--lang zh`（或者先设环境变量 `PLOTREEL_LANG=zh`），提示、给子代理的题、写出来的稿子就都是中文，下面的文件名（`题.txt`、`版A.json`、`制作单A.json`）也是中文模式下的名字。字段名和取值中英文都认。
 
 程序都在技能目录的 `scripts/` 下，先 `cd` 进去再跑。稿子和制作单放到用户自己的项目目录或临时目录，不要放进技能目录。参数有中文和英文两种写法（`--秒` / `--seconds`），`-h` 可看。用户说中英文以外的语言时，用英文跑，用他的语言转述。
 
-如果技能目录里有 `local/本机.md`，先读它：那是这台机器的私有接法。
+如果技能目录里有 `local/` 文件夹、里面放着说明文件，先读它：那是这台机器的私有接法。
 
 ## 一条链
 
@@ -34,13 +34,21 @@ compatibility: 需要 Python 3.9 以上（只用标准库）；拆片、对片�
 
 结构库中文在 `data/zh/structures/`（英文在 `data/structures/`），一条一个文件。要看某一条，直接读 `data/zh/structures/<编号>.json`；不要整本读 `docs/STRUCTURES.zh.md`（那是给人浏览的，几千行）。文件里的字段名和取值是英文代号，对照见 `scripts/terms.json`。库里分三种：骨架（能从头排到尾）、加料（只能叠在骨架上的手法）、原型（挑方向用）。一版 = 一个骨架 + 零到两样加料（建议，程序不拦）。
 
+取值是英文代号（中文词也认）：
+- 类型：`drama` 戏、`voiceover` 口播、`no-dialogue` 无台词、`stream` 意识流、`comedy` 喜剧、`ad` 广告、`suspense` 悬疑、`short-drama` 短剧、`music-video` MV、`documentary` 纪录
+- 接上一拍：`but` 但是、`therefore` 所以；靠节奏或母题的骨架还可以用 `variation` 变奏、`faster` 加快、`slower` 放慢、`pause` 停；第一拍是 `opening` 开头
+- 进切法：`opening` 开场、`hard-cut` 硬切、`match-cut` 匹配剪辑、`dissolve` 叠化、`jump-cut` 跳切、`no-cut` 不切、`sound-leads` 声音先入、`black` 黑场、`whip-cut` 甩切
+- 音乐：`none` 无、`in` 进、`bed` 铺、`lift` 推高、`stop` 骤停、`out` 收
+- AI 分条的首帧：`new-key-image` 新出主图、`from-key-image` 从主图派生、`from-previous-real-frame` 从上一条真帧派生、`previous-last-frame` 上一条末帧、`video-extend` 视频续写
+
 ## 从手里有的东西做起
 
 1. **看用户给了什么**，对话里已有的不再问：
    - 只有一句想法 → `--想法`
    - 有剧本、分场、口播稿（哪怕很粗）→ 存成文本，`--剧本`
    - 有拍好的或生成好的片段 → 放进一个目录，`--素材`
-   片长、类型用户说了就带上（`--秒`、`--类型`），没说就不带，让它按内容定。类型只能用：戏、口播、无台词、意识流、喜剧、广告、悬疑、短剧、MV、纪录。
+
+   片长、类型用户说了就带上（`--秒`、`--类型`），没说就不带，让它按内容定。
 
 2. **适配**
    ```
@@ -48,7 +56,7 @@ compatibility: 需要 Python 3.9 以上（只用标准库）；拆片、对片�
    python3 fit.py --剧本 /某处/剧本.txt --出 /某处/适配
    python3 fit.py --素材 /某处/片段目录 --出 /某处/适配          # 要 ffmpeg；先跑 footage.py 再加 --体检，见后文
    ```
-   没配外部模型时，它在输出目录里写好 `题.txt`（素材还会抽帧到 `frames/`）。把题交给一个没有上下文的子代理作答（素材要能看图的），让它只把 JSON 本体存成 `答.json`，再把同一条命令加上 `--答 答.json` 重跑。
+   没配外部模型时，它在输出目录里写好 `题.txt`（素材还会抽帧到 `frames/`），以退出码 2 退出。把题交给一个没有上下文的子代理作答（素材要能看图的），让它只把 JSON 本体存成 `答.json`，再把同一条命令加上 `--答 答.json` 重跑。
    它会报：每个骨架贴不贴、对上了几拍、哪几拍原来没有要补、哪些原内容用不上；并写好 `版A.json`、`版B.json`…
    - **想法**：每拍的画面是建议，不是定稿，照用户的意思改。
    - **剧本**：标了「要补」的拍是原文里没有的。最要紧的那一拍都要补，说明这个骨架其实不贴，换下一版。
@@ -65,12 +73,12 @@ compatibility: 需要 Python 3.9 以上（只用标准库）；拆片、对片�
    - 合并或删掉的拍登记在 `合并或删掉`，带理由。空稿 `提醒` 里的「不能删的拍」「秒数是平分的」要照办。
    - `想法`、`类型`、`感觉`、`开头欠着`、`结尾还了`、`偏离原想法` 都要填，盲读拿它们对。
 
-5. **体检，再盲读**：体检改到全过；盲读逐项对得上就往下走（四项：开头的钩子、翻转、结尾、整个故事；稿里填了「感觉」再加一项）。
+5. **体检，再盲读**：体检改到全过；盲读逐项对得上就往下走（四项：开头的钩子、翻转——靠节奏和情绪的骨架换成节奏——、结尾、整个故事；稿里填了「感觉」再加第五项）。
    ```
-   python3 check.py /某处/版一.json            # AI 生成的片加 --aigc
-   python3 blindread.py /某处/版一.json --题    # 把打印出来的题交给一个没有上下文的子代理，答案存成 答.json
-   python3 blindread.py /某处/版一.json --答 答.json            # 打印给判官的题，交给另一个子代理，存成 判.json
-   python3 blindread.py /某处/版一.json --答 答.json --判 判.json
+   python3 check.py /某处/版A.json            # AI 生成的片加 --aigc
+   python3 blindread.py /某处/版A.json --题    # 把打印出来的题交给一个没有上下文的子代理，答案存成 答.json
+   python3 blindread.py /某处/版A.json --答 答.json            # 打印给判官的题，交给另一个子代理，存成 判.json
+   python3 blindread.py /某处/版A.json --答 答.json --判 判.json
    ```
    - 读者和判官必须是不知道作者想法的子代理，你自己不能当。让它们只把 JSON 本体写进文件。
    - 对不上的项，改**画面**让它读得出来，不要改意图那几格去凑；但如果读者读出来的才是你真想讲的故事，或者开头欠的问题结尾本来就还不上，那就改意图或钩子。
@@ -114,7 +122,7 @@ python3 roughcut.py /某处/制作单.json --出 粗剪.mp4 --旁白 旁白.wav 
 ## 选定以后：落成制作单
 
 ```
-python3 plan.py /某处/版一.json --出 /某处/制作单.json     # AI 生成的片加 --aigc；模型一条不是 5–15 秒的加 --条秒 4,10
+python3 plan.py /某处/版A.json --出 /某处/制作单.json     # AI 生成的片加 --aigc；模型一条不是 5–15 秒的加 --条秒 4,10
 python3 plan.py /某处/制作单.json --重分条                 # --aigc 的制作单：镜头改过以后跑
 python3 plan.py /某处/制作单.json --查                     # 同样加 --aigc
 ```
@@ -157,12 +165,12 @@ python3 export.py /某处/适配/制作单A.json --出 /某处/粗剪A
 - `--旁白 旁白.wav`：从 0 秒铺旁白，说话时片段原声压低 `--压低` dB。加 `--字幕 旁白.srt --对齐句子`，每个切点挪到 ±0.6 秒内最近的句子边界。
 - `--对齐节拍`（要配 `--音乐`）：先估速度再跟拍（ffmpeg 分四个频带算频谱通量，自相关估 60–180 BPM，按 [Ellis 2007](https://www.ee.columbia.edu/~dpwe/pubs/Ellis07-beattrack.pdf) 的动态规划跟拍），打印 BPM 和可信度，每个切点挪到半拍以内（最多 0.4 秒）最近的拍点。节拍弱、或只有半首稳（氛围、自由节奏、速度时快时慢），就照实说、一个也不挪。可能锁在听感速度的一半或两倍上，摇摆节奏里可能落在反拍，也不懂小节和强拍。出来要自己听。
 - 挪了哪些切点都会打印，挪过的制作单写在片子旁边（`<名>_plan.json`）：对片和导出用这一份。
-- 有配乐或旁白时，混音按两遍 ffmpeg `loudnorm` 拉到整体 −16 LUFS、真峰值 −1.5 dBTP（`--响度`、`--峰值`），并打印出片后实测的数。−16 是 Apple 播客对语音节目的要求，夹在把过响的片压到 −14 左右的平台（Spotify、YouTube）和 AES 给语音的 −18 之间；电视播出用 `--响度 -23`（EBU R128）。出处同英文版。
+- 有配乐或旁白时，混音按两遍 ffmpeg `loudnorm` 拉到整体 −16 LUFS、真峰值 −1.5 dBTP（`--响度`、`--峰值`），并打印出片后实测的数。−16 是 Apple 播客对语音节目的要求，夹在把过响的片压到 −14 左右的平台（Spotify、YouTube）和 AES 给语音的 −18 之间；电视播出用 `--响度 -23`（EBU R128）。出处：[Apple Podcasts audio requirements](https://podcasters.apple.com/support/893-audio-requirements)、[Spotify loudness normalization](https://support.spotify.com/artists/article/loudness-normalization/)、[EBU R128](https://tech.ebu.ch/docs/r/r128-2014.pdf)、[AES TD1008 摘要](https://productionadvice.co.uk/td1008/)、[ffmpeg loudnorm](https://ffmpeg.org/ffmpeg-filters.html#loudnorm)。
 
 想调就改镜头的顺序、入点和起止秒（秒数要连着），`plan.py --查` 过了再剪。
 
 **导出时间线**（`export.py`）：同一份制作单导成能接着剪的时间线。FCPXML 1.8 给 Final Cut Pro（达芬奇也能导入）：素材用绝对的 file 网址，叠化是 Cross Dissolve，黑场是穿过一段空隙的两次叠化，声音先入是分离剪辑，每一拍开头有一个以拍名命名的标记。CMX3600 EDL 给 Premiere、达芬奇、Avid：按片名重新链接（`* FROM CLIP NAME`），叠化是 `D`，黑场穿过 `BL`，拍是 `* LOC:` 注释。帧率和素材时间码由 ffprobe 读（`--帧率` 可改）。FCPXML 开发时对过苹果的 1.8 DTD；自测没有真的在 Final Cut Pro 或达芬奇里打开过。
-- CapCut 桌面版：9.9 版界面里有「导入 AAF、XML、FCPXML」，自带 FCPXML 1.8 和 Premiere XML 的转换器，没有 EDL 的；用它自带的 OpenTimelineIO 0.18.1 FCPXML 读取器把一条真片导出的 30 秒、6 镜时间线读回来：长度、每段素材、黑场（读成一段空白）、每拍标记都对；叠化被丢掉了，那几处会变成硬切。它的帮助页仍写着不能导入第三方工程，以你手上的版本为准。剪映专业版：没查到官方说它能导入 FCPXML、EDL 或 Premiere XML。
+- CapCut 桌面版：9.9 版界面里有「导入 AAF、XML、FCPXML」，自带 FCPXML 1.8 和 Premiere XML 的转换器，没有 EDL 的；用它自带的 OpenTimelineIO 0.18.1 FCPXML 读取器把一条真片导出的 30 秒、6 镜时间线读回来：长度、每段素材、黑场（读成一段空白）、每拍标记都对；叠化被丢掉了，那几处会变成硬切。它的帮助页仍写着不能导入第三方工程（[CapCut 帮助](https://www.capcut.com/help/how-to-export-pro-project)），以你手上的版本为准。剪映专业版：没查到官方说它能导入 FCPXML、EDL 或 Premiere XML。
 - `fit.py --素材 /某处/片段目录 --体检 /某处/体检/素材体检.json`：题里会列出每条素材能用的段；读者挑的段如果压在黑屏、定格或曝光坏掉的地方，程序把它挪进重叠最多的能用段（段不够长就截短），每次挪动都会打印出来。
 
 ## 片子剪出来以后：对片（要 ffmpeg）
@@ -200,6 +208,12 @@ python3 fit.py --想法 "……" --秒 60 --照 /某处/拆片.json --出 /某�
 
 太平的三种救法：把「然后」全换成「但是 / 所以」（F3）；加一个观众知道、角色不知道的东西（E6）；把最好看的画面挪到最前面，再倒回去讲（D1）。
 
+## 和 millen-vfreel、millen-tunereel 一起用
+
+这个技能单独就能用。它也是 millen-reels 三个技能里的一个：
+- millen-vfreel（代码动画讲解片）写稿前，会在它自己的本集目录里调 `fit.py --type voiceover`、`check.py`、`narrate.py --check`、`blindread.py`，并把骨架记成 `plotreel:<编号> <名字>`。这几个程序的参数和退出码（0 过、1 不过、2 等回答）保持不变。
+- millen-tunereel 负责选歌、铺音乐。用户要给片子挑一首歌，那是它的事；`roughcut.py --music` 只是给粗剪垫一段音乐。
+
 ## 边界，照实说
 
 - 程序查得了的只有：形式（体检）、读不读得出意图（盲读）、排得合不合规矩（落成制作单）、切点长度静音（对片）。好不好看它不知道，仍要人看。所有「不过」都能用写理由的方式越过去——规矩是用来提醒的，不是用来把片子做成一个样的。
@@ -209,4 +223,4 @@ python3 fit.py --想法 "……" --秒 60 --照 /某处/拆片.json --出 /某�
 - 库里的归纳是对原作者方法的转述，真片例子没有人逐条看过片；对外引用前去查原书、原片。
 - 编号 N 开头的条目是后补的，类型标签没人校过：`fit.py` 和 `teardown.py` 不会自动选它们，`pick.py` 里排名压低；要用就 `beats.py <编号>` 直接排，拆片时用 `--骨架 <编号>` 指定。长片结构压到几分钟以内不合适，选型不会推。
 
-本机可选配置（外部模型命令、自己攒的 AI 高危清单、默认语言）见 `README.zh.md` 的「可选配置」。改了程序或数据后跑 `python3 selftest.py` 和 `python3 build.py`。
+可选配置（外部模型命令、自己攒的 AI 易错画面清单）见 `README.zh.md` 的「一次运行怎么走」。改了程序或数据后跑 `python3 selftest.py` 和 `python3 build.py`。
