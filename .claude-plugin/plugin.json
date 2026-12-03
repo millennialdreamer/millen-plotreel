@@ -10,12 +10,13 @@
   "repository": "https://github.com/millennialdreamer/millen-plotreel",
   "license": "Apache-2.0",
   "keywords": [
-    "storytelling",
     "story-structure",
-    "screenwriting",
-    "shot-list",
+    "voiceover",
+    "explainer-video",
     "video-editing",
-    "ai-video",
+    "rough-cut",
+    "fcpxml",
+    "storytelling",
     "ffmpeg",
     "agent-skill"
   ],
