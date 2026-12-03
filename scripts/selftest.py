@@ -816,4 +816,9 @@ if HAS_FFMPEG:
         r = run("teardown.py", vid, "--out", tmp / "zh_td.json", "--口播", "--只切", "--lang", "zh")
         check("zh: teardown --口播 without subtitles reports phrases in Chinese", r.returncode == 0 and "5 段" in r.stdout and "不是句子" in r.stdout, r.stdout[-300:] + r.stderr[-200:])
 else: print("  skip  narration timed from a recording (no ffmpeg)")
+# skill front matter must parse in strict YAML parsers (the Skills CLI rejects an unquoted value containing ": ")
+for rel in ("SKILL.md", "zh/SKILL.zh.md", "ja/SKILL.ja.md"):
+    head = (ROOT / rel).read_text(encoding="utf-8").split("\n---\n", 1)[0].splitlines()[1:]
+    loose = [l for l in head if re.match(r"^[a-z_]+: ", l) and not re.match(r'^[a-z_]+: ["\'|>]', l) and (": " in l.split(": ", 1)[1] or " #" in l)]
+    check(f"{rel}: front-matter values with ': ' or ' #' are quoted (strict YAML parsers need it)", not loose, "; ".join(l[:80] for l in loose))
 print(f"\n{'All passed' if not failures else f'{len(failures)} failed'}"); sys.exit(1 if failures else 0)
