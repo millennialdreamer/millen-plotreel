@@ -12,16 +12,7 @@
       "source": "./",
       "description": "Story-structure toolchain for AI agents: structure voiceover explainers and write their narration line by line, check and rough-cut real footage and export it to Final Cut Pro, Resolve or Premiere, or plan a short film; 151 structures, verified against the finished cut.",
       "license": "Apache-2.0",
-      "keywords": [
-        "storytelling",
-        "story-structure",
-        "screenwriting",
-        "shot-list",
-        "video-editing",
-        "ai-video",
-        "ffmpeg",
-        "agent-skill"
-      ]
+      "keywords": ["story-structure", "voiceover", "explainer-video", "video-editing", "rough-cut", "fcpxml", "storytelling", "ffmpeg", "agent-skill"]
     }
   ]
 }
