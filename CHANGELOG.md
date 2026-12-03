@@ -1,6 +1,8 @@
 # 更新记录
 
-## Unreleased
+## 0.2.0 (2026-12-03)
+
+The first release on GitHub.
 
 **Three skills, one family.** millen-plotreel is one of the three skills in millen-reels, with millen-vfreel and millen-tunereel; each works alone. README and SKILL gain a section on using them together; the scripts millen-vfreel calls keep their arguments and exit codes. `fit.py --type voiceover` (or `documentary`) now offers skeletons built for explainers first (the `X` series, F5, F7, F14 …) and general story shapes such as flashback last.
 
@@ -42,7 +44,7 @@
 - Self-test rewritten in English, 102 checks, including a Chinese section and cross-language input; CI also smoke-tests Chinese mode.
 - Fixed on the way: in check, a beat name such as "Qi" did not match "Qi (setup)"; fit now matches "[Cheng]" to "Cheng (development)"; "single shot / multi-shot" is a fixed value instead of free text.
 
-## 未发布（中文）
+## 0.2.0（中文，12-01 那一轮的说明；之后的改动见上面英文）
 
 **改名**：技能名、仓库名改为 `millen-plotreel`。环境变量前缀 `PLOTREEL_` 不变。
 
@@ -79,7 +81,7 @@
 
 ## 0.1.0
 
-第一个公开版本。
+第一版（只在本机用过，没有在 GitHub 发布）。
 
 - 结构库 137 条：骨架 53、加料 53、原型 31
 - 入口 `fit`（适配）：一句想法、一份剧本或一堆素材，自动对上最贴的骨架并把内容排进每一拍
