@@ -923,6 +923,8 @@ for rel in ("SKILL.md", "zh/SKILL.zh.md", "ja/SKILL.ja.md"):
     head = (ROOT / rel).read_text(encoding="utf-8").split("\n---\n", 1)[0].splitlines()[1:]
     loose = [l for l in head if re.match(r"^[a-z_]+: ", l) and not re.match(r'^[a-z_]+: ["\'|>]', l) and (": " in l.split(": ", 1)[1] or " #" in l)]
     check(f"{rel}: front-matter values with ': ' or ' #' are quoted (strict YAML parsers need it)", not loose, "; ".join(l[:80] for l in loose))
+    desc = next((l.split(": ", 1)[1].strip().strip('"') for l in head if l.startswith("description: ")), "")
+    check(f"{rel}: description is at most 1024 characters (the Agent Skills limit)", 0 < len(desc) <= 1024, str(len(desc)))
 # documents in three languages: same shape, and every reference page linked from the SKILL file of its language
 import check_docs
 check("check_docs: the documents and reference pages in this repo pass", check_docs.check() == [], "; ".join(check_docs.check())[:300])

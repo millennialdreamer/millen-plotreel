@@ -1,6 +1,6 @@
 ---
 name: "millen-plotreel"
-description: "Story-structure method for voiceover explainers (including code-animation and screen-recording explainers) and for editing real footage, then short films. It works by hand or in any tool; the bundled scripts are optional automatic checks. From a one-line idea, a script or a folder of footage it fits the closest structure (151 in the library, 90 of them used for automatic fitting) and lays the content into every beat; then it writes a voiceover sentence by sentence at speaking speed and checks that a question is always left open, or finds the usable stretches of footage, rough-cuts them and exports a timeline for Final Cut Pro, Resolve or Premiere, or plans shots and AI clips. Use when the user asks how to structure an idea, script or explainer, to write or time narration, what footage can be cut into, for a rough cut or editable timeline, for a beat sheet or shot list, or says the story feels flat. Chinese: 口播稿怎么写、代码动画讲解、录屏讲解、vibecoding 讲解片、这些素材怎么剪、导出剪辑工程、这个想法怎么排、排节拍、出分镜、故事太平了. It does not generate video."
+description: "Story-structure method for voiceover explainers (including code-animation and screen-recording explainers) and for editing real footage, then short films. It works by hand or in any tool; the bundled scripts are optional automatic checks. From a one-line idea, a script or a folder of footage it fits the closest structure (151 in the library) and lays the content into every beat; then it writes a voiceover sentence by sentence at speaking speed and checks that a question is always left open, or finds the usable stretches of footage, rough-cuts them and exports a timeline for Final Cut Pro, Resolve or Premiere, or plans shots and AI clips. Use when the user asks how to structure an idea, script or explainer, to write or time narration, what footage can be cut into, for a rough cut or editable timeline, for a beat sheet or shot list, or says the story feels flat. Chinese: 口播稿怎么写、代码动画讲解、录屏讲解、vibecoding 讲解片、这些素材怎么剪、导出剪辑工程、这个想法怎么排、排节拍、出分镜、故事太平了. It does not generate video."
 license: "Apache-2.0"
 compatibility: "Needs Python 3.9+ (standard library only). Footage fitting, the footage check, rough cuts, timeline export, verify and teardown need ffmpeg and ffprobe. No network and no outside model unless the user configures one."
 ---
@@ -46,7 +46,7 @@ The library in `data/structures/*.json` is plain JSON, readable by hand. The scr
 
 Two more for manual use: `pick.py` (only a length and a type, no content yet: see which skeletons suit) and `beats.py` (one named skeleton → an empty beat sheet with timings).
 
-The library is `data/structures/`, one file per entry (Chinese: `data/zh/structures/`): 151 entries: automatic fitting uses the 90 core ones (`A`–`H`, `X`); the 61 `N…` are extras for manual use. To look at one, read `data/structures/<id>.json`; do not read `docs/STRUCTURES.md` whole (thousands of lines, for people to browse). Three kinds: **skeletons** (carry a film from start to end), **add-ons** (techniques layered on a skeleton), **archetypes** (for choosing a direction). One version = one skeleton + zero to two add-ons (a recommendation; nothing enforces it).
+The library is `data/structures/`, one file per entry (Chinese: `data/zh/structures/`): 151 entries: the 90 core ones (`A`–`H`, `X`) are the vetted set, and automatic fitting picks from their 52 skeletons; the 61 `N…` are extras for manual use. To look at one, read `data/structures/<id>.json`; do not read `docs/STRUCTURES.md` whole (thousands of lines, for people to browse). Three kinds: **skeletons** (carry a film from start to end), **add-ons** (techniques layered on a skeleton), **archetypes** (for choosing a direction). One version = one skeleton + zero to two add-ons (a recommendation; nothing enforces it).
 
 Fixed values (types, links between beats, cuts, music, AI first frames) are English codes; Chinese words are accepted too. The lists: [references/values.md](references/values.md).
 
@@ -92,8 +92,8 @@ For a film carried by one narrator (an explainer, a news piece, a 30–90 s code
 python3 narrate.py /somewhere/version_A.json --out /somewhere/lines.json     # --speech en|zh|ja (guessed from the text), --rate to change the speed
 python3 narrate.py /somewhere/lines.json --check
 python3 blindread.py /somewhere/lines.json --question                       # the blind read, on the narration alone; then --answer / --judge as above
-python3 narrate.py /somewhere/lines.json --recording voice.wav [--subs voice.srt] [--save-rate NAME]
-python3 narrate.py /somewhere/lines.json --plan /somewhere/plan.json [--footage-map map.json | --footage /somewhere/clips]
+python3 narrate.py /somewhere/lines.json --recording /somewhere/voice.wav [--subs /somewhere/voice.srt] [--save-rate NAME]
+python3 narrate.py /somewhere/lines.json --plan /somewhere/plan.json [--footage-map /somewhere/map.json | --footage /somewhere/clips]
 ```
 
 ## With footage: check it, cut it, take it to an editor (needs ffmpeg)
@@ -121,7 +121,7 @@ The draft's shot sizes, moves, lengths, cuts and music are a starting point: cha
 ## After the cut: verify (needs ffmpeg)
 
 ```
-python3 verify.py final.mp4 /somewhere/plan.json
+python3 verify.py /somewhere/final.mp4 /somewhere/plan.json
 ```
 
 Reports where the cut departs from the plan (missing cuts, exposed seams, unplanned silences, the length); `--frames` adds a blind read of the cut. It measures; a person still has to watch the whole film. [references/verify.md](references/verify.md)
@@ -129,7 +129,7 @@ Reports where the cut departs from the plan (missing cuts, exposed seams, unplan
 ## Borrowing from a reference: teardown (needs ffmpeg)
 
 ```
-python3 teardown.py reference.mp4 --out /somewhere/teardown.json
+python3 teardown.py /somewhere/reference.mp4 --out /somewhere/teardown.json
 python3 fit.py --idea "…" --seconds 60 --like /somewhere/teardown.json --out /somewhere/fit
 ```
 

@@ -7,7 +7,7 @@
 <img src="https://img.shields.io/badge/dependencies-none-2f7d4f" alt="no dependencies">
 </p>
 
-<p align="center"><a href="README.md">English</a> · <a href="README.zh.md">中文</a> · <b>日本語</b> · <a href="docs/STRUCTURES.md">151 の構造（90 は自動フィット用、61 は追加分）</a> · <a href="examples/moon-drift">ナレーションの例</a> · <a href="examples/veranda-rain">短編の例</a> · <a href="ja/CONTRIBUTING.ja.md">貢献</a></p>
+<p align="center"><a href="README.md">English</a> · <a href="README.zh.md">中文</a> · <b>日本語</b> · <a href="docs/STRUCTURES.md">151 の構造（中核 90、追加 61）</a> · <a href="examples/moon-drift">ナレーションの例</a> · <a href="examples/veranda-rain">短編の例</a> · <a href="ja/CONTRIBUTING.ja.md">貢献</a></p>
 
 # millen-plotreel
 
@@ -138,7 +138,7 @@ export PLOTREEL_LLM_CMD="your-command"        # 画像があれば、そのパ�
 export PLOTREEL_RISKS=/path/to/my-risks.json  # 任意：AI 動画が失敗しやすいショットの自分用リスト。形式は data/risks.json と同じ
 ```
 
-同じ設定は `local/local.json` にも書けます（`{"model_command": "…", "risk_file": "…", "language": "zh"}`）。`local/` は git の対象外で、自分のマシン用です。
+同じ設定は `local/local.json` にも書けます（`{"model_command": "…", "risk_file": "…", "language": "zh"}`）。`local/` は git の対象外で、自分のマシン用です。プラグインマーケットや `npx` で入れた場合、更新でスキルのフォルダーごと置き換わります。`PLOTREEL_LOCAL_FILE=~/.config/plotreel.json`（パスは任意）を設定すると、この設定と保存した話速を外に置けます。
 
 ## millen-vfreel・millen-tunereel と一緒に使う
 
@@ -151,7 +151,7 @@ millen-vfreel が呼び出すスクリプト、その引数と終了コード（
 
 ## ライブラリの中身
 
-151 のエントリーが、1つ1ファイルで [`data/structures/`](data/structures) にあります：66 の骨格（三幕構成、ストーリーサークル、セブンポイント、起承転結、序破急、ショートドラマの爽快ループ、モチーフ変奏、羅生門型、予告編の三部構成、そして逆ピラミッド、SCQA、謎から入る型、よくある誤解から入る型、モノを追う型などの解説用構造 …）、54 の追加技法（ドラマティック・アイロニー、チェーホフの銃、But/Therefore、課金ポイントのクリフハンガー、J カットと L カット …）、31 の原型。各ビートには、その機能（解説動画では、視聴者が何を知るか、どの問いを開くか・答えるか）、実在の映画の場面、慣例的なショットとカットの選び方、AI 動画が失敗しやすい点が付いています。各エントリーには、60秒や15秒に縮める方法とよくある間違いも添えています。自動フィット（`fit.py`、`teardown.py`）が使うのは中核の 90 エントリー（`A`–`H`、`X`）で、61 の `N…` は手で選ぶ追加分です（`beats.py <id>`）。
+151 のエントリーが、1つ1ファイルで [`data/structures/`](data/structures) にあります：66 の骨格（三幕構成、ストーリーサークル、セブンポイント、起承転結、序破急、ショートドラマの爽快ループ、モチーフ変奏、羅生門型、予告編の三部構成、そして逆ピラミッド、SCQA、謎から入る型、よくある誤解から入る型、モノを追う型などの解説用構造 …）、54 の追加技法（ドラマティック・アイロニー、チェーホフの銃、But/Therefore、課金ポイントのクリフハンガー、J カットと L カット …）、31 の原型。各ビートには、その機能（解説動画では、視聴者が何を知るか、どの問いを開くか・答えるか）、実在の映画の場面、慣例的なショットとカットの選び方、AI 動画が失敗しやすい点が付いています。各エントリーには、60秒や15秒に縮める方法とよくある間違いも添えています。自動フィット（`fit.py`、`teardown.py`）が選ぶのは中核の 90 エントリー（`A`–`H`、`X`）のうち 52 の骨格で、61 の `N…` は手で選ぶ追加分です（`beats.py <id>`）。
 
 ## 検証したこと、していないこと
 

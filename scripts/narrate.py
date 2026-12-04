@@ -285,6 +285,13 @@ def from_pauses(units, act, texts=None):
             if cost - total < CLOSE_CALL: uncertain.append((i, "close", round(pts[x][1], 2)))
         if pts[b][1] - pts[b][0] < 0.12: uncertain.append((i, "short", None))
     return spans, sorted(set(uncertain), key=lambda u: u[0])
+def sheet_relative(f, sheet):
+    """A file as written into the narration sheet: relative to the sheet's folder (no absolute local folders in shared files)."""
+    try: return pathlib.Path(os.path.relpath(os.path.abspath(f), os.path.dirname(os.path.abspath(sheet)))).as_posix()
+    except ValueError: return pathlib.Path(f).name      # another drive on Windows
+def recording_path(d, a):
+    """The recording named in the narration sheet: stored relative to the sheet's folder (older sheets hold a bare name, read the same way)."""
+    return pathlib.Path(os.path.abspath(a.file)).parent / d["recording"]["file"]
 def local_file():
     return pathlib.Path(os.environ.get("PLOTREEL_LOCAL_FILE") or ROOT / "local" / "local.json")
 def saved_rates():
@@ -351,7 +358,7 @@ def calibrate(d, a, lang, rate):
         x["start"], x["end"] = round(s, 2), round(max(e, s), 2); x["spoken_seconds"] = round(x["end"] - x["start"], 2)
     speaking = sum(x["spoken_seconds"] for x in lines); measured = round(sum(units) / speaking, 2) if speaking else 0.0
     real_total = round(lines[-1]["end"], 1)
-    d["recording"] = {"file": pathlib.Path(a.recording).name, "seconds": round(length, 2), "timed_by": how, "speaking_seconds": round(speaking, 2),
+    d["recording"] = {"file": sheet_relative(a.recording, a.file), "seconds": round(length, 2), "timed_by": how, "speaking_seconds": round(speaking, 2),
                       "rate": measured, "rate_unit": rates()[lang]["unit"], "estimated_seconds": est_total, "uncertain": uncertain_ids, "fingerprint": fingerprint(d)}
     pct = round((real_total - est_total) / est_total * 100) if est_total else 0
     out.append(t("narrate.cal_rate", rate=measured, unit=unit_word(lang), old=rate, est=est_total, real=real_total, pct=f"{pct:+d}",
@@ -421,7 +428,7 @@ def make_plan(d, lang, rate, a):
     plan = {"idea": d.get("idea", ""), "seconds": total, "target_seconds": d.get("seconds"), "skeleton": d.get("skeleton"), "skeleton_name": d.get("skeleton_name", ""),
             "types": d.get("types") or ["voiceover"], "feeling": d.get("feeling", ""), "opening_question": d.get("opening_question", ""), "ending_answer": d.get("ending_answer", ""),
             "language": lang, "timed_by": "recording" if real else "estimate", "rhythm_trend": "free",
-            "rhythm_reason": t("narrate.plan_rhythm_reason"), "voice": d["recording"]["file"] if real else "", "subs": hint_path(srt, plan_path),
+            "rhythm_reason": t("narrate.plan_rhythm_reason"), "voice": hint_path(recording_path(d, a), plan_path) if real else "", "subs": hint_path(srt, plan_path),
             "sound": [], "shots": shots}
     empty = [m["shot_no"] for m in shots if not m["footage"]]
     plan["next_step"] = t("narrate.plan_next_fill", nos=join(empty[:12] + (["…"] if len(empty) > 12 else []))) if empty else t("narrate.plan_next_cut")
@@ -432,7 +439,7 @@ def make_plan(d, lang, rate, a):
     if unused: out.append(t("narrate.footage_unused", names=join(unused[:8]), n=len(unused)))
     if empty: out.append(t("narrate.plan_missing", nos=join(empty[:12] + (["…"] if len(empty) > 12 else [])), n=len(empty)))
     else:
-        voice = a.recording or (d["recording"]["file"] if real else "voice.wav")
+        voice = a.recording or (str(recording_path(d, a)) if real else "voice.wav")
         out.append(t("narrate.plan_cut_hint", plan=plan_path, out=plan_path.with_name(plan_path.stem + "_rough.mp4"), voice=voice, srt=srt))
         short = []
         for m in shots:

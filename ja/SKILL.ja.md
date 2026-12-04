@@ -1,6 +1,6 @@
 ---
 name: "millen-plotreel"
-description: "ナレーション解説動画（コードアニメーション解説や画面録画の解説を含む）と実写素材の編集、次いで短編映画のための物語構造の方法。手作業でもどのツールでも使え、同梱のスクリプトは任意の自動チェック。一行のアイデア、台本、素材のフォルダから、最も近い構造（ライブラリに 151、うち 90 を自動フィットに使用）を当てはめ、内容をすべてのビートに割り振る。そのうえで、話す速さに合わせてナレーションを一文ずつ書き、いつも問いが開いたままかを確かめる。あるいは素材の使える区間を見つけて粗編集し、Final Cut Pro、Resolve、Premiere 用のタイムラインを書き出す。あるいはショットと AI クリップを計画する。ユーザーがアイデア・台本・解説動画の構成のしかた、ナレーションの書き方や尺、素材から何が作れるか、粗編集や編集できるタイムライン、ビートシートやショットリストを求めたとき、または「話が平板」と言ったときに使う。日本語：ナレーション原稿を書いて、コードアニメーション解説、画面録画の解説、この素材をどう編集する、編集プロジェクトを書き出して、このアイデアをどう構成する、ビートを組んで、絵コンテを作って、話が平板。中国語：代码动画讲解、录屏讲解、vibecoding 讲解片。動画は生成しない。"
+description: "ナレーション解説動画（コードアニメーション解説や画面録画の解説を含む）と実写素材の編集、次いで短編映画のための物語構造の方法。手作業でもどのツールでも使え、同梱のスクリプトは任意の自動チェック。一行のアイデア、台本、素材のフォルダから、最も近い構造（ライブラリに 151）を当てはめ、内容をすべてのビートに割り振る。そのうえで、話す速さに合わせてナレーションを一文ずつ書き、いつも問いが開いたままかを確かめる。あるいは素材の使える区間を見つけて粗編集し、Final Cut Pro、Resolve、Premiere 用のタイムラインを書き出す。あるいはショットと AI クリップを計画する。ユーザーがアイデア・台本・解説動画の構成のしかた、ナレーションの書き方や尺、素材から何が作れるか、粗編集や編集できるタイムライン、ビートシートやショットリストを求めたとき、または「話が平板」と言ったときに使う。日本語：ナレーション原稿を書いて、コードアニメーション解説、画面録画の解説、この素材をどう編集する、編集プロジェクトを書き出して、このアイデアをどう構成する、ビートを組んで、絵コンテを作って、話が平板。中国語：代码动画讲解、录屏讲解、vibecoding 讲解片。動画は生成しない。"
 license: "Apache-2.0"
 compatibility: "Python 3.9 以上（標準ライブラリのみ）が必要。素材のフィット、素材チェック、粗編集、タイムラインの書き出し、検証、分解には ffmpeg と ffprobe が必要。ユーザーが設定しない限り、ネットワークも外部モデルも使わない。"
 ---
@@ -46,7 +46,7 @@ compatibility: "Python 3.9 以上（標準ライブラリのみ）が必要。�
 
 ほかに手動で使うものが2つあります：`pick.py`（尺とタイプだけで、まだ内容がないとき：どの骨格が合うかを見る）と `beats.py`（名前を指定した骨格1つ → 尺付きの空のビートシート）。
 
-ライブラリは `data/structures/` で、1エントリー1ファイルです（中国語は `data/zh/structures/`）。全 151 エントリーのうち、自動フィットが使うのは中核の 90（`A`–`H`、`X`）で、61 の `N…` は手動で選ぶ追加分です。1つを見るには `data/structures/<id>.json` を読みます。`docs/STRUCTURES.md` を丸ごと読まないでください（人が眺めるためのもので、数千行あります）。種類は3つ：**骨格**（映画を始めから終わりまで運ぶ）、**追加技法**（骨格の上に重ねる技法）、**原型**（方向を選ぶためのもの）。1つの版 = 骨格1つ + 追加技法0〜2つ（推奨であり、強制はされません）。
+ライブラリは `data/structures/` で、1エントリー1ファイルです（中国語は `data/zh/structures/`）。全 151 エントリーのうち、中核の 90（`A`–`H`、`X`）は確認済みのセットで、自動フィットはその中の 52 の骨格から選びます。61 の `N…` は手動で選ぶ追加分です。1つを見るには `data/structures/<id>.json` を読みます。`docs/STRUCTURES.md` を丸ごと読まないでください（人が眺めるためのもので、数千行あります）。種類は3つ：**骨格**（映画を始めから終わりまで運ぶ）、**追加技法**（骨格の上に重ねる技法）、**原型**（方向を選ぶためのもの）。1つの版 = 骨格1つ + 追加技法0〜2つ（推奨であり、強制はされません）。
 
 固定値（タイプ、ビート間のつながり、カットイン、音楽、AI クリップの最初のフレーム）は英語のコードです（中国語の語も受け付けます）。一覧：[references/values.ja.md](references/values.ja.md)。
 
@@ -92,8 +92,8 @@ compatibility: "Python 3.9 以上（標準ライブラリのみ）が必要。�
 python3 narrate.py /somewhere/version_A.json --out /somewhere/lines.json     # --speech en|zh|ja（テキストから推定）、速さを変えるには --rate
 python3 narrate.py /somewhere/lines.json --check
 python3 blindread.py /somewhere/lines.json --question                       # ナレーションだけでのブラインドリード。その後は上と同じく --answer / --judge
-python3 narrate.py /somewhere/lines.json --recording voice.wav [--subs voice.srt] [--save-rate NAME]
-python3 narrate.py /somewhere/lines.json --plan /somewhere/plan.json [--footage-map map.json | --footage /somewhere/clips]
+python3 narrate.py /somewhere/lines.json --recording /somewhere/voice.wav [--subs /somewhere/voice.srt] [--save-rate NAME]
+python3 narrate.py /somewhere/lines.json --plan /somewhere/plan.json [--footage-map /somewhere/map.json | --footage /somewhere/clips]
 ```
 
 ## 素材がある場合：確かめ、編集し、編集ソフトへ（ffmpeg が必要）
@@ -121,7 +121,7 @@ python3 plan.py /somewhere/plan.json --check                             # こ�
 ## 編集の後：検証（ffmpeg が必要）
 
 ```
-python3 verify.py final.mp4 /somewhere/plan.json
+python3 verify.py /somewhere/final.mp4 /somewhere/plan.json
 ```
 
 編集が計画からずれている所（抜けたカット、見えたつなぎ目、計画にない無音、長さ）を報告します。`--frames` で編集のブラインドリードを加えます。測るだけで、映画全体はやはり人が観る必要があります。[references/verify.ja.md](references/verify.ja.md)
@@ -129,7 +129,7 @@ python3 verify.py final.mp4 /somewhere/plan.json
 ## 参考動画から借りる：分解（ffmpeg が必要）
 
 ```
-python3 teardown.py reference.mp4 --out /somewhere/teardown.json
+python3 teardown.py /somewhere/reference.mp4 --out /somewhere/teardown.json
 python3 fit.py --idea "…" --seconds 60 --like /somewhere/teardown.json --out /somewhere/fit
 ```
 

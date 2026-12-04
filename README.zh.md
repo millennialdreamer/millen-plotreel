@@ -7,7 +7,7 @@
 <img src="https://img.shields.io/badge/dependencies-none-2f7d4f" alt="no dependencies">
 </p>
 
-<p align="center"><a href="README.md">English</a> · <b>中文</b> · <a href="README.ja.md">日本語</a> · <a href="docs/STRUCTURES.zh.md">151 种结构（90 种用于自动适配，61 种备用）</a> · <a href="examples/zh/moon-drift">口播示例</a> · <a href="examples/zh/veranda-rain">短片示例</a> · <a href="zh/CONTRIBUTING.zh.md">参与</a></p>
+<p align="center"><a href="README.md">English</a> · <b>中文</b> · <a href="README.ja.md">日本語</a> · <a href="docs/STRUCTURES.zh.md">151 种结构（90 种核心，61 种备用）</a> · <a href="examples/zh/moon-drift">口播示例</a> · <a href="examples/zh/veranda-rain">短片示例</a> · <a href="zh/CONTRIBUTING.zh.md">参与</a></p>
 
 # millen-plotreel
 
@@ -139,7 +139,7 @@ export PLOTREEL_LLM_CMD="你的命令"              # 有图片时，图片路�
 export PLOTREEL_RISKS=/路径/我的高危.json      # 可选：你自己攒的「AI 视频容易拍错的画面」，格式同 data/risks.json
 ```
 
-同样的设置也可以写进 `local/local.json`（`{"model_command": "…", "risk_file": "…", "language": "zh"}`，键名也认中文：`模型命令`、`高危档案`、`语言`）。`local/` 不进 git，放你自己机器上的东西。
+同样的设置也可以写进 `local/local.json`（`{"model_command": "…", "risk_file": "…", "language": "zh"}`，键名也认中文：`模型命令`、`高危档案`、`语言`）。`local/` 不进 git，放你自己机器上的东西。用插件市场或 `npx` 装的，更新时技能文件夹会整个换掉：设 `PLOTREEL_LOCAL_FILE=~/.config/plotreel.json`（路径随意），这份设置和里面存的语速就放在外面，不会丢。
 
 ## 和 millen-vfreel、millen-tunereel 一起用
 
@@ -152,7 +152,7 @@ millen-vfreel 调用的这几个程序，参数和退出码（0 过、1 不过�
 
 ## 库里有什么
 
-151 条，一条一个文件，中文在 [`data/zh/structures/`](data/zh/structures)，英文在 [`data/structures/`](data/structures)：66 个骨架（三幕式、故事圈、七点结构、起承转合、序破急、短剧爽点循环、母题变奏、罗生门式、预告片三段式，以及讲解片的倒金字塔、SCQA、悬案式讲解、从常见误解讲起、跟着一件东西走……），54 种加料手法（戏剧反讽、契诃夫的枪、But / Therefore、付费卡点、J cut / L cut……），31 个原型。每一拍都带着它起什么作用（讲解片：观众学到什么、埋下或回答哪个问题）、真片里是哪场戏、通行的镜头和剪法、AI 生成最容易栽在哪；每一条另有压到 60 秒和 15 秒怎么压、常见用错。自动适配（`fit.py`、`teardown.py`）只用 90 条核心条目（`A`–`H`、`X`）；61 条 `N…` 是备用的，手动挑（`beats.py <编号>`）。
+151 条，一条一个文件，中文在 [`data/zh/structures/`](data/zh/structures)，英文在 [`data/structures/`](data/structures)：66 个骨架（三幕式、故事圈、七点结构、起承转合、序破急、短剧爽点循环、母题变奏、罗生门式、预告片三段式，以及讲解片的倒金字塔、SCQA、悬案式讲解、从常见误解讲起、跟着一件东西走……），54 种加料手法（戏剧反讽、契诃夫的枪、But / Therefore、付费卡点、J cut / L cut……），31 个原型。每一拍都带着它起什么作用（讲解片：观众学到什么、埋下或回答哪个问题）、真片里是哪场戏、通行的镜头和剪法、AI 生成最容易栽在哪；每一条另有压到 60 秒和 15 秒怎么压、常见用错。自动适配（`fit.py`、`teardown.py`）从 90 条核心条目（`A`–`H`、`X`）里的 52 个骨架中挑；61 条 `N…` 是备用的，手动挑（`beats.py <编号>`）。
 
 ## 哪些核对过，哪些没有
 

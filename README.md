@@ -7,7 +7,7 @@
 <img src="https://img.shields.io/badge/dependencies-none-2f7d4f" alt="no dependencies">
 </p>
 
-<p align="center"><b>English</b> · <a href="README.zh.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="docs/STRUCTURES.md">151 structures (90 used by automatic fitting, 61 extra)</a> · <a href="examples/moon-drift">Voiceover example</a> · <a href="examples/veranda-rain">Short-film example</a> · <a href="CONTRIBUTING.md">Contributing</a></p>
+<p align="center"><b>English</b> · <a href="README.zh.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="docs/STRUCTURES.md">151 structures (90 core, 61 extra)</a> · <a href="examples/moon-drift">Voiceover example</a> · <a href="examples/veranda-rain">Short-film example</a> · <a href="CONTRIBUTING.md">Contributing</a></p>
 
 # millen-plotreel
 
@@ -138,7 +138,7 @@ export PLOTREEL_LLM_CMD="your-command"        # image paths, if any, arrive one 
 export PLOTREEL_RISKS=/path/to/my-risks.json  # optional: your own list of shots AI video gets wrong, same format as data/risks.json
 ```
 
-The same settings can go in `local/local.json` (`{"model_command": "…", "risk_file": "…", "language": "zh"}`). `local/` is ignored by git; it is for your own machine.
+The same settings can go in `local/local.json` (`{"model_command": "…", "risk_file": "…", "language": "zh"}`). `local/` is ignored by git; it is for your own machine. If you installed through the plugin marketplace or `npx`, an update replaces the skill folder: set `PLOTREEL_LOCAL_FILE=~/.config/plotreel.json` (any path) to keep the file, and the saved speech rates in it, outside.
 
 ## Use with millen-vfreel and millen-tunereel
 
@@ -151,7 +151,7 @@ The scripts millen-vfreel calls, their arguments and their exit codes (0 passed,
 
 ## What is in the library
 
-151 entries, one file each, in [`data/structures/`](data/structures): 66 skeletons (three-act, story circle, seven-point, kishōtenketsu, jo-ha-kyū, short-drama payoff loop, motif variation, Rashomon-style, trailer three-part, and explainer structures such as the inverted pyramid, SCQA, mystery-first, misconception-first, follow the object …), 54 add-on techniques (dramatic irony, Chekhov's gun, But/Therefore, paywall cliffhangers, J and L cuts …), and 31 archetypes. Each beat carries its function (for explainers: what the viewer learns, which question it opens or answers), a scene from a real film, conventional shot and cut choices and where AI video tends to fail; each entry adds how to compress it to 60 or 15 seconds and its common mistakes. Automatic fitting (`fit.py`, `teardown.py`) uses the 90 core entries (`A`–`H`, `X`); the 61 `N…` entries are extras you pick by hand (`beats.py <id>`).
+151 entries, one file each, in [`data/structures/`](data/structures): 66 skeletons (three-act, story circle, seven-point, kishōtenketsu, jo-ha-kyū, short-drama payoff loop, motif variation, Rashomon-style, trailer three-part, and explainer structures such as the inverted pyramid, SCQA, mystery-first, misconception-first, follow the object …), 54 add-on techniques (dramatic irony, Chekhov's gun, But/Therefore, paywall cliffhangers, J and L cuts …), and 31 archetypes. Each beat carries its function (for explainers: what the viewer learns, which question it opens or answers), a scene from a real film, conventional shot and cut choices and where AI video tends to fail; each entry adds how to compress it to 60 or 15 seconds and its common mistakes. Automatic fitting (`fit.py`, `teardown.py`) picks from the 52 skeletons among the 90 core entries (`A`–`H`, `X`); the 61 `N…` entries are extras you pick by hand (`beats.py <id>`).
 
 ## What has and has not been verified
 

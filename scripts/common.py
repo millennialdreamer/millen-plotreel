@@ -31,11 +31,12 @@ RHYTHM_TRENDS, FIRST_FRAMES, AI_JOINS, LINKS = (list(VALUE_TO_EN[v].values()) fo
 
 def local_config():
     """This machine's private config (not published): local/local.json, overridden by environment variables.
+    PLOTREEL_LOCAL_FILE names another file (handy when the skill folder is replaced on update).
     Keys: model_command (PLOTREEL_LLM_CMD), risk_file (PLOTREEL_RISKS), language (PLOTREEL_LANG). Chinese key names work too."""
-    f = ROOT / "local" / "local.json"; conf = {}
+    f = pathlib.Path(os.environ.get("PLOTREEL_LOCAL_FILE") or ROOT / "local" / "local.json"); conf = {}
     if f.exists() and not os.environ.get("PLOTREEL_NO_LOCAL"):
         try: conf = {KEY_TO_EN.get(k, k): v for k, v in json.loads(f.read_text(encoding="utf-8")).items()}      # runs before to_en exists: top-level names only
-        except ValueError: print("local/local.json is not valid JSON; ignoring it", file=sys.stderr)
+        except ValueError: print(f"{f} is not valid JSON; ignoring it", file=sys.stderr)
     if os.environ.get("PLOTREEL_LLM_CMD"): conf["model_command"] = os.environ["PLOTREEL_LLM_CMD"]
     if os.environ.get("PLOTREEL_RISKS"): conf["risk_file"] = os.environ["PLOTREEL_RISKS"]
     return conf
@@ -63,7 +64,18 @@ def t(msg_id, **kw):
     m = MESSAGES.get(msg_id)
     if m is None: raise KeyError(f"message id not in scripts/messages.json: {msg_id}")
     s = m.get(LANG) or m["en"]
-    return s.format(**kw) if kw else s
+    return _runnable(s.format(**kw) if kw else s)
+
+_HERE = pathlib.Path(__file__).resolve().parent
+def _runnable(s):
+    """'python3 fit.py ...' in a message works only inside scripts/: outside it, print the script's full path instead."""
+    if pathlib.Path.cwd().resolve() == _HERE or "python3 " not in s: return s
+    def full(m):
+        f = _HERE / m.group(1)
+        if not f.exists(): return m.group(0)
+        path = str(f); path = f'"{path}"' if " " in path else path
+        return "python3 " + path
+    return re.sub(r"python3 ([A-Za-z_]+\.py)\b", full, s)
 
 def join(items, sep=None):
     """Join a list the way the current language does: 、 in Chinese, a comma in English."""

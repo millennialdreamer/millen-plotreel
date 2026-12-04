@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- **Commands the programs print work from any folder.** A suggested next step such as `python3 fit.py …` now names the script's full path when you are not inside `scripts/`.
+- **The recording is found again.** `narrate.py --recording` stores the recording relative to the narration sheet, so a later separate `--plan` run hands roughcut a path that exists, not a bare file name.
+- **Accurate count.** Automatic fitting picks from the 52 skeletons among the 90 core entries (add-ons and archetypes are chosen by hand); SKILL and READMEs said "90 used for automatic fitting".
+- SKILL examples use full paths for recordings, maps, finished films and reference films, since the programs run from `scripts/`.
+- `PLOTREEL_LOCAL_FILE` is read by every program (it was only read by `narrate.py`) and documented: keep your settings outside the skill folder when a plugin update replaces it.
+- The self-test checks that each SKILL description stays within 1024 characters; the English one is now shorter.
+
 ## 0.2.3 (2026-12-04)
 
 **Sources: no more links to unauthorised full-text copies.** Some entries cited copyrighted books and papers through full-text PDFs on course servers, personal portfolios and file-sharing sites. Each now points to the publisher's page (or the article's DOI, or the author's own page), in English and Chinese alike: Murch, *In the Blink of an Eye* (Silman-James Press, 21 entries); Reisz and Millar, *The Technique of Film Editing* (Routledge, 14 entries); Vogler, *The Writer's Journey* (Michael Wiese Productions; the link went to his 1985 memo while the title named the book); Bordwell, *The Way Hollywood Tells It* (University of California Press) and "Intensified Continuity" (Film Quarterly, DOI); Swain, *Techniques of the Selling Writer* (University of Oklahoma Press); Tarkovsky, *Sculpting in Time* and Propp, *Morphology of the Folktale* (University of Texas Press); Fink, *Dramatic Story Structure* (Routledge); McKee, *Story* (the author's site); Bell, *How to Write Best-Selling Fiction* (The Great Courses); Kennedy, *The Ultimate Sales Letter* (Simon & Schuster); Garrett's trailer article (Filmmaker Magazine); Klarer on *Sunset Boulevard* (Word & Image, DOI). F2's two *The Black Hole* scenes now cite the FILTA study pack instead of a textbook sample. Titles that said "excerpt" or "reprint" were corrected. `docs/STRUCTURES.md` and `docs/STRUCTURES.zh.md` rebuilt.
