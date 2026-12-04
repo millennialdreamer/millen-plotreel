@@ -42,7 +42,7 @@ AI エージェント（Claude Code など）向けの、物語構造のスキ�
 
 ## 例：60秒のナレーション解説動画
 
-アイデア：*月は毎年 3.8 cm ずつ地球から遠ざかっている。いつか小さくなりすぎて皆既日食が起きなくなるので、2027年の皆既日食を見に行こう。* 骨格は F7「And–But–Therefore」。よくあるナレーションの第一稿：
+アイデア：*月は毎年 3.8 cm ずつ地球から遠ざかっている。いつか小さくなりすぎて皆既日食が起きなくなるので、2027年の皆既日食を見に行こう。* 骨格は F7「And–But–Therefore」。よくあるナレーションの第一稿（プログラムは英語か中国語で出力し、日本語は出力しないので、以下は英語モードでの実際の出力のままです）：
 
 ```
   L1 0.0–6.0 s [And] Scientists have discovered something surprising about the Moon that most people have never heard of.  ? What did they discover?

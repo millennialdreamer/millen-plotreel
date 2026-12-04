@@ -1,7 +1,7 @@
 {
   "name": "millen-plotreel",
   "description": "Story-structure toolchain for AI agents: structure voiceover explainers and write their narration line by line, check and rough-cut real footage and export it to Final Cut Pro, Resolve or Premiere, or plan a short film; 151 structures, verified against the finished cut.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "author": {
     "name": "millennialdreamer",
     "url": "https://github.com/millennialdreamer"

@@ -2,7 +2,7 @@
 
 The three most useful contributions: **correct an entry**, **add a real film example**, **add a structure**. Chinese version: [zh/CONTRIBUTING.zh.md](zh/CONTRIBUTING.zh.md); Japanese version: [ja/CONTRIBUTING.ja.md](ja/CONTRIBUTING.ja.md).
 
-The documents (README, SKILL, CONTRIBUTING) exist in English, Chinese and Japanese. Change the English first, then the other two; `python3 scripts/check_docs.py` checks that all three still have the same sections and tables.
+The documents (README, SKILL and its reference pages in `references/`, CONTRIBUTING) exist in English, Chinese and Japanese. Change the English first, then the other two; `python3 scripts/check_docs.py` checks that all three still have the same sections and tables.
 
 ## Every entry exists twice
 

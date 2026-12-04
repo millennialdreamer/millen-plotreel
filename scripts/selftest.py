@@ -2,7 +2,8 @@
 """Run after changing a program or the data: python3 selftest.py   Only "All passed" means nothing broke.
 No network, no outside model (the blind read is driven by hand-written answers here).
 Default language is English; a separate section proves Chinese still works end to end."""
-import copy, json, os, pathlib, re, shutil, string, subprocess, sys, tempfile
+import argparse, copy, json, os, pathlib, re, shutil, string, subprocess, sys, tempfile
+argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter).parse_args()      # only -h; takes no other arguments
 for _stream in (sys.stdout, sys.stderr):      # Windows consoles are not UTF-8 by default
     try: _stream.reconfigure(encoding="utf-8", errors="replace")
     except (AttributeError, ValueError): pass
@@ -821,4 +822,18 @@ for rel in ("SKILL.md", "zh/SKILL.zh.md", "ja/SKILL.ja.md"):
     head = (ROOT / rel).read_text(encoding="utf-8").split("\n---\n", 1)[0].splitlines()[1:]
     loose = [l for l in head if re.match(r"^[a-z_]+: ", l) and not re.match(r'^[a-z_]+: ["\'|>]', l) and (": " in l.split(": ", 1)[1] or " #" in l)]
     check(f"{rel}: front-matter values with ': ' or ' #' are quoted (strict YAML parsers need it)", not loose, "; ".join(l[:80] for l in loose))
+# documents in three languages: same shape, and every reference page linked from the SKILL file of its language
+import check_docs
+check("check_docs: the documents and reference pages in this repo pass", check_docs.check() == [], "; ".join(check_docs.check())[:300])
+with tempfile.TemporaryDirectory() as d:
+    docs = pathlib.Path(d)
+    for rel in [r for t in check_docs.triples(ROOT) for r in t]:
+        (docs / rel).parent.mkdir(parents=True, exist_ok=True); shutil.copy(ROOT / rel, docs / rel)
+    zs = docs / "zh/SKILL.zh.md"; zs.write_text(zs.read_text(encoding="utf-8").replace("(references/narration.zh.md)", "(narration)"), encoding="utf-8")
+    (docs / "ja/references/plan.ja.md").unlink()
+    (docs / "references/fit.md").write_text((ROOT / "references/fit.md").read_text(encoding="utf-8") + "\n[gone](nowhere.md)\n", encoding="utf-8")
+    found = check_docs.check(docs)
+    check("check_docs catches a reference page its SKILL no longer links, a missing translation and a broken link",
+          "not linked from zh/SKILL.zh.md: zh/references/narration.zh.md" in found and "missing: ja/references/plan.ja.md" in found
+          and any(x.startswith("broken link in references/fit.md") for x in found), "; ".join(found)[:400])
 print(f"\n{'All passed' if not failures else f'{len(failures)} failed'}"); sys.exit(1 if failures else 0)

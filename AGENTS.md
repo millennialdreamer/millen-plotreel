@@ -4,7 +4,7 @@ This file tells an AI agent how to install millen-plotreel and how to change it 
 
 ## What this repo is
 
-One agent skill. `SKILL.md` at the repo root is what the agent reads when it works on a story. `scripts/` holds small Python programs (standard library only), `data/structures/` holds the structure library (one JSON file per entry, English) and `data/zh/structures/` the same in Chinese; `docs/STRUCTURES.md` and `docs/STRUCTURES.zh.md` are generated from them; `examples/` holds worked runs; `zh/` holds the Chinese documents.
+One agent skill. `SKILL.md` at the repo root is what the agent reads when it works on a story; it gives the order of the steps and links to `references/`, one page per step with its full rules. `scripts/` holds small Python programs (standard library only), `data/structures/` holds the structure library (one JSON file per entry, English) and `data/zh/structures/` the same in Chinese; `docs/STRUCTURES.md` and `docs/STRUCTURES.zh.md` are generated from them; `examples/` holds worked runs; `zh/` and `ja/` hold the Chinese and Japanese documents.
 
 English is the default. For a user working in Chinese, add `--lang zh` to every command (or set `PLOTREEL_LANG=zh`): messages, questions for sub-agents and written files become Chinese. Files and flag values are accepted in either language. For other languages, run in English and relay the results in the user's language.
 
@@ -17,7 +17,7 @@ English is the default. For a user working in Chinese, add `--lang zh` to every 
 
 ## Key files
 
-- `SKILL.md`: the rules and the order of the steps.
+- `SKILL.md`: the order of the steps and which program to run when. `references/*.md`: the full rules of each step, linked from `SKILL.md` (Chinese `zh/references/*.zh.md`, Japanese `ja/references/*.ja.md`). `scripts/check_docs.py` checks that the three languages match and that every page is linked.
 - `scripts/fit.py`: the entry point (an idea, a script, or a folder of footage).
 - `scripts/common.py`: shared code: language, reading and writing files in either language, the optional local config (`local/local.json`, environment variables `PLOTREEL_LLM_CMD`, `PLOTREEL_RISKS`, `PLOTREEL_LANG`), measuring video.
 - `scripts/terms.json`: every field name and fixed value, Chinese → English. `scripts/messages.json`: every sentence the programs print, in English and Chinese.
@@ -40,6 +40,7 @@ English is the default. For a user working in Chinese, add `--lang zh` to every 
 
 ```bash
 python3 scripts/build.py
+python3 scripts/check_docs.py
 python3 scripts/selftest.py
 claude plugin validate .
 git status --porcelain        # the checks must leave nothing behind

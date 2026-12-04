@@ -2,7 +2,7 @@
 
 いちばん役に立つ貢献は次の3つです：**エントリーを直す**、**実在の映画の例を足す**、**構造を追加する**。英語版は [CONTRIBUTING.md](../CONTRIBUTING.md)（正本）、中国語版は [zh/CONTRIBUTING.zh.md](../zh/CONTRIBUTING.zh.md) です。
 
-ドキュメント（README、SKILL、CONTRIBUTING）は英語・中国語・日本語の3つがあります。まず英語を変え、次にほかの2つを変えます。`python3 scripts/check_docs.py` が、3つの節と表がまだ同じかを確認します。
+ドキュメント（README、SKILL と `references/` にあるその参照ページ、CONTRIBUTING）は英語・中国語・日本語の3つがあります。まず英語を変え、次にほかの2つを変えます。`python3 scripts/check_docs.py` が、3つの節と表がまだ同じかを確認します。
 
 ## どのエントリーも2つずつある
 

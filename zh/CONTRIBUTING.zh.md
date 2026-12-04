@@ -2,7 +2,7 @@
 
 最有用的三种贡献：**纠正一条**、**补一个真片例子**、**加一个结构**。英文版在 [CONTRIBUTING.md](../CONTRIBUTING.md)，以英文为准；日文版在 [ja/CONTRIBUTING.ja.md](../ja/CONTRIBUTING.ja.md)。
 
-说明文档（README、SKILL、CONTRIBUTING）有英文、中文、日文三份。先改英文，再改另外两份；`python3 scripts/check_docs.py` 查三份的章节和表格是否还一样。
+说明文档（README、SKILL 和它在 `references/` 里的分页、CONTRIBUTING）有英文、中文、日文三份。先改英文，再改另外两份；`python3 scripts/check_docs.py` 查三份的章节和表格是否还一样。
 
 ## 每一条都有两份
 

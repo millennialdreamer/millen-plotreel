@@ -1,5 +1,16 @@
 # 更新记录
 
+## 0.2.1 (2026-12-04)
+
+**SKILL.md split into reference pages.** `SKILL.md` was 32 KB and all of it was read every time the skill triggered. It now holds what the skill does, the order of the steps, which program to run when, and a link per step (14 KB). The full rules of each step moved unchanged to `references/`: `fit`, `beat-sheet` (reading the entries, filling the sheet, check and blind read), `narration`, `plan`, `footage`, `roughcut` (music, ducking, voiceover, snapping, loudness and its sources), `export`, `verify`, `teardown`, `values` (fixed values) and `limits`. The same split in Chinese (`zh/references/*.zh.md`) and Japanese (`ja/references/*.ja.md`); `zh/SKILL.zh.md` and `ja/SKILL.ja.md` shrank the same way. `scripts/check_docs.py` also compares the reference pages across the three languages, and fails when a page is not linked from the SKILL file of its language or a relative link points nowhere; the self-test shows it catches both.
+
+**Source of N33 (MrBeast minute windows).** The entry cited a copy of the leaked team handbook on a third-party file host. It now cites press coverage of the handbook: GIGAZINE (2024-09-17) for the minute plan, Fortune (2024-09-26) for where the handbook came from, OMR (2024-09-19) for the usual practice. The beats say only what that coverage reports: the content proper starts at about one minute, re-hooks at about minutes 3 and 6; the second half no longer says "do not hint that it is ending" (not reported) but ends abruptly and satisfyingly. `docs/STRUCTURES.md` and `docs/STRUCTURES.zh.md` rebuilt with `build.py`.
+
+**Small fixes.**
+- `selftest.py -h` prints its help; it used to run the whole suite. Without arguments it runs exactly as before.
+- `README.ja.md` says next to the sample output that the programs print English or Chinese, not Japanese, so the sample stays in English.
+- The older Chinese 0.2.0 section below is now headed 0.2.0-pre, so every version heading is unique.
+
 ## 0.2.0 (2026-12-03)
 
 The first release on GitHub.
@@ -44,7 +55,7 @@ The first release on GitHub.
 - Self-test rewritten in English, 102 checks, including a Chinese section and cross-language input; CI also smoke-tests Chinese mode.
 - Fixed on the way: in check, a beat name such as "Qi" did not match "Qi (setup)"; fit now matches "[Cheng]" to "Cheng (development)"; "single shot / multi-shot" is a fixed value instead of free text.
 
-## 0.2.0（中文，12-01 那一轮的说明；之后的改动见上面英文）
+## 0.2.0-pre（中文，12-01 那一轮的说明；之后的改动见上面英文）
 
 **改名**：技能名、仓库名改为 `millen-plotreel`。环境变量前缀 `PLOTREEL_` 不变。
 
