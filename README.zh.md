@@ -7,7 +7,7 @@
 <img src="https://img.shields.io/badge/dependencies-none-2f7d4f" alt="no dependencies">
 </p>
 
-<p align="center"><a href="README.md">English</a> · <b>中文</b> · <a href="README.ja.md">日本語</a> · <a href="docs/STRUCTURES.zh.md">151 种结构</a> · <a href="examples/zh/moon-drift">口播示例</a> · <a href="examples/zh/veranda-rain">短片示例</a> · <a href="zh/CONTRIBUTING.zh.md">参与</a></p>
+<p align="center"><a href="README.md">English</a> · <b>中文</b> · <a href="README.ja.md">日本語</a> · <a href="docs/STRUCTURES.zh.md">151 种结构（90 种用于自动适配，61 种备用）</a> · <a href="examples/zh/moon-drift">口播示例</a> · <a href="examples/zh/veranda-rain">短片示例</a> · <a href="zh/CONTRIBUTING.zh.md">参与</a></p>
 
 # millen-plotreel
 
@@ -19,7 +19,7 @@
 - **剪真素材**：先体检素材哪几段能用，再对结构、排镜头，粗剪带叠化、配乐和旁白，导出成 Final Cut Pro、达芬奇、Premiere 能打开的时间线接着精剪。
 - **短片**（实拍或 AI 生成）：从一句想法做到镜头表和分条计划。
 
-多数「故事结构」工具停在一张节拍表。可真正费工夫的在节拍表之后：一句句旁白、一个个镜头、怎么剪，以及成片说的还是不是当初想说的。这个技能把这几段接了起来。形式和数字由程序查；写出来的东西读不读得出你的意思，由一个不知道你想法的读者把关。
+多数「故事结构」工具停在一张节拍表。可真正费工夫的在节拍表之后：一句句旁白、一个个镜头、怎么剪，以及成片说的还是不是当初想说的。这个技能把这几段接了起来。形式和数字由程序查；写出来的东西读不读得出你的意思，由一个不知道你想法的读者把关。这些规矩手做或在任何工具里都能用；脚本是可选的检查（见 [zh/SKILL.zh.md](zh/SKILL.zh.md) 的「方法」）。
 
 > **语言。** 英文和中文。结构库、程序的提示、给子代理的题、字段名、写出来的文件，全都有两种语言；默认英文，加 `--lang zh`（或设 `PLOTREEL_LANG=zh`）就换成中文，两种语言写的文件两边都认。参数名也有中英文两种写法（`--秒` / `--seconds`）。用别的语言的人，可以让代理把结果转述成他的语言。
 
@@ -119,6 +119,13 @@ git clone https://github.com/millennialdreamer/millen-plotreel ~/.claude/skills/
 
 只要 Python 3.9 以上，没有第三方依赖。素材体检、素材适配、`roughcut`、`export`、`verify` 和 `teardown` 要 `ffmpeg` 和 `ffprobe`。装好后在技能目录里跑 `python3 scripts/selftest.py` 检查：不联网、不调模型，最后一行是 `All passed` 就说明装好了。
 
+**30 秒试一下**：在仓库根目录直接跑，什么都不用配。两条命令检查上面口播示例的节拍稿和口播稿，最后都是「全过」。
+
+```bash
+python3 scripts/check.py examples/zh/moon-drift/beats.json --lang zh
+python3 scripts/narrate.py examples/zh/moon-drift/lines.json --check --lang zh
+```
+
 然后直接跟代理说话：*「做一条 60 秒的科普口播，讲月亮为什么在远离地球，排结构、写旁白」*，或者 *「这个文件夹里是我旅行拍的素材，能剪成什么？」* 命令见 [zh/SKILL.zh.md](zh/SKILL.zh.md)。
 
 ## 一次运行怎么走
@@ -145,7 +152,7 @@ millen-vfreel 调用的这几个程序，参数和退出码（0 过、1 不过�
 
 ## 库里有什么
 
-151 条，一条一个文件，中文在 [`data/zh/structures/`](data/zh/structures)，英文在 [`data/structures/`](data/structures)：66 个骨架（三幕式、故事圈、七点结构、起承转合、序破急、短剧爽点循环、母题变奏、罗生门式、预告片三段式，以及讲解片的倒金字塔、SCQA、悬案式讲解、从常见误解讲起、跟着一件东西走……），54 种加料手法（戏剧反讽、契诃夫的枪、But / Therefore、付费卡点、J cut / L cut……），31 个原型。每一拍都带着它起什么作用（讲解片：观众学到什么、埋下或回答哪个问题）、真片里是哪场戏、通行的镜头和剪法、AI 生成最容易栽在哪；每一条另有压到 60 秒和 15 秒怎么压、常见用错。
+151 条，一条一个文件，中文在 [`data/zh/structures/`](data/zh/structures)，英文在 [`data/structures/`](data/structures)：66 个骨架（三幕式、故事圈、七点结构、起承转合、序破急、短剧爽点循环、母题变奏、罗生门式、预告片三段式，以及讲解片的倒金字塔、SCQA、悬案式讲解、从常见误解讲起、跟着一件东西走……），54 种加料手法（戏剧反讽、契诃夫的枪、But / Therefore、付费卡点、J cut / L cut……），31 个原型。每一拍都带着它起什么作用（讲解片：观众学到什么、埋下或回答哪个问题）、真片里是哪场戏、通行的镜头和剪法、AI 生成最容易栽在哪；每一条另有压到 60 秒和 15 秒怎么压、常见用错。自动适配（`fit.py`、`teardown.py`）只用 90 条核心条目（`A`–`H`、`X`）；61 条 `N…` 是备用的，手动挑（`beats.py <编号>`）。
 
 ## 哪些核对过，哪些没有
 

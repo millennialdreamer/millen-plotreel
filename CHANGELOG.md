@@ -1,5 +1,20 @@
 # 更新记录
 
+## 0.2.2 (2026-12-04)
+
+**Method first.** `SKILL.md` (and its Chinese and Japanese copies) opens with "The method (by hand or in any tool)": seven rules that are the core of the skill and work with a pen or any editor; the library is plain JSON and the scripts are optional automatic checks. A new section, "Make it yours", says where to change things: fixed values in `scripts/terms.json`, thresholds by flag, speaking rates in `data/narration.json` and `--rate` / `--save-rate`, your own structure entry (then `build.py`), `PLOTREEL_RISKS`, and an outside model through `PLOTREEL_LLM_CMD` or `local/local.json`. The routes are listed voiceover and code-animation explainers first, then editing real footage, then short films and AI clips; the footage section now comes before the plan. The front-matter descriptions (and the plugin and marketplace descriptions) lead with voiceover explainers, code-animation and screen-recording explainers and editing, and the Chinese one is now as complete as the English. Where the 151 structures are counted, the docs say that automatic fitting uses the 90 core entries (`A`–`H`, `X`) and the 61 `N…` entries are extras for manual use. The line pointing agents to a private notes file in `local/` is gone. The READMEs gain a "try it in 30 seconds" pair of commands that run from the repository root with no setup. `.github/dependabot.yml` keeps the GitHub Actions up to date, weekly.
+
+**Script fixes** (already committed after 0.2.1):
+- `verify.py` treats a dip to black as a soft join like a dissolve (the rough cut renders it as a fade, so no hard cut is there to find); planned dissolves and dips end the "longest stretch without a cut"; relative footage paths are read from the plan's folder; a missing `seconds`, `beat`, `cut_in` or `shot_no` gets a default instead of a traceback.
+- `export.py` shortens dissolves and sound leads to the footage handle there is (or makes them cuts) and says so, so no source timecode falls before the clip; an in point outside the clip exits 1, an out point past it warns. In the EDL, source timecode is at each clip's own frame rate (FCPXML stays the reliable format for mixed rates or drop-frame footage), clips without sound get no audio events, event numbers stay three digits past 999, and `--out` with any extension is stripped.
+- Usage errors in every script exit 1 instead of 2, so 2 keeps meaning "waiting for an answer".
+- One shared shot check (start and end present, end after start) in `roughcut.py`, `export.py` and `verify.py`, with clear messages.
+- `roughcut.py`: the frame rate follows the footage (the first clip), `--fps` overrides it, 30 as a fallback; one ffprobe per clip; one reused-footage line per clip.
+- Narration timing: a number in Chinese counts the syllables it is read with (years and codes digit by digit, capped).
+- Dead code removed in `roughcut.py`, `beats.py`, `pick.py` and `footage.py`; the self-test has a regression section for all of the above.
+
+**Small fixes.** A missing blank line in the 0.2.0 notes below, between "Licence" and "Narration timed from the recording".
+
 ## 0.2.1 (2026-12-04)
 
 **SKILL.md split into reference pages.** `SKILL.md` was 32 KB and all of it was read every time the skill triggered. It now holds what the skill does, the order of the steps, which program to run when, and a link per step (14 KB). The full rules of each step moved unchanged to `references/`: `fit`, `beat-sheet` (reading the entries, filling the sheet, check and blind read), `narration`, `plan`, `footage`, `roughcut` (music, ducking, voiceover, snapping, loudness and its sources), `export`, `verify`, `teardown`, `values` (fixed values) and `limits`. The same split in Chinese (`zh/references/*.zh.md`) and Japanese (`ja/references/*.ja.md`); `zh/SKILL.zh.md` and `ja/SKILL.ja.md` shrank the same way. `scripts/check_docs.py` also compares the reference pages across the three languages, and fails when a page is not linked from the SKILL file of its language or a relative link points nowhere; the self-test shows it catches both.
@@ -20,6 +35,7 @@ The first release on GitHub.
 **Japanese documents.** `README.ja.md`, `ja/SKILL.ja.md`, `ja/CONTRIBUTING.ja.md`: full copies of the English, like the Chinese ones. `scripts/check_docs.py` (also in CI) checks that the three languages have the same sections and tables.
 
 **Licence.** Code is now Apache-2.0 (was MIT), the same as the other millen skills (millen-vfreel, millen-tunereel); it adds an explicit patent grant. Content under `data/`, `docs/` and `examples/` stays CC BY 4.0.
+
 **Narration timed from the recording, and cut to it.** Estimated timings were 23% too long for one macOS voice and 31% too short for another.
 - `narrate.py lines.json --recording voice.wav [--subs voice.srt]` writes each line's real `start`, `end`, `spoken_seconds`, prints the voice's speaking rate and the `--rate` that matches it, and runs the check on the real timings; `--check` and `--plan` keep using them until a line's text changes. With subtitles, cues are matched to lines by text (split and merged cues fine, unmatched ones listed); without, the N−1 pauses that best fit the lines' word shares and inner punctuation are chosen, and close calls are listed as uncertain. On the moon-drift example read by macOS `say` (one take, 0.3 s between lines) all 15 boundaries were right in English and Chinese; with 0.25 s line breaks plus background noise the Chinese take went wrong, and every boundary was flagged.
 - `--save-rate NAME` keeps the measured rate in `local/local.json` (`speech_rates`); `--voice-name NAME` uses it.

@@ -7,7 +7,7 @@
 <img src="https://img.shields.io/badge/dependencies-none-2f7d4f" alt="no dependencies">
 </p>
 
-<p align="center"><b>English</b> · <a href="README.zh.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="docs/STRUCTURES.md">151 structures</a> · <a href="examples/moon-drift">Voiceover example</a> · <a href="examples/veranda-rain">Short-film example</a> · <a href="CONTRIBUTING.md">Contributing</a></p>
+<p align="center"><b>English</b> · <a href="README.zh.md">中文</a> · <a href="README.ja.md">日本語</a> · <a href="docs/STRUCTURES.md">151 structures (90 used by automatic fitting, 61 extra)</a> · <a href="examples/moon-drift">Voiceover example</a> · <a href="examples/veranda-rain">Short-film example</a> · <a href="CONTRIBUTING.md">Contributing</a></p>
 
 # millen-plotreel
 
@@ -19,7 +19,7 @@ A story-structure skill for AI agents (Claude Code and similar). Three jobs, one
 - **Editing real footage**: check which stretches of the clips are usable, fit them to a structure, rough-cut with dissolves, music and voiceover, and open the result as a timeline in Final Cut Pro, DaVinci Resolve or Premiere.
 - **Short films** (live action or AI video): from a one-line idea to a shot list and a clip plan.
 
-Most story-structure tools stop at a beat sheet. The real work comes after: the sentences, the shots, the cut, and checking whether the finished film still says what you meant. This skill connects those steps. Form and numbers are checked by programs; whether the writing actually reads the way you meant is checked by a reader who has no idea what you intended.
+Most story-structure tools stop at a beat sheet. The real work comes after: the sentences, the shots, the cut, and checking whether the finished film still says what you meant. This skill connects those steps. Form and numbers are checked by programs; whether the writing actually reads the way you meant is checked by a reader who has no idea what you intended. The rules work by hand or in any tool; the scripts are optional checks (see "The method" in [SKILL.md](SKILL.md)).
 
 > **Languages.** English and Chinese. Everything — the structure library, program messages, questions for sub-agents, field names and the files written — exists in both; English is the default, `--lang zh` (or `PLOTREEL_LANG=zh`) switches to Chinese, and files written in either language are read by both. Your agent can relay the results in any other language.
 
@@ -118,6 +118,13 @@ git clone https://github.com/millennialdreamer/millen-plotreel ~/.claude/skills/
 
 Python 3.9+, no third-party packages. The footage check, footage fitting, `roughcut`, `export`, `verify` and `teardown` need `ffmpeg` and `ffprobe`. To check the install, run `python3 scripts/selftest.py` in the skill folder: it needs no network and no model, and its last line is `All passed`.
 
+**Try it in 30 seconds**, from the repository root, with nothing to set up: both commands check the files of the voiceover example above and print `All passed`.
+
+```bash
+python3 scripts/check.py examples/moon-drift/beats.json
+python3 scripts/narrate.py examples/moon-drift/lines.json --check
+```
+
 Then just talk to your agent: *"A 60-second explainer on why the Moon is drifting away. Structure it and write the narration."* or *"Here is a folder of clips from my trip. What can they be cut into?"* See [SKILL.md](SKILL.md) for the commands.
 
 ## How a run goes
@@ -144,7 +151,7 @@ The scripts millen-vfreel calls, their arguments and their exit codes (0 passed,
 
 ## What is in the library
 
-151 entries, one file each, in [`data/structures/`](data/structures): 66 skeletons (three-act, story circle, seven-point, kishōtenketsu, jo-ha-kyū, short-drama payoff loop, motif variation, Rashomon-style, trailer three-part, and explainer structures such as the inverted pyramid, SCQA, mystery-first, misconception-first, follow the object …), 54 add-on techniques (dramatic irony, Chekhov's gun, But/Therefore, paywall cliffhangers, J and L cuts …), and 31 archetypes. Each beat carries its function (for explainers: what the viewer learns, which question it opens or answers), a scene from a real film, conventional shot and cut choices and where AI video tends to fail; each entry adds how to compress it to 60 or 15 seconds and its common mistakes.
+151 entries, one file each, in [`data/structures/`](data/structures): 66 skeletons (three-act, story circle, seven-point, kishōtenketsu, jo-ha-kyū, short-drama payoff loop, motif variation, Rashomon-style, trailer three-part, and explainer structures such as the inverted pyramid, SCQA, mystery-first, misconception-first, follow the object …), 54 add-on techniques (dramatic irony, Chekhov's gun, But/Therefore, paywall cliffhangers, J and L cuts …), and 31 archetypes. Each beat carries its function (for explainers: what the viewer learns, which question it opens or answers), a scene from a real film, conventional shot and cut choices and where AI video tends to fail; each entry adds how to compress it to 60 or 15 seconds and its common mistakes. Automatic fitting (`fit.py`, `teardown.py`) uses the 90 core entries (`A`–`H`, `X`); the 61 `N…` entries are extras you pick by hand (`beats.py <id>`).
 
 ## What has and has not been verified
 
