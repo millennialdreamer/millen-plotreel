@@ -2,7 +2,8 @@
 """Pick skeletons from the structure library by length, type and limits: three skeletons that drive the story differently, plus add-ons to layer on.
 Usage: pick.py --seconds 60 --type no-dialogue [--type stream] [--limit realistic] [--need-mood] [--count 3] [--json]"""
 import argparse, math, sys
-from common import (load_library, TYPES, LIMITS, split_list, main_driver, rhythm_driven, t, join, label, labels, to_code,
+from common import ArgumentParser      # usage errors exit 1: exit 2 means "waiting for an answer"
+from common import (load_library, TYPES, LIMITS, split_list, main_driver, rhythm_driven, t, join, labels, to_code,
                     parse_vocab, dump_json, add_lang_arg)
 
 def length_score(seconds, span):
@@ -16,7 +17,7 @@ def length_score(seconds, span):
     return 0, ""
 
 def main():
-    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p = ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--seconds", "--秒", dest="seconds", type=int, required=True)
     p.add_argument("--type", "--类型", dest="types", action="extend", nargs="+", default=[], help=t("pick.help_types", allowed=join(labels("types", TYPES))))
     p.add_argument("--limit", "--限制", dest="limits", action="extend", nargs="+", default=[], help=t("pick.help_limits", allowed=join(labels("limits", LIMITS))))

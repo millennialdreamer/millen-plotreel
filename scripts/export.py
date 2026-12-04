@@ -10,16 +10,11 @@ Usage: export.py plan.json --out timeline        writes timeline.fcpxml and time
 Frame rate and source timecode come from ffprobe (the first clip's rate, or --fps). Joins follow each shot's cut_in as in roughcut.py
 (--transition-seconds, --lead-seconds, --hard-cuts-only). Options: --formats fcpxml,edl  --name "My film"  --start-tc 01:00:00:00"""
 import argparse, pathlib, sys, xml.etree.ElementTree as ET
+from common import ArgumentParser      # usage errors exit 1: exit 2 means "waiting for an answer"
 from fractions import Fraction
-from common import require_ffmpeg, read_json, join, t, add_lang_arg, edit_joins, resolve_footage_paths, probe_media, standard_rate, tc_to_seconds
+from common import require_ffmpeg, read_json, join, t, add_lang_arg, edit_joins, resolve_footage_paths, tc_to_seconds
+from common import validate_shots, probe_footage, footage_range_problems, parse_rate
 CROSS_DISSOLVE_UID = "FxPlug:4731E73A-8DAC-4113-9A30-AE85B1761265"      # Final Cut Pro's built-in Cross Dissolve; Resolve matches the transition by its name
-
-def parse_rate(text):
-    """'25', '29.97', '30000/1001' -> (num, den)."""
-    try:
-        if "/" in text: n, d = (int(x) for x in text.split("/")); return standard_rate(n, d)
-        x = float(text); return standard_rate(int(round(x * 1000)), 1000)
-    except ValueError: sys.exit(t("export.bad_fps", fps=text))
 
 class Clock:
     """Seconds <-> whole frames at one rate; FCPXML times as rational seconds; timecode for the EDL (non-drop frame)."""
@@ -32,16 +27,33 @@ class Clock:
         f = frames % self.fps; s = frames // self.fps
         return f"{s // 3600:02d}:{s // 60 % 60:02d}:{s % 60:02d}:{f:02d}"
 
-def layout(shots, joins, clock, media):
-    """Every shot in whole frames: rec in/out on the timeline, src in/out in its file (file timecode included), plus how it joins the one before."""
+def layout(shots, joins, clock, media, warnings):
+    """Every shot in whole frames: rec in/out on the timeline, src in/out in its file (file timecode included), plus how it joins the one before.
+    A dissolve needs footage past the edit on both sides (half the dissolve before the incoming shot's in point, half after the outgoing
+    shot's out point), and sound-leads needs the incoming sound's lead before its in point. Where the footage does not have it, the
+    transition is shortened to the handle there is, or becomes a cut, and a line is added to `warnings`. A dip to black needs no handles."""
     out = []
     for i, (m, j) in enumerate(zip(shots, joins)):
         info = media[m["footage"]]; src0 = clock.frames(info["timecode_seconds"])
         rin, rout = clock.frames(m["start"]), clock.frames(m["end"]); sin = src0 + clock.frames(m["in_point"])
         half = max(1, clock.frames(j["seconds"] / 2)) if j["kind"] in ("dissolve", "black") else 0
         lead = max(1, clock.frames(j["seconds"])) if j["kind"] == "sound-leads" else 0
-        out.append({"no": m.get("shot_no", i + 1), "beat": m.get("beat", ""), "file": m["footage"], "name": pathlib.Path(m["footage"]).name, "rin": rin, "rout": rout,
-                    "sin": sin, "sout": sin + rout - rin, "join": j["kind"], "half": half, "lead": lead})
+        kind, no = j["kind"], m.get("shot_no", i + 1)
+        if kind in ("dissolve", "sound-leads") and i:
+            want = half if kind == "dissolve" else lead
+            head = clock.frames(m["in_point"])      # footage before this shot's in point
+            p = shots[i - 1]; pinfo = media[p["footage"]]
+            tail = clock.frames(pinfo["seconds"]) - clock.frames(p["in_point"]) - (out[-1]["rout"] - out[-1]["rin"]) if pinfo["seconds"] else want      # after the previous shot's out point
+            have = max(0, min(head, tail) if kind == "dissolve" else head)
+            if have < want:
+                k = 2 if kind == "dissolve" else 1
+                warnings.append(t("export.handle_short", no=no, kind=t("export.kind_" + kind.replace("-", "_")), want=want * k, have=have * k,
+                                  what=t("export.handle_shortened") if have else t("export.handle_cut")))
+                if not have: kind, half, lead = "cut", 0, 0
+                elif kind == "dissolve": half = have
+                else: lead = have
+        out.append({"no": no, "beat": m.get("beat", ""), "file": m["footage"], "name": pathlib.Path(m["footage"]).name, "rin": rin, "rout": rout,
+                    "sin": sin, "sout": sin + rout - rin, "join": kind, "half": half, "lead": lead, "has_audio": info["has_audio"], "src_rate": info["rate"], "src_seconds": info["timecode_seconds"] + m["in_point"]})
     return out
 
 def beat_starts(items):
@@ -98,12 +110,25 @@ def fcpxml(items, clock, media, name, start_tc, seq_size):
     ET.indent(root, " ")
     return '<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE fcpxml>\n\n' + ET.tostring(root, encoding="unicode") + "\n"
 
-def edl_line(no, reel, track, how, dur, si, so, ri, ro, clock):
-    return f"{no:03d}  {reel:<8} {track:<5} {how:<4} {dur:>3} {clock.tc(si)} {clock.tc(so)} {clock.tc(ri)} {clock.tc(ro)}"
+def edl_line(no, reel, track, how, dur, si, so, ri, ro, clock, src=None):
+    """One CMX3600 event line. Event numbers have three digits: past 999 they start again at 001.
+    Source times are given in timeline frames; `src` (frames -> timecode) writes them in the clip's own timecode."""
+    s = src or clock.tc
+    return f"{(no - 1) % 999 + 1:03d}  {reel:<8} {track:<5} {how:<4} {dur:>3} {s(si)} {s(so)} {clock.tc(ri)} {clock.tc(ro)}"
 
-def edl_events(items, clock, start_tc, track, audio=False):
-    """CMX3600 events for one track. audio=True: the audio of a split edit (sound-leads moves the cut earlier; black is a plain cut)."""
-    lines, no = [], 0
+def source_tc(x, clock):
+    """frames -> timecode in the clip's own timecode. A clip at the timeline's rate counts in timeline frames, as always; a clip at another
+    rate is measured in seconds from its in point and written at its own rate (29.97 footage on a 25 fps timeline keeps its own frame numbers)."""
+    if tuple(x["src_rate"]) == (clock.num, clock.den): return clock.tc
+    c = Clock(x["src_rate"])
+    return lambda f: c.tc(c.frames(x["src_seconds"] + (f - x["sin"]) * clock.den / clock.num))
+
+def edl_events(items, clock, start_tc, track, audio=False, first_no=0):
+    """CMX3600 events for one track. audio=True: the audio of a split edit (sound-leads moves the cut earlier; black is a plain cut);
+    clips without sound get no audio event. `track` may be a function of the item (AA/V for a clip with sound, V without)."""
+    lines, no = [], first_no
+    track_of = track if callable(track) else (lambda x: track)
+    src = {id(x): source_tc(x, clock) for x in items}
     cuts = []      # per item: (rec_in, src_in, join, frames)
     for x in items:
         if audio and x["join"] == "sound-leads": cuts.append((x["rin"] - x["lead"], x["sin"] - x["lead"], "cut", 0))
@@ -112,6 +137,9 @@ def edl_events(items, clock, start_tc, track, audio=False):
     locs = {id(x): b for _, b, x in beat_starts(items)}
     for i, x in enumerate(items):
         rin, sin, how, half = cuts[i]
+        if audio and not x["has_audio"]: continue
+        if audio and how == "dissolve" and not items[i - 1]["has_audio"]: rin, sin, how = rin - half, sin - half, "cut"      # nothing to dissolve from: the sound starts with the dissolve
+        track = track_of(x); sc = src[id(x)]
         rout = cuts[i + 1][0] if i + 1 < len(items) else x["rout"]
         nxt = cuts[i + 1] if i + 1 < len(items) else None
         if nxt and nxt[2] in ("dissolve", "black"): rout = nxt[0] - (nxt[3] if nxt[2] == "dissolve" else 2 * nxt[3])
@@ -120,40 +148,38 @@ def edl_events(items, clock, start_tc, track, audio=False):
         if how == "dissolve" and i:
             p = items[i - 1]; pin, psin = cuts[i - 1][0], cuts[i - 1][1]; ps = psin + (rin - half - pin)
             no += 1; d = 2 * half
-            lines += [edl_line(no, "AX", track, "C", "", ps, ps, start_tc + rin - half, start_tc + rin - half, clock),
-                      edl_line(no, "AX", track, "D", f"{d:03d}", sin - half, sout, start_tc + rin - half, r1, clock),
+            lines += [edl_line(no, "AX", track, "C", "", ps, ps, start_tc + rin - half, start_tc + rin - half, clock, src[id(p)]),
+                      edl_line(no, "AX", track, "D", f"{d:03d}", sin - half, sout, start_tc + rin - half, r1, clock, sc),
                       f"* FROM CLIP NAME: {p['name']}", f"* TO CLIP NAME: {x['name']}"]
         elif how == "black" and i:
             p = items[i - 1]; pin, psin = cuts[i - 1][0], cuts[i - 1][1]; d = 2 * half; ps = psin + (rin - d - pin)
             no += 1
-            lines += [edl_line(no, "AX", track, "C", "", ps, ps, start_tc + rin - d, start_tc + rin - d, clock),
+            lines += [edl_line(no, "AX", track, "C", "", ps, ps, start_tc + rin - d, start_tc + rin - d, clock, src[id(p)]),
                       edl_line(no, "BL", track, "D", f"{d:03d}", 0, d, start_tc + rin - d, start_tc + rin, clock),
                       f"* FROM CLIP NAME: {p['name']}", "* TO CLIP NAME: BLACK", ""]
             no += 1
             lines += [edl_line(no, "BL", track, "C", "", 0, 0, start_tc + rin, start_tc + rin, clock),
-                      edl_line(no, "AX", track, "D", f"{d:03d}", sin, sout, r0, r1, clock),
+                      edl_line(no, "AX", track, "D", f"{d:03d}", sin, sout, r0, r1, clock, sc),
                       "* FROM CLIP NAME: BLACK", f"* TO CLIP NAME: {x['name']}"]
         else:
-            no += 1; lines += [edl_line(no, "AX", track, "C", "", sin, sout, r0, r1, clock), f"* FROM CLIP NAME: {x['name']}"]
+            no += 1; lines += [edl_line(no, "AX", track, "C", "", sin, sout, r0, r1, clock, sc), f"* FROM CLIP NAME: {x['name']}"]
         if not audio and id(x) in locs: lines.append(f"* LOC: {clock.tc(start_tc + x['rin'])} YELLOW  {locs[id(x)]}")
         lines.append("")
     return lines, no
 
-def edl(items, clock, name, start_tc, any_audio):
+def edl(items, clock, name, start_tc):
+    """The EDL text and its number of events."""
     head = [f"TITLE: {name}", "FCM: NON-DROP FRAME", ""]
-    split = any(x["join"] == "sound-leads" for x in items)
+    split = any(x["join"] == "sound-leads" for x in items) and any(x["has_audio"] for x in items)
     if not split:
-        body, _ = edl_events(items, clock, start_tc, "AA/V" if any_audio else "V")
-        return "\n".join(head + body)
+        body, n = edl_events(items, clock, start_tc, lambda x: "AA/V" if x["has_audio"] else "V")
+        return "\n".join(head + body), n
     video, n = edl_events(items, clock, start_tc, "V")
-    audio, _ = edl_events(items, clock, start_tc, "AA", audio=True)
-    renumbered = []
-    for line in audio:      # audio events continue the numbering after the video ones
-        renumbered.append(f"{int(line[:3]) + n:03d}{line[3:]}" if line[:3].isdigit() else line)
-    return "\n".join(head + video + renumbered)
+    audio, n = edl_events(items, clock, start_tc, "AA", audio=True, first_no=n)      # audio events continue the numbering after the video ones
+    return "\n".join(head + video + audio), n
 
 def main():
-    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p = ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("plan"); p.add_argument("--out", "--出", dest="out", required=True)
     p.add_argument("--formats", "--格式", dest="formats", default="fcpxml,edl"); p.add_argument("--fps", "--帧率", dest="fps"); p.add_argument("--name", "--名", dest="name")
     p.add_argument("--start-tc", "--起始时间码", dest="start_tc", default="00:00:00:00")
@@ -164,33 +190,40 @@ def main():
     a = p.parse_args(); require_ffmpeg()
     formats = [x.strip().lower().lstrip(".") for x in a.formats.split(",") if x.strip()]
     if not formats or any(x not in ("fcpxml", "edl") for x in formats): sys.exit(t("export.bad_formats", formats=a.formats))
-    plan = read_json(a.plan, "export.what_plan"); shots = plan.get("shots") or []
+    plan = read_json(a.plan, "export.what_plan"); shots = validate_shots(plan.get("shots") or [], a.plan)
     bad = [m.get("shot_no") for m in shots if not m.get("footage") or not isinstance(m.get("in_point"), (int, float))]
     if not shots or bad: sys.exit(t("export.missing_footage", nos=join(bad[:8]) or "-"))
     missing = resolve_footage_paths(shots, a.plan)
     if missing: sys.exit(t("export.footage_not_found", path=missing[0]))
-    media = {}
-    for m in shots:
-        m["footage"] = str(pathlib.Path(m["footage"]).resolve())
-        if m["footage"] not in media: media[m["footage"]] = probe_media(m["footage"])
+    for m in shots: m["footage"] = str(pathlib.Path(m["footage"]).resolve())
+    media = probe_footage(shots)
+    outside, short = footage_range_problems(shots, media)
+    if outside: sys.exit(t("export.in_point_outside", nos=join(outside)))
     first = media[shots[0]["footage"]]
     rate = parse_rate(a.fps) if a.fps else first["rate"]; clock = Clock(rate)
     seq_size = (first["width"] or 1920, first["height"] or 1080)
     joins = edit_joins(shots, a.transition_seconds, a.lead_seconds, a.hard_cuts_only)
-    items = layout(shots, joins, clock, media)
+    warnings = []; items = layout(shots, joins, clock, media, warnings)
     start_tc = clock.frames(tc_to_seconds(a.start_tc, rate)) if a.start_tc else 0
     name = a.name or pathlib.Path(a.plan).stem
-    base = pathlib.Path(a.out); base = base.with_suffix("") if base.suffix.lower() in (".fcpxml", ".edl", ".xml") else base
+    base = pathlib.Path(a.out); base = base.with_suffix("") if base.suffix else base      # --out cut.mp4 or cut.edl -> cut.fcpxml and cut.edl
     base.parent.mkdir(parents=True, exist_ok=True); written = []
     if "fcpxml" in formats:
         f = base.with_name(base.name + ".fcpxml"); f.write_text(fcpxml(items, clock, media, name, start_tc, seq_size), encoding="utf-8"); written.append(str(f))
     if "edl" in formats:
-        f = base.with_name(base.name + ".edl"); f.write_text(edl(items, clock, name, start_tc, any(v["has_audio"] for v in media.values())) + "\n", encoding="utf-8"); written.append(str(f))
+        text, events = edl(items, clock, name, start_tc)
+        f = base.with_name(base.name + ".edl"); f.write_text(text + "\n", encoding="utf-8"); written.append(str(f))
+        if events > 999: warnings.append(t("export.edl_over_999", n=events))
     kinds = [x["join"] for x in items[1:]]
     print(t("export.done", files=join(written), count=len(items), seconds=round(items[-1]["rout"] * rate[1] / rate[0], 3), fps=round(rate[0] / rate[1], 3),
             dissolves=kinds.count("dissolve"), blacks=kinds.count("black"), leads=kinds.count("sound-leads"), markers=len(beat_starts(items))))
     rates = sorted({v["fps"] for v in media.values()})
-    if len(rates) > 1 or rates[0] != round(rate[0] / rate[1], 3): print(t("export.mixed_rates", rates=join(rates), fps=round(rate[0] / rate[1], 3)))
+    if len(rates) > 1 or rates[0] != round(rate[0] / rate[1], 3):
+        print(t("export.mixed_rates", rates=join(rates), fps=round(rate[0] / rate[1], 3)))
+        if "edl" in formats: print(t("export.mixed_rates_edl"))
+    if "edl" in formats and any(";" in str(v.get("timecode") or "") for v in media.values()): print(t("export.drop_frame_edl"))
+    if short: print(t("export.short_footage", nos=join(short)))
+    for x in warnings: print(x)
     if len({tuple(m) for m in [(v["width"], v["height"]) for v in media.values()]}) > 1: print(t("export.mixed_sizes"))
     if any(m.get("cut_in") == "no-cut" for m in shots[1:]): print(t("export.no_cut_note"))
     print(t("export.how_to_open"))

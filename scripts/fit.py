@@ -12,6 +12,7 @@ Output: DIR/fit.json (how well each candidate skeleton fits, what each beat got,
 pre-filled from it, version_A.json, version_B.json…; for footage also plan_A.json… (which clip, from which second to which, for each
 shot), ready for roughcut.py to cut a rough cut."""
 import argparse, json, pathlib, re, subprocess, sys
+from common import ArgumentParser      # usage errors exit 1: exit 2 means "waiting for an answer"
 from common import (short_name, load_library, TYPES, SHOT_SIZES, ask_model, extract_json, read_answer, to_en, t, join, labels,
                     parse_vocab, dump_json, add_lang_arg, LANG, beat_names_other_lang)
 HERE = pathlib.Path(__file__).resolve().parent
@@ -106,7 +107,7 @@ def match_beat(written, names, other):
     return (next((n for w, n in pairs if written == w), None) or next((n for w, n in pairs if head == w), None)
             or next((n for w, n in pairs if head and head == short_name(w)), None))      # "[Cheng] …" for "Cheng (development)"
 def main():
-    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p = ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     g = p.add_mutually_exclusive_group(required=True)
     g.add_argument("--idea", "--想法", dest="idea", metavar=t("fit.metavar_idea")); g.add_argument("--script", "--剧本", dest="script", metavar=t("fit.metavar_script"))
     g.add_argument("--footage", "--素材", dest="footage", metavar=t("fit.metavar_footage"))

@@ -817,6 +817,97 @@ if HAS_FFMPEG:
         r = run("teardown.py", vid, "--out", tmp / "zh_td.json", "--口播", "--只切", "--lang", "zh")
         check("zh: teardown --口播 without subtitles reports phrases in Chinese", r.returncode == 0 and "5 段" in r.stdout and "不是句子" in r.stdout, r.stdout[-300:] + r.stderr[-200:])
 else: print("  skip  narration timed from a recording (no ffmpeg)")
+
+# ---------- regressions: exit codes, hand-written plans, handles, mixed rates, dips to black in verify, EDL details, Chinese numbers ----------
+for args in (["pick.py", "--no-such-flag"], ["verify.py"], ["export.py", "plan.json", "--out"], ["roughcut.py", "p.json", "--out", "x.mp4", "--duck-under", "nope"]):
+    r = run(*args)
+    check(f"usage error exits 1, not 2 (2 means waiting for an answer): {' '.join(args)}", r.returncode == 1 and "usage:" in r.stderr, f"{r.returncode} {r.stderr[-200:]}")
+from common import speech_units
+zh_counts = {"1000000": 3, "3456": 7, "35": 3, "10005": 4, "2024年": 5, "3.14": 4, "0571": 4, "1" * 40: 20}
+got = {k: speech_units(k, "zh") for k in zh_counts}
+check("Chinese narration: a number counts the syllables it is read with (一百万 = 3, 三千四百五十六 = 7, a year digit by digit, capped at 20)", got == zh_counts, str(got))
+if HAS_FFMPEG:
+    import importlib; ex = importlib.import_module("export"); from common import probe_media
+    rg_cmx = re.compile(r"^\d{3}  [A-Z0-9]{1,8} {0,7} (V|AA|AA/V) {0,4} (C   |D   ) (   |\d{3}) (\d\d:\d\d:\d\d:\d\d ){3}\d\d:\d\d:\d\d:\d\d$")
+    with tempfile.TemporaryDirectory() as tmp:
+        tmp = pathlib.Path(tmp); (tmp / "sub").mkdir()
+        rg_make = lambda name, src, seconds, rate, tone: ed_make(tmp / name, src, seconds, tone, rate)
+        rg_make("a.mp4", "testsrc2", 6, 25, 330); rg_make("b.mp4", "smptebars", 6, 25, 550); rg_make("c.mp4", "mandelbrot", 6, 25, 880)
+        rg_make("n.mp4", "testsrc", 6, "30000/1001", None); rg_make("m.mp4", "rgbtestsrc", 6, 25, None)
+        def rg_plan(name, shots, **extra):
+            f = tmp / name; write_json(f, dict({"seconds": shots[-1].get("end", 0) if shots else 0, "skeleton": "C1", "shots": shots}, **extra)); return f
+        def rg_shot(no, start, end, cut_in, footage, in_point, beat=None):
+            return {"shot_no": no, "beat": beat or f"B{no}", "start": start, "end": end, "cut_in": cut_in, "footage": str(tmp / footage), "in_point": in_point}
+        def rg_edl_ok(text):
+            ev = [l for l in text.splitlines() if re.match(r"^\d{3}  ", l)]
+            return bool(ev) and all(rg_cmx.match(l) and len(l) == 76 for l in ev)
+        # verify: a dip to black and a dissolve are soft joins, and they end the stretch without a cut
+        bp = rg_plan("black.json", [rg_shot(1, 0, 4, "opening", "a.mp4", 1), rg_shot(2, 4, 8, "black", "b.mp4", 1), rg_shot(3, 8, 12, "dissolve", "c.mp4", 1)])
+        r = run("roughcut.py", bp, "--out", tmp / "black.mp4"); r2 = run("verify.py", tmp / "black.mp4", bp)
+        check("verify: a rough cut with a dip to black and a dissolve matches its plan (no missing cut, the longest stretch is a 4 s shot)",
+              r.returncode == 0 and r2.returncode == 0 and "MISMATCH" not in r2.stdout and re.search(r"Longest stretch without a cut: [\d.]+–[\d.]+ s, 4\.0 s in all", r2.stdout), r.stderr[-300:] + r2.stdout[-600:])
+        # roughcut: the output frame rate follows the first clip (25 fps), or --fps
+        check("roughcut: the rough cut takes the first clip's frame rate, not a fixed 30 fps", probe_media(tmp / "black.mp4")["rate"] == (25, 1), str(probe_media(tmp / "black.mp4")["rate"]))
+        r = run("roughcut.py", bp, "--out", tmp / "black30.mp4", "--fps", "30"); check("roughcut --fps 30 overrides it", r.returncode == 0 and probe_media(tmp / "black30.mp4")["rate"] == (30, 1), r.stderr[-300:])
+        # export: a dissolve into an in point of 0, or out of a shot that ends at the end of its clip, has no handle: it becomes a cut
+        hp = rg_plan("handles.json", [rg_shot(1, 0, 4, "opening", "a.mp4", 1), rg_shot(2, 4, 10, "dissolve", "b.mp4", 0), rg_shot(3, 10, 14, "dissolve", "c.mp4", 2)])
+        r = run("export.py", hp, "--out", tmp / "handles"); edl = (tmp / "handles.edl").read_text(encoding="utf-8") if (tmp / "handles.edl").exists() else ""
+        fx = (tmp / "handles.fcpxml").read_text(encoding="utf-8") if (tmp / "handles.fcpxml").exists() else ""
+        check("export: a dissolve with no footage before the in point (or after the out point) becomes a cut, with a note; no timecode before the clip starts",
+              r.returncode == 0 and r.stdout.count("it became a cut") == 2 and " D " not in edl and "-" not in "".join(l[29:] for l in edl.splitlines() if re.match(r"^\d{3}  ", l))
+              and "<transition" not in fx and rg_edl_ok(edl), r.stdout[-500:] + edl[:500])
+        sp = rg_plan("short_handle.json", [rg_shot(1, 0, 4, "opening", "a.mp4", 1), rg_shot(2, 4, 8, "dissolve", "b.mp4", 0.12)])
+        r = run("export.py", sp, "--out", tmp / "short_handle"); edl = (tmp / "short_handle.edl").read_text(encoding="utf-8") if (tmp / "short_handle.edl").exists() else ""
+        check("export: a dissolve with a short handle is shortened to it (3 frames each side at 25 fps: D 006) and the source starts at the clip's first frame",
+              r.returncode == 0 and "shortened to fit" in r.stdout and re.search(r"D    006 00:00:00:00 ", edl) is not None and rg_edl_ok(edl), r.stdout[-400:] + edl[:600])
+        # in and out points outside the footage
+        op = rg_plan("outside.json", [rg_shot(1, 0, 4, "opening", "a.mp4", 9)])
+        r, r2 = run("export.py", op, "--out", tmp / "outside"), run("roughcut.py", op, "--out", tmp / "outside.mp4")
+        check("export and roughcut: an in point past the end of the clip is an error (exit 1) that names the shot, not a silent success",
+              r.returncode == 1 and r2.returncode == 1 and "shot(s) 1" in r.stderr and "shot(s) 1" in r2.stderr and "Traceback" not in r.stderr + r2.stderr, r.stderr[-300:] + r2.stderr[-300:])
+        lp = rg_plan("long.json", [rg_shot(1, 0, 4, "opening", "a.mp4", 4)])
+        r = run("export.py", lp, "--out", tmp / "long"); check("export: an out point past the end of the clip is a warning", r.returncode == 0 and "shorter than the shot" in r.stdout, r.stdout[-300:])
+        # mixed frame rates: source timecode at the clip's own rate; clips without sound get no audio in the EDL
+        mp = rg_plan("mixed.json", [rg_shot(1, 0, 4, "opening", "a.mp4", 1), rg_shot(2, 4, 8, "hard-cut", "n.mp4", 1.5)])
+        r = run("export.py", mp, "--out", tmp / "mixed.mp4"); edl = (tmp / "mixed.edl").read_text(encoding="utf-8") if (tmp / "mixed.edl").exists() else ""
+        ev = [l for l in edl.splitlines() if re.match(r"^\d{3}  ", l)]
+        check("export: a 29.97 fps clip on a 25 fps timeline gets its source timecode at 29.97 (1.5 s = 00:00:01:15), with a note that FCPXML is the reliable one",
+              r.returncode == 0 and len(ev) == 2 and ev[1][29:52] == "00:00:01:15 00:00:05:15" and "FCPXML is the reliable one" in r.stdout and rg_edl_ok(edl), r.stdout[-400:] + edl[:500])
+        check("export: a clip without sound is a V event, a clip with sound AA/V", len(ev) == 2 and ev[0][14:19].strip() == "AA/V" and ev[1][14:19].strip() == "V", "\n".join(ev))
+        check("export --out cut.mp4 writes cut.fcpxml and cut.edl (any extension is dropped)", (tmp / "mixed.fcpxml").exists() and not (tmp / "mixed.mp4.fcpxml").exists())
+        qp = rg_plan("quiet.json", [rg_shot(1, 0, 4, "opening", "m.mp4", 0), rg_shot(2, 4, 8, "sound-leads", "m.mp4", 2)])
+        r = run("export.py", qp, "--out", tmp / "quiet"); edl = (tmp / "quiet.edl").read_text(encoding="utf-8") if (tmp / "quiet.edl").exists() else ""
+        check("export: a J-cut between clips without sound writes no audio events", r.returncode == 0 and edl and not re.search(r"^\d{3}  \S+\s+AA", edl, re.M) and rg_edl_ok(edl), edl[:500])
+        # EDL numbering past 999: three digits, wrapping, audio continuing after the video
+        many = [{"no": k + 1, "beat": "", "file": "x", "name": "x.mp4", "rin": 10 * k, "rout": 10 * k + 10, "sin": 100, "sout": 110, "join": "sound-leads" if k == 1 else "cut",
+                 "half": 0, "lead": 2 if k == 1 else 0, "has_audio": True, "src_rate": (25, 1)} for k in range(600)]
+        text, n = ex.edl(many, ex.Clock((25, 1)), "many", 0); nums = [l[:3] for l in text.splitlines() if re.match(r"^\d{3}  ", l)]
+        check("export EDL: 1200 events keep three-digit numbers (1000 -> 001), audio numbered after the video", n == 1200 and len(nums) == 1200 and nums[599] == "600" and nums[600] == "601" and nums[999] == "001"
+              and all(re.match(r"^\d{3}  ", l) for l in text.splitlines() if l[:1].isdigit()), f"{n} {nums[598:602]} {nums[998:1001]}")
+        # hand-written plans: missing start/end, end before start, missing beat / cut_in / shot_no / seconds
+        for label_, shots_, want in (("no start", [{"end": 4, "footage": str(tmp / "a.mp4"), "in_point": 0}], "has no start"),
+                                     ("end before start", [{"start": 4, "end": 2, "footage": str(tmp / "a.mp4"), "in_point": 0}], "not after its start")):
+            f = tmp / "bad.json"; write_json(f, {"shots": shots_})
+            rs = [run("roughcut.py", f, "--out", tmp / "bad.mp4"), run("export.py", f, "--out", tmp / "bad"), run("verify.py", tmp / "black.mp4", f)]
+            check(f"roughcut, export and verify on a hand-written plan with {label_}: a plain message, exit 1, no traceback",
+                  all(x.returncode == 1 and want in x.stderr and "Traceback" not in x.stderr for x in rs), " | ".join(x.stderr[-150:] for x in rs))
+        bare = tmp / "bare.json"; write_json(bare, {"shots": [{"start": 0, "end": 4, "footage": "a.mp4", "in_point": 1}, {"start": 4, "end": 8, "footage": "b.mp4", "in_point": 1}]})
+        r = run("roughcut.py", bare, "--out", tmp / "bare.mp4"); r2 = run("verify.py", tmp / "bare.mp4", bare); r3 = run("export.py", bare, "--out", tmp / "bare")
+        check("a plan with only start, end, footage and in point: roughcut, verify (length from the last shot) and export all run",
+              r.returncode == 0 and r2.returncode == 0 and "(plan: 8 s)" in r2.stdout and r3.returncode == 0 and "Traceback" not in r.stderr + r2.stderr + r3.stderr, r.stderr[-200:] + r2.stdout[-300:] + r2.stderr[-300:])
+        # verify finds footage written relative to the plan's folder, whatever the current folder is
+        subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi", "-t", "4", "-i", "testsrc2=s=320x240:r=25", "-f", "lavfi", "-t", "4", "-i", "mandelbrot=s=320x240:r=25",
+                        "-filter_complex", "[0:v][1:v]concat=n=2:v=1:a=0[v]", "-map", "[v]", "-c:v", "libx264", "-pix_fmt", "yuv420p", str(tmp / "sub" / "two.mp4")], capture_output=True)
+        shutil.copy(tmp / "b.mp4", tmp / "sub" / "b.mp4")
+        rel = tmp / "sub" / "rel.json"; write_json(rel, {"seconds": 8, "shots": [{"shot_no": 1, "beat": "Setup", "start": 0, "end": 4, "cut_in": "opening", "footage": "two.mp4", "in_point": 2},
+                                                                              {"shot_no": 2, "beat": "End", "start": 4, "end": 8, "cut_in": "hard-cut", "footage": "b.mp4", "in_point": 0}]})
+        run("roughcut.py", rel, "--out", tmp / "rel.mp4"); r = run("verify.py", tmp / "rel.mp4", rel)
+        check("verify: relative footage paths are read from the plan's folder (the cut inside two.mp4 is recognised)", "coming from the footage itself" in r.stdout, r.stdout[-400:] + r.stderr[-200:])
+        # roughcut: three shots reusing the same seconds of one clip give one line, not one per pair
+        rp = rg_plan("reuse.json", [rg_shot(1, 0, 2, "opening", "a.mp4", 1), rg_shot(2, 2, 4, "hard-cut", "a.mp4", 1.5), rg_shot(3, 4, 6, "hard-cut", "a.mp4", 2)])
+        r = run("roughcut.py", rp, "--out", tmp / "reuse.mp4")
+        check("roughcut: shots reusing the same seconds of one clip are named in one line per clip", r.returncode == 0 and r.stdout.count("use some of the same seconds of a.mp4") == 1 and "which shot" not in r.stdout, r.stdout[-500:])
+else: print("  skip  regressions needing ffmpeg (no ffmpeg)")
 # skill front matter must parse in strict YAML parsers (the Skills CLI rejects an unquoted value containing ": ")
 for rel in ("SKILL.md", "zh/SKILL.zh.md", "ja/SKILL.ja.md"):
     head = (ROOT / rel).read_text(encoding="utf-8").split("\n---\n", 1)[0].splitlines()[1:]

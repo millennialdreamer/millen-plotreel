@@ -2,6 +2,7 @@
 """Check a filled-in beat sheet. Anything that fails must be fixed before going further; rerun until everything passes.
 Usage: check.py beat_sheet.json [--aigc]   exit code 0 = all passed, 1 = something failed"""
 import argparse, re, sys
+from common import ArgumentParser      # usage errors exit 1: exit 2 means "waiting for an answer"
 from common import add_lang_arg, join, label, labels, load_library, load_risks, read_json, rhythm_driven, t, beat_names_other_lang
 # Words for what the audience cannot see (thoughts, feelings, abstractions). Both lists apply to every picture, whatever the language.
 INVISIBLE_ZH = ["他心里", "她心里", "心里想", "心里明白", "心里五味", "心里很", "心里一", "想起", "觉得", "回忆起", "后悔", "五味杂陈", "点点滴滴", "释然", "顿悟", "下定决心", "成长", "蜕变", "意识到", "感受到", "明白了", "内心", "升华", "命运", "经历了", "陷入沉思", "百感交集", "复杂的情绪", "若有所思"]
@@ -19,7 +20,7 @@ def invisible_words(picture):
     clean = strip_dialogue(picture)
     return [w for w in INVISIBLE_ZH if w in clean] + [w for w, rx in INVISIBLE_EN_RE if rx.search(clean)]
 def main():
-    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p = ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("beat_sheet"); p.add_argument("--aigc", action="store_true")
     add_lang_arg(p)
     a = p.parse_args()

@@ -8,9 +8,11 @@ Blind read of the cut (does the finished cut still tell the story?), with a read
   verify.py cut.mp4 plan.json --frames DIR --answer a.json --judge v.json   prints the comparison item by item; exit code 0 = everything matches
   The intent (opening_question, ending_answer, idea, feeling, each beat's should_achieve) comes from the plan, or from --sheet beats.json when the plan lacks it."""
 import argparse, json, pathlib, subprocess, sys
+from common import ArgumentParser      # usage errors exit 1: exit 2 means "waiting for an answer"
 from common import LANG, load_library, read_json, duration, find_cuts, find_silences, trend_ok, rhythm_driven, require_ffmpeg, add_lang_arg, t, join, label
-from common import KEY_TO_ZH, ask_model, dump_json, extract_json, read_answer, short_name, to_en
-CUTTING = {"hard-cut", "match-cut", "jump-cut", "whip-cut", "black"}      # cut-ins that must show up as a real cut in the video
+from common import KEY_TO_ZH, ask_model, dump_json, extract_json, read_answer, short_name, to_en, validate_shots, resolve_footage_paths
+CUTTING = {"hard-cut", "match-cut", "jump-cut", "whip-cut"}      # cut-ins that must show up as a real cut in the video
+SOFT = {"dissolve", "black"}      # slow transitions (a cross-dissolve, a fade out and in): no single frame changes enough to be found as a cut
 # ---- blind read of a cut: frames at the beats, a reader with no context, a judge comparing with the plan's intent ----
 CUT_KEYS = ["per_frame", "first_three_seconds", "question_after_three_seconds", "turns", "ending", "story_in_one_sentence", "feeling_after", "confusing_parts"]
 def plan_beats(plan):
@@ -85,13 +87,19 @@ def blind_read(a, plan, skel):
     print(t("verify.cut_some_mismatch", bad=bad) if bad else t("verify.cut_all_match"))
     sys.exit(1 if bad else 0)
 def main():
-    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p = ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("video"); p.add_argument("plan"); p.add_argument("--threshold", "--阈值", dest="threshold", type=float, default=0.08)
     p.add_argument("--frames", "--抽帧", dest="frames"); p.add_argument("--answer", "--答", dest="answer"); p.add_argument("--judge", "--verdict", "--判", dest="verdict")
     p.add_argument("--sheet", "--节拍稿", dest="sheet")
     add_lang_arg(p)
     a = p.parse_args(); require_ffmpeg()
-    plan = read_json(a.plan, "verify.what_plan"); library = {x["id"]: x for x in load_library()}; skel = library.get(plan.get("skeleton"), {})
+    plan = read_json(a.plan, "verify.what_plan")
+    if "shots" in plan:      # hand-written plans: start and end are required, the rest has defaults
+        validate_shots(plan["shots"], a.plan)
+        for i, m in enumerate(plan["shots"]):
+            m.setdefault("shot_no", i + 1); m["beat"] = m.get("beat") or "-"; m["cut_in"] = m.get("cut_in") or ("opening" if i == 0 else "hard-cut")
+        resolve_footage_paths(plan["shots"], a.plan)      # relative footage paths are the plan folder's, not the current folder's
+    library = {x["id"]: x for x in load_library()}; skel = library.get(plan.get("skeleton"), {})
     if a.frames or a.answer: blind_read(a, plan, skel); return
     total = duration(a.video) or sys.exit(t("verify.no_duration"))
     cuts = find_cuts(a.video, a.threshold); edges = [0.0] + cuts + [round(total, 2)]
@@ -103,10 +111,11 @@ def main():
         planned_cuts = [(m["start"], m["cut_in"], m["shot_no"]) for m in plan["shots"][1:]]
         longest_planned = max(m["end"] - m["start"] for m in plan["shots"])
     else:
-        beats = [{"name": x["name"], "start": x["start"], "end": x["end"], "cut_in": None, "planned_shots": None} for x in plan["beats"]]; planned_cuts = []; longest_planned = None
+        beats = [{"name": x["name"], "start": x["start"], "end": x["end"], "cut_in": None, "planned_shots": None} for x in plan.get("beats") or []]; planned_cuts = []; longest_planned = None
     fails, notes = [], []
-    print(t("verify.summary", length=total, planned=plan["seconds"], count=len(segs), avg=total / len(segs), first_cut=cuts[0] if cuts else "—") + "\n")
-    if abs(total - plan["seconds"]) > 1: fails.append(t("verify.length_off", diff=total - plan["seconds"]))
+    planned = plan.get("seconds") if isinstance(plan.get("seconds"), (int, float)) else max([m["end"] for m in plan.get("shots") or []] + [x["end"] for x in beats] + [0])
+    print(t("verify.summary", length=total, planned=planned, count=len(segs), avg=total / len(segs), first_cut=cuts[0] if cuts else "—") + "\n")
+    if planned and abs(total - planned) > 1: fails.append(t("verify.length_off", diff=total - planned))
     avgs = []
     width = max([len(x["name"]) for x in beats] + [4])
     print(t("verify.table_head", pad=" " * (width - 4)))
@@ -137,9 +146,10 @@ def main():
         if inside: notes.append(t("verify.extra_in_source", items=join(inside[:8])))
         if other: notes.append(t("verify.extra_footage", items=join(other[:8])))
     elif extra: notes.append(t("verify.extra", items=join(t("verify.at_seconds", at=c) for c in extra[:8])))
-    soft = [(at, how) for at, how, _ in planned_cuts if how in ("dissolve", "sound-leads")]
+    soft = [(at, how) for at, how, _ in planned_cuts if how in SOFT | {"sound-leads"}]
     if soft: notes.append(t("verify.soft", items=join(t("verify.at_seconds", at=at) for at, _ in soft)))
-    longest = max(segs, key=lambda d: d[1] - d[0])
+    joins = sorted(set(edges) | {at for at, how in soft if how in SOFT and 0 < at < total})      # a planned dissolve or dip to black ends a stretch too
+    longest = max(zip(joins, joins[1:]), key=lambda d: d[1] - d[0])
     line = t("verify.longest", start=longest[0], end=longest[1], length=longest[1] - longest[0])
     if longest_planned and longest[1] - longest[0] > longest_planned + 2: fails.append(line + t("verify.longest_over", planned=longest_planned))
     else: notes.append(line)

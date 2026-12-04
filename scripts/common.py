@@ -5,7 +5,7 @@ Language: English by default. Chinese with `--lang zh`, the environment variable
 Inside the programs every field name and fixed value is English (scripts/terms.json). Files people write may use the
 English or the Chinese names; `to_en` turns them into English on the way in, `to_lang` turns them back on the way out in
 Chinese mode. Every sentence the programs print lives in scripts/messages.json in both languages."""
-import json, os, pathlib, re, subprocess, sys
+import argparse, json, os, pathlib, re, subprocess, sys
 for _stream in (sys.stdout, sys.stderr):      # Windows consoles are not UTF-8 by default; printing Chinese would crash
     try: _stream.reconfigure(encoding="utf-8", errors="replace")
     except (AttributeError, ValueError): pass
@@ -51,6 +51,12 @@ if LANG not in LANGS: LANG = "en"
 
 def add_lang_arg(parser):
     parser.add_argument("--lang", choices=LANGS, default=LANG, help="language of messages and of the files written (default: en; or set PLOTREEL_LANG)")
+
+class ArgumentParser(argparse.ArgumentParser):
+    """argparse, but a usage error exits 1 like any other error: exit 2 is reserved for "waiting for an answer"."""
+    def error(self, message):
+        self.print_usage(sys.stderr)
+        self.exit(1, f"{self.prog}: error: {message}\n")
 
 def t(msg_id, **kw):
     """A sentence in the current language, with {placeholders} filled in."""
@@ -278,14 +284,46 @@ def speech_language(text):
     if re.search(f"[{_HAN}]", text): return "zh"
     return "en"
 
+def _zh_int_syllables(s):
+    """Syllables of a whole number read the Chinese way: 35 三十五 = 3, 3456 三千四百五十六 = 7, 1000000 一百万 = 3, 10005 一万零五 = 4."""
+    s = s.lstrip("0") or "0"
+    if s == "0": return 1
+    groups = []
+    while s: groups.insert(0, s[-4:]); s = s[:-4]
+    n, zero = 0, False
+    for gi, g in enumerate(groups):
+        if int(g) == 0: zero = n > 0; continue
+        for k, ch in enumerate(g):
+            pos = len(g) - 1 - k      # 3 千, 2 百, 1 十, 0 units
+            if ch == "0": zero = n > 0; continue
+            if zero: n += 1; zero = False      # 零
+            n += (0 if n == 0 and pos == 1 and ch == "1" else 1) + (1 if pos else 0)      # 十五: the leading 一 is not said
+        if gi < len(groups) - 1: n += 1; zero = False      # 万 / 亿
+    return n
+
+def _zh_number_units(run):
+    """How long a number takes to say in Chinese, in syllables. A year (19xx, 20xx), a number with a leading zero (a code, a phone number)
+    and a very long run are read digit by digit; other whole numbers as quantities; decimals add 点 and one syllable per decimal digit.
+    Capped at 20 so a pasted ID does not swamp the line's timing."""
+    run = run.translate({0xFF10 + k: 0x30 + k for k in range(10)}).replace(",", "").replace("，", "")
+    whole, _, frac = run.partition(".")
+    frac = re.sub(r"\D", "", frac); whole = re.sub(r"\D", "", whole)
+    if not whole: return min(len(frac), 20)
+    if (len(whole) == 4 and whole[:2] in ("19", "20") and not frac) or (len(whole) > 1 and whole[0] == "0") or len(whole) > 12: n = len(whole)
+    else: n = _zh_int_syllables(whole)
+    return min(n + (1 + len(frac) if frac else 0), 20)
+
 def speech_units(text, language):
     """How much there is to say. English: words (a number counts one word per two digits). Chinese and Japanese: every Han
-    character and kana is one unit, a Latin word is one unit, a number is one unit per digit."""
+    character and kana is one unit, a Latin word is one unit. A number in Chinese counts the syllables it is read with
+    (_zh_number_units); in Japanese one unit per digit."""
     text = str(text or "")
     words = len(re.findall(r"[A-Za-z]+(?:['’][A-Za-z]+)*", text))
-    digit_runs = [re.sub(r"[^0-9０-９]", "", m) for m in re.findall(r"[0-9０-９][0-9０-９.,]*", text)]
+    runs = re.findall(r"[0-9０-９][0-9０-９.,]*", text)
+    digit_runs = [re.sub(r"[^0-9０-９]", "", m) for m in runs]
     if language == "en": return words + sum((len(d) + 1) // 2 for d in digit_runs if d)
-    return len(re.findall(f"[{_HAN}{_KANA}]", text)) + words + sum(len(d) for d in digit_runs)
+    numbers = sum(_zh_number_units(m.rstrip(".,")) for m in runs) if language == "zh" else sum(len(d) for d in digit_runs)
+    return len(re.findall(f"[{_HAN}{_KANA}]", text)) + words + numbers
 
 # ---- editing: probing media, the joins of a plan, subtitles, onsets, loudness (rough cut, timeline export, footage check) ----
 STANDARD_RATES = [(24000, 1001), (24, 1), (25, 1), (30000, 1001), (30, 1), (48, 1), (50, 1), (60000, 1001), (60, 1)]
@@ -353,6 +391,46 @@ def resolve_footage_paths(shots, plan_path):
     for m in shots:
         if m.get("footage") and not pathlib.Path(m["footage"]).is_absolute() and (base / m["footage"]).exists(): m["footage"] = str((base / m["footage"]).resolve())
     return [m["footage"] for m in shots if m.get("footage") and not pathlib.Path(m["footage"]).exists()]
+
+def _number(x): return isinstance(x, (int, float)) and not isinstance(x, bool)
+
+def validate_shots(shots, path):
+    """A plan's shots, written by a program or by hand, checked before they are cut, exported or verified: every shot is an object with a
+    numeric start and end, end after start. Exits 1 with a plain message naming the shot otherwise."""
+    if not isinstance(shots, list): sys.exit(t("common.shots_not_list", path=path))
+    for i, m in enumerate(shots):
+        if not isinstance(m, dict): sys.exit(t("common.shot_not_object", path=path, no=i + 1))
+        no = m.get("shot_no", i + 1)
+        for k in ("start", "end"):
+            if not _number(m.get(k)): sys.exit(t("common.shot_missing_time", path=path, no=no, field=KEY_TO_ZH.get(k, k) if LANG == "zh" else k))
+        if m["end"] <= m["start"]: sys.exit(t("common.shot_end_not_after_start", path=path, no=no, start=m["start"], end=m["end"]))
+    return shots
+
+def probe_footage(shots):
+    """probe_media once per distinct footage file of the shots: {path: info}."""
+    media = {}
+    for m in shots:
+        if m.get("footage") and m["footage"] not in media: media[m["footage"]] = probe_media(m["footage"])
+    return media
+
+def footage_range_problems(shots, media, slack=0.05):
+    """In and out points that fall outside the footage: (shot_nos whose in point is negative or at/after the clip's end, shot_nos whose
+    out point runs past the clip's end). A clip whose length cannot be measured is not judged."""
+    outside, short = [], []
+    for i, m in enumerate(shots):
+        secs = (media.get(m.get("footage")) or {}).get("seconds") or 0.0; no = m.get("shot_no", i + 1)
+        if m["in_point"] < 0 or (secs and m["in_point"] >= secs - slack): outside.append(no)
+        elif secs and m["in_point"] + (m["end"] - m["start"]) > secs + slack: short.append(no)
+    return outside, short
+
+def parse_rate(text):
+    """'25', '29.97', '30000/1001' -> (num, den)."""
+    try:
+        if "/" in text: n, d = (int(x) for x in text.split("/"))
+        else: n, d = int(round(float(text) * 1000)), 1000
+        if n > 0 and d > 0: return standard_rate(n, d)
+    except (ValueError, OverflowError): pass
+    sys.exit(t("export.bad_fps", fps=text))
 
 def read_srt_cues(path):
     """Subtitle cues as [(start, end, text)] in seconds (UTF-8, UTF-16 with a BOM, or GBK). None if the file cannot be read."""

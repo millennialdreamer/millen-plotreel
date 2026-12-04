@@ -4,6 +4,7 @@ Usage: plan.py beats.json --out plan.json [--aigc]     draft a plan from a beat 
        plan.py plan.json --resplit                     after editing the shots, regroup them into clips to generate (filled-in end frames etc. are kept by shot number)
        plan.py plan.json --check [--aigc]              check and print; exit code 0 = all passed"""
 import argparse, os, pathlib, re, subprocess, sys
+from common import ArgumentParser      # usage errors exit 1: exit 2 means "waiting for an answer"
 from common import (LANG, LANGS, MESSAGES, SHOT_SIZES, CAMERA_MOVES, CUT_INS, MUSIC_CUES, FIRST_FRAMES, add_lang_arg, beat_names_other_lang,
                     dump_json, join, label, labels, load_library, load_risks, read_json, rhythm_driven, short_name, t, trend_ok)
 from check import invisible_words
@@ -183,7 +184,7 @@ def check(plan, s, aigc):
                                  from_prev=sum(c.get("first_frame") == "from-previous-real-frame" for c in clips)))
     return passed, failed, notes
 def main():
-    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p = ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("file"); p.add_argument("--out", "--出", dest="out"); p.add_argument("--check", "--查", dest="check", action="store_true")
     p.add_argument("--resplit", "--reclip", "--重分条", dest="resplit", action="store_true"); p.add_argument("--aigc", "--ai", dest="aigc", action="store_true")
     p.add_argument("--clip-seconds", "--clip", "--条秒", dest="clip_seconds", default="5,15", help=t("plan.help_clip_seconds"))

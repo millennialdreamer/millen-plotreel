@@ -20,9 +20,11 @@ Sound (optional):
   --snap-to-beats       with --music: estimates the tempo and the beats, prints the BPM and a confidence, and moves each cut to the nearest
                         beat (within half a beat, at most 0.4 s). Without a steady pulse (ambient, rubato) it says so and moves nothing
 With --music or --voice the mix is normalised to --lufs (default -16 LUFS integrated, true peak -1.5 dBTP) with two-pass ffmpeg loudnorm."""
-import argparse, json, pathlib, shutil, subprocess, sys, tempfile
+import argparse, pathlib, subprocess, sys, tempfile
+from common import ArgumentParser      # usage errors exit 1: exit 2 means "waiting for an answer"
 from common import (require_ffmpeg, read_json, duration, join, t, add_lang_arg, edit_joins, read_srt_cues, sentence_boundaries, snap_cuts, track_beats,
-                    BEAT_MIN_CONFIDENCE, BEAT_MIN_HALF, momentary_loudness, find_silences, measure_loudness, gain_expr, merge_ranges, subtract_ranges, probe_media, dump_json, labels, find_cuts)
+                    BEAT_MIN_CONFIDENCE, BEAT_MIN_HALF, momentary_loudness, find_silences, measure_loudness, gain_expr, merge_ranges, subtract_ranges, dump_json, labels, find_cuts,
+                    validate_shots, resolve_footage_paths, probe_footage, footage_range_problems, parse_rate)
 SUBS_TOLERANCE, BEATS_TOLERANCE = 0.6, 0.4      # beats: half a beat, at most 0.4 s, so every cut can reach a beat
 # Ducking the music under the voiceover: ffmpeg sidechaincompress keyed by the voice (normalised to -16 LUFS). Threshold 0.01 with the key
 # raised 4x (12 dB) puts the knee about 52 dB under full scale, far under speech and over a clean recording's room tone; ratio 20 then
@@ -30,24 +32,17 @@ SUBS_TOLERANCE, BEATS_TOLERANCE = 0.6, 0.4      # beats: half a beat, at most 0.
 # between sentences, not between words); the key runs 50 ms early so the music makes room before the first syllable.
 DUCK_THRESHOLD, DUCK_KEY_GAIN, DUCK_ATTACK_MS, DUCK_RELEASE_MS, DUCK_LOOKAHEAD = 0.01, 4, 20, 400, 0.05
 MUSIC_LUFS, VOICE_LUFS = -20.0, -16.0      # levels the music bed and the voiceover are brought to before mixing (the bed sits 4 LU under the voice before ducking)
-def probe(path):
-    """(width, height, has_audio) of a video file."""
-    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,width,height", "-of", "json", str(path)], capture_output=True, text=True, encoding="utf-8", errors="replace")
-    streams = json.loads(r.stdout or "{}").get("streams", [])
-    video_stream = next((s for s in streams if s.get("codec_type") == "video"), {})
-    return video_stream.get("width"), video_stream.get("height"), any(s.get("codec_type") == "audio" for s in streams)
-
-def cut_hard(shots, W, H, out):
+def cut_hard(shots, W, H, fps, media, out):
     """Hard cuts only: exactly what earlier versions did."""
     cmd, filters = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y"], []
     for i, m in enumerate(shots):
         length = m["end"] - m["start"]; cmd += ["-ss", f"{m['in_point']:.2f}", "-t", str(length), "-i", m["footage"]]
-        filters.append(f"[{i}:v]scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2,setsar=1,fps=30,format=yuv420p,tpad=stop_mode=clone:stop_duration={length},trim=duration={length},setpts=PTS-STARTPTS[v{i}]")      # footage too short: freeze the last frame so picture and sound stay in step
-        filters.append(f"[{i}:a]aresample=44100,apad,atrim=0:{length}[a{i}]" if probe(m["footage"])[2] else f"anullsrc=r=44100:cl=stereo,atrim=0:{length}[a{i}]")
+        filters.append(f"[{i}:v]scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2,setsar=1,fps={fps},format=yuv420p,tpad=stop_mode=clone:stop_duration={length},trim=duration={length},setpts=PTS-STARTPTS[v{i}]")      # footage too short: freeze the last frame so picture and sound stay in step
+        filters.append(f"[{i}:a]aresample=44100,apad,atrim=0:{length}[a{i}]" if media[m["footage"]]["has_audio"] else f"anullsrc=r=44100:cl=stereo,atrim=0:{length}[a{i}]")
     filters.append("".join(f"[v{i}][a{i}]" for i in range(len(shots))) + f"concat=n={len(shots)}:v=1:a=1[v][a]")
     return subprocess.run(cmd + ["-filter_complex", ";".join(filters), "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-c:a", "aac", str(out)], capture_output=True, text=True, encoding="utf-8", errors="replace")
 
-def cut_with_joins(shots, joins, W, H, out):
+def cut_with_joins(shots, joins, W, H, fps, media, out):
     """Cuts, cross-dissolves, dips to black and J-cuts. Each piece is taken with handles (extra footage past the edit) where a transition needs them;
     footage that runs out is held on its first or last frame, missing sound is silence. Picture and sound are joined one edit at a time."""
     n = len(shots); cmd, f = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y"], []
@@ -64,12 +59,12 @@ def cut_with_joins(shots, joins, W, H, out):
         fades = ""
         if jin["kind"] == "black": fades += f",fade=t=in:st=0:d={jin['seconds']}"
         if jout["kind"] == "black": fades += f",fade=t=out:st={v_total - jout['seconds']:.3f}:d={jout['seconds']}"
-        f.append(f"[{i}:v]trim=start={max(rel_v, 0):.3f},setpts=PTS-STARTPTS,scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2,setsar=1,fps=30,format=yuv420p,"
+        f.append(f"[{i}:v]trim=start={max(rel_v, 0):.3f},setpts=PTS-STARTPTS,scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2,setsar=1,fps={fps},format=yuv420p,"
                  f"tpad=start_mode=clone:start_duration={max(-rel_v, 0):.3f}:stop_mode=clone:stop_duration={v_total:.3f},trim=duration={v_total:.3f},setpts=PTS-STARTPTS{fades},settb=AVTB[v{i}]")      # one time base everywhere: xfade refuses inputs whose time bases differ (concat changes it)
         afades = ""
         if jin["kind"] == "black": afades += f",afade=t=in:st=0:d={jin['seconds']}"
         if jout["kind"] == "black": afades += f",afade=t=out:st={a_total - jout['seconds']:.3f}:d={jout['seconds']}"
-        if probe(m["footage"])[2]:
+        if media[m["footage"]]["has_audio"]:
             pad = f",adelay=delays={int(round(-rel_a * 1000))}:all=1" if rel_a < 0 else ""
             f.append(f"[{i}:a]atrim=start={max(rel_a, 0):.3f},asetpts=PTS-STARTPTS,aresample=44100,aformat=sample_rates=44100:channel_layouts=stereo{pad},apad,atrim=0:{a_total:.3f}{afades}[a{i}]")
         else: f.append(f"anullsrc=r=44100:cl=stereo,atrim=0:{a_total:.3f}[a{i}]")
@@ -210,13 +205,17 @@ def mix_sound(picture, total, plan, a, tmp, notes):
 
 def footage_warnings(shots):
     """Edits that will not read as cuts: two shots using overlapping seconds of the same clip, and a cut between neighbours that stays inside one take."""
-    out, takes = [], {}
+    out, takes, reused = [], {}, {}
     span = lambda m: (m["in_point"], m["in_point"] + m["end"] - m["start"])
     for i, m in enumerate(shots):
         for k in shots[:i]:
             if k["footage"] == m["footage"]:
                 a, b = max(span(k)[0], span(m)[0]), min(span(k)[1], span(m)[1])
-                if b - a > 0.2: out.append(t("roughcut.reused_footage", no=m.get("shot_no"), other=k.get("shot_no"), a=a, b=b, name=pathlib.Path(m["footage"]).name))
+                if b - a > 0.2: reused.setdefault(m["footage"], []).append((m.get("shot_no"), k.get("shot_no"), a, b))
+    for f, pairs in reused.items():      # one line per clip, however many shots reuse it
+        if len(pairs) == 1:
+            no, other, a, b = pairs[0]; out.append(t("roughcut.reused_footage", no=no, other=other, a=a, b=b, name=pathlib.Path(f).name))
+        else: out.append(t("roughcut.reused_footage_many", nos=join(sorted({x for no, other, _, _ in pairs for x in (other, no)}, key=str)), name=pathlib.Path(f).name))
     for k, m in zip(shots, shots[1:]):
         if k["footage"] != m["footage"]: continue
         if k["footage"] not in takes: takes[k["footage"]] = find_cuts(k["footage"])
@@ -225,7 +224,7 @@ def footage_warnings(shots):
     return out
 
 def main():
-    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p = ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("plan"); p.add_argument("--out", "--出", dest="out", required=True); p.add_argument("--width", "--宽", dest="width", type=int); p.add_argument("--height", "--高", dest="height", type=int)
     p.add_argument("--hard-cuts-only", "--只硬切", dest="hard_cuts_only", action="store_true")
     p.add_argument("--transition-seconds", "--转场秒", dest="transition_seconds", type=float, default=0.5)
@@ -234,17 +233,15 @@ def main():
     p.add_argument("--snap-to-subs", "--对齐句子", dest="snap_to_subs", action="store_true"); p.add_argument("--snap-to-beats", "--对齐节拍", dest="snap_to_beats", action="store_true")
     p.add_argument("--duck-db", "--压低", dest="duck_db", type=float, default=12.0)
     p.add_argument("--duck-under", "--压低于", dest="duck_under", choices=["voice", "clip", "both", "none"])
+    p.add_argument("--fps", "--帧率", dest="fps", help="frame rate of the rough cut (default: the first clip's; 30 if it cannot be read)")
     p.add_argument("--lufs", "--响度", dest="lufs", type=float, default=-16.0); p.add_argument("--true-peak", "--峰值", dest="true_peak", type=float, default=-1.5)
     add_lang_arg(p)
     a = p.parse_args(); require_ffmpeg()
     plan = read_json(a.plan, "roughcut.what_plan")
-    shots = plan.get("shots") or []
+    shots = validate_shots(plan.get("shots") or [], a.plan)
     bad = [m.get("shot_no") for m in shots if not m.get("footage") or not isinstance(m.get("in_point"), (int, float))]
     if not shots or bad: sys.exit(t("roughcut.missing_footage", which=t("roughcut.missing_which", nos=join(bad[:8])) if bad else ""))
-    base = pathlib.Path(a.plan).resolve().parent      # relative paths written by hand are looked up from the plan's folder
-    for m in shots:
-        if not pathlib.Path(m["footage"]).is_absolute() and (base / m["footage"]).exists(): m["footage"] = str(base / m["footage"])
-    not_found = [m["footage"] for m in shots if not pathlib.Path(m["footage"]).exists()]
+    not_found = resolve_footage_paths(shots, a.plan)      # relative paths written by hand are looked up from the plan's folder
     if not_found: sys.exit(t("roughcut.footage_not_found", path=not_found[0]))
     for what, path in (("roughcut.what_music", a.music), ("roughcut.what_voice", a.voice), ("roughcut.what_subs", a.subs)):
         if path and not pathlib.Path(path).is_file(): sys.exit(t("roughcut.file_not_found", what=t(what), path=path))
@@ -269,14 +266,17 @@ def main():
             moved_lines += [t("roughcut.tempo_line", bpm=bt["bpm"], conf=bt["confidence"], half=bt["half_confidence"]), t("roughcut.moved_head_grid", tol=tol, n=len(beats))]
             moved_lines += [t("roughcut.moved_line", no=n, old=o, new=x, diff=x - o) for n, o, x in moved]
             moved_lines += ([] if moved else [t("roughcut.moved_none", tol=tol)]) + [t("roughcut.beat_limits")]
-    too_short = [m.get("shot_no") for m in shots if m["in_point"] + (m["end"] - m["start"]) > duration(m["footage"]) + 0.05]
-    w0, h0, _ = probe(shots[0]["footage"]); W, H = a.width or w0 or 1280, a.height or h0 or 720; W -= W % 2; H -= H % 2
+    media = probe_footage(shots)      # one ffprobe per clip
+    outside, too_short = footage_range_problems(shots, media)
+    if outside: sys.exit(t("roughcut.in_point_outside", nos=join(outside)))
+    first = media[shots[0]["footage"]]; W, H = a.width or first["width"] or 1280, a.height or first["height"] or 720; W -= W % 2; H -= H % 2
+    rate = parse_rate(a.fps) if a.fps else first["rate"] if first["has_video"] else (30, 1); fps = f"{rate[0]}/{rate[1]}"
     joins = edit_joins(shots, a.transition_seconds, a.lead_seconds, a.hard_cuts_only)
     plain = all(j["kind"] == "cut" for j in joins)
     mixing = bool(a.music or a.voice); notes = []
     with tempfile.TemporaryDirectory() as tmp:
         picture = pathlib.Path(tmp) / "picture.mp4" if mixing else out
-        r = cut_hard(shots, W, H, picture) if plain else cut_with_joins(shots, joins, W, H, picture)
+        r = cut_hard(shots, W, H, fps, media, picture) if plain else cut_with_joins(shots, joins, W, H, fps, media, picture)
         if r.returncode != 0 or not picture.exists(): sys.exit(t("roughcut.cut_failed", err=r.stderr[-400:]))
         sound_lines = mix_sound(picture, total, plan, a, tmp, notes) if mixing else []
     if plain and not a.hard_cuts_only and not mixing and not moved_lines: print(t("roughcut.done", out=out, count=len(shots), seconds=total, plan=a.plan))

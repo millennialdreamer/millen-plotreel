@@ -42,6 +42,7 @@ Once the voice is recorded (needs ffmpeg):
        --footage DIR: clips named after a line id (L3.mp4) or a shot number (03.mp4, shot3.mov) are laid in from their start
        anything else stays empty ("footage", "in_point") to fill by hand."""
 import argparse, difflib, hashlib, json, math, os, pathlib, re, subprocess, sys
+from common import ArgumentParser      # usage errors exit 1: exit 2 means "waiting for an answer"
 from common import (LANG, ROOT, add_lang_arg, dump_json, join, load_library, narration_data, read_json, speech_language, speech_units, t,
                     require_ffmpeg, duration, read_srt_cues, speech_activity, local_config, KEY_TO_EN)
 SENTENCE_SECONDS = 4.0      # one comfortable sentence; a beat gets about one line per 4 seconds
@@ -459,7 +460,7 @@ def print_check(d, lang, rate, a):
 def write(path, d):
     tmp = pathlib.Path(path).with_suffix(".json.tmp"); tmp.write_text(dump_json(d, indent=1), encoding="utf-8"); os.replace(tmp, path)      # an error halfway cannot destroy what was written by hand
 def main():
-    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p = ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("file"); p.add_argument("--out", "--出", dest="out"); p.add_argument("--check", "--查", dest="check", action="store_true")
     p.add_argument("--speech", "--口播语言", dest="speech", choices=("en", "zh", "ja"), help=t("narrate.help_speech"))
     p.add_argument("--rate", "--语速", dest="rate", type=float, help=t("narrate.help_rate"))

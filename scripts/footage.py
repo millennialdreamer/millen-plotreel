@@ -10,16 +10,16 @@ Not measured: camera shake and focus/blur. ffmpeg has no shake measure without e
 the frame (a clear sky reads as blurry), so neither is reported rather than guessed.
 fit.py --footage can take these ranges as the in and out points it may choose from (footage.json, "usable_ranges")."""
 import argparse, pathlib, re, subprocess, sys
+from common import ArgumentParser      # usage errors exit 1: exit 2 means "waiting for an answer"
 from common import require_ffmpeg, add_lang_arg, t, join, dump_json, probe_media, find_cuts, find_silences, merge_ranges, subtract_ranges
 VIDEO_EXTS = {".mp4", ".mov", ".m4v", ".webm", ".mkv", ".avi", ".mts", ".m2ts"}
 
 def runs(samples, bad, min_len):
     """[(seconds, value)] -> [(start, end)] stretches where bad(value) holds for at least min_len seconds."""
-    out, start, last = [], None, None
+    out, start = [], None
     for ts, v in samples:
         if bad(v):
             if start is None: start = ts
-            last = ts
         elif start is not None:
             if ts - start >= min_len: out.append((round(start, 2), round(ts, 2)))
             start = None
@@ -48,7 +48,7 @@ def fmt_ranges(ranges):
     return join(f"{s:.1f}-{e:.1f}" for s, e in ranges) if ranges else t("footage.none")
 
 def main():
-    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p = ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("folder"); p.add_argument("--out", "--出", dest="out", required=True)
     p.add_argument("--min-usable", "--最短可用秒", dest="min_usable", type=float, default=1.0)
     p.add_argument("--black-seconds", dest="black_seconds", type=float, default=0.5); p.add_argument("--freeze-seconds", dest="freeze_seconds", type=float, default=1.0)

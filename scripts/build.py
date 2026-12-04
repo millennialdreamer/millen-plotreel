@@ -5,6 +5,7 @@ writes docs/STRUCTURES.md (English) and docs/STRUCTURES.zh.md (Chinese).
 Usage: build.py            check + generate; exit code 0 = everything is valid
        build.py --links    also try every source URL to see whether it still opens (slow, needs the internet)"""
 import argparse, json, os, re, shutil, subprocess, sys
+from common import ArgumentParser      # usage errors exit 1: exit 2 means "waiting for an answer"
 from common import (ROOT, LANG, LANGS, MESSAGES, KEY_TO_ZH, VALUE_TO_ZH, lib_dir, load_library, sort_key, to_en, t, join, labels,
                     KINDS, DRIVERS, TYPES, SHOT_SIZES, CAMERA_MOVES, CUT_INS, MUSIC_CUES, RHYTHM_TRENDS, AI_JOINS, add_lang_arg)
 # Fields that are not text: they must hold the same value in both libraries
@@ -138,7 +139,7 @@ def write_doc(lang, entries):
         with open(f, "w", encoding="utf-8", newline="\n") as h: h.write(new)
 
 def main():
-    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p = ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--links", action="store_true", help=t("build.help_links"))
     add_lang_arg(p)
     a, _ = p.parse_known_args()      # the old program ignored arguments it did not know

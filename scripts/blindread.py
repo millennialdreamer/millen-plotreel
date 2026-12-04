@@ -9,6 +9,7 @@ With no outside model configured (the default) it takes three steps; the reader 
 With a "model_command" configured (local/local.json or the environment variable PLOTREEL_LLM_CMD), blindread.py sheet.json does it all in one step.
 A narration sheet from narrate.py (lines.json) works the same way: the reader then sees only the sentences of the narration, in order."""
 import argparse, json, sys
+from common import ArgumentParser      # usage errors exit 1: exit 2 means "waiting for an answer"
 from common import KEY_TO_ZH, LANG, MESSAGES, add_lang_arg, ask_model, beat_names_other_lang, dump_json, extract_json, join, load_library, read_answer, read_json, rhythm_driven, short_name, t, to_en
 # The keys the reader answers with; the last one is an array, the rest are one sentence each.
 QUESTION_KEYS = ["first_three_seconds", "question_after_three_seconds", "turns", "fastest_and_where_it_stops", "ending", "story_in_one_sentence", "feeling_after", "confusing_parts"]
@@ -62,7 +63,7 @@ def narration_judge_prompt(sheet, answer, skeleton):
     intent, items = judge_criteria(sheet, skeleton)
     return t("blindread.narration_judge_prompt", intent=dump_json(intent), answer=dump_json(answer), count=len(items), items="\n".join(f"{i}. {x}" for i, x in enumerate(items, 1)))
 def main():
-    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p = ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("beat_sheet"); p.add_argument("--question", "--题", dest="question", action="store_true"); p.add_argument("--answer", "--答", dest="answer"); p.add_argument("--judge", "--verdict", "--判", dest="verdict")
     add_lang_arg(p)
     a = p.parse_args()

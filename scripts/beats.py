@@ -2,7 +2,8 @@
 """Given a skeleton and a film length, write an empty beat sheet (JSON) with seconds for every beat. Fill it in, then give it to check.py.
 Usage: beats.py C1 --seconds 60 [--out beat_sheet.json] [--like teardown.json]"""
 import argparse, os, sys
-from common import LANG, add_lang_arg, beat_names_other_lang, dump_json, join, label, load_library, read_json, t, to_lang
+from common import ArgumentParser      # usage errors exit 1: exit 2 means "waiting for an answer"
+from common import add_lang_arg, beat_names_other_lang, dump_json, join, label, load_library, read_json, t, to_lang
 
 
 def split_seconds(beats, total):
@@ -29,7 +30,7 @@ def share_length(beat):
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser = ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("id", help="structure id, e.g. C1")
     parser.add_argument("--seconds", "--秒", dest="seconds", type=int, required=True, help="film length in seconds (at least 3)")
     parser.add_argument("--out", "--出", dest="out", help="write the empty beat sheet here (otherwise print it)")

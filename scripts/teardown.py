@@ -12,6 +12,7 @@ The result can be laid straight onto your own idea: beats.py <skeleton> --second
   --narration without --subs: measured from the sound alone: phrases (speech between pauses of 0.3 s or more; not sentences), seconds per
               phrase, pauses over 0.5 s, share of time speaking. No speaking rate and no questions without the text; music under the voice hides pauses."""
 import argparse, json, pathlib, re, shlex, subprocess, sys
+from common import ArgumentParser      # usage errors exit 1: exit 2 means "waiting for an answer"
 from common import (load_library, duration, find_cuts, find_silences, ask_model, extract_json, read_answer, require_ffmpeg,
                     to_en, dump_json, t, join, add_lang_arg, beat_names_other_lang, speech_language, speech_units, speech_activity)
 def extract_frames(video, segments, length, folder, most=28):
@@ -148,7 +149,7 @@ def merge(result, answer, library, segments, length):
     print(t("teardown.hook_line", hook=result["hook"], keeps=result["what_keeps_viewers"]) + (t("teardown.unsure_line", unsure=result["unsure"]) if result["unsure"] else ""))
     print(t("teardown.apply_hint", sid=s["id"]))
 def main():
-    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p = ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("video"); p.add_argument("--out", "--出", dest="out", required=True); p.add_argument("--cuts-only", "--只切", dest="cuts_only", action="store_true")
     p.add_argument("--answer", "--答", dest="answer"); p.add_argument("--skeleton", "--骨架", dest="skeleton"); p.add_argument("--subs", "--字幕", dest="subs"); p.add_argument("--threshold", "--阈值", dest="threshold", type=float, default=0.08)
     p.add_argument("--narration", "--口播", dest="narration", action="store_true")

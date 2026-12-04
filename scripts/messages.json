@@ -2754,5 +2754,69 @@
  "roughcut.same_take": {
   "en": "Note: the cut between shots {a} and {b} stays inside one take of {name}: it reads as a jump cut and may not show as a cut at all. Take one of them from another shot of the footage unless a jump cut is meant.",
   "zh": "提醒：第 {a} 镜和第 {b} 镜之间这一刀，切在 {name} 同一个镜头里：看起来是跳切，甚至看不出切了。不是要跳切的话，把其中一镜换成素材里另一个镜头。"
+ },
+ "common.shots_not_list": {
+  "en": "The shots in {path} are not a list: write \"shots\": [ {{...}}, {{...}} ]",
+  "zh": "{path} 里的镜头不是一个列表：写成 \"镜头\": [ {{...}}, {{...}} ]"
+ },
+ "common.shot_not_object": {
+  "en": "Shot {no} in {path} is not an object with fields (start, end, footage, ...)",
+  "zh": "{path} 里第 {no} 个镜头不是带字段（起、止、素材……）的对象"
+ },
+ "common.shot_missing_time": {
+  "en": "Shot {no} in {path} has no {field} in seconds: every shot needs a start and an end (numbers).",
+  "zh": "{path} 里第 {no} 镜没有{field}（秒）：每个镜头都要写起和止（数字）。"
+ },
+ "common.shot_end_not_after_start": {
+  "en": "Shot {no} in {path} ends at {end} s, not after its start ({start} s): the end must be later than the start.",
+  "zh": "{path} 里第 {no} 镜止于 {end} 秒，不晚于起点（{start} 秒）：止要比起晚。"
+ },
+ "roughcut.reused_footage_many": {
+  "en": "Note: shots {nos} use some of the same seconds of {name}; the audience sees the same moment more than once. Change the in points unless that is the point.",
+  "zh": "提醒：第 {nos} 镜用了 {name} 里重叠的同一段，观众会看到同一个瞬间不止一次。不是故意的话，改它们的入点。"
+ },
+ "roughcut.in_point_outside": {
+  "en": "The in point of shot(s) {nos} is outside the footage (negative, or at or after the clip's end): there is nothing to cut. Fix the in point or the footage.",
+  "zh": "第 {nos} 镜的入点落在素材外（是负数，或到了素材结尾之后）：没东西可剪。改入点或换素材。"
+ },
+ "export.in_point_outside": {
+  "en": "The in point of shot(s) {nos} is outside the footage (negative, or at or after the clip's end): the editing app would get a clip that does not exist. Fix the in point or the footage.",
+  "zh": "第 {nos} 镜的入点落在素材外（是负数，或到了素材结尾之后）：剪辑软件会拿到一段不存在的素材。改入点或换素材。"
+ },
+ "export.short_footage": {
+  "en": "Note: for shot(s) {nos}, the footage after the in point is shorter than the shot; the clip on the timeline runs past the end of its media and the editing app may shorten it or show it offline there. Change the in point, or use other footage.",
+  "zh": "提醒：第 {nos} 镜的素材从入点往后不够这个镜头长，时间线上这段会超出素材结尾，剪辑软件可能把它截短或显示为离线。改入点，或换一条素材。"
+ },
+ "export.kind_dissolve": {
+  "en": "dissolve",
+  "zh": "叠化"
+ },
+ "export.kind_sound_leads": {
+  "en": "sound lead (J-cut)",
+  "zh": "声音先入"
+ },
+ "export.handle_short": {
+  "en": "Note: shot {no}'s {kind} wants {want} frame(s) of footage beyond the edit, but the footage has only {have}: {what}.",
+  "zh": "提醒：第 {no} 镜的{kind}要剪点外 {want} 帧素材，素材只有 {have} 帧：{what}。"
+ },
+ "export.handle_shortened": {
+  "en": "it was shortened to fit",
+  "zh": "已缩短到够用的长度"
+ },
+ "export.handle_cut": {
+  "en": "it became a cut",
+  "zh": "改成了硬切"
+ },
+ "export.edl_over_999": {
+  "en": "Note: the EDL has {n} events; CMX3600 numbers only up to 999, so the numbers start again at 001 and some apps may refuse it. Use the FCPXML for a timeline this long.",
+  "zh": "提醒：EDL 有 {n} 个事件，CMX3600 编号只到 999，之后从 001 重新编号，有的软件会读不了。这么长的时间线请用 FCPXML。"
+ },
+ "export.mixed_rates_edl": {
+  "en": "Note: in the EDL each clip's source timecode is written at that clip's own frame rate, but an EDL has one frame rate, and apps differ in how they read clips at another rate. For mixed frame rates the FCPXML is the reliable one.",
+  "zh": "提醒：EDL 里每条素材的源时间码按它自己的帧率写，但 EDL 只有一个帧率，不同软件读别的帧率素材的方式不一样。帧率混用时，以 FCPXML 为准。"
+ },
+ "export.drop_frame_edl": {
+  "en": "Note: some footage has drop-frame timecode; the EDL writes all timecode as non-drop frame, so its source timecode can be off from the clips'. Use the FCPXML, or relink by clip name and check the in points.",
+  "zh": "提醒：有素材用的是丢帧时间码；EDL 一律写成不丢帧，源时间码会和素材对不上。请用 FCPXML，或按素材名重新链接后核对入点。"
  }
 }
