@@ -67,7 +67,7 @@ Three routes, strongest first: a voiceover or code-animation explainer, editing 
    python3 fit.py --footage /somewhere/clips --health /somewhere/health/footage.json --out /somewhere/fit    # needs ffmpeg; run footage.py first
    python3 fit.py --idea "Summer. A girl waits out a thunderstorm on her grandmother's porch." --seconds 60 --out /somewhere/fit
    ```
-   Exit code 2 means a question is waiting: give `prompt.txt` to a sub-agent with no context, have it save only the JSON as `answer.json`, and run the same command again with `--answer answer.json`. It reports how well each skeleton fits and writes `version_A.json`, `version_B.json` … (for footage also `plan_A.json`). What to do with each kind of input, `--like` and the size limits are on the reference page.
+   Exit code 2 means a question is waiting: give `prompt.txt` to a sub-agent with no context, have it save only the JSON as `answer.json` in the `--out` folder, and run the same command again with `--answer /somewhere/fit/answer.json` (the exact command is printed; a bare `answer.json` not found in the current folder is looked for in the `--out` folder). It reports how well each skeleton fits and writes `version_A.json`, `version_B.json` … (for footage also `plan_A.json`). What to do with each kind of input, `--like` and the size limits are on the reference page.
 
 3. **Read the entries**: `data/structures/<id>.json` for every skeleton you take further. Laying out beats without reading them is guessing.
 
@@ -76,9 +76,9 @@ Three routes, strongest first: a voiceover or code-animation explainer, editing 
 5. **Check, then blind read** ([references/beat-sheet.md](references/beat-sheet.md))
    ```
    python3 check.py /somewhere/version_A.json            # add --aigc for AI-generated films
-   python3 blindread.py /somewhere/version_A.json --question     # give the printed question to a sub-agent with no context; save its answer as answer.json
-   python3 blindread.py /somewhere/version_A.json --answer answer.json       # prints the judge's question; give it to another sub-agent, save as verdict.json
-   python3 blindread.py /somewhere/version_A.json --answer answer.json --judge verdict.json
+   python3 blindread.py /somewhere/version_A.json --question     # give the printed question to a sub-agent with no context; save its answer as /somewhere/answer.json
+   python3 blindread.py /somewhere/version_A.json --answer /somewhere/answer.json       # prints the judge's question; give it to another sub-agent, save as /somewhere/verdict.json
+   python3 blindread.py /somewhere/version_A.json --answer /somewhere/answer.json --judge /somewhere/verdict.json
    ```
    Fix until the check passes; move on when the blind read matches item by item. Reader and judge are sub-agents that do not know the intent, never you. Change the picture, not the intent; at most two rounds. If you cannot start sub-agents, the reference page says what to do instead; do not answer it yourself.
 

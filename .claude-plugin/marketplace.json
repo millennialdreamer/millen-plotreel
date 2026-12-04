@@ -10,7 +10,7 @@
     {
       "name": "millen-plotreel",
       "source": "./",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "description": "Method-first story structure for AI agents: voiceover and code-animation explainers with narration timed line by line, editing real footage with rough cuts exported to Final Cut Pro, Resolve or Premiere, and short-film plans. Works by hand or in any tool; the bundled scripts are optional checks. 151 structures.",
       "license": "Apache-2.0",
       "keywords": ["story-structure", "voiceover", "explainer-video", "video-editing", "rough-cut", "fcpxml", "storytelling", "ffmpeg", "agent-skill"]

@@ -6,11 +6,12 @@ With no outside model configured (the default) it takes three steps; the reader 
   blindread.py sheet.json --question                                 print the questions for the reader -> give them to a sub-agent, save its answer as answer.json
   blindread.py sheet.json --answer answer.json                       print the questions for the judge -> give them to another sub-agent, save its answer as verdict.json
   blindread.py sheet.json --answer answer.json --judge verdict.json  print the comparison; exit code 0 = everything matches
+Save answer.json and verdict.json next to the sheet: a bare name not found in the current folder is looked for in the sheet's folder.
 With a "model_command" configured (local/local.json or the environment variable PLOTREEL_LLM_CMD), blindread.py sheet.json does it all in one step.
 A narration sheet from narrate.py (lines.json) works the same way: the reader then sees only the sentences of the narration, in order."""
-import argparse, json, sys
+import argparse, json, pathlib, sys
 from common import ArgumentParser      # usage errors exit 1: exit 2 means "waiting for an answer"
-from common import KEY_TO_ZH, LANG, MESSAGES, add_lang_arg, ask_model, beat_names_other_lang, dump_json, extract_json, join, load_library, read_answer, read_json, rhythm_driven, short_name, t, to_en
+from common import KEY_TO_ZH, LANG, MESSAGES, add_lang_arg, ask_model, beat_names_other_lang, dump_json, extract_json, join, load_library, read_answer, answer_path, read_json, rhythm_driven, short_name, t, to_en
 # The keys the reader answers with; the last one is an array, the rest are one sentence each.
 QUESTION_KEYS = ["first_three_seconds", "question_after_three_seconds", "turns", "fastest_and_where_it_stops", "ending", "story_in_one_sentence", "feeling_after", "confusing_parts"]
 # What beats.py leaves in "feeling" until the author fills it in (Chinese and English templates)
@@ -75,17 +76,18 @@ def main():
         reader_prompt = narration_prompt(sheet); sheet = narration_as_sheet(sheet)
     else: reader_prompt = question_prompt(sheet)
     if a.question: print(reader_prompt); return
-    if a.answer: answer = read_answer(a.answer, dict, QUESTION_KEYS)
+    folder = pathlib.Path(a.beat_sheet).parent      # answers live next to the sheet, not in the skill folder
+    if a.answer: answer = read_answer(a.answer, dict, QUESTION_KEYS, look_in=[folder])
     else:
         answer = to_en(extract_json(ask_model(reader_prompt), dict))
-        if not isinstance(answer, dict): sys.exit(t("blindread.no_model", sheet=a.beat_sheet))
-    if a.verdict: verdict = read_answer(a.verdict, list)
+        if not isinstance(answer, dict): sys.exit(t("blindread.no_model", sheet=a.beat_sheet, answer=answer_path(folder)))
+    if a.verdict: verdict = read_answer(a.verdict, list, look_in=[folder])
     else:
         judge = narration_judge_prompt if narration else judge_prompt
         verdict = to_en(extract_json(ask_model(judge(sheet, answer, skeleton)), list))
         if not isinstance(verdict, list):
             print(judge(sheet, answer, skeleton))
-            print(t("blindread.give_to_judge", sheet=a.beat_sheet, answer=a.answer or t("blindread.answer_file")), file=sys.stderr); sys.exit(2)
+            print(t("blindread.give_to_judge", sheet=a.beat_sheet, answer=a.answer or answer_path(folder), verdict=answer_path(folder, "common.verdict_file")), file=sys.stderr); sys.exit(2)
     count = len(judge_criteria(sheet, skeleton)[1])
     if len(verdict) != count or not all(isinstance(x, dict) and isinstance(x.get("matches"), bool) for x in verdict):
         sys.exit(t("blindread.bad_verdict", count=count, got=len(verdict)))

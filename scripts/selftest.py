@@ -397,6 +397,8 @@ with tempfile.TemporaryDirectory() as tmp:
     judge = tmp / "verdict.json"; judge.write_text(json.dumps([{"item": n, "matches": True, "difference": ""} for n in ["hook", "reversal", "ending", "whole story", "feeling"]]), encoding="utf-8")
     sheet_f = tmp / "sheet_feeling.json"; d2 = read_json(lines_f); d2["feeling"] = "Wonder"; write_json(sheet_f, d2)
     r = run("blindread.py", sheet_f, "--answer", answer, "--judge", judge); check("blindread on a narration sheet: all items match passes", r.returncode == 0 and "from the narration alone" in r.stdout, r.stdout[-300:])
+    stray = (HERE / "answer.json").exists() or (HERE / "verdict.json").exists(); r = run("blindread.py", sheet_f, "--answer", "answer.json", "--judge", "verdict.json")
+    check("blindread: bare answer.json and verdict.json not in the current folder are read from the sheet's folder", not stray and r.returncode == 0, r.stdout[-200:] + r.stderr[-200:])
     d3 = read_json(lines_f); d3["lines"][2]["text"] = ""; write_json(tmp / "holes.json", d3)
     r = run("blindread.py", tmp / "holes.json", "--question"); check("blindread: a narration sheet with empty lines gets a plain message", r.returncode != 0 and "without text" in r.stderr, r.stderr[-200:])
     # Chinese mode
@@ -417,6 +419,14 @@ with tempfile.TemporaryDirectory() as tmp:
     r = run("fit.py", "--script", script, "--type", "voiceover", "--out", tmp / "fit", "--answer", fa)
     check("fit: a voiceover script names narrate.py as the next step", r.returncode == 0 and "narrate.py" in r.stdout, r.stdout[-300:] + r.stderr[-200:])
     r = run("fit.py", "--script", script, "--out", tmp / "fit2", "--answer", fa); check("fit: without --type voiceover the hint is not printed", r.returncode == 0 and "narrate.py" not in r.stdout)
+    # fit: the answer file lives in the --out folder, not in scripts/ (the programs run from scripts/; a bare answer.json used to be looked for only there)
+    r = run("fit.py", "--script", script, "--out", tmp / "fit3")
+    check("fit: the printed next command names the answer file inside the --out folder", r.returncode == 2 and f"--answer {tmp / 'fit3' / 'answer.json'}".replace("'", "") in r.stdout.replace("'", ""), r.stdout[-300:])
+    shutil.copy(fa, tmp / "fit3" / "answer.json"); stray = (HERE / "answer.json").exists()
+    r = run("fit.py", "--script", script, "--out", tmp / "fit3", "--answer", "answer.json")
+    check("fit: a bare --answer answer.json that is not in the current folder is read from the --out folder", not stray and r.returncode == 0 and (tmp / "fit3" / "fit.json").exists(), r.stdout[-200:] + r.stderr[-200:])
+    r = run("fit.py", "--script", script, "--out", tmp / "fit3", "--answer", "nowhere.json")
+    check("fit: a missing answer file says where it was looked for", r.returncode == 1 and "looked in the current folder and in" in r.stderr and "Traceback" not in r.stderr, r.stderr[-200:])
     r = run("teardown.py", "missing.mp4", "--out", tmp / "td.json", "--narration"); check("teardown --narration on a missing video gets a plain message", r.returncode != 0 and "Traceback" not in r.stderr, r.stderr[-200:])
     from teardown import measure_narration, read_subtitle_spans
     srt = tmp / "vo.srt"

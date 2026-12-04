@@ -6,11 +6,12 @@ Blind read of the cut (does the finished cut still tell the story?), with a read
   verify.py cut.mp4 plan.json --frames DIR                  takes a frame at the middle of every beat (and one at 1 s), writes the reader's question into DIR
   verify.py cut.mp4 plan.json --frames DIR --answer a.json  prints the judge's question: the reader's answer against the plan's intent
   verify.py cut.mp4 plan.json --frames DIR --answer a.json --judge v.json   prints the comparison item by item; exit code 0 = everything matches
+  Bare a.json and v.json not found in the current folder are looked for in DIR, so they can sit with the frames.
   The intent (opening_question, ending_answer, idea, feeling, each beat's should_achieve) comes from the plan, or from --sheet beats.json when the plan lacks it."""
 import argparse, json, pathlib, subprocess, sys
 from common import ArgumentParser      # usage errors exit 1: exit 2 means "waiting for an answer"
 from common import LANG, load_library, read_json, duration, find_cuts, find_silences, trend_ok, rhythm_driven, require_ffmpeg, add_lang_arg, t, join, label
-from common import KEY_TO_ZH, ask_model, dump_json, extract_json, read_answer, short_name, to_en, validate_shots, resolve_footage_paths
+from common import KEY_TO_ZH, ask_model, dump_json, extract_json, read_answer, answer_path, short_name, to_en, validate_shots, resolve_footage_paths
 CUTTING = {"hard-cut", "match-cut", "jump-cut", "whip-cut"}      # cut-ins that must show up as a real cut in the video
 SOFT = {"dissolve", "black"}      # slow transitions (a cross-dissolve, a fade out and in): no single frame changes enough to be found as a cut
 # ---- blind read of a cut: frames at the beats, a reader with no context, a judge comparing with the plan's intent ----
@@ -56,7 +57,7 @@ def blind_read(a, plan, skel):
     total = duration(a.video) or sys.exit(t("verify.no_duration"))
     beats = plan_beats(plan); sheet = read_json(a.sheet, "verify.what_sheet") if a.sheet else None
     folder = pathlib.Path(a.frames) if a.frames else None
-    if a.answer: answer = read_answer(a.answer, dict, [k for k in CUT_KEYS if k != "per_frame"])
+    if a.answer: answer = read_answer(a.answer, dict, [k for k in CUT_KEYS if k != "per_frame"], look_in=[folder])
     else:
         frames = cut_frames(a.video, beats, total, folder)
         if not frames: sys.exit(t("verify.no_frames", video=a.video))
@@ -64,15 +65,15 @@ def blind_read(a, plan, skel):
         answer = to_en(extract_json(ask_model(prompt, [f for *_, f in frames]), dict))
         if not isinstance(answer, dict):
             pf = folder / t("verify.file_prompt"); pf.write_text(prompt, encoding="utf-8")
-            print(t("verify.frames_done", count=len(frames), folder=folder, prompt=pf, video=a.video, plan=a.plan)); sys.exit(2)
+            print(t("verify.frames_done", count=len(frames), folder=folder, prompt=pf, video=a.video, plan=a.plan, answer=answer_path(folder))); sys.exit(2)
     intent, items, missing = cut_intent(plan, sheet, skel, beats)
     if missing: print(t("verify.intent_missing", fields=join(missing)), file=sys.stderr)
     judge_q = t("verify.judge_prompt", intent=dump_json(intent), answer=dump_json({k: v for k, v in answer.items() if k != "per_frame"}), count=len(items), items="\n".join(f"{i}. {x}" for i, x in enumerate(items, 1)))
-    if a.verdict: verdict = read_answer(a.verdict, list)
+    if a.verdict: verdict = read_answer(a.verdict, list, look_in=[folder])
     else:
         verdict = to_en(extract_json(ask_model(judge_q), list))
         if not isinstance(verdict, list):
-            print(judge_q); print(t("verify.give_to_judge", video=a.video, plan=a.plan, frames=a.frames or "DIR", answer=a.answer or "answer.json"), file=sys.stderr); sys.exit(2)
+            print(judge_q); print(t("verify.give_to_judge", video=a.video, plan=a.plan, frames=a.frames or "DIR", answer=a.answer or answer_path(folder), verdict=answer_path(folder, "common.verdict_file")), file=sys.stderr); sys.exit(2)
     if len(verdict) != len(items) or not all(isinstance(x, dict) and isinstance(x.get("matches"), bool) for x in verdict): sys.exit(t("blindread.bad_verdict", count=len(items), got=len(verdict)))
     print(t("blindread.reader_header"))
     for k in CUT_KEYS[1:-1]: print(t("blindread.reader_line", key=t("blindread.q_" + k), value=answer.get(k, "")))

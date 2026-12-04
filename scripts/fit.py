@@ -7,13 +7,13 @@
 
 With no outside model configured (the default) it writes prompt.txt into DIR (for footage it also grabs frames into frames/).
 Give the prompt to a sub-agent with no context (one that can see images, for footage), save its answer as answer.json,
-then run the same command again with --answer answer.json added.
+then run the same command again with --answer DIR/answer.json added (a bare answer.json is also looked for in DIR).
 Output: DIR/fit.json (how well each candidate skeleton fits, what each beat got, what must be added, what goes unused); beat sheets
 pre-filled from it, version_A.json, version_B.json…; for footage also plan_A.json… (which clip, from which second to which, for each
 shot), ready for roughcut.py to cut a rough cut."""
 import argparse, json, pathlib, re, subprocess, sys
 from common import ArgumentParser      # usage errors exit 1: exit 2 means "waiting for an answer"
-from common import (short_name, load_library, TYPES, SHOT_SIZES, ask_model, extract_json, read_answer, to_en, t, join, labels,
+from common import (short_name, load_library, TYPES, SHOT_SIZES, ask_model, extract_json, read_answer, answer_path, to_en, t, join, labels,
                     parse_vocab, dump_json, add_lang_arg, LANG, beat_names_other_lang)
 HERE = pathlib.Path(__file__).resolve().parent
 VIDEO_EXTS = {".mp4", ".mov", ".m4v", ".webm", ".mkv"}
@@ -146,7 +146,7 @@ def main():
         if ref.get("skeleton") not in by_id: sys.exit(t("fit.like_no_skeleton"))
         skeletons = [by_id[ref["skeleton"]]]; prompt = text_prompt(t("fit.what_script") if a.script else t("fit.what_idea"), text, skeletons, a.seconds, a.types, t("fit.pick_one"))
     if not skeletons: sys.exit(t("fit.no_candidates"))
-    if a.answer: ans = read_answer(a.answer, dict, ["candidates"])
+    if a.answer: ans = read_answer(a.answer, dict, ["candidates"], look_in=[out_dir])
     else:
         raw = ask_model(prompt, images); ans = extract_json(raw, dict)
         if isinstance(ans, dict): ans = to_en(ans)
@@ -155,7 +155,7 @@ def main():
             (out_dir / t("fit.file_prompt")).write_text(prompt, encoding="utf-8")
             args = " ".join(__import__("shlex").quote(x) for x in sys.argv[1:])
             print(t("fit.prompt_written", path=out_dir / t("fit.file_prompt"), images=t("fit.prompt_images", n=len(images), dir=out_dir / "frames") if images else "",
-                    see=t("fit.prompt_see") if images else "", args=args)); sys.exit(2)
+                    see=t("fit.prompt_see") if images else "", args=args, answer=answer_path(out_dir))); sys.exit(2)
     seconds = a.seconds or ans.get("seconds"); types = a.types or [x for x in ans.get("types") or [] if x in TYPES]
     if not isinstance(seconds, (int, float)) or seconds < 3: sys.exit(t("fit.no_seconds"))
     seconds = int(round(seconds)); clip_by_no = {c["no"]: c for c in clips or []}; seen = {x.get("no"): x for x in ans.get("footage") or [] if isinstance(x, dict)}

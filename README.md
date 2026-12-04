@@ -129,7 +129,7 @@ Then just talk to your agent: *"A 60-second explainer on why the Moon is driftin
 
 ## How a run goes
 
-The programs need no model of their own. Where a step needs reading (fitting an idea to structures, the blind read, a teardown), the program writes the question to a file (`prompt.txt`), prints the next command and exits with code `2`. Your agent hands the question to a sub-agent that has no context, saves its JSON answer, and runs the same command again with `--answer answer.json`. See [SKILL.md](SKILL.md) for the full order of steps, and [`examples/veranda-rain`](examples/veranda-rain) for every file of a complete run.
+The programs need no model of their own. Where a step needs reading (fitting an idea to structures, the blind read, a teardown), the program writes the question to a file (`prompt.txt`), prints the next command and exits with code `2`. Your agent hands the question to a sub-agent that has no context, saves its JSON answer, and runs the same command again with `--answer` and the path of that answer file, which the program prints and which sits in the run's output folder, never in the skill folder. See [SKILL.md](SKILL.md) for the full order of steps, and [`examples/veranda-rain`](examples/veranda-rain) for every file of a complete run.
 
 To let the programs call a model themselves instead, set a command that reads the prompt on standard input and prints the answer:
 

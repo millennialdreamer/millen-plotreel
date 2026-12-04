@@ -191,7 +191,7 @@
 - 出处：《电影剧本：编剧基础》（Screenplay: The Foundations of Screenwriting） https://en.wikipedia.org/wiki/Screenplay_(book)
 - 出处：Three-Act Structure Explained: Syd Field’s Way https://falcontext.com/structures/three-act-structure/
 - 出处：Syd Field 范式图：三幕、情节点与中点 https://sydfield.com/wp-content/uploads/2016/06/paradigm.pdf
-- 出处：沃尔特·默奇《眨眼之间》：剪辑六要素 https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf
+- 出处：沃尔特·默奇《眨眼之间》：剪辑六要素 https://www.silmanjamespress.com/in-the-blink-of-an-eye2nd-edition
 
 ## A2
 
@@ -280,10 +280,10 @@
 - AI视频要注意：最易在试炼段加入过多角色，导致外形和阵营混乱；限制为一位盟友、一位对手，用色彩和固定服装区分，并拆分关键考验。
 - 和谁像：最像故事圈；故事圈是哈蒙把神话旅程压为八步的可重复剧集工具，英雄之旅保留导师、门槛与归来等神话功能。
 - 常见用错：把坎贝尔17段与沃格勒12段混写；让导师替主角解决高潮；把每位配角硬贴一种原型
-- 出处：《作家的旅程：作家神话结构》（The Writer’s Journey: Mythic Structure for Writers） https://www.mccc.edu/~voorhees/dma135/Vogler_Practical_Guide.pdf
+- 出处：《作家的旅程：作家神话结构》（The Writer’s Journey: Mythic Structure for Writers） https://mwp.com/product/writers-journey-25th-anniversary-edition-mythic-structure-writers/
 - 出处：Hero's journey https://en.wikipedia.org/wiki/Hero%27s_journey
-- 出处：Christopher Vogler《作家之旅》：英雄之旅十二阶段 https://www.mccc.edu/~voorhees/dma135/Vogler_Practical_Guide.pdf
-- 出处：卡雷尔·赖兹《电影剪辑技巧》：选择与强调动作 https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf
+- 出处：Christopher Vogler《作家之旅》：英雄之旅十二阶段 https://mwp.com/product/writers-journey-25th-anniversary-edition-mythic-structure-writers/
+- 出处：卡雷尔·赖兹《电影剪辑技巧》：选择与强调动作 https://www.routledge.com/The-Technique-of-Film-Editing/Reisz-Millar/p/book/9780240521855
 
 ## A4
 
@@ -387,7 +387,7 @@
 - 出处：《电影编剧：序列方法》（Screenwriting: The Sequence Approach） https://www.bloomsbury.com/us/screenwriting-9798765104644/
 - 出处：Sequence (filmmaking) https://en.wikipedia.org/wiki/Sequence_(filmmaking)
 - 出处：八序列结构：每个序列作为带张力与解决的戏剧单元 https://www.studiobinder.com/blog/8-sequence-structure/
-- 出处：默奇《眨眼之间》：剪辑六要素 https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf
+- 出处：默奇《眨眼之间》：剪辑六要素 https://www.silmanjamespress.com/in-the-blink-of-an-eye2nd-edition
 - 出处：TikTok 短视频最佳实践：开头几秒抓注意力 https://ads.tiktok.com/business/en-AU/blog/tiktok-short-video-best-practice
 
 ## A7
@@ -417,8 +417,8 @@
 - 出处：《戏剧技巧》（Die Technik des Dramas，1863）第1部第3章“戏剧结构” （调研时没打开核对）
 - 出处：Freytag's pyramid and five-act structure https://scenaloom.com/guides/freytags-pyramid
 - 出处：Freytag 戏剧图：引入、上升、高潮、下降与灾难 https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3FD7B0A7E2A0116C55FA33A5CB9EAB25/S1054204322000788a.pdf/div-class-title-catastrophe-of-the-catastrophe-div.pdf
-- 出处：赖兹《电影剪辑技巧》：连续动作匹配与戏剧性剪辑 https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf
-- 出处：默奇《眨眼之间》：剪辑六要素 https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf
+- 出处：赖兹《电影剪辑技巧》：连续动作匹配与戏剧性剪辑 https://www.routledge.com/The-Technique-of-Film-Editing/Reisz-Millar/p/book/9780240521855
+- 出处：默奇《眨眼之间》：剪辑六要素 https://www.silmanjamespress.com/in-the-blink-of-an-eye2nd-edition
 
 ## A8
 
@@ -447,7 +447,7 @@
 - 出处：《诗艺》（Ars Poetica） https://en.wikipedia.org/wiki/List_of_story_structures
 - 出处：Act (drama) https://en.wikipedia.org/wiki/Act_(drama)
 - 出处：Freytag 戏剧图：引入、上升、高潮、下降与灾难 https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3FD7B0A7E2A0116C55FA33A5CB9EAB25/S1054204322000788a.pdf/div-class-title-catastrophe-of-the-catastrophe-div.pdf
-- 出处：赖兹《电影剪辑技巧》：连续动作匹配与戏剧性剪辑 https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf
+- 出处：赖兹《电影剪辑技巧》：连续动作匹配与戏剧性剪辑 https://www.routledge.com/The-Technique-of-Film-Editing/Reisz-Millar/p/book/9780240521855
 - 出处：TikTok 短视频最佳实践：开头几秒抓注意力 https://ads.tiktok.com/business/en-AU/blog/tiktok-short-video-best-practice
 
 ## A9
@@ -480,7 +480,7 @@
 - 常见用错：把七点当七个必须等长的段落；中点只塞信息、不改变主角行动方式；压力点重复同一种阻碍而没有升级
 - 出处：Dan Wells — Mormon Artist 访谈 https://mormonartist.net/interviews/dan-wells/
 - 出处：Dan Wells 七点结构：Writing Excuses 原作者讲解 https://writingexcuses.com/writing-excuses-7-41-seven-point-story-structure/
-- 出处：默奇《眨眼之间》：剪辑六要素 https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf
+- 出处：默奇《眨眼之间》：剪辑六要素 https://www.silmanjamespress.com/in-the-blink-of-an-eye2nd-edition
 - 出处：TikTok 短视频最佳实践：开头几秒抓注意力 https://ads.tiktok.com/business/en-AU/blog/tiktok-short-video-best-practice
 
 ## A10
@@ -510,7 +510,7 @@
 - 出处：《走进森林：故事的五幕之旅》（Into the Woods: A Five-Act Journey into Story），五幕结构章节 https://books.google.com/books/about/Into_the_Woods.html?id=8RKEDwAAQBAJ
 - 出处：Principles of Five-Act Structure and Change Paradigm Summary https://www.jwelliot.com/wp-content/uploads/2024/06/Principles-of-Five-Act-Structure-and-Change-Paradigm-Summary-Final-Handout.pdf
 - 出处：John Yorke《Into the Woods》五幕镜像：中点为轴的相反映照 https://www.jwelliot.com/wp-content/uploads/2024/06/Principles-of-Five-Act-Structure-and-Change-Paradigm-Summary-Final-Handout.pdf
-- 出处：默奇《眨眼之间》：剪辑六要素 https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf
+- 出处：默奇《眨眼之间》：剪辑六要素 https://www.silmanjamespress.com/in-the-blink-of-an-eye2nd-edition
 - 出处：Bordwell：平均镜头长度与切速变化 https://cinemetrics.uchicago.edu/article/5dcb488e-0f5c-4a5c-824b-a052518861ba
 
 ## A11
@@ -538,8 +538,8 @@
 - 和谁像：最像七点法的两个压力点；区别是它没有固定全片节拍，只规定相邻危机的因果与加码。
 - 常见用错：把音量、剪辑变快误当升级；上一危机没有被解决就另起一件事；只加敌人数目，不加代价或选择难度
 - 出处：TikTok SMB Creative Playbook：The Hook https://ads.tiktok.com/business/library/SMB_Creative_Playbook_External.pdf
-- 出处：In the Blink of an Eye：The Rule of Six https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf
-- 出处：David Bordwell《The Way Hollywood Tells It》：Picking Up the Pace https://imagesociale.fr/wp-content/uploads/Bordwell-_TheWayHollywoodTellsIt.pdf
+- 出处：In the Blink of an Eye：The Rule of Six https://www.silmanjamespress.com/in-the-blink-of-an-eye2nd-edition
+- 出处：David Bordwell《The Way Hollywood Tells It》：Picking Up the Pace https://www.ucpress.edu/books/the-way-hollywood-tells-it/paper
 - 出处：未查到，按通行说法
 
 ## A12
@@ -566,8 +566,8 @@
 - 常见用错：把中间两段都写成同向受挫；把四段误当固定页数而忽略转折；结尾只解释而没有行动结果
 - 出处：Four-Part Story Structure - The 15 Minute Movie Method https://15minutemoviemethod.com/four-part-story-structure/
 - 出处：Four-Part Story Structure - The 15 Minute Movie Method https://15minutemoviemethod.com/four-part-story-structure/
-- 出处：In the Blink of an Eye：The Rule of Six https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf
-- 出处：David Bordwell《The Way Hollywood Tells It》：Picking Up the Pace https://imagesociale.fr/wp-content/uploads/Bordwell-_TheWayHollywoodTellsIt.pdf
+- 出处：In the Blink of an Eye：The Rule of Six https://www.silmanjamespress.com/in-the-blink-of-an-eye2nd-edition
+- 出处：David Bordwell《The Way Hollywood Tells It》：Picking Up the Pace https://www.ucpress.edu/books/the-way-hollywood-tells-it/paper
 
 ## A13
 
@@ -581,7 +581,7 @@
 - AI视频要注意：L与O在首条5—15秒镜头中若不可见，后续镜头再漂亮也难懂。首镜用同一演员对准明确物件／人／出口，避免多人群像。
 - 和谁像：最像三幕式的“设定—对抗—解决”；区别是LOCK是四个必备要素的检查表，不规定时长与转折位置。
 - 常见用错：把O误写成抽象愿望而非可行动的目标；把C只写成坏人、没有相反议程；把K理解为反转噱头而非情感与主要问题的结算
-- 出处：《畅销小说写作：LOCK系统是小说的基础》（How to Write Best-Selling Fiction: The LOCK System: A Foundation for Your Novel），第4讲 https://storage.googleapis.com/wzukusers/user-30213217/documents/5e35589c78292gxtNihh/2533_How_to_Write_Bestselling_Fiction.pdf
+- 出处：《畅销小说写作：LOCK系统是小说的基础》（How to Write Best-Selling Fiction: The LOCK System: A Foundation for Your Novel），第4讲 https://shop.thegreatcourses.com/how-to-write-best-selling-fiction
 
 ## A14
 
@@ -707,8 +707,8 @@
 - 出处：皮克斯《鸟！鸟！鸟！》（For the Birds，2000）作品简介 https://www.pixar.com/for-the-birds
 - 出处：《鸟！鸟！鸟！》剧情梗概 https://en.wikipedia.org/wiki/For_the_Birds_(film)
 - 出处：古人作诗的布局章法｜上海市民政局 https://mzj.sh.gov.cn/lnb-wsws/20200518/MZ_LNB12_16758.html
-- 出处：The Technique of Film Editing｜Karel Reisz、Gavin Millar https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf
-- 出处：In the Blink of an Eye：The Rule of Six https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf
+- 出处：The Technique of Film Editing｜Karel Reisz、Gavin Millar https://www.routledge.com/The-Technique-of-Film-Editing/Reisz-Millar/p/book/9780240521855
+- 出处：In the Blink of an Eye：The Rule of Six https://www.silmanjamespress.com/in-the-blink-of-an-eye2nd-edition
 
 ## C2
 
@@ -736,7 +736,7 @@
 - 出处：皮克斯《鹬》（Piper，2016）作品简介 https://www.pixar.com/piper
 - 出处：《鹬》剧情梗概 https://en.wikipedia.org/wiki/Piper_(film)
 - 出处：Jo Ha Kyū and Fu Bi Xing｜The Haiku Foundation https://thehaikufoundation.org/juxta/juxta-2-1/jo-ha-kyu-and-fu-bi-xing/
-- 出处：In the Blink of an Eye：The Rule of Six https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf
+- 出处：In the Blink of an Eye：The Rule of Six https://www.silmanjamespress.com/in-the-blink-of-an-eye2nd-edition
 
 ## C3
 
@@ -860,7 +860,7 @@
 - 出处：美国电影学会《日落大道》（Sunset Boulevard）影片梗概 https://www.afi.com/afis-100-years-100-movies/?id=1402296
 - 出处：In medias res https://en.wikipedia.org/wiki/In_medias_res
 - 出处：AFI Catalog：Sunset Blvd. https://catalog.afi.com/Film/26513-SUNSET-BLVD?cp=1&pos=0&sid=cdf5d7b8-9326-4679-a3d7-aa7edfe9d6ef&sr=8.748963
-- 出处：Allegorizing cinema: word, image, and motion in Billy Wilder’s Sunset Boulevard https://people.southwestern.edu/~bednarb/filmstudies/articles/klarer.pdf
+- 出处：Allegorizing cinema: word, image, and motion in Billy Wilder’s Sunset Boulevard https://doi.org/10.1080/02666286.2015.1053039
 
 ## D2
 
@@ -887,8 +887,8 @@
 - 出处：《环形叙事：九十年代流行电影选论》（Circular Narratives: Highlights of Popular Cinema in the ’90s） https://www.sensesofcinema.com/2000/feature-articles/circular/
 - 出处：美国电影学会《低俗小说》（Pulp Fiction）影片梗概 https://catalog.afi.com/Film/55207-PULP-FICTION
 - 出处：Video Advertising Guide for Small Businesses | TikTok for Business https://ads.tiktok.com/business/en/guides/video-advertising-guide?redirected=1
-- 出处：Technique of Film Editing, Reissue of 2nd Edition, Second Edition https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editing.pdf
-- 出处：IN THE BLINK OF AN EYE — THE RULE OF SIX https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf
+- 出处：Technique of Film Editing, Reissue of 2nd Edition, Second Edition https://www.routledge.com/The-Technique-of-Film-Editing/Reisz-Millar/p/book/9780240521855
+- 出处：IN THE BLINK OF AN EYE — THE RULE OF SIX https://www.silmanjamespress.com/in-the-blink-of-an-eye2nd-edition
 
 ## D3
 
@@ -914,7 +914,7 @@
 - 常见用错：按镜头数量平均分线，打断正有进展的一条线；默认交叉剪辑里的行动都发生在同一时刻；把地理交会当作汇流，人物行动实际互不影响
 - 出处：大卫·波德维尔（David Bordwell）《〈敦刻尔克〉第二部分：作为事件大片的艺术电影》（Dunkirk Part 2: The Art Film as Event Movie） https://www.davidbordwell.net/blog/2017/08/09/dunkirk-part-2-the-art-film-as-event-movie/
 - 出处：《看，光影中的时光流转》 https://www.chinawriter.com.cn/n1/2019/0404/c419388-31012975.html
-- 出处：The Way Hollywood Tells It https://imagesociale.fr/wp-content/uploads/Bordwell-_TheWayHollywoodTellsIt.pdf
+- 出处：The Way Hollywood Tells It https://www.ucpress.edu/books/the-way-hollywood-tells-it/paper
 - 出处：David Bordwell: Precise Tools in Film Studies - Cinemetrics https://cinemetrics.uchicago.edu/article/5dcb488e-0f5c-4a5c-824b-a052518861ba
 
 ## D4
@@ -1082,9 +1082,9 @@
 - 出处：《电影形式》（Film Form: Essays in Film Theory）〈蒙太奇的方法〉（Methods of Montage）第5节〈智性蒙太奇〉 
 - 出处：纽约现代艺术博物馆《蒙太奇》（Montage）术语条目 https://www.moma.org/collection/terms/montage
 - 出处：《智性蒙太奇：谢尔盖·爱森斯坦》（Intellectual Montage – Sergei Eisenstein） https://artsandculture.google.com/asset/intellectual-montage-sergei-eisenstein/wAGk6kv-zD0C0A?hl=en
-- 出处：赖兹、米勒《电影剪辑技巧》第一章：并置产生新意（非固定四拍，秒数为经验） https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz,_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf
+- 出处：赖兹、米勒《电影剪辑技巧》第一章：并置产生新意（非固定四拍，秒数为经验） https://www.routledge.com/The-Technique-of-Film-Editing/Reisz-Millar/p/book/9780240521855
 - 出处：奥多比剪辑教程：以形状、动作或构图建立匹配剪辑 https://www.adobe.com/creativecloud/video/post-production/cuts-in-film.html
-- 出处：波德维尔《强化连续性》：平均镜头长度与段落差异（历史统计，非短片秒数处方） https://www.scribd.com/document/237086107/Bord-Well
+- 出处：波德维尔《强化连续性》：平均镜头长度与段落差异（历史统计，非短片秒数处方） https://doi.org/10.1525/fq.2002.55.3.16
 
 ## D10
 
@@ -1161,7 +1161,7 @@
 - 常见用错：人物有愿望却始终没有当下可执行的目标；灾难靠无关巧合硬塞进来；反应场只发泄情绪，决定没改变接下来的行动
 - 出处：《畅销书写作技巧》（Techniques of the Selling Writer）第4章《冲突及其构建》（Conflict and How to Build It），场景与续场两节 
 - 出处：《海底总动员》剧本（Finding Nemo，2003），例子核对 https://assets.scriptslug.com/live/pdf/scripts/finding-nemo-2003.pdf
-- 出处：斯温《畅销作家写作技巧》第四章：场景与续场六拍（具体拍法与秒数为经验） https://pdfcoffee.com/techniques-of-the-selling-writerpdf-pdf-free.html
+- 出处：斯温《畅销作家写作技巧》第四章：场景与续场六拍（具体拍法与秒数为经验） https://www.oupress.com/9780806111919/techniques-of-the-selling-writer/
 - 出处：默奇访谈：《眨眼之间》剪辑六要素，情绪、故事与节奏优先 https://www.provideocoalition.com/aotc-murch-books/
 - 出处：奥多比剪辑教程：声音先入与声音延后 https://www.adobe.com/uk/creativecloud/video/discover/j-cut-and-l-cut.html
 
@@ -1321,7 +1321,7 @@
 - 和谁像：像F2短剧爽点循环；F1收束于意义翻转与余味，F2靠一次次受压、反击和新欠账维持连续追看。
 - 常见用错：开头先介绍身世，真正的钩子来得太晚；升级只是重复同一种侮辱，没有抬高风险；反转依靠临时加的新规则，前面没有可回看的线索
 - 出处：短视频平台广告创意建议：前三秒交代内容、前六秒设置钩子（仅支持钩子，四拍组合属经验） https://ads.tiktok.com/resources/help/article/creative-best-practices?redirected=1
-- 出处：波德维尔《强化连续性》：平均镜头长度与段落差异（历史统计，非短片秒数处方） https://www.scribd.com/document/237086107/Bord-Well
+- 出处：波德维尔《强化连续性》：平均镜头长度与段落差异（历史统计，非短片秒数处方） https://doi.org/10.1525/fq.2002.55.3.16
 - 出处：默奇访谈：《眨眼之间》剪辑六要素，情绪、故事与节奏优先 https://www.provideocoalition.com/aotc-murch-books/
 - 出处：未查到，按通行说法
 
@@ -1354,7 +1354,7 @@
 - 出处：资本风口上的短剧：流量争夺越来越“卷”玩家探寻变现新模式 https://epaper.stcn.com/att/202409/04/5ddc699f-b0a1-4038-ad4e-166fc5ada0d3.pdf
 - 出处：短剧脚本怎么写？竖屏微短剧的分集节奏设计 https://hailuoshe.com/blog/short-drama-script-writing
 - 出处：Video Advertising Guide for Small Businesses | TikTok for Business https://ads.tiktok.com/business/en/guides/video-advertising-guide?redirected=1
-- 出处：IN THE BLINK OF AN EYE — THE RULE OF SIX https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf
+- 出处：IN THE BLINK OF AN EYE — THE RULE OF SIX https://www.silmanjamespress.com/in-the-blink-of-an-eye2nd-edition
 
 ## F3
 
@@ -1404,7 +1404,7 @@
 - AI视频要注意：最容易在解决拍变成空口承诺：模型难稳定呈现同一主体的前后效果。用同角度特写和可核验素材展示变化，字幕只标事实，避免依赖脸部连续变化。
 - 和谁像：像F6注意—兴趣—欲望—行动；PAS从已知问题出发并以方案收束，AIDA从吸引注意出发并要求明确行动。
 - 常见用错：观众还没承认问题就开始放大恐惧；激化堆抽象形容词，没有可验证后果；解决方案与前面提出的问题不对应
-- 出处：《终极销售信》（The Ultimate Sales Letter），公式一“问题—激化—解决” https://studfile.net/preview/8976311/page:7/
+- 出处：《终极销售信》（The Ultimate Sales Letter），公式一“问题—激化—解决” https://www.simonandschuster.com/books/The-Ultimate-Sales-Letter-4th-Edition/Dan-S-Kennedy/9781440511417
 - 出处：丹·肯尼迪访谈：如何让信件进入优先阅读堆（Getting Into the A-Pile with Dan Kennedy） https://www.marketingspeak.com/getting-into-the-a-pile-dan-kennedy/
 - 出处：Getting Into the A-Pile with Dan Kennedy https://www.marketingspeak.com/getting-into-the-a-pile-dan-kennedy/?el=ojblog
 - 出处：Video Advertising Guide for Small Businesses | TikTok for Business https://ads.tiktok.com/business/en/guides/video-advertising-guide?redirected=1
@@ -1460,7 +1460,7 @@
 - 出处：ABT叙事训练计划（ABT Narrative Training Program） https://abtnarrative.com/
 - 出处：兰迪·奥尔森：ABT叙事模板（The ABT Narrative Template） https://static1.squarespace.com/static/602d656a3d9bab5833f9a23b/t/63f51392f689e94cdc31cb78/1677005721574/Randy%2BOlson.pdf
 - 出处：Trey Parker and Matt Stone: 'This happened, and then this happened, and then this happens -- that’s not a movie, that’s not a story', NYU writing seminar - 2014 https://speakola.com/arts/matt-stone-trey-parker-nyu-writing-class-2014
-- 出处：Technique of Film Editing, Reissue of 2nd Edition, Second Edition https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf
+- 出处：Technique of Film Editing, Reissue of 2nd Edition, Second Edition https://www.routledge.com/The-Technique-of-Film-Editing/Reisz-Millar/p/book/9780240521855
 - 出处：David Bordwell: Precise Tools in Film Studies - Cinemetrics https://cinemetrics.uchicago.edu/article/5dcb488e-0f5c-4a5c-824b-a052518861ba
 
 ## F8
@@ -1494,7 +1494,7 @@
 - 出处：StoryBrand Framework — Seven Key Elements https://story-brand-downloads.s3.us-west-1.amazonaws.com/StoryBrand_Messaging_Framework.pdf
 - 出处：THE STORYBRAND FRAMEWORK https://story-brand-downloads.s3.us-west-1.amazonaws.com/StoryBrand_Messaging_Framework.pdf
 - 出处：Video Advertising Guide for Small Businesses | TikTok for Business https://ads.tiktok.com/business/en/guides/video-advertising-guide?redirected=1
-- 出处：IN THE BLINK OF AN EYE — THE RULE OF SIX https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf
+- 出处：IN THE BLINK OF AN EYE — THE RULE OF SIX https://www.silmanjamespress.com/in-the-blink-of-an-eye2nd-edition
 
 ## F9
 
@@ -1521,7 +1521,7 @@
 - 出处：TED Talks: The Official TED Guide to Public Speaking https://www.ted.com/about/programs-initiatives/ted-talks-the-official-ted-guide-to-public-speaking
 - 出处：TEDx Speaker Guide https://storage.ted.com/tedx/manuals/tedx_speaker_guide.pdf（调研时没打开核对）
 - 出处：TEDx Organizer Guide: Prepare speakers and program https://www.ted.com/tedx/organizer-guide/prepare-speakers-and-program
-- 出处：IN THE BLINK OF AN EYE — THE RULE OF SIX https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf
+- 出处：IN THE BLINK OF AN EYE — THE RULE OF SIX https://www.silmanjamespress.com/in-the-blink-of-an-eye2nd-edition
 - 出处：Video Advertising Guide for Small Businesses | TikTok for Business https://ads.tiktok.com/business/en/guides/video-advertising-guide?redirected=1
 
 ## F10
@@ -1554,8 +1554,8 @@
 - 常见用错：把每句写成互不相干的事件；因果词只做连接词而没有因果关系；把模板误认成皮克斯所有影片的硬规则
 - 出处：Pixar 'Once Upon a Time' Story Spine https://www.storyplanner.com/story/plan/pixar-once-upon-a-time-story-spine-for-screenplays
 - 出处：The Story Spine: Pixar's 4th Rule of Storytelling https://www.aerogrammestudio.com/2013/03/22/the-story-spine-pixars-4th-rule-of-storytelling/
-- 出处：IN THE BLINK OF AN EYE — THE RULE OF SIX https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf
-- 出处：Technique of Film Editing, Reissue of 2nd Edition https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf
+- 出处：IN THE BLINK OF AN EYE — THE RULE OF SIX https://www.silmanjamespress.com/in-the-blink-of-an-eye2nd-edition
+- 出处：Technique of Film Editing, Reissue of 2nd Edition https://www.routledge.com/The-Technique-of-Film-Editing/Reisz-Millar/p/book/9780240521855
 
 ## F11
 
@@ -1608,7 +1608,7 @@
 - 和谁像：像问题—解决结构，前后对比突出状态差异；问题—解决还需交代行动或机制。
 - 常见用错：前后镜头机位和光线不同造成假差异；结果没有解释由什么行动造成；只展示结果不让观众看见对照基准
 - 出处：Video Advertising Guide for Small Businesses | TikTok for Business https://ads.tiktok.com/business/en/guides/video-advertising-guide?redirected=1
-- 出处：IN THE BLINK OF AN EYE — THE RULE OF SIX https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf
+- 出处：IN THE BLINK OF AN EYE — THE RULE OF SIX https://www.silmanjamespress.com/in-the-blink-of-an-eye2nd-edition
 - 出处：未查到，按通行说法
 
 ## F14
@@ -1634,7 +1634,7 @@
 - 和谁像：像教程步骤体，清单体各项可并列，步骤体则通常必须按顺序执行。
 - 常见用错：数量过多，每项都讲不透；各项重复或没有统一筛选标准；标题承诺的数量与实际不符
 - 出处：Precise Tools in Film Studies https://cinemetrics.uchicago.edu/article/5dcb488e-0f5c-4a5c-824b-a052518861ba
-- 出处：Technique of Film Editing, Reissue of 2nd Edition https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf
+- 出处：Technique of Film Editing, Reissue of 2nd Edition https://www.routledge.com/The-Technique-of-Film-Editing/Reisz-Millar/p/book/9780240521855
 - 出处：未查到，按通行说法
 
 ## G1
@@ -1658,8 +1658,8 @@
 - 和谁像：G2；G1是单次“预期—打破”的笑话单位，G2是连续加压后的剧情反向。
 - 常见用错：铺垫塞进无关信息；包袱只是随机怪话而非改写前提；太早泄露关键反转
 - 出处：Stand-Up Comedy Glossary: Terms Every Comic Uses https://stand.app/en/glossary
-- 出处：IN THE BLINK OF AN EYE — THE RULE OF SIX https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf
-- 出处：Technique of Film Editing, Reissue of 2nd Edition https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf
+- 出处：IN THE BLINK OF AN EYE — THE RULE OF SIX https://www.silmanjamespress.com/in-the-blink-of-an-eye2nd-edition
+- 出处：Technique of Film Editing, Reissue of 2nd Edition https://www.routledge.com/The-Technique-of-Film-Editing/Reisz-Millar/p/book/9780240521855
 
 ## G2
 
@@ -1686,7 +1686,7 @@
 - 和谁像：G3；G2可用于任何戏剧冲突且终点是意义反向，G3专指喜剧游戏的荒诞递增。
 - 常见用错：升级对象每次都换；把音量或特效变大当升级；翻转与此前行为无因果
 - 出处：Heightening | Concepts https://improvarchive.org/learn-improv/concepts/heightening
-- 出处：默奇《眨眼之间》：剪辑六要素 https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf
+- 出处：默奇《眨眼之间》：剪辑六要素 https://www.silmanjamespress.com/in-the-blink-of-an-eye2nd-edition
 - 出处：Adobe：匹配剪辑 https://www.adobe.com/creativecloud/video/post-production/cuts-in-film.html
 - 出处：TikTok for Business：前三秒抓住观众 https://ads.tiktok.com/business/en/guides/video-advertising-guide
 
@@ -1746,7 +1746,7 @@
 - 出处：漫才のツッコミに関する一考察 https://www.tufs.ac.jp/ts/personal/kazama/shigen/1/Shigen1.pdf
 - 出处：《漫才をやさしく整理》：四段结构 https://puchidemy.com/apps/owarai/text/2/
 - 出处：Adobe：J cut与L cut https://helpx.adobe.com/premiere/desktop/edit-projects/trim-clips/perform-j-cuts-and-l-cuts.html
-- 出处：默奇《眨眼之间》：剪辑六要素 https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf
+- 出处：默奇《眨眼之间》：剪辑六要素 https://www.silmanjamespress.com/in-the-blink-of-an-eye2nd-edition
 
 ## G5
 
@@ -1915,9 +1915,9 @@
 - 常见用错：强塞31项；误把角色当功能；忽略功能虽按固定序但可省略
 - 出处：《民间故事形态学》（Morphology of the Folktale）第III章“功能” （调研时没打开核对）
 - 出处：Folktale Classification and Structure https://guides.library.harvard.edu/fairytales/structure
-- 出处：普罗普《故事形态学》：31项功能 https://www.buffalo.edu/content/dam/www/advancement/loyalblues/bookclub/MorphologyoftheFolktale.pdf
-- 出处：波德维尔《好莱坞怎样讲故事》：平均镜头长度 https://imagesociale.fr/wp-content/uploads/Bordwell-_TheWayHollywoodTellsIt.pdf
-- 出处：赖兹《电影剪辑技巧》：声音与视觉节奏 https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf
+- 出处：普罗普《故事形态学》：31项功能 https://utpress.utexas.edu/9780292783768/
+- 出处：波德维尔《好莱坞怎样讲故事》：平均镜头长度 https://www.ucpress.edu/books/the-way-hollywood-tells-it/paper
+- 出处：赖兹《电影剪辑技巧》：声音与视觉节奏 https://www.routledge.com/The-Technique-of-Film-Editing/Reisz-Millar/p/book/9780240521855
 
 ## H6
 
@@ -1986,7 +1986,7 @@
 - 常见用错：把机会当成最终目标；机械卡秒忽略因果；高潮后没有结果
 - 出处：故事结构：成功剧本的五个关键转折点（Story Structure: The 5 Key Turning Points of All Successful Screenplays） https://storymastery.com/screenplay-structure-five-key-turning-points-successful-scripts/
 - 出处：豪格：六阶段与五个转折点 https://storymastery.com/screenplay-structure-five-key-turning-points-successful-scripts/
-- 出处：默奇《眨眼之间》：剪辑六要素 https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf
+- 出处：默奇《眨眼之间》：剪辑六要素 https://www.silmanjamespress.com/in-the-blink-of-an-eye2nd-edition
 - 出处：TikTok for Business：前三秒抓住观众 https://ads.tiktok.com/business/en/guides/video-advertising-guide
 
 ## N2
@@ -2052,7 +2052,7 @@
 - 出处：埃里克·埃德森：《所有优秀剧本中的23个故事行动》，附《海底总动员》（Finding Nemo）目标序列分析（23 Story Actions in All Great Screenplays） https://www.thestorysolution.com/wp-content/uploads/2010/07/FINDINGNEMOHGS.pdf
 - 出处：克里斯·索思（Chris Soth）访谈：百万美元迷你电影法（The Million Dollar Mini-Movie Screenwriting Method）；作者自述承接南加州大学序列教学，故不另计八序列同族方法 https://indiefilmhustle.com/chris-soth/
 - 出处：Eric Edson《The Story Solution》Hero Goal Sequences说明 https://www.thestorysolution.com/character-writing/
-- 出处：Dramatic Story Structure: A Primer for Screenwriters（Edson 23步节拍） https://repository.unikom.ac.id/62646/1/Edward%20J.%20Fink%20-%20Dramatic%20Story%20Structure_%20A%20Primer%20for%20Screenwriters-Routledge%20%282013%29.pdf
+- 出处：Dramatic Story Structure: A Primer for Screenwriters（Edson 23步节拍） https://www.routledge.com/Dramatic-Story-Structure-A-Primer-for-Screenwriters/Fink/p/book/9780415813716
 - 出处：TikTok for Business：Video Advertising Guide https://ads.tiktok.com/business/en/guides/video-advertising-guide
 
 ## N3
@@ -2074,14 +2074,14 @@
   - **高潮**（位置出处没给）：以行动回答危机问题。 例：《黑客帝国》（The Matrix，1999）——尼奥和崔妮蒂闯入政府大楼，救出墨菲斯并击败史密斯。
     - 通行做法：全景、近景 推，单镜 [1, 3] 秒，硬切进；音乐推高。让行动直接回答危机，释放积累的压力。｜AI：视频续写，易错：复杂动作中段自切，肢体变形，绕法：同定妆图；运动段视频续写保速和环境声（依据：Story Grid：The Five Commandments of Storytelling）
   - **结局**（位置出处没给）：让选择产生与赌注对应的后果。 例：《黑客帝国》（The Matrix，1999）——尼奥复活，掌握矩阵代码，并宣告要给人类展示新世界。
-    - 通行做法：远景、特写 拉，单镜 [2, 5] 秒，声音先入进（先停半拍）；音乐收。展示选择的代价与新平衡，给情绪一个落点。｜AI：接上一条末帧，易错：静态末帧人物仍漂移，绕法：仅取前条真实末帧；静止落幅续接（依据：Walter Murch《In the Blink of an Eye》Rule of Six节选）
+    - 通行做法：远景、特写 拉，单镜 [2, 5] 秒，声音先入进（先停半拍）；音乐收。展示选择的代价与新平衡，给情绪一个落点。｜AI：接上一条末帧，易错：静态末帧人物仍漂移，绕法：仅取前条真实末帧；静止落幅续接（依据：Walter Murch《In the Blink of an Eye》Rule of Six）
 - 短片怎么压：60秒：一次尝试失败同时承担复杂化和转折；15秒：触发与两难同镜，行动后立刻给后果。绝不能删真正有代价的选择。
 - AI视频要注意：危机最容易沦为无法生成的内心戏。用两个可见选项外化抉择，分镜拍选择与结果。
 - 和谁像：像目标—冲突—灾难／反应—两难—决定，但五诫要求行动回答两难并交代后果，不是两组三拍交替。
 - 常见用错：把危机写成最大爆炸；选择没有代价；后果与两难无关
 - 出处：讲故事的五条诫律（The Five Commandments of Storytelling） https://storygrid.com/articles/five-commandments-of-storytelling
 - 出处：Story Grid：The Five Commandments of Storytelling https://storygrid.com/articles/five-commandments-of-storytelling
-- 出处：Walter Murch《In the Blink of an Eye》Rule of Six节选 https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf
+- 出处：Walter Murch《In the Blink of an Eye》Rule of Six https://www.silmanjamespress.com/in-the-blink-of-an-eye2nd-edition
 - 出处：David Bordwell：Precise Tools in Film Studies https://cinemetrics.uchicago.edu/article/5dcb488e-0f5c-4a5c-824b-a052518861ba
 
 ## N4
@@ -2216,7 +2216,7 @@
 - 常见用错：把所有警匪片都套入双段；查明真相后直接宣判；法庭只重复前半信息
 - 出处：法律与秩序（Law & Order）：节目格式 https://en.wikipedia.org/wiki/Law_%26_Order
 - 出处：Law & Order叙事格式：侦查转入起诉 https://en.wikipedia.org/wiki/Law_%26_Order
-- 出处：Karel Reisz、Gavin Millar《The Technique of Film Editing》 https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf
+- 出处：Karel Reisz、Gavin Millar《The Technique of Film Editing》 https://www.routledge.com/The-Technique-of-Film-Editing/Reisz-Millar/p/book/9780240521855
 - 出处：Ohio State：Sound and Editing（J-cut／L-cut） https://ohiostate.pressbooks.pub/introfilm/chapter/sound-editing/
 
 ## N13
@@ -2341,7 +2341,7 @@
 - 出处：落语的特点：枕、本题与收尾（芸の特徴：マクラ＋本題＋サゲで構成），日本艺术文化振兴会 https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/tokucyo1.html
 - 出处：Keio Times：落语的枕—本题—落结构 https://www.keio.ac.jp/en/keiotimes/1-2/
 - 出处：剑桥大学出版社《The Comic Storytelling of Western Japan》节选 https://assets.cambridge.org/97811088/31505/excerpt/9781108831505_excerpt.pdf
-- 出处：Karel Reisz、Gavin Millar《The Technique of Film Editing》 https://eclass.asfa.gr/modules/document/file.php/DIGITALARTS121/%5BKarel_Reisz%2C_GAVIN_MILLAR%5D_Technique_of_Film_Editting.pdf
+- 出处：Karel Reisz、Gavin Millar《The Technique of Film Editing》 https://www.routledge.com/The-Technique-of-Film-Editing/Reisz-Millar/p/book/9780240521855
 
 ## N21
 
@@ -2502,7 +2502,7 @@
   - **二段目**（位置出处没给）：事件发生，启动戏剧冲突。 例：《美女与野兽》（Beauty and the Beast，1991）——莫里斯迷路进入城堡，被野兽囚禁；贝儿前来寻找。
     - 通行做法：中景、近景 固定，单镜 [2, 3] 秒，不切进（先停半拍）；音乐骤停。10—20秒原画面静半拍再听门响看惊觉，撤乐让事件冲破日常。｜AI：接上一条末帧，易错：末帧未静止，接片跳位或角色增生，绕法：先拍前条，静止真实末帧作首帧生成5秒（依据：经验）
   - **三段目**（位置出处没给）：形成主要人物的大葛藤。 例：《美女与野兽》（Beauty and the Beast，1991）——贝儿代父受囚；野兽暴怒赶走她，随后救她脱离狼群。
-    - 通行做法：近景、特写 推，单镜 [1, 2] 秒，硬切进；音乐推高。20—38秒两难对象接面部反应快切，密弦乐把观众压进选择困境。｜AI：新起首帧，易错：多人争执串脸、拉扯交接造成手指畸形，绕法：双方各生5秒反打，道具只拍交接前后态（依据：赖兹、米勒《电影剪辑技巧》第二版：情绪近景与剪辑时机（正文节选））
+    - 通行做法：近景、特写 推，单镜 [1, 2] 秒，硬切进；音乐推高。20—38秒两难对象接面部反应快切，密弦乐把观众压进选择困境。｜AI：新起首帧，易错：多人争执串脸、拉扯交接造成手指畸形，绕法：双方各生5秒反打，道具只拍交接前后态（依据：赖兹、米勒《电影剪辑技巧》第二版：情绪近景与剪辑时机）
   - **四段目**（位置出处没给）：以舞蹈性场面改变气氛。 例：《美女与野兽》（Beauty and the Beast，1991）——贝儿与野兽在城堡共舞，紧张关系转为浪漫。
     - 通行做法：全景 拉，单镜 [3, 4] 秒，声音先入进；音乐进。38—50秒明亮三味线先入0.4秒接整身舞，拉开空间让悲压松动。｜AI：新起首帧，易错：群舞增人、旋转时衣袖与肢体粘连，绕法：单人整身基本步生成5秒，旁人留画外（依据：经验）
   - **五段目**（位置出处没给）：进入大团圆式收束。 例：《美女与野兽》（Beauty and the Beast，1991）——贝儿表白解除诅咒，王子和仆人恢复人形，众人举办舞会。
@@ -2513,7 +2513,7 @@
 - 常见用错：把世话物也硬分五段；五段只换成现代五幕名字；省掉转调只剩不断加压
 - 出处：文乐的剧目与剧的构成（文楽への誘い：演目），日本艺术文化振兴会 https://www2.ntj.jac.go.jp/unesco/bunraku/jp/play/index.html
 - 出处：日本艺术文化振兴会《文乐的演目：剧的构成》 https://www2.ntj.jac.go.jp/unesco/bunraku/jp/play/index.html
-- 出处：赖兹、米勒《电影剪辑技巧》第二版：情绪近景与剪辑时机（正文节选） https://www.slideshare.net/slideshow/the-technique-of-film-editing-2nd-edition-karel-reisz-gavin-millar/279615978
+- 出处：赖兹、米勒《电影剪辑技巧》第二版：情绪近景与剪辑时机 https://www.routledge.com/The-Technique-of-Film-Editing/Reisz-Millar/p/book/9780240521855
 
 ## N29
 
@@ -2542,7 +2542,7 @@
 - 出处：歌舞伎舞蹈：五段构成与序破急（五段構成と序破急），日本艺术文化振兴会 https://www2.ntj.jac.go.jp/dglib/contents/learn/edc11/sakuhin/kousei/index.html
 - 出处：日本艺术文化振兴会《歌舞伎舞蹈：五段构成与序破急》 https://www2.ntj.jac.go.jp/dglib/contents/learn/edc11/sakuhin/kousei/index.html
 - 出处：日本艺术文化振兴会《歌舞伎舞蹈：散收》 https://www2.ntj.jac.go.jp/dglib/contents/learn/edc11/sakuhin/kousei/p5.html
-- 出处：波德维尔《强化连续性：当代美国电影的视觉风格》（平均镜头长度属描述性统计） https://cinecdoque.wordpress.com/wp-content/uploads/2015/03/bordwell-intensified-continuity.pdf
+- 出处：波德维尔《强化连续性：当代美国电影的视觉风格》（平均镜头长度属描述性统计） https://doi.org/10.1525/fq.2002.55.3.16
 
 ## N30
 
@@ -2648,7 +2648,7 @@
 - 和谁像：像三幕式，但第三段的职责是诱发观看、悬置答案，不是解决全片冲突；因此是预告媒介的功能变体。
 - 常见用错：把全片剧情按顺序浓缩；把真正结局也交代完；只有快切没有核心问题
 - 出处：如何制作吸引观众的电影预告片（How to Make a Movie Trailer that Grabs Attention） https://www.studiobinder.com/blog/how-to-make-a-movie-trailer/
-- 出处：斯蒂芬·加勒特《第一印象的艺术：如何剪电影预告片》（原文转载） https://lah.elearningontario.ca/CMS/public/exported_courses/ENG2D/exported/ENG2DU03/ENG2DU03/ENG2DU03A04/_teacher/filmmakermagazine.pdf
+- 出处：斯蒂芬·加勒特《第一印象的艺术：如何剪电影预告片》，Filmmaker 杂志 https://filmmakermagazine.com/37093-first-impressions/
 - 出处：奥多比《掌握匹配剪辑以创造转场》 https://www.adobe.com/uk/creativecloud/video/discover/match-cut.html
 - 出处：奥多比《把声音先入和声音延续剪辑加入制作工具箱》 https://www.adobe.com/uk/creativecloud/video/discover/j-cut-and-l-cut.html
 
@@ -2846,7 +2846,7 @@
 - AI视频要注意：长镜头中段最易变形。选水、风、火或简单等待的稳定局部动作，生成5—10秒后以相容节奏衔接，别插帧拉长来冒充持续时间。
 - 和谁像：像一镜到底／实时，但时间压力讨论镜头内部流动及镜头间相容性，可以剪辑，也不必与现实钟表等速。
 - 常见用错：把长镜头等同时间压力；机械慢放素材；为了象征而取消镜头中实际发生的生活
-- 出处：《雕刻时光：电影的反思》（Sculpting in Time: Reflections on the Cinema），第五章“电影形象／时间、节奏与剪辑” https://refikanadol.com/wp-content/uploads/2018/01/Tarkovsky_Andrey_Sculpting_in_Time_Reflections_on_the_Cinema.pdf
+- 出处：《雕刻时光：电影的反思》（Sculpting in Time: Reflections on the Cinema），第五章“电影形象／时间、节奏与剪辑” https://utpress.utexas.edu/9780292776241/
 
 ## N50
 
@@ -2916,7 +2916,7 @@
 - 常见用错：新平衡必须恢复原样；把五阶段当五等份；将后来的五阶段教学表当原著逐字节拍
 - 出处：欣赏式探究，第二课2.1节：托多罗夫叙事弧（An Appreciative Approach to Inquiry），英国开放大学 https://www.open.edu/openlearn/mod/oucontent/view.php?id=139284&section=3.1
 - 出处：GCSE Media Studies – Theoretical Framework Teaching Guide https://filestore.aqa.org.uk/resources/media-studies/AQA-8572-TG-TF-21.PDF
-- 出处：IN THE BLINK OF AN EYE — THE RULE OF SIX https://bpb-us-w2.wpmucdn.com/portfolio.newschool.edu/dist/2/14941/files/2017/06/Murch-Walter-in-the-blink-of-an-eye-RULEofSIX-1tly3uz.pdf
+- 出处：IN THE BLINK OF AN EYE — THE RULE OF SIX https://www.silmanjamespress.com/in-the-blink-of-an-eye2nd-edition
 - 出处：Video Advertising Guide for Small Businesses | TikTok for Business https://ads.tiktok.com/business/en/guides/video-advertising-guide?redirected=1
 
 ## N54
@@ -3058,7 +3058,7 @@
 - AI视频要注意：反情节最易让模型的随机错误冒充艺术破格。先锁定稳定视觉规则，再有意识只破一项；大情节则优先检查动作因果连续。
 - 和谁像：像三种弧线（B1），但本项分类的是因果、时间、现实一致性、结局与主角配置，不是人物正向、负向或平直变化。
 - 常见用错：把小情节当没情节；把反情节当逻辑错误免责牌；混同三种设计与人物三种变化弧
-- 出处：《故事：材质、结构、风格与银幕剧作的原理》（Story: Substance, Structure, Style, and the Principles of Screenwriting），第二章“结构图谱”，1997 https://static1.squarespace.com/static/5af1145d697a987d247c2773/t/5f134b8555e4ba6ef215f38a/1595100062763/Story-%2BStyle,%2BStructure,%2BSubstance,%2Band%2Bthe%2BPrinciples%2Bof%2BScreenwriting%2Bby%2BRobert%2BMcKee.pdf
+- 出处：《故事：材质、结构、风格与银幕剧作的原理》（Story: Substance, Structure, Style, and the Principles of Screenwriting），第二章“结构图谱”，1997 https://mckeestory.com/books/story/
 
 ## X1
 

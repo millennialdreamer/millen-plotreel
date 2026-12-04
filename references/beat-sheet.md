@@ -14,9 +14,9 @@ A reference page of [SKILL.md](../SKILL.md): that page gives the order of the st
 5. **Check, then blind read.** Fix until the check passes; move on when the blind read matches item by item (four items: hook, reversal — rhythm, for rhythm- and mood-driven skeletons — ending, whole story; a fifth, feeling, if the sheet fills `feeling`).
    ```
    python3 check.py /somewhere/version_A.json            # add --aigc for AI-generated films
-   python3 blindread.py /somewhere/version_A.json --question     # give the printed question to a sub-agent with no context; save its answer as answer.json
-   python3 blindread.py /somewhere/version_A.json --answer answer.json       # prints the judge's question; give it to another sub-agent, save as verdict.json
-   python3 blindread.py /somewhere/version_A.json --answer answer.json --judge verdict.json
+   python3 blindread.py /somewhere/version_A.json --question     # give the printed question to a sub-agent with no context; save its answer as /somewhere/answer.json
+   python3 blindread.py /somewhere/version_A.json --answer /somewhere/answer.json       # prints the judge's question; give it to another sub-agent, save as /somewhere/verdict.json
+   python3 blindread.py /somewhere/version_A.json --answer /somewhere/answer.json --judge /somewhere/verdict.json
    ```
    - Reader and judge must be sub-agents that do not know the intent. You may not be either. Have them write only the JSON into the file.
    - For an item that does not match, change the **picture** until it reads; do not bend the intent fields to fit. But if what the reader got is the story you really want, or the ending cannot answer the opening question anyway, change the intent or the hook.

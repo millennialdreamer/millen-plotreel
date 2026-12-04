@@ -6,6 +6,7 @@ The result can be laid straight onto your own idea: beats.py <skeleton> --second
       with a model command configured: the model looks at the frames and answers, all in one step
       without one (the default): hand the frames and the question to an agent that can see images, save its answer as answer.json, then run the next line
   teardown.py reference.mp4 --out teardown.json --answer answer.json    merge the answer in
+      (a bare answer.json not found in the current folder is looked for in the folder of --out)
   Optional: --cuts-only (only the cut data)  --skeleton C2 (break it down by this skeleton)  --subs film.srt (add the dialogue; give it for films driven by dialogue)
   --narration (with --subs, for voiceover films): also measure the narration from the subtitles: sentences per beat, seconds per sentence,
               speaking rate, pauses over 0.5 s; and ask where questions are opened and answered. Written under "narration".
@@ -13,7 +14,7 @@ The result can be laid straight onto your own idea: beats.py <skeleton> --second
               phrase, pauses over 0.5 s, share of time speaking. No speaking rate and no questions without the text; music under the voice hides pauses."""
 import argparse, json, pathlib, re, shlex, subprocess, sys
 from common import ArgumentParser      # usage errors exit 1: exit 2 means "waiting for an answer"
-from common import (load_library, duration, find_cuts, find_silences, ask_model, extract_json, read_answer, require_ffmpeg,
+from common import (load_library, duration, find_cuts, find_silences, ask_model, extract_json, read_answer, answer_path, require_ffmpeg,
                     to_en, dump_json, t, join, add_lang_arg, beat_names_other_lang, speech_language, speech_units, speech_activity)
 def extract_frames(video, segments, length, folder, most=28):
     """Sample times: 0.5 s and 2.5 s at the start always (to see the hook); the middle of every shot; inside long shots, one more about every 4 seconds."""
@@ -180,7 +181,7 @@ def main():
     out.parent.mkdir(parents=True, exist_ok=True); library = load_library()
     if len(segments) <= length / 12: print(t("teardown.few_shots"))
     if a.answer:
-        answer = read_answer(a.answer, dict, ["skeleton", "beats"]); merge(result, answer, library, segments, length)
+        answer = read_answer(a.answer, dict, ["skeleton", "beats"], look_in=[out.parent]); merge(result, answer, library, segments, length)
         if a.narration: narration_by_beat(result, answer)
     elif not a.cuts_only:
         if a.skeleton and not any(s["id"] == a.skeleton and s["kind"] == "skeleton" for s in library): sys.exit(t("teardown.not_a_skeleton", sid=a.skeleton))
@@ -193,6 +194,6 @@ def main():
             if a.narration: narration_by_beat(result, to_en(answer))
         else:
             prompt_file = out.with_suffix(t("teardown.prompt_suffix")); prompt_file.write_text(prompt, encoding="utf-8")
-            print(t("teardown.no_model", count=len(frames), frames_dir=out.with_suffix(".frames"), prompt_file=prompt_file, video=shlex.quote(a.video), out=shlex.quote(a.out)))
+            print(t("teardown.no_model", count=len(frames), frames_dir=out.with_suffix(".frames"), prompt_file=prompt_file, video=shlex.quote(a.video), out=shlex.quote(a.out), answer=answer_path(out.parent)))
     out.write_text(dump_json(result, indent=1), encoding="utf-8")
 if __name__ == "__main__": main()

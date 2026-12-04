@@ -23,6 +23,18 @@
   "en": "Cannot read {path}",
   "zh": "读不到 {path}"
  },
+ "common.cannot_read_answer_in": {
+  "en": "Cannot read {path} (looked in the current folder and in {dirs}): save the answer there or give its full path",
+  "zh": "读不到 {path}（当前文件夹和 {dirs} 里都找过）：把答案存到那里，或给完整路径"
+ },
+ "common.answer_file": {
+  "en": "answer.json",
+  "zh": "答.json"
+ },
+ "common.verdict_file": {
+  "en": "verdict.json",
+  "zh": "判.json"
+ },
  "common.answer_no_object": {
   "en": "No JSON object found in {path}. Have the sub-agent write only the JSON itself into the file, with no explanation around it.",
   "zh": "{path} 里没找到一个 JSON 对象。让子代理只把 JSON 本体写进文件，不要加说明文字。"
@@ -172,16 +184,12 @@
   "zh": "稿里的骨架库里没有"
  },
  "blindread.no_model": {
-  "en": "No outside model is configured (or it gave no answer). Do it step by step:\n  1) python3 blindread.py {sheet} --question   give the printed questions to a sub-agent with no context and save its answer as answer.json\n  2) python3 blindread.py {sheet} --answer answer.json",
-  "zh": "没配外部模型（或它没答出来）。照三步走：\n  1) python3 blindread.py {sheet} --题   把打印出来的题交给一个没有上下文的子代理，答案存成 答.json\n  2) python3 blindread.py {sheet} --答 答.json"
- },
- "blindread.answer_file": {
-  "en": "answer.json",
-  "zh": "答.json"
+  "en": "No outside model is configured (or it gave no answer). Do it step by step:\n  1) python3 blindread.py {sheet} --question   give the printed questions to a sub-agent with no context and save its answer as {answer}\n  2) python3 blindread.py {sheet} --answer {answer}",
+  "zh": "没配外部模型（或它没答出来）。照三步走：\n  1) python3 blindread.py {sheet} --题   把打印出来的题交给一个没有上下文的子代理，答案存成 {answer}\n  2) python3 blindread.py {sheet} --答 {answer}"
  },
  "blindread.give_to_judge": {
-  "en": "\n↑ Give everything above to another sub-agent with no context, save its answer as verdict.json, then run: python3 blindread.py {sheet} --answer {answer} --judge verdict.json",
-  "zh": "\n↑ 把上面这段交给另一个没有上下文的子代理，答案存成 判.json，再跑：python3 blindread.py {sheet} --答 {answer} --判 判.json"
+  "en": "\n↑ Give everything above to another sub-agent with no context, save its answer as {verdict}, then run: python3 blindread.py {sheet} --answer {answer} --judge {verdict}",
+  "zh": "\n↑ 把上面这段交给另一个没有上下文的子代理，答案存成 {verdict}，再跑：python3 blindread.py {sheet} --答 {answer} --判 {verdict}"
  },
  "blindread.bad_verdict": {
   "en": "The verdict is not usable: it needs exactly {count} items, each with \"matches\" (true or false). It has {got} items. Ask the judge to answer again, following the questions.",
@@ -944,8 +952,8 @@
   "zh": "排 {id} 的空稿出错：{err}"
  },
  "fit.prompt_written": {
-  "en": "Prompt written to {path}{images}.\nGive it to a sub-agent with no context{see}, save only the JSON itself as answer.json, then run:\n  python3 fit.py {args} --answer answer.json",
-  "zh": "题写在 {path}{images}。\n把它交给一个没有上下文的子代理{see}作答，只把 JSON 本体存成 答.json，再跑：\n  python3 fit.py {args} --答 答.json"
+  "en": "Prompt written to {path}{images}.\nGive it to a sub-agent with no context{see}, save only the JSON itself as {answer}, then run:\n  python3 fit.py {args} --answer {answer}",
+  "zh": "题写在 {path}{images}。\n把它交给一个没有上下文的子代理{see}作答，只把 JSON 本体存成 {answer}，再跑：\n  python3 fit.py {args} --答 {answer}"
  },
  "fit.prompt_images": {
   "en": "; {n} images are in {dir}/",
@@ -1676,8 +1684,8 @@
   "zh": ".题.txt"
  },
  "teardown.no_model": {
-  "en": "\nNo outside model is configured (or it gave no answer). {count} images are in {frames_dir}/ and the question is in {prompt_file}.\nHave an agent that can see images answer the question by looking at them, save the answer as answer.json, then run: python3 teardown.py {video} --out {out} --answer answer.json",
-  "zh": "\n没配外部模型（或它没答出来）。{count} 张图在 {frames_dir}/，题在 {prompt_file}。\n让一个能看图的代理按题目看这些图作答，答案存成 答.json，再跑：python3 teardown.py {video} --出 {out} --答 答.json"
+  "en": "\nNo outside model is configured (or it gave no answer). {count} images are in {frames_dir}/ and the question is in {prompt_file}.\nHave an agent that can see images answer the question by looking at them, save the answer as {answer}, then run: python3 teardown.py {video} --out {out} --answer {answer}",
+  "zh": "\n没配外部模型（或它没答出来）。{count} 张图在 {frames_dir}/，题在 {prompt_file}。\n让一个能看图的代理按题目看这些图作答，答案存成 {answer}，再跑：python3 teardown.py {video} --出 {out} --答 {answer}"
  },
  "verify.what_plan": {
   "en": "plan or beat sheet",
@@ -2356,8 +2364,8 @@
   "zh": "题.txt"
  },
  "verify.frames_done": {
-  "en": "{count} frames are in {folder}/ and the reader's question is in {prompt}.\nGive the frames and the question to a sub-agent that can see images and knows nothing of the plan; save its answer as answer.json, then run: python3 verify.py {video} {plan} --frames {folder} --answer answer.json",
-  "zh": "{count} 张图在 {folder}/，给读者的题在 {prompt}。\n把图和题交给一个能看图、不知道制作单的子代理，答案存成 答.json，再跑：python3 verify.py {video} {plan} --抽帧 {folder} --答 答.json"
+  "en": "{count} frames are in {folder}/ and the reader's question is in {prompt}.\nGive the frames and the question to a sub-agent that can see images and knows nothing of the plan; save its answer as {answer}, then run: python3 verify.py {video} {plan} --frames {folder} --answer {answer}",
+  "zh": "{count} 张图在 {folder}/，给读者的题在 {prompt}。\n把图和题交给一个能看图、不知道制作单的子代理，答案存成 {answer}，再跑：python3 verify.py {video} {plan} --抽帧 {folder} --答 {answer}"
  },
  "verify.no_frames": {
   "en": "No frames could be taken from {video}.",
@@ -2372,8 +2380,8 @@
   "zh": "作者计划了一条短片，并写下了自己的意图。另有一位不知情的读者只看了剪好的片子里抽出来的画面，写下了他读到的。\n请逐项判断读者读到的和作者的意图对不对得上。只看意思，不看措辞。拿不准就判对不上。\n\n作者的意图：{intent}\n读者读到的：{answer}\n\n只输出一个 JSON 数组，{count} 项，每项 {{\"项\": …, \"对得上\": true或false, \"差在哪\": \"对得上就写空串\"}}，固定为：\n{items}\n不要输出别的。"
  },
  "verify.give_to_judge": {
-  "en": "\n↑ Give everything above to another sub-agent with no context, save its answer as verdict.json, then run: python3 verify.py {video} {plan} --frames {frames} --answer {answer} --judge verdict.json",
-  "zh": "\n↑ 把上面这段交给另一个没有上下文的子代理，答案存成 判.json，再跑：python3 verify.py {video} {plan} --抽帧 {frames} --答 {answer} --判 判.json"
+  "en": "\n↑ Give everything above to another sub-agent with no context, save its answer as {verdict}, then run: python3 verify.py {video} {plan} --frames {frames} --answer {answer} --judge {verdict}",
+  "zh": "\n↑ 把上面这段交给另一个没有上下文的子代理，答案存成 {verdict}，再跑：python3 verify.py {video} {plan} --抽帧 {frames} --答 {answer} --判 {verdict}"
  },
  "verify.intent_missing": {
   "en": "Note: neither the plan nor the beat sheet has {fields}; those items are judged against nothing. Pass --sheet beats.json (the beat sheet the plan came from).",

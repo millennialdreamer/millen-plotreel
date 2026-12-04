@@ -8,7 +8,7 @@ python3 fit.py --script /somewhere/script.txt --out /somewhere/fit
 python3 fit.py --footage /somewhere/clips --out /somewhere/fit          # ffmpeg が必要。先に footage.py を実行して --health を付ける（footage.ja.md を参照）
 ```
 
-外部モデルを設定していなければ、出力フォルダに `prompt.txt` を書き（素材の場合は `frames/` にフレームも抽出し）、終了コード 2 で終わります。その質問を文脈を持たないサブエージェント（素材の場合は画像を見られるもの）に渡し、JSON だけを `answer.json` として保存させ、同じコマンドを `--answer answer.json` 付きで再実行します。
+外部モデルを設定していなければ、出力フォルダに `prompt.txt` を書き（素材の場合は `frames/` にフレームも抽出し）、終了コード 2 で終わります。その質問を文脈を持たないサブエージェント（素材の場合は画像を見られるもの）に渡し、JSON だけを出力フォルダの `answer.json` として保存させ、同じコマンドを `--answer /somewhere/fit/answer.json` 付きで再実行します。コマンド全体が表示されます。プログラムはスキルの `scripts/` フォルダで実行されるので、`answer.json` とだけ書くとスキルの中に置かれてしまいます。そのため、ファイル名だけで現在のフォルダにない場合は出力フォルダを探します。
 すると、各骨格がどれだけ合うか、いくつのビートが一致したか、素材に欠けているビートはどれか、素材のうち使われなかったものは何かを報告し、`version_A.json`、`version_B.json` … を書き出します。
 
 - **アイデア**：各ビートの画は提案であって、決定ではありません。ユーザーの意図に合わせて変えてください。

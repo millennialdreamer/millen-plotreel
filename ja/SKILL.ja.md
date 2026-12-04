@@ -67,7 +67,7 @@ compatibility: "Python 3.9 以上（標準ライブラリのみ）が必要。�
    python3 fit.py --footage /somewhere/clips --health /somewhere/health/footage.json --out /somewhere/fit    # ffmpeg が必要。先に footage.py を実行する
    python3 fit.py --idea "Summer. A girl waits out a thunderstorm on her grandmother's porch." --seconds 60 --out /somewhere/fit
    ```
-   終了コード 2 は質問が待っているという意味です：`prompt.txt` を文脈を持たないサブエージェントに渡し、JSON だけを `answer.json` として保存させ、同じコマンドを `--answer answer.json` 付きで再実行します。各骨格がどれだけ合うかを報告し、`version_A.json`、`version_B.json` … を書き出します（素材の場合は `plan_A.json` も）。入力の種類ごとの扱い、`--like`、量の上限は参照ページにあります。
+   終了コード 2 は質問が待っているという意味です：`prompt.txt` を文脈を持たないサブエージェントに渡し、JSON だけを `--out` フォルダの `answer.json` として保存させ、同じコマンドを `--answer /somewhere/fit/answer.json` 付きで再実行します（コマンド全体が表示されます。`answer.json` とだけ書いて現在のフォルダになければ、`--out` フォルダを探します）。各骨格がどれだけ合うかを報告し、`version_A.json`、`version_B.json` … を書き出します（素材の場合は `plan_A.json` も）。入力の種類ごとの扱い、`--like`、量の上限は参照ページにあります。
 
 3. **エントリーを読みます**：先に進めるすべての骨格について `data/structures/<id>.json` を読みます。読まずにビートを並べるのは当て推量です。
 
@@ -76,9 +76,9 @@ compatibility: "Python 3.9 以上（標準ライブラリのみ）が必要。�
 5. **チェックし、それからブラインドリード**（[references/beat-sheet.ja.md](references/beat-sheet.ja.md)）
    ```
    python3 check.py /somewhere/version_A.json            # AI 生成の映画には --aigc を付ける
-   python3 blindread.py /somewhere/version_A.json --question     # 表示された質問を文脈を持たないサブエージェントに渡し、回答を answer.json に保存
-   python3 blindread.py /somewhere/version_A.json --answer answer.json       # 判定役への質問を表示。別のサブエージェントに渡し、verdict.json に保存
-   python3 blindread.py /somewhere/version_A.json --answer answer.json --judge verdict.json
+   python3 blindread.py /somewhere/version_A.json --question     # 表示された質問を文脈を持たないサブエージェントに渡し、回答を /somewhere/answer.json に保存
+   python3 blindread.py /somewhere/version_A.json --answer /somewhere/answer.json       # 判定役への質問を表示。別のサブエージェントに渡し、/somewhere/verdict.json に保存
+   python3 blindread.py /somewhere/version_A.json --answer /somewhere/answer.json --judge /somewhere/verdict.json
    ```
    チェックが合格するまで直し、ブラインドリードが項目ごとに一致したら先に進みます。読み手と判定役は意図を知らないサブエージェントで、あなたではありません。意図ではなく画を変えます。最大2回まで。サブエージェントを起動できない場合の対処は参照ページにあります。自分で答えないでください。
 

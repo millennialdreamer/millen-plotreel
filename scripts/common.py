@@ -191,10 +191,28 @@ def read_json(path, what_id="common.what_file"):
     if not isinstance(d, dict): sys.exit(t("common.not_object", what=what, path=path, kind=type(d).__name__))
     return to_en(d)
 
-def read_answer(path, kind, required=()):
-    """Read the answer file a sub-agent saved: code fences and chatter around it are fine; say what is wrong if not. Returns it with English names."""
-    try: text = pathlib.Path(path).read_text(encoding="utf-8")
-    except OSError: sys.exit(t("common.cannot_read_answer", path=path))
+def find_answer(path, look_in=()):
+    """Where an answer file given on the command line is: as given if it exists there (or is absolute); a relative path that is not in the current folder
+    is looked for next in each folder of look_in (the run's output folder), so answers can sit with the rest of the run instead of inside the skill folder."""
+    p = pathlib.Path(path)
+    if p.is_absolute() or p.exists(): return p
+    for d in look_in:
+        if d and (pathlib.Path(d) / p).exists(): return pathlib.Path(d) / p
+    return p
+
+def answer_path(folder, name_id="common.answer_file"):
+    """The answer (or verdict) file to name in a printed next command: inside the run's folder, never a bare name that would land in the skill's scripts/ folder. Shell-quoted."""
+    import shlex
+    return shlex.quote(str(pathlib.Path(folder) / t(name_id))) if folder else t(name_id)
+
+def read_answer(path, kind, required=(), look_in=()):
+    """Read the answer file a sub-agent saved: code fences and chatter around it are fine; say what is wrong if not. Returns it with English names.
+    A relative path not found in the current folder is looked for in the folders of look_in (see find_answer)."""
+    path = find_answer(path, look_in)
+    try: text = path.read_text(encoding="utf-8")
+    except OSError:
+        dirs = [str(d) for d in look_in if d]
+        sys.exit(t("common.cannot_read_answer_in", path=path, dirs=join(dirs)) if dirs and not path.is_absolute() else t("common.cannot_read_answer", path=path))
     d = extract_json(text, kind)
     if not isinstance(d, kind): sys.exit(t("common.answer_no_object" if kind is dict else "common.answer_no_array", path=path))
     d = to_en(d)

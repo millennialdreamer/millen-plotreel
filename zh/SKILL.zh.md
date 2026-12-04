@@ -67,7 +67,7 @@ compatibility: "需要 Python 3.9 以上（只用标准库）；拆片、对片�
    python3 fit.py --素材 /某处/片段目录 --体检 /某处/体检/素材体检.json --出 /某处/适配    # 要 ffmpeg；先跑 footage.py
    python3 fit.py --想法 "夏天，小女孩在外婆家的檐廊等雷阵雨过去" --秒 60 --出 /某处/适配
    ```
-   退出码 2 表示有题在等：把 `题.txt` 交给一个没有上下文的子代理，让它只把 JSON 本体存成 `答.json`，再把同一条命令加上 `--答 答.json` 重跑。它会报每个骨架贴不贴，并写好 `版A.json`、`版B.json`…（素材另出 `制作单A.json`）。每种输入怎么处理、`--照`、数量上限都在分页上。
+   退出码 2 表示有题在等：把 `题.txt` 交给一个没有上下文的子代理，让它只把 JSON 本体存成 `--出` 目录里的 `答.json`，再把同一条命令加上 `--答 /某处/适配/答.json` 重跑（程序会打印整条命令；只写 `答.json` 而当前文件夹里没有时，会去 `--出` 目录里找）。它会报每个骨架贴不贴，并写好 `版A.json`、`版B.json`…（素材另出 `制作单A.json`）。每种输入怎么处理、`--照`、数量上限都在分页上。
 
 3. **读资料**：要往下走的每个骨架，读它的 `data/zh/structures/<编号>.json`。不读就排等于凭印象。
 
@@ -76,9 +76,9 @@ compatibility: "需要 Python 3.9 以上（只用标准库）；拆片、对片�
 5. **体检，再盲读**（[references/beat-sheet.zh.md](references/beat-sheet.zh.md)）
    ```
    python3 check.py /某处/版A.json            # AI 生成的片加 --aigc
-   python3 blindread.py /某处/版A.json --题    # 把打印出来的题交给一个没有上下文的子代理，答案存成 答.json
-   python3 blindread.py /某处/版A.json --答 答.json            # 打印给判官的题，交给另一个子代理，存成 判.json
-   python3 blindread.py /某处/版A.json --答 答.json --判 判.json
+   python3 blindread.py /某处/版A.json --题    # 把打印出来的题交给一个没有上下文的子代理，答案存成 /某处/答.json
+   python3 blindread.py /某处/版A.json --答 /某处/答.json            # 打印给判官的题，交给另一个子代理，存成 /某处/判.json
+   python3 blindread.py /某处/版A.json --答 /某处/答.json --判 /某处/判.json
    ```
    体检改到全过；盲读逐项对得上就往下走。读者和判官是不知道作者想法的子代理，不能是你。改画面，不改意图；最多两轮。派不了子代理时怎么办见分页；不要自己答。
 

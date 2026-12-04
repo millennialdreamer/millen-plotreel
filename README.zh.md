@@ -130,7 +130,7 @@ python3 scripts/narrate.py examples/zh/moon-drift/lines.json --check --lang zh
 
 ## 一次运行怎么走
 
-程序自己不需要模型。需要「读」的那几步（把想法对到结构上、盲读、拆片），程序把题写进文件（`题.txt`），打印下一条命令，以退出码 `2` 退出。你的代理把题交给一个没有上下文的子代理，存下它的 JSON 回答，再把同一条命令加上 `--答 答.json` 重跑。完整的步骤顺序见 [zh/SKILL.zh.md](zh/SKILL.zh.md)，完整跑一遍的每个文件见 [`examples/zh/veranda-rain`](examples/zh/veranda-rain)。
+程序自己不需要模型。需要「读」的那几步（把想法对到结构上、盲读、拆片），程序把题写进文件（`题.txt`），打印下一条命令，以退出码 `2` 退出。你的代理把题交给一个没有上下文的子代理，存下它的 JSON 回答，再把同一条命令加上 `--答` 和这份答案的路径重跑：路径程序会打印出来，答案放在这次的输出目录里，不放进技能目录。完整的步骤顺序见 [zh/SKILL.zh.md](zh/SKILL.zh.md)，完整跑一遍的每个文件见 [`examples/zh/veranda-rain`](examples/zh/veranda-rain)。
 
 想让程序自己调模型，就配一条命令：提示从标准输入进，答案打到标准输出：
 

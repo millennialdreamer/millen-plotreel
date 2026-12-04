@@ -6,7 +6,7 @@ A reference page of [SKILL.md](../SKILL.md): that page gives the order of the st
 python3 teardown.py reference.mp4 --out /somewhere/teardown.json
 ```
 
-It measures cuts, extracts frames over time, and writes a question (`<out>.prompt.txt` next to the output file). Give the frames and the question to a sub-agent that can see images (or answer yourself if you can see images), save the answer as `answer.json`, then run `teardown.py reference.mp4 --out /somewhere/teardown.json --answer answer.json`.
+It measures cuts, extracts frames over time, and writes a question (`<out>.prompt.txt` next to the output file). Give the frames and the question to a sub-agent that can see images (or answer yourself if you can see images), save the answer as `answer.json` next to the output file, then run `teardown.py reference.mp4 --out /somewhere/teardown.json --answer /somewhere/answer.json` (a bare `answer.json` not found in the current folder is looked for in the output file's folder).
 
 - Check the shot count first: if the frames clearly show more shots than were measured, re-run with `--threshold 0.04` (dark, low-contrast footage hides cuts); raise it if there are too many.
 - For films driven by dialogue add `--subs film.srt`; if the skeleton it chose is wrong, re-run with `--skeleton C2`.

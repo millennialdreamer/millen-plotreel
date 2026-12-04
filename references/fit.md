@@ -8,7 +8,7 @@ python3 fit.py --script /somewhere/script.txt --out /somewhere/fit
 python3 fit.py --footage /somewhere/clips --out /somewhere/fit          # needs ffmpeg; run footage.py first and add --health, see footage.md
 ```
 
-With no outside model configured, it writes `prompt.txt` into the output folder (for footage it also extracts frames into `frames/`) and exits with code 2. Give the question to a sub-agent with no context (one that can see images, for footage), have it save only the JSON as `answer.json`, and run the same command again with `--answer answer.json`.
+With no outside model configured, it writes `prompt.txt` into the output folder (for footage it also extracts frames into `frames/`) and exits with code 2. Give the question to a sub-agent with no context (one that can see images, for footage), have it save only the JSON as `answer.json` in the output folder, and run the same command again with `--answer /somewhere/fit/answer.json`: the exact command is printed. The programs run from the skill's `scripts/` folder, so a bare `answer.json` there would be inside the skill; a bare name that is not in the current folder is looked for in the output folder instead.
 It then reports how well each skeleton fits, how many beats matched, which beats the material lacks, and what in the material went unused, and writes `version_A.json`, `version_B.json` …
 
 - **Idea**: the picture in each beat is a suggestion, not a decision. Change it to what the user means.

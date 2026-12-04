@@ -14,9 +14,9 @@
 5. **体检，再盲读**：体检改到全过；盲读逐项对得上就往下走（四项：开头的钩子、翻转——靠节奏和情绪的骨架换成节奏——、结尾、整个故事；稿里填了「感觉」再加第五项）。
    ```
    python3 check.py /某处/版A.json            # AI 生成的片加 --aigc
-   python3 blindread.py /某处/版A.json --题    # 把打印出来的题交给一个没有上下文的子代理，答案存成 答.json
-   python3 blindread.py /某处/版A.json --答 答.json            # 打印给判官的题，交给另一个子代理，存成 判.json
-   python3 blindread.py /某处/版A.json --答 答.json --判 判.json
+   python3 blindread.py /某处/版A.json --题    # 把打印出来的题交给一个没有上下文的子代理，答案存成 /某处/答.json
+   python3 blindread.py /某处/版A.json --答 /某处/答.json            # 打印给判官的题，交给另一个子代理，存成 /某处/判.json
+   python3 blindread.py /某处/版A.json --答 /某处/答.json --判 /某处/判.json
    ```
    - 读者和判官必须是不知道作者想法的子代理，你自己不能当。让它们只把 JSON 本体写进文件。
    - 对不上的项，改**画面**让它读得出来，不要改意图那几格去凑；但如果读者读出来的才是你真想讲的故事，或者开头欠的问题结尾本来就还不上，那就改意图或钩子。

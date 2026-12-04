@@ -1,4 +1,12 @@
-# 更新记录
+# Changelog
+
+## 0.2.3 (2026-12-04)
+
+**Sources: no more links to unauthorised full-text copies.** Some entries cited copyrighted books and papers through full-text PDFs on course servers, personal portfolios and file-sharing sites. Each now points to the publisher's page (or the article's DOI, or the author's own page), in English and Chinese alike: Murch, *In the Blink of an Eye* (Silman-James Press, 21 entries); Reisz and Millar, *The Technique of Film Editing* (Routledge, 14 entries); Vogler, *The Writer's Journey* (Michael Wiese Productions; the link went to his 1985 memo while the title named the book); Bordwell, *The Way Hollywood Tells It* (University of California Press) and "Intensified Continuity" (Film Quarterly, DOI); Swain, *Techniques of the Selling Writer* (University of Oklahoma Press); Tarkovsky, *Sculpting in Time* and Propp, *Morphology of the Folktale* (University of Texas Press); Fink, *Dramatic Story Structure* (Routledge); McKee, *Story* (the author's site); Bell, *How to Write Best-Selling Fiction* (The Great Courses); Kennedy, *The Ultimate Sales Letter* (Simon & Schuster); Garrett's trailer article (Filmmaker Magazine); Klarer on *Sunset Boulevard* (Word & Image, DOI). F2's two *The Black Hole* scenes now cite the FILTA study pack instead of a textbook sample. Titles that said "excerpt" or "reprint" were corrected. `docs/STRUCTURES.md` and `docs/STRUCTURES.zh.md` rebuilt.
+
+**Answer files stay out of the skill folder.** The programs run from `scripts/`, so a bare `--answer answer.json` was read from there, and an answer saved in the `--out` folder gave "Cannot read answer.json". Now a relative answer (or verdict) path that is not in the current folder is looked for in the run's folder: `--out` for `fit.py`, the folder of `--out` for `teardown.py`, the sheet's folder for `blindread.py`, `--frames` for `verify.py`; if it is still missing, the message says where it looked. The printed next commands name the answer and verdict files inside that folder. `SKILL.md`, the reference pages for fit, beat sheet, teardown and verify, and the READMEs (with their Chinese and Japanese copies) use full paths. The self-test has four new checks.
+
+**Changelog.** The heading is English, and the Chinese-only 0.2.0-pre notes have a one-line English summary.
 
 ## 0.2.2 (2026-12-04)
 
@@ -72,6 +80,8 @@ The first release on GitHub.
 - Fixed on the way: in check, a beat name such as "Qi" did not match "Qi (setup)"; fit now matches "[Cheng]" to "Cheng (development)"; "single shot / multi-shot" is a fixed value instead of free text.
 
 ## 0.2.0-pre（中文，12-01 那一轮的说明；之后的改动见上面英文）
+
+*In English:* renamed to `millen-plotreel`; added the Claude plugin manifest, `AGENTS.md`, `SECURITY.md` and CI on Linux, Windows and macOS; fixed crashes on Windows when printing Chinese, frame folders being wiped, stack traces on bad input, and several answer-merging bugs. Details below in Chinese.
 
 **改名**：技能名、仓库名改为 `millen-plotreel`。环境变量前缀 `PLOTREEL_` 不变。
 
