@@ -6,7 +6,7 @@
  ],
  "kind": "skeleton",
  "summary": "Pay off the click promise first, then regain attention with progress and new variables.",
- "originator": "Jimmy Donaldson (known as MrBeast); a copy of the team handbook widely circulated in 2024; its original writing date and the copy's completeness are not officially verified",
+ "originator": "Jimmy Donaldson (known as MrBeast); an internal team handbook, How to Succeed in MrBeast Production, that leaked in 2024. Known here only from press reports of it; its writing date and the leaked copy's completeness are not officially confirmed",
  "drivers": [
   "desire",
   "rhythm-mood"
@@ -23,14 +23,14 @@
   "elimination competition",
   "experimental entertainment"
  ],
- "not_for": "The handbook applies to specific channels and long videos; the minute windows are not a law of proportions for all platforms; the reliability of this item's source version is still limited. The source gives windows in minutes with no fixed total length, so no uniform percentages were calculated.",
+ "not_for": "The handbook applies to specific channels and long videos; the minute windows are not a law of proportions for all platforms. This entry rests on press reports of a leaked copy, not on an official version. The reports give windows in minutes with no fixed total length, so no uniform percentages were calculated.",
  "rhythm_trend": "shortest-in-middle",
  "first_shot_max_seconds": 3,
  "beats": [
   {
    "name": "First Minute",
    "position": null,
-   "function": "Make the content match the title and thumbnail promise, with visible appeal up front.",
+   "function": "Show at once that the video delivers what the title and thumbnail promised, with visible appeal up front.",
    "example": {
     "film": "$456,000 Squid Game in Real Life! (2021)",
     "what_happens": "The opening shows 456 contestants and a $456,000 prize, and the Red Light, Green Light game starts at once.",
@@ -55,13 +55,13 @@
     "ai_failure": "Prize amount and timer text garbled; faces blend across several people's reactions",
     "ai_workaround": "Generate 5 seconds from the same costume reference image, then crop; add text afterwards and shoot characters separately",
     "why": "At 0–6 s, show first the physical object and the face reactions that the title promises, with the strong beat landing on the proof to pay off the click.",
-    "basis": "How to Succeed in MrBeast Production, Chapter 1 minute-window description (circulated handbook)"
+    "basis": "Press reports of the leaked handbook How to Succeed in MrBeast Production (GIGAZINE, 2024-09-17; OMR, 2024-09-19)"
    }
   },
   {
    "name": "Minutes 1–3",
    "position": null,
-   "function": "Move from promotion to execution, raising investment through rapid progress; schedule a re-hook at about minute three.",
+   "function": "Stop promising and start showing: the actual content starts at about one minute; schedule a re-hook (re-engagement) with especially interesting content at about minute three.",
    "example": {
     "film": "$456,000 Squid Game in Real Life! (2021)",
     "what_happens": "Minutes 1–3: contestants are eliminated one after another, the first to cross the line appear, and a countdown adds pressure.",
@@ -86,13 +86,13 @@
     "ai_failure": "Props drift between stages; directly generated progress captions are garbled",
     "ai_workaround": "Generate 5 seconds for each completed state, fix the props, add captions afterwards",
     "why": "At 6–18 s, jump-cut three completed states, with light drums keeping the beat; a new restriction at the end trades progress for investment.",
-    "basis": "How to Succeed in MrBeast Production, Chapter 1 minute-window description (circulated handbook)"
+    "basis": "Press reports of the leaked handbook How to Succeed in MrBeast Production (GIGAZINE, 2024-09-17; OMR, 2024-09-19)"
    }
   },
   {
    "name": "Minutes 3–6",
    "position": null,
-   "function": "Concentrate clear, exciting progress, and bring in a major stimulus at about minute six.",
+   "function": "Keep the progress clear and interesting, and place another especially interesting re-hook at about minute six.",
    "example": {
     "film": "$456,000 Squid Game in Real Life! (2021)",
     "what_happens": "At about 3:30 it moves to the dalgona candy carving; near minute 6, someone secretly slips in a lighter.",
@@ -117,13 +117,13 @@
     "ai_failure": "Obstacle and people crowded into one frame; fast-cut prompts induce self-cuts",
     "ai_workaround": "Generate 5 seconds each for the obstacle and the reaction; fast-cut in post and lay a sound bed",
     "why": "At 18–36 s, the full view of the obstacle is followed by the reaction to it, each shot reporting only one thing; the drumbeat thickens before the big variable is revealed.",
-    "basis": "How to Succeed in MrBeast Production, Chapter 1 minute-window description (circulated handbook)"
+    "basis": "Press reports of the leaked handbook How to Succeed in MrBeast Production (GIGAZINE, 2024-09-17; OMR, 2024-09-19)"
    }
   },
   {
    "name": "Second Half",
    "position": null,
-   "function": "Use the investment already built to unfold the consequences and complete the result; do not hint to the audience ahead of time that the content is ending.",
+   "function": "Use the investment already built to unfold the consequences and complete the result; end abruptly but satisfyingly.",
    "example": {
     "film": "$456,000 Squid Game in Real Life! (2021)",
     "what_happens": "The glass bridge keeps eliminating contestants; in the final musical-chairs round, No. 079 wins the prize.",
@@ -148,7 +148,7 @@
     "ai_failure": "Bad hands in the prize handoff; the celebrating crowd at the end keeps changing faces",
     "ai_workaround": "Generate a single person for 5 seconds from the same image; shoot the prize still life as a separate 5 seconds",
     "why": "At 36–60 s, the sound of the consequences enters 0.4 s early, then cost and result follow; the drumbeat holds until the payoff, then the ending is cut at once so the energy does not leak.",
-    "basis": "How to Succeed in MrBeast Production, Chapter 1 minute-window description (circulated handbook)"
+    "basis": "Press reports of the leaked handbook How to Succeed in MrBeast Production (GIGAZINE, 2024-09-17; OMR, 2024-09-19)"
    }
   }
  ],
@@ -159,18 +159,23 @@
   "Summarising at length before the ending"
  ],
  "ai_video_notes": "Escalation stages tend to pile on crowds and giant objects, which collapses scale. Change only one variable at a time, and show escalation through single-person reactions, scale references and partial shot sizes; add numbers in post.",
- "related": "Like Escalation–Reversal, but this is minute-window retention management with a clear source, including paying off the click promise and re-hooking at fixed points; it does not require constant reversals.",
+ "related": "Like Escalation–Reversal, but this is minute-window retention management as reported from one team's handbook, including paying off the click promise and re-hooking at fixed points; it does not require constant reversals.",
  "sources": [
   {
-   "title": "How to Succeed in MrBeast Production, a circulated copy of the internal handbook, pp. 7–8; official version not verified",
-   "url": "https://cdn.alexanderjarvis.com/2024/09/How-To-Succeed-At-MrBeast-Production.pdf",
+   "title": "GIGAZINE, \"The video production manual of the world's number one YouTuber 'MrBeast' has been leaked, revealing the production techniques that have achieved over 100 million views on many videos\" (2024-09-17): reports the handbook's minute plan: the first minute holds attention and shows the thumbnail's promise is met, the content proper starts at about one minute, re-engagement at minutes 3 and 6",
+   "url": "https://gigazine.net/gsc_news/en/20240917-mrbeast-youtube-production",
+   "checked": true
+  },
+  {
+   "title": "Fortune, \"Youtube's MrBeast looks for 'obsessed' employees to help run his $700 million company, per leaked handbook\" (2024-09-26): the 36-page handbook; Business Insider confirmed with former staff that it came from MrBeast",
+   "url": "https://fortune.com/2024/09/26/youtube-mrbeast-jimmy-donaldson-leaked-business-handbook-advice/",
    "checked": true
   }
  ],
  "craft_sources": [
   {
-   "title": "How to Succeed in MrBeast Production, Chapter 1 minute-window description (circulated handbook)",
-   "url": "https://cdn1.tenchat.ru/static/vbc-gostinder/2024-09-18/1388388c-1e8a-41e0-81f9-66bbc6287b66.pdf"
+   "title": "OMR, \"Geleaktes MrBeast-PDF: So funktioniert die Maschinerie hinter dem weltgrößten Youtuber\" (2024-09-19, German): front-loading in the first minute, a re-engagement every three minutes, the \"back half\" from about minute six or seven, an abrupt but satisfying ending",
+   "url": "https://omr.com/de/daily/mrbeast-doc-pdf-leak"
   },
   {
    "title": "TikTok, Creative Best Practices for Performance Ads (the first-three-second and first-six-second advice applies to ads)",
