@@ -173,3 +173,21 @@ python3 scripts/build.py && python3 scripts/selftest.py
 ## 许可
 
 代码用 [Apache-2.0](LICENSE)；`data/`、`docs/`、`examples/` 里的内容用 [CC BY 4.0](LICENSE-DATA)。这里提到的结构方法（包括带商标的名称）归各自的作者和权利人。本项目与他们没有关联，只是用自己的话转述并链接原作。想真正学会某个方法，请读原书。
+
+<!-- more-from-author:start -->
+
+## 觉得有用
+
+给 [millen-plotreel](https://github.com/millennialdreamer/millen-plotreel) 点个 ⭐，别人才搜得到它。有问题、想法，或者用它做了什么，欢迎[发个讨论](https://github.com/millennialdreamer/millen-plotreel/discussions)。
+
+同一作者的其他项目：
+
+- [millen-prism](https://github.com/millennialdreamer/millen-prism): 按收藏率而不是点赞给小红书、B站、抖音内容排序
+- [millen-cheaplane](https://github.com/millennialdreamer/millen-cheaplane): MCP 服务：把杂活交给便宜模型，省下主力模型的额度
+- [millen-reels](https://github.com/millennialdreamer/millen-reels): 三个技能合起来做一条解说短片：结构、画面、配乐
+- [millen-vfreel](https://github.com/millennialdreamer/millen-vfreel): 给一个话题，出一条每句都有出处的竖屏解说片（Remotion）
+- [millen-tunereel](https://github.com/millennialdreamer/millen-tunereel): 给视频挑一首现成的配乐并铺好
+- [millen-mirage](https://github.com/millennialdreamer/millen-mirage): 浏览器自动化被限流时提前知道，别等到封号
+- [millen-projtree](https://github.com/millennialdreamer/millen-projtree): 把团队、目标、项目拆成树，每个节点回答同样几个问题
+
+<!-- more-from-author:end -->

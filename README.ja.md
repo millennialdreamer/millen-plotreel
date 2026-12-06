@@ -172,3 +172,21 @@ python3 scripts/build.py && python3 scripts/selftest.py
 ## ライセンス
 
 コード：[Apache-2.0](LICENSE)。`data/`、`docs/`、`examples/` の内容：[CC BY 4.0](LICENSE-DATA)。ここで触れている構造の手法（商標登録された名称を含む）は、それぞれの著者と権利者に帰属します。本プロジェクトは彼らと関係がなく、言い換えて紹介し、原典にリンクしています。手法を本当に身につけるには、原著を読んでください。
+
+<!-- more-from-author:start -->
+
+## 役に立ったら
+
+[millen-plotreel](https://github.com/millennialdreamer/millen-plotreel) に ⭐ を付けてもらえると、ほかの人が見つけやすくなります。質問・アイデア・作ったものは [Discussions](https://github.com/millennialdreamer/millen-plotreel/discussions) へどうぞ。
+
+同じ作者のほかのプロジェクト：
+
+- [millen-prism](https://github.com/millennialdreamer/millen-prism): いいね数ではなく保存率で SNS 投稿を分析（小紅書・ビリビリ・抖音）
+- [millen-cheaplane](https://github.com/millennialdreamer/millen-cheaplane): 雑務を安いモデルに回してメインモデルの枠を節約する MCP サーバー
+- [millen-reels](https://github.com/millennialdreamer/millen-reels): 構成・映像・音楽の 3 スキルで短い解説動画を作る
+- [millen-vfreel](https://github.com/millennialdreamer/millen-vfreel): 話題を入れると出典付きの縦型解説動画が出る（Remotion）
+- [millen-tunereel](https://github.com/millennialdreamer/millen-tunereel): 既存の曲で動画に BGM を付ける
+- [millen-mirage](https://github.com/millennialdreamer/millen-mirage): ブラウザ自動化が絞られ始めたら BAN の前に気づく
+- [millen-projtree](https://github.com/millennialdreamer/millen-projtree): チーム・目標・プロジェクトを、全ノードが同じ問いに答えるツリーに分解
+
+<!-- more-from-author:end -->
